@@ -86,6 +86,32 @@ conversation_opt_out: true if the user asked not to save anything from this conv
 Return JSON only."""
 
 
+# Prompt v3 = v2 + one invented worked example (not from the real or synthetic sets), aimed at the recall
+# misses of EXP-04: dislikes, format preferences, level changes, fiction projects, unmerged facts.
+FEWSHOT = """
+
+Worked example (invented):
+Conversation date: 2026-03-02T10:00:00+00:00
+Existing memories:
+  id=7 slot=explanation_level: Wants very simple explanations
+  id=9 slot=none: Writes a comic series
+Conversation:
+  [0] user: I teach chemistry in Leeds and I can't stand mushrooms. Give me answers as numbered steps please, I read them on my tablet.
+  [1] assistant: Sure. ...
+  [2] user: also you can stop dumbing it down, I'm fine with technical detail now. My comic's hero, Juno, is a detective who lost her memory.
+  [3] user: my sister is visiting on 14 March, help me plan a day out
+Output memories (others fields omitted here):
+  "Teaches chemistry" (profile, slot job) | "Lives in Leeds" (location, slot home_city) | "Dislikes mushrooms" (preference, always_on, slot none: a dislike must not replace a diet)
+  "Wants answers as numbered steps (reads on a tablet)" (preference, always_on, slot answer_format)
+  "Fine with technical detail; no simplified explanations" (preference, always_on, slot explanation_level, supersedes_id 7)
+  "Comic hero Juno is a detective who lost her memory (fiction)" (project, subject fictional)
+  "Sister visits on 2026-03-14" (event, valid_until 2026-03-14)
+Not stored: the request to plan a day out."""
+
+PROMPT_VERSION = os.environ.get("MEMORY_PROMPT", "v2")
+SYSTEM_BY_VERSION = {"v2": SYSTEM, "v3": SYSTEM + FEWSHOT}
+
+
 @dataclass
 class Decision:
     op: str                      # 'add' | 'supersede' | 'delete' | 'drop'
@@ -232,7 +258,7 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
     if store.is_processed(cid):
         res.skipped = "processed"
         return res
-    parsed, meta = llm_json(SYSTEM, build_prompt(conv, store), SCHEMA, model)
+    parsed, meta = llm_json(SYSTEM_BY_VERSION[PROMPT_VERSION], build_prompt(conv, store), SCHEMA, model)
     res.raw, res.latency_ms = parsed, meta["latency_ms"]
     res.input_tokens, res.output_tokens, res.cached = meta["input_tokens"], meta["output_tokens"], meta["cached"]
     valid_from = conv["started_at"][:10]
