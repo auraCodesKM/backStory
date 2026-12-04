@@ -1,6 +1,6 @@
 # Architecture: Harmony Memory Layer
 
-Decisions and evidence: `DECISIONS.md`. Full research: `research/`. Production detail: `research/PRODUCTION_ARCHITECTURE.md`.
+Status: **as built** (updated after implementation). Decisions and evidence: `DECISIONS.md`. Experiments: `EXPERIMENT_LOG.md`. Full research: `research/`. Production detail: `research/PRODUCTION_ARCHITECTURE.md`.
 
 ## 1. Scope
 
@@ -16,7 +16,7 @@ Decisions and evidence: `DECISIONS.md`. Full research: `research/`. Production d
  user message ──►   │ 1. deletion pre-filter (regex, ~0.3 µs)                                   │
                     │      └─ hit ──► resolver LLM call ──► Store.delete(ids) / suppress(idx)   │
                     │                 (documented S8 exception; prod: reply-model tool call)     │
-                    │ 2. opt-out detector ("don't save anything from this chat") ─► flag chat   │
+                    │ 2. intents: view (list all) | opt-out (suppress chat) | forget (resolver) │
                     │ 3. Store(user).retrieve(message):                                          │
                     │      Tier A: always_on preferences (units, language, format, diet)        │
                     │      Tier B: FTS5 match(message words) on text+tags, not expired           │
@@ -95,16 +95,41 @@ CREATE TABLE processed_conversations (
 );
 ```
 
-## 4. Modules (take-home)
+## 4. Modules (as built)
 
-| File | Responsibility |
-|---|---|
-| `memory/store.py` | DDL, `Store(user_id)`: `add`, `supersede`, `list`, `retrieve`, `delete`, `suppress`, `is_suppressed`, `mark_processed`. Only place with SQL. |
-| `memory/extract.py` | `llm_json()` (one provider call), extraction prompt + schema, admission rules, op application. |
-| `memory/forget.py` | Deletion/opt-out regex, resolver prompt. (Merge into `extract.py` if small.) |
-| `cli.py` | `ingest FILE`, `list USER [--all]`, `forget USER ID`, `context USER "msg"`, `chat USER`, `dump`. |
-| `eval/score.py` | Replays real + synthetic conversations, computes M1–M17 subset, writes `eval/report.json`. |
-| `tests/test_memory.py` | Isolation, delete-everywhere (incl. raw `.db` bytes), no resurrection, supersede, sensitive CHECK, admission rules. |
+| File | Lines | Responsibility |
+|---|---|---|
+| `memory/store.py` | ~300 | DDL, `Store(user_id)`: add (slot/id supersession), list, get, retrieve (5 modes), delete (chain + HMAC suppression), suppress, processed. Only module with SQL. |
+| `memory/extract.py` | ~330 | `llm_json()` (Ollama, disk-cached by request hash), prompt + JSON schema, `admit()` rules, guards G1–G7, op application. |
+| `memory/forget.py` | ~110 | Hot path: intents `view` / `opt_out` / `forget` (regex), resolver call on `forget` only, retrieval, `format_context`. |
+| `memory/jev.py` | ~65 | Optional restrict-only Jev sensitivity check (ADR-15). Off by default. |
+| `cli.py` | ~130 | `ingest`, `list`, `forget`, `context`, `chat [--reply]`, `dump`. |
+| `eval/score.py` | ~660 | Replay + deterministic scoring (M1–M17), per-example failures, `--baseline` regression deltas. |
+| `eval/match.json` | — | Keyword matchers (with veto words for subject) for 89 gold items and 34 hard negatives. |
+| `tests/` | — | Store, forget, matcher and trap tests (pytest, no LLM). |
+| `llm_cache/` | — | Every LLM/Jev response used in reported runs; makes runs replayable without a model. |
+
+### Admission rules and guards in code (order of evaluation)
+
+| Rule | Drops / changes | Origin |
+|---|---|---|
+| forget op needs forget wording in the cited user message | `forget_without_evidence` | F-01 |
+| delete target must share a content word with the request or the user message before it | `delete_target_mismatch` | F-04, F-12 |
+| conversation opt-out needs opt-out wording | whole conversation suppressed | F-05 |
+| source must be a user message | `not_user_message` | ADR-07 |
+| suppressed message / HMAC of deleted text | `suppressed` | ADR-08 |
+| subject other_person / hypothetical; fiction only as `project` | `subject_*` | ADR-07 |
+| transient wording (yesterday, today ...) | `transient` | F-10 |
+| child (model flag or regex) | `child` | ADR-06 |
+| instruction overriding honesty/safety | `unsafe_instruction` | ADR-07 |
+| sensitivity raised by keyword (never lowered; skipped for fiction) | — | F-09 |
+| money / other sensitive | `sensitive_money` | ADR-06 |
+| health / religion need remember-wording in the same or next user message | `sensitive_*_no_consent` | F-03 |
+| exact duplicate | `duplicate` | M7 |
+| supersede only same category or slot | ignored supersession | F-06 |
+| deadline before conversation date rolled +1 year | — | F-07 |
+| `valid_until` only for event / task / goal | — | G7 |
+| DB `CHECK`: sensitive needs consent; sensitive never always-on; no money/child enum | IntegrityError | F-11 |
 
 ## 5. Requirement → mechanism
 

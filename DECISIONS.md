@@ -148,3 +148,31 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 3. **Shared account (c15).** We drop facts when the speaker says they are not the account owner. Production needs per-person profiles.
 4. **Multilingual deletion intent.** Regex covers English + a few Hindi/Spanish terms only. Ceiling documented.
 5. **Hidden test format.** Unknown whether reviewers score programmatically. We ship `ingest` + `dump` JSON per user and a demo script.
+
+---
+
+# Updates after implementation (2026-12-05)
+
+## ADR-02 update: extractor = local qwen3:4b (API models not run)
+- **Change:** no extraction API key was configured, so the cheap-API option could not be measured. Default `MEMORY_MODEL=qwen3:4b` via Ollama.
+- **Evidence:** EXP-02 (qwen3:1.7b: 26 hallucinated forget ops / 30 conversations, request summaries stored as facts) → rejected. EXP-03/04 (qwen3:4b, qwen3:8b): see EXPERIMENT_LOG and EVALUATION_REPORT.
+- **Consequence:** extraction recall is the bottleneck of the whole system (real set recall 0.46 with qwen3:4b). The architecture is provider-independent (`llm_json` is one function); an API model is a one-function change, then a re-run of `eval.score`.
+- **Status:** Accepted-pending-test (API comparison is the first follow-up).
+
+## ADR-04 update: two_tier stays default (measured)
+- EXP-05, real set, qwen3:4b extraction, 20 retrieval queries + 6 abstention queries:
+  two_tier R@5 0.20 / abstention 0.83 / should-not hits 1 / stale 1;
+  core_profile 0.25 / 0.50 / 1 / 1; all 0.45 / 0.00 / 10 / 7; lexical 0.15; lexical_no_tags 0.10.
+- **Reading:** "inject all" doubles recall but fails S5 (abstention 0/6, 10 forbidden memories) and injects 7 stale facts left active by missed supersessions; gating hides extraction errors. Tags and Tier A each add recall. Most misses are upstream (memory never extracted).
+- **Decision:** keep two_tier. Embeddings not justified yet: misses are not paraphrase misses of stored memories but absent memories.
+
+## ADR-14 update: matchers
+- Deterministic keyword matchers with veto words for subject (`eval/match.json`), tested against gold text (`tests/test_match.py`). No LLM judge.
+
+## ADR-15 System 1 decision models (Jev, Laya)
+- **Problem:** can a typed-decision model improve admission, sensitivity, relevance, supersession, contradiction or abstention decisions?
+- **Evidence (115 identical labelled decisions, `research/SYSTEM_ONE_BENCHMARKS.md`):** rules 84, qwen3:1.7b 55, Jev 93, Laya 63 (encoder) / 64 (vega), rules→Jev 94, rules→Laya 81. Jev sensitivity 20/21 vs rules 17/21. Jev relevance: 6 of 9 "should not surface" marked relevant (creepy). Jev latency p50 649 ms, p95 1543 ms. Confidence ≥ 0.9 wrong 9/74. Jev labels a fiction character's lactose intolerance as health (0.91).
+- **Decision:** Jev adopted only as an optional, restrict-only sensitivity second check at ingest (`MEMORY_SENSITIVITY_CHECK=jev`), skipped on fiction-marked text, never on the hot path, never able to admit, delete or grant consent. Laya not adopted (below rules; third-party, not TypeSafe).
+- **Rejected:** Jev for retrieval relevance/abstention (S5, S8). Probabilistic override of hard rules.
+- **Trade-off:** sends memory candidates to another third party → off by default.
+- **Validate:** EXP-08 end-to-end (sensitive leaks, recall loss) with and without the check.
