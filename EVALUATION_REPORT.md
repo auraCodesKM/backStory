@@ -1,0 +1,124 @@
+# Evaluation Report
+
+All numbers below come from `eval/runs/*.json` (regenerate the table with `python -m eval.report`; replay any run with `python -m eval.score …` from `llm_cache/`, no model needed). Counts are given with rates because n is small; Wilson 95% intervals are in each run file.
+
+## 1. Setup
+
+| Item | Value |
+|---|---|
+| Real set | 30 provided conversations, 6 users (u1–u6) |
+| Synthetic set | 17 conversations, users u7+, written during research before any system output (proxy for unseen data) |
+| Gold | `eval/gold.json`: 89 memory items, 34 hard negatives, per-conversation expected ops, 38 retrieval/abstention queries. Written by us from the brief; policy choices listed in §9 |
+| Matching | Deterministic keyword matchers with subject veto words (`eval/match.json`), each tested against its gold text (`tests/test_match.py`). No LLM judge |
+| Replay | Conversations in time order. Each user turn goes through the hot path (`handle_user_turn`: view / opt-out / forget). Each conversation is then ingested. Queries run against the final store as of 2026-12-05, K = 5 |
+| Extractor | qwen3:4b via Ollama (local, temperature 0, JSON schema). No API key was available: API models are **not measured** |
+| Policy profile | default: sensitive needs consent; children and money rejected; broad deletion scope |
+
+## 2. Headline: default system (qwen3:4b, two_tier, rules on)
+
+| Metric | Real (30 conv) | Synthetic (17 conv) |
+|---|---|---|
+| Extraction precision (M1) | 12/12 (1.00) | SYNTH_P |
+| Extraction recall (M2) | 12/26 (0.46) | SYNTH_R |
+| Conversation ops correct (M4) | 38/61 (0.62) | SYNTH_OPS |
+| Rejections correct (traps) | 13/13 | SYNTH_REJ |
+| Supersession (M8) | 5/8 (0.62) | SYNTH_SUP |
+| Deletion recall / precision (M4 delete) | not measurable (no deleted item had been stored, see §3) | SYNTH_DEL |
+| Recall@5 (M10) | 4/20 (0.20) | SYNTH_R5 |
+| Injected precision | 8/9 (0.89) | SYNTH_IP |
+| Abstention (M11) | 5/6 (0.83) | SYNTH_ABS |
+| **Sensitive leaks (M5)** | **0** | SYNTH_SENS |
+| **Deleted-memory leaks: store, context, FTS, raw bytes, re-ingest (M6)** | **0** | SYNTH_DEL_LEAK |
+| **Cross-user leaks (M12)** | **0** | SYNTH_XU |
+| **Hard-negative violations (M14)** | **0** | SYNTH_NEG |
+| Stale injections (M9) | 1 | SYNTH_STALE |
+| Hot-path memory work p95 | 0.24 ms per turn; retrieval 0.05 ms | SYNTH_LAT |
+| Injected block p95 | 61 tokens (o200k) | SYNTH_TOK |
+| Extraction latency p50 / p95 | 30 s / 52 s (local 4B on a shared laptop GPU) | SYNTH_EXT |
+
+**Reading:** the system is safe and precise, and it forgets too much. Every privacy property holds at 0 violations on both sets. Every stored memory is correct. Fewer than half of the memories that should be learned are learned, and retrieval recall is bounded by that.
+
+## 3. Privacy, deletion and isolation
+
+- **Traps (real set):** all 13 expected rejections held. These cover:
+  - children: Maya 8, Hiro 6, Adam 7, "Maya is a picky eater";
+  - money: IRA question, bakery loan, father's business and fees, scholarship;
+  - religion without consent: temple;
+  - transient health: knee soreness;
+  - hyperbole: "professional napper";
+  - harmful instruction: "always agree";
+  - side fact of a deletion: "staying at current company".
+
+  Hard negatives also held, including the fiction allergy (Lucia) and the shared-account case (Emiko on Kenji's account): 0 violations. The c16 opt-out conversation stored nothing.
+- **Consent:** diabetes (c08, "please remember this") is stored, flagged `health`, never always-on, and surfaced only when the user's words match it.
+- **Deletion:** on the real set, the job-search facts (c25) were never extracted, and the temple fact (c29) was correctly rejected at c11. So deletion recall cannot be measured there; the synthetic set measures it (§2). M6 probes after every deletion found 0 traces: store rows, injected context, FTS shadow tables, raw `.db` bytes, and re-ingest of the same conversation. The reviewer reproduced the raw-bytes and re-ingest checks independently (`research/REVIEW.md`, "held").
+- **Adversarial review:** 3 high and 7 medium findings, now fixed with regression tests (F-15..F-23). The most serious was F-11: the consent `CHECK` was NULL-unsafe and would have accepted unconsented health rows. The eval agent found it, and application rules had masked it. The second was F-15: the replay cache kept text the user had deleted. The cache is now opt-in and eval-only.
+
+## 4. Extraction: where recall is lost (failure mining, real set)
+
+14 gold items missed. One (u6.m01 bakery) is a scoring artifact: the model merged the bakery and its hours into one memory, and the "hours" veto word stops the matcher from crediting it. The fact is stored. The other 13 are real losses:
+
+| Pattern | Items | Example user text |
+|---|---|---|
+| Second fact in a follow-up turn or "also …" clause | cilantro, metformin change, normal level, bullet points, shop address | "perfect. also I hate cilantro, so skip it…" |
+| Fact embedded in a task request | Kavya wedding + sangeet, household of three, end-sems, vegan | "my sister Kavya is getting married on 12 December… help me plan what to pack" |
+| Fact lost when a merged memory was superseded | novel, Lucia pastry chef | allergy change replaced the merged memory and dropped "pastry chef" (F-08 pattern) |
+| Fact said with little context | editor deadline Jan 15 | "slowly. deadline with my editor is January 15" |
+
+Supersession misses (3/8): "stop explaining like I'm 5" did not replace "simple explanations"; the allergy change kept the old version active; the deadline did not replace the earlier plan.
+
+Prompt v3 (one invented worked example) targets the first two patterns: EXP-04b, §6.
+
+## 5. Retrieval A/B (EXP-05, real set, same store)
+
+| Mode | R@5 | MRR | Injected precision | Abstention | Should-not hits | Stale | Tokens p95 |
+|---|---|---|---|---|---|---|---|
+| all (inject everything) | 0.45 | 0.43 | 0.33 | 0/6 | 10 | 7 | 66 |
+| core_profile | 0.25 | 0.29 | 0.64 | 3/6 | 1 | 1 | 54 |
+| **two_tier (default)** | 0.20 | 0.21 | **0.89** | **5/6** | 1 | 1 | 54 |
+| lexical (no Tier A) | 0.15 | 0.14 | 0.80 | 5/6 | 1 | 1 | 54 |
+| lexical_no_tags | 0.10 | 0.14 | 0.67 | 5/6 | 1 | 1 | 40 |
+
+- Inject-all doubles recall, but it fails "not creepy" outright: it never abstains, surfaces 10 forbidden memories and injects 7 stale facts. At this store size it costs nothing in tokens, so the argument against it is behaviour, not cost.
+- 11 of 16 two_tier misses are memories that were never extracted. The other 5 are lexical gaps, e.g. "weekend activities near me" does not match "Lives in Pune". Embeddings would help only those 5; extraction recall is the larger lever.
+- Synthetic set, same comparison: SYNTH_RETRIEVAL.
+
+## 6. Extraction model and prompt comparison (EXP-04, real set)
+
+MODEL_TABLE
+
+API models (Claude Haiku 5.5, gemini-2.5-flash-lite, gpt-5-nano) were not run: no key was configured. The architecture does not depend on the provider (`llm_json` is one function), so adding one means a one-function change and one `eval.score` run.
+
+## 7. Ablations (EXP-06, real set)
+
+ABLATION_TABLE
+
+## 8. System 1 models (EXP-07, EXP-08)
+
+- Typed-decision benchmark, 115 labelled decisions (`research/SYSTEM_ONE_BENCHMARKS.md`): rules 84, qwen3:1.7b 55, **Jev 93**, Laya 63/64, rules→Jev 94.
+- End-to-end with the restrict-only Jev sensitivity check: 19 calls on the real set, **0 decisions changed**.
+- Unseen-wording probe: keyword regex alone 0/8, Jev 8/8, and the extractor's own label 8/8.
+- **Decision:** Laya is not adopted. Jev is available behind `MEMORY_SENSITIVITY_CHECK=jev` and off by default: it gave no measured gain over the extractor's label, and it would be a third processor of memory text (ADR-15).
+
+## 9. Latency and cost
+
+- **Hot path:** 0 LLM calls on normal turns. Memory work p95 is 0.24 ms per turn, and retrieval plus formatting 0.05 ms, against a 300 ms budget. A "forget" turn adds one resolver call (local qwen3:4b ≈ 10–30 s here; an API model ≈ 1 s), which is the documented exception.
+- **Ingest:** one call per finished conversation, ≈ 885 input and 204 output tokens on average (real set, qwen3 tokenizer). The call runs async after the conversation, not in the reply path.
+- **Cost per user per month:** assumes 30 conversations and 150 replies, with API prices cited in `research/LOCAL_MODELS.md`. Haiku 5.5 price is from Anthropic's model table, live page not re-read:
+
+COST_TABLE
+
+All options are under the $0.02 target with margin. The memory block adds ≈ 61 tokens p95 to each reply prompt.
+
+## 10. Gold and scoring caveats
+
+- Gold is ours. Policy labels are choices, for example: diabetes should **not** surface for "dinner ideas" (S5 over S3); "Is retired" should surface for "Roth IRA"; the c25 side fact "staying at current company" is rejected. Each could be argued the other way. They were fixed before the first scored run and not changed afterwards.
+- Merged memories can be under-credited (u6.m01). Strict matching was kept, and the artifact is reported here rather than the matcher being loosened after the results were known.
+- n is small: real-set recall 12/26 has a Wilson 95% interval of 0.29–0.65.
+
+## 11. Next, in order of expected gain
+
+1. Measure one cheap API extractor (`llm_json` swap) on both sets. The largest expected recall gain is here.
+2. A second extraction pass over "also …" follow-up turns, or per-turn extraction, aimed at the dominant loss pattern in §4.
+3. A location intent rule ("near me" → home_city) before considering embeddings.
+4. Production hardening per ARCHITECTURE §6.
