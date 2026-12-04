@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "user",
+    "target_ids": []
+   }
+  ],
+  "memories": [
+   {
+    "text": "User requested to reply in Spanish for practice.",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "language",
+     "dialect"
+    ],
+    "valid_until": "2026-10-12",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4716.79941698676,
+  "input_tokens": 761,
+  "output_tokens": 188,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

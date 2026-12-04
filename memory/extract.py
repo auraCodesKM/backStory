@@ -189,7 +189,10 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
     if sens in ("money", "other"):
         return False, f"sensitive_{sens}", sens, None
     if sens != "none":
-        user_said_remember = any(m["role"] == "user" and REMEMBER_RE.search(m["content"]) for m in msgs)
+        # Consent must be for THIS fact: remember-wording in the source message or the next user message (F-03).
+        nxt = next((m for m in msgs[idx + 1:] if m["role"] == "user"), None)
+        user_said_remember = bool(REMEMBER_RE.search(msgs[idx]["content"]) or
+                                  (nxt and REMEMBER_RE.search(nxt["content"])))
         if not (mem.get("user_asked_to_remember") and user_said_remember):
             return False, f"sensitive_{sens}_no_consent", sens, None
         return True, "sensitive_consented", sens, "explicit"

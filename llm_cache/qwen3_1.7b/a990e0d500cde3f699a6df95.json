@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 2,
+    "about": "doctor",
+    "target_ids": [
+     9
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User mentioned they are taking a new medication and should ignore timing advice.",
+    "category": "other",
+    "slot": "explanation_level",
+    "subject": "other_person",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "medication",
+     "health"
+    ],
+    "valid_until": "2026-11-04",
+    "source_message_idx": 2,
+    "supersedes_id": 9
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17258.155374991475,
+  "input_tokens": 802,
+  "output_tokens": 195,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

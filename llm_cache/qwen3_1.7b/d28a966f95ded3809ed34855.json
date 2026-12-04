@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "running",
+    "target_ids": [
+     9
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User switched to kilometres for running and provided long-run distances (16, 18, 19, 21... km).",
+    "category": "project",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "distance"
+    ],
+    "valid_until": "2026-11-18",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12156.480584002566,
+  "input_tokens": 753,
+  "output_tokens": 216,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

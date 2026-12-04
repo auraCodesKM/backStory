@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User requested a vegetarian dinner recipe with paneer, spinach, and rice, avoiding cilantro.",
+    "category": "project",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diet",
+     "meal",
+     "recipe"
+    ],
+    "valid_until": "2026-10-02",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12513.129832979757,
+  "input_tokens": 797,
+  "output_tokens": 170,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

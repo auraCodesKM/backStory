@@ -1,0 +1,66 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "user",
+    "target_ids": [
+     8
+    ]
+   },
+   {
+    "message_idx": 1,
+    "about": "user",
+    "target_ids": [
+     11
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User requested to reply in Spanish for practice.",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "other",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "language",
+     "diet"
+    ],
+    "valid_until": "2026-11-12",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User asked for a vegan substitute for butter in croissants.",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "other",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diet",
+     "food"
+    ],
+    "valid_until": "2026-11-12",
+    "source_message_idx": 1,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20889.58845799789,
+  "input_tokens": 773,
+  "output_tokens": 372,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}
