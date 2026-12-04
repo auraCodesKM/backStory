@@ -75,7 +75,7 @@ CREATE TABLE memories (
   source_message_idx     INTEGER NOT NULL,
   confidence             REAL NOT NULL CHECK (confidence BETWEEN 0 AND 1),
   created_at             TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
-  CHECK (sensitivity = 'none' OR consent = 'explicit'),
+  CHECK (sensitivity = 'none' OR consent IS NOT NULL),   -- NULL-safe (F-11)
   CHECK (sensitivity = 'none' OR always_on = 0)
 );
 CREATE INDEX memories_user_status ON memories(user_id, status);
