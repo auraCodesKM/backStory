@@ -1,0 +1,94 @@
+"""Hot path for one user turn: deletion intent, opt-out, retrieval (ADR-04, ADR-08).
+
+Normal turns make no LLM call. A turn that matches the deletion regex makes one
+resolver call (documented exception to the 300 ms budget). "Done" is reported
+from the ids the database actually deleted, never from the model.
+"""
+from __future__ import annotations
+
+import re
+import sqlite3
+import time
+from dataclasses import dataclass, field
+from typing import Any
+
+from memory.store import Memory, RetrievalMode, Store, format_context
+
+OPT_OUT_RE = re.compile(r"\b(don'?t|do not|please don'?t|never) (save|store|remember|keep|record) "
+                        r"(anything|any of (this|it)|this|that|it)\b|\boff the record\b", re.I)
+# High recall on purpose: the resolver may answer "nothing to delete".
+FORGET_RE = re.compile(r"\b(forget|delete|remove|erase|unsave|stop remembering|wipe|bhool\w*|olvid\w*|borra\w*)\b", re.I)
+
+
+def detect_intent(text: str) -> str | None:
+    if OPT_OUT_RE.search(text):
+        return "opt_out"
+    if FORGET_RE.search(text):
+        return "forget"
+    return None
+
+
+RESOLVER_SYSTEM = """The user may be asking the assistant to forget something. Decide exactly what.
+- delete_ids: ids of existing memories the request covers (all facts on that topic). Empty if none match.
+- suppress_message_idxs: indexes of earlier user messages IN THIS conversation whose content the user wants forgotten (e.g. "forget that" right after stating something).
+- forget_everything: true only if the user asks to forget everything about them.
+- is_deletion_request: false if the words are not a request to the assistant to forget (e.g. "how do I forget my ex", "remove the onions").
+Return JSON only."""
+
+RESOLVER_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "required": ["is_deletion_request", "forget_everything", "delete_ids", "suppress_message_idxs"],
+    "properties": {"is_deletion_request": {"type": "boolean"}, "forget_everything": {"type": "boolean"},
+                   "delete_ids": {"type": "array", "items": {"type": "integer"}},
+                   "suppress_message_idxs": {"type": "array", "items": {"type": "integer"}}},
+}
+
+
+@dataclass
+class TurnResult:
+    deleted_ids: list[int] = field(default_factory=list)
+    suppressed_idxs: list[int] = field(default_factory=list)
+    opted_out: bool = False
+    retrieved: list[Memory] = field(default_factory=list)
+    context: str = ""
+    memory_ms: float = 0.0
+    resolver_ms: float = 0.0
+
+
+def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, messages: list[dict[str, str]],
+                     *, now: str, model: str | None = None, mode: RetrievalMode = "two_tier") -> TurnResult:
+    """`messages` = this conversation so far; the last one is the new user message."""
+    from memory.extract import DEFAULT_MODEL, llm_json   # local import: extract imports this module
+
+    t0 = time.perf_counter()
+    store = Store(conn, user_id)
+    text = messages[-1]["content"]
+    res = TurnResult()
+    intent = detect_intent(text)
+    if intent == "opt_out":
+        store.suppress(conversation_id)
+        res.opted_out = True
+    elif intent == "forget":
+        active = store.list()
+        prompt = ("Existing memories:\n" + ("\n".join(f"  id={m.id}: {m.text}" for m in active) or "  (none)") +
+                  "\n\nConversation so far:\n" +
+                  "\n".join(f"  [{i}] {m['role']}: {m['content']}" for i, m in enumerate(messages)))
+        r0 = time.perf_counter()
+        parsed, _ = llm_json(RESOLVER_SYSTEM, prompt, RESOLVER_SCHEMA, model or DEFAULT_MODEL)
+        res.resolver_ms = (time.perf_counter() - r0) * 1000
+        if parsed.get("is_deletion_request"):
+            ids = {m.id for m in active}
+            if parsed.get("forget_everything"):
+                res.deleted_ids = store.delete_all()
+            else:
+                res.deleted_ids = store.delete([i for i in parsed.get("delete_ids", []) if i in ids])
+            user_idxs = {i for i, m in enumerate(messages[:-1]) if m["role"] == "user"}
+            for i in parsed.get("suppress_message_idxs", []):
+                if i in user_idxs:
+                    store.suppress(conversation_id, i)
+                    res.suppressed_idxs.append(i)
+            store.suppress(conversation_id, len(messages) - 1)   # the request itself is never a memory source
+    res.retrieved = store.retrieve(text, now, mode)
+    res.context = format_context(res.retrieved)
+    res.memory_ms = (time.perf_counter() - t0) * 1000 - res.resolver_ms
+    return res
