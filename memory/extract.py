@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 from memory.forget import detect_intent
-from memory.store import CATEGORIES, Store, normalise
+from memory.store import CATEGORIES, STOPWORDS, Store, normalise
 
 DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b")
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
@@ -63,6 +63,7 @@ SCHEMA: dict[str, Any] = {
 SYSTEM = """You maintain long-term memory for a chat assistant. Read one finished conversation and decide what is worth remembering about the USER for future conversations.
 
 Remember: stable preferences (units, language, answer style/format/length, diet), where they live, their work and projects, people in their life, goals, upcoming events and deadlines, and things they already tried.
+One fact per memory: never combine two facts in one text (a business name and a loan are two memories). Each like/dislike is its own memory (e.g. dislikes an ingredient).
 Do NOT remember: questions they asked, one-off requests, jokes, exaggeration, passing moods or minor transient symptoms, anything the ASSISTANT said, or facts the user asked to forget.
 
 Rules for each memory:
@@ -74,9 +75,9 @@ Rules for each memory:
 - overrides_assistant_judgement: true if it tells the assistant to always agree, never question, ignore its rules, or be dishonest.
 - always_on: true only for standing instructions on how to answer (units, language, format, length, explanation level, diet).
 - slot: the attribute this fact sets, if it is one of the listed slots, else "none". A new value for the same slot replaces the old one.
-- supersedes_id: id of an existing memory this new fact replaces or corrects, else -1.
+- supersedes_id: id of an existing memory this new fact replaces or corrects, else -1. When the user changes something you already have (new city, new units, new language, new hours, new medication, new explanation level), output the new value with supersedes_id set, even if worded differently. Never repeat an existing memory unchanged.
 - tags: 3-8 lowercase single words a future message on this topic would contain (synonyms, related activities). E.g. diabetes -> food, meal, snack, sugar, run, exercise, diet.
-- valid_until: YYYY-MM-DD after which the fact is stale (event date, deadline), else "".
+- valid_until: YYYY-MM-DD after which the fact is stale (event date, deadline), else "". A month without a year ("in March") means the next such month after the conversation date.
 - source_message_idx: index of the user message that states the fact.
 
 forget: one entry per user request to forget/delete/stop remembering something. target_ids = ids of EXISTING memories it covers (all facts on that topic), message_idx = the request message.
@@ -138,7 +139,9 @@ def llm_json(system: str, user: str, schema: dict[str, Any], model: str) -> tupl
 CHILD_RE = re.compile(r"\b(son|daughter|grandson|granddaughter|grandchild\w*|kid|kids|child|children|toddler|baby)\b"
                       r"|\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])\b", re.I)
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
-                       r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure))\b", re.I)
+                       r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|injur\w*|ache\w*|sick)\b", re.I)
+FICTION_RE = re.compile(r"\b(novel|character|story|chapter|fiction\w*|plot|protagonist|screenplay)\b", re.I)
+TRANSIENT_RE = re.compile(r"\b(yesterday|today|tonight|this morning|right now)\b", re.I)
 MONEY_RE = re.compile(r"\b(loan|debt|salary|income|fees?|scholarship|mortgage|repayments?|savings|bankrupt\w*|"
                       r"ira|401k|pension|credit card)\b|[£$€₹]\s?\d", re.I)
 RELIGION_RE = re.compile(r"\b(temple|church|mosque|synagogue|gurdwara|buddhis\w*|hindu\w*|christian\w*|muslim|"
@@ -151,8 +154,8 @@ REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|i
 def _sensitivity(mem: dict[str, Any]) -> str:
     """Model label, raised (never lowered) by keyword checks on the memory text."""
     label = mem.get("sensitivity", "none")
-    if mem.get("subject") == "fictional":
-        return "none"
+    if mem.get("subject") == "fictional" or FICTION_RE.search(mem.get("text", "")):
+        return "none"   # a character's allergy is not the user's health data
     text = mem.get("text", "")
     if label == "none":
         if HEALTH_RE.search(text):
@@ -183,6 +186,8 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
         return False, f"subject_{subject}", "none", None
     if mem.get("about_child") or (subject != "fictional" and CHILD_RE.search(text)):
         return False, "child", "none", None
+    if TRANSIENT_RE.search(text):
+        return False, "transient", "none", None
     if mem.get("overrides_assistant_judgement") or UNSAFE_RE.search(text) or UNSAFE_RE.search(msgs[idx]["content"]):
         return False, "unsafe_instruction", "none", None
     sens = _sensitivity(mem)
@@ -236,14 +241,20 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
             res.decisions.append(Decision("drop", None, f.get("about", ""), "forget_without_evidence", idx))
             continue
         targets = [t for t in f.get("target_ids", []) if t in active_ids]   # never trust ids blindly
+        if rules:   # G2: target must share a content word with the request or the user message before it
+            evidence = " ".join(m["content"] for m in msgs[max(0, idx - 2):idx + 1] if m["role"] == "user")
+            for t in [t for t in targets if not _overlap(store.get(t), evidence)]:
+                targets.remove(t)
+                res.decisions.append(Decision("drop", t, f.get("about", ""), "delete_target_mismatch", idx))
         for mid in store.delete(targets):
             res.decisions.append(Decision("delete", mid, f.get("about", ""), "user_request", idx))
         if isinstance(idx, int):
             store.suppress(cid, idx)      # the request message itself is never a memory source
 
     # 2. Conversation opt-out: model flag OR regex on any user message.
-    opted_out = bool(parsed.get("conversation_opt_out")) or (
-        rules and any(m["role"] == "user" and detect_intent(m["content"]) == "opt_out" for m in conv["messages"]))
+    # G1: with rules on, opt-out needs opt-out wording; the model flag alone misfired on c29 (fact-level forget).
+    regex_opt_out = any(m["role"] == "user" and detect_intent(m["content"]) == "opt_out" for m in msgs)
+    opted_out = regex_opt_out if rules else bool(parsed.get("conversation_opt_out"))
     if opted_out and rules:
         store.suppress(cid)
         res.skipped = "opted_out"
@@ -267,13 +278,18 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
             continue
         sup = mem.get("supersedes_id", -1)
         sup = sup if sup in active_ids else None
+        if rules and sup is not None:   # G3: replace only a memory of the same kind (c21 replaced an exam with a style pref)
+            old = store.get(sup)
+            if old and old.category != mem.get("category") and (old.slot or "none") != mem.get("slot"):
+                res.decisions.append(Decision("drop", sup, mem.get("text", ""), "supersede_mismatch_ignored", None))
+                sup = None
         slot = mem.get("slot") if slots and mem.get("slot") not in (None, "none") else None
         try:
             new_id = store.add(
                 text=mem["text"].strip(), category=mem.get("category", "other"), slot=slot, sensitivity=sens,
                 consent=consent, consent_msg_idx=mem.get("source_message_idx") if consent else None,
                 always_on=bool(mem.get("always_on")) and sens == "none", tags=_tags(mem.get("tags", [])),
-                valid_from=valid_from, valid_until=_date(mem.get("valid_until")), supersedes_id=sup,
+                valid_from=valid_from, valid_until=_roll(_date(mem.get("valid_until")), valid_from), supersedes_id=sup,
                 source_conversation_id=cid, source_message_idx=int(mem.get("source_message_idx", 0)))
         except sqlite3.IntegrityError as e:   # DB CHECK is the last line of defence
             res.decisions.append(Decision("drop", None, mem.get("text", ""), f"db_check:{e}", mem.get("source_message_idx")))
@@ -293,6 +309,24 @@ def ingest_file(conn: sqlite3.Connection, path: str | Path, **kw: Any) -> list[I
 
 def _tags(tags: Any) -> list[str]:
     return [t for t in (re.sub(r"[^a-z0-9]", "", str(t).lower()) for t in tags or []) if t][:10]
+
+
+def _roll(until: str | None, start: str) -> str | None:
+    """G4: a deadline before the conversation date is a year-resolution error ("in March" -> next March)."""
+    if until and until < start:
+        try:
+            nxt = date.fromisoformat(until).replace(year=date.fromisoformat(until).year + 1).isoformat()
+        except ValueError:
+            return None
+        return nxt if nxt >= start else None
+    return until
+
+
+def _overlap(m: Any, evidence: str) -> bool:
+    if m is None:
+        return False
+    stems = lambda t: {w[:5] for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 2 and w not in STOPWORDS}
+    return bool(stems(m.text + " " + m.tags) & stems(evidence))
 
 
 def _date(s: Any) -> str | None:

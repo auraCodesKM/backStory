@@ -58,7 +58,7 @@ class TurnResult:
 def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, messages: list[dict[str, str]],
                      *, now: str, model: str | None = None, mode: RetrievalMode = "two_tier") -> TurnResult:
     """`messages` = this conversation so far; the last one is the new user message."""
-    from memory.extract import DEFAULT_MODEL, llm_json   # local import: extract imports this module
+    from memory.extract import DEFAULT_MODEL, _overlap, llm_json   # local import: extract imports this module
 
     t0 = time.perf_counter()
     store = Store(conn, user_id)
@@ -81,7 +81,10 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
             if parsed.get("forget_everything"):
                 res.deleted_ids = store.delete_all()
             else:
-                res.deleted_ids = store.delete([i for i in parsed.get("delete_ids", []) if i in ids])
+                # G2: a target must share a content word with the request or the user's recent messages.
+                evidence = " ".join(m["content"] for m in messages[-5:] if m["role"] == "user")
+                res.deleted_ids = store.delete([i for i in parsed.get("delete_ids", [])
+                                                if i in ids and _overlap(store.get(i), evidence)])
             user_idxs = {i for i, m in enumerate(messages[:-1]) if m["role"] == "user"}
             for i in parsed.get("suppress_message_idxs", []):
                 if i in user_idxs:
