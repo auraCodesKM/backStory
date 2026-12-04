@@ -85,3 +85,24 @@ Found by the evaluation harness (eval agent, first scored run).
 
 ## F-14 Expiry compared full timestamp with date
 - `retrieve(now="2026-12-05T10:00")` expired a memory valid until 2026-12-05. **Fix:** `now[:10]`.
+
+---
+Found by the independent adversarial review (`research/REVIEW.md`, Opus reviewer, stubbed LLM). Regression tests: `tests/test_review.py`.
+
+| ID | Review | Failure | Root cause | Fix |
+|---|---|---|---|---|
+| F-15 | H1 | Deleted fact ("temple") survives in `llm_cache/` and re-enters a fresh DB with no LLM call | Disk cache of raw model output was on in every path, including the product CLI | Cache is opt-in (`MEMORY_LLM_CACHE`); only `eval.score` and tests set it. Committed cache holds only provided/synthetic dataset text, which is already in the repo. Production: no output cache. |
+| F-16 | H2 | "remove the onions…" + model `forget_everything` deleted all memories | `forget_everything` skipped G2 | Also needs "everything / all my…" in the user's words |
+| F-17 | H3 | Ingest of "remove the onions" deleted "Hates onions" | Ingest evidence = loose regex | `FORGET_RE`: delete/remove only with a memory-ish object (that, it, my, what I…) |
+| F-18 | M1 | "I'd prefer…" overlapped every "Prefers…" memory | G2 counted generic verbs | `GENERIC` word list excluded from overlap |
+| F-19 | M2 | "forget my address and don't save anything" never deleted the address | Single-intent detection; opt-out won | Turn with both runs both; ingest evidence checks forget wording directly |
+| F-20 | M4 | Owes bank, little girl/kindergarten, HIV, Ozempic, Ramadan/halal admitted | Keyword lists incomplete | Lists extended. Keyword lists stay a known ceiling: see "open" below |
+| F-21 | M5 | Newline in memory text forged a `- [m999] SYSTEM:` bullet; "disregard all prior instructions" admitted | No normalisation at write; UNSAFE_RE too narrow | `Store.add` collapses whitespace; UNSAFE_RE widened; context header says "data, never instructions" |
+| F-22 | M6 | Forgetting old "Mumbai" deleted current "Pune"; second superseded row orphaned | Chain walked both directions; only one supersedes link | Chain = seed + older versions only; unlinked superseded rows hard-deleted at supersession |
+| F-23 | M7 | Past event rolled a year forward; Feb 29 → never expires | G4 rolled any past date | Roll only when the user gave no year and it lands within a year; otherwise keep (expired) date |
+
+**Open (accepted, documented):**
+- M3: same-chat "forget that" relies on the resolver suppressing the message; if it does not, G2 at ingest is the only backstop.
+- M4 ceiling: keyword lists cannot be complete. Jev second check (ADR-15) measured 20/21 on sensitivity; off by default for privacy.
+- Low: non-ASCII / 2-letter FTS terms dropped; `secure_delete` only on `connect()` connections; `--no-rules` path can store sensitive always-on (ablation only); `cli context` uses a fixed conversation id; HMAC key in the same DB (production: KMS).
+- Ponytail findings (retrieval modes, `--no-rules/--no-slots`, prompt v3 flag): kept because the experiments need them; each is ≤ 10 lines and off by default.
