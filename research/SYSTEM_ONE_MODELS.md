@@ -75,4 +75,23 @@ someone who had read the gold data, so it is optimistic. Labels for "contradicti
 
 ## Laya
 
-(placeholder: filled by team lead)
+Full record: `system_one/laya.md`. Summary (verified by the Laya agent; reviewed by the orchestrator):
+
+- **What it is:** `github.com/NandhaKishorM/laya`, PyPI `laya` 0.5.12, by a third party ("Embedding Space"). It is **not** a TypeSafe product; TypeSafe documentation lists only Jev. It describes itself as Jev-compatible (same choice/score/noul question format).
+- **Licence:** Apache-2.0 (GitHub and Hugging Face weights).
+- **Weights:** encoder `convaiinnovations/laya`, 421M parameters, 843 MB safetensors. Default "vega" engine uses a Qwen3.5-0.8B reader, ~1.6 GB.
+- **Runs on the M3 16 GB:** yes. uv venv, about 5 minutes, no CUDA, RSS 0.7–1.6 GB.
+- **Measured (115 identical examples):** encoder 63/115, vega 64/115, rules→Laya 81/115. Rules alone 84/115, Jev 93/115. Latency (machine shared with other jobs): p50 50–132 ms, p95 122–598 ms (encoder). Confidence ≥ 0.9 correct 6/11.
+- **Failure pattern:** vega picks one option almost always (admission → store 26/28; relevance → yes 18/18).
+- **Untested hypothesis:** fine-tuning on our labels (`agent.fit`) may close the gap. Our labelled set (115) is too small to test it without leakage.
+- **Decision:** not adopted.
+
+## Orchestrator review and decision (ADR-15)
+
+- Jev is the only System 1 candidate that beats the deterministic rules on the shared set (93 vs 84 of 115). The gain is concentrated in sensitivity (20 vs 17 of 21) and admission (22 vs 18 of 28).
+- Caveats accepted from the benchmark: one run; rules were written after reading the gold data (flatters rules); the sensitivity set has only 6 non-sensitive examples, so false positives on hard negatives are under-tested. Orchestrator probe: Jev labels "Novel character Lucia is lactose intolerant" as `health` (0.91) — the fiction trap. Integration therefore skips Jev on fiction-marked text.
+- Relevance/abstention: Jev marked 6 of 9 "should not surface" memories relevant (e.g. "Lives in Leeds" for "recommend a vet near me", 0.98). Rejected for retrieval: it would make the assistant creepier, and it adds ~650 ms p50 to the hot path (S8).
+- Confidence ≥ 0.9 was wrong 9 times out of 74, so confidence cannot authorise hard actions (delete, consent, admission).
+- **Adopted narrowly:** optional restrict-only sensitivity second check at ingest (`memory/jev.py`, `MEMORY_SENSITIVITY_CHECK=jev`). Off the hot path. It can only raise a memory to a sensitive class. End-to-end effect measured in EXP-08.
+- **Privacy cost:** the check sends candidate memory text to a further third party (TypeSafe). Production use needs a DPA and retention terms; that is why it is off by default.
+
