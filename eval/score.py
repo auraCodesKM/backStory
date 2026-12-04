@@ -36,11 +36,10 @@ LATENCY_REPEATS = 6           # 38 queries x 6 = 228 timed calls (>= 200)
 C_PER_MONTH, Q_PER_MONTH = 30, 150   # conversations / replies per user-month (ASSUMED, EVALUATION_PLAN s7)
 
 # USD per 1M tokens (input, output). Check before quoting; prices change.
-PRICES = {
-    "gpt-4o-mini": (0.15, 0.60),        # openai.com/api/pricing
-    "gpt-4.1-mini": (0.40, 1.60),       # openai.com/api/pricing
-    "claude-haiku-4-5": (1.00, 5.00),   # anthropic.com/pricing
-    "gemini-2.0-flash": (0.10, 0.40),   # ai.google.dev/pricing
+PRICES = {   # source + status: research/LOCAL_MODELS.md and research/SOURCES.md
+    "gpt-5-nano": (0.05, 0.40),             # OpenAI model page (verified via search snippet)
+    "gemini-2.5-flash-lite": (0.10, 0.40),  # Google Developers Blog (verified via search snippet)
+    "claude-haiku-5-5": (0.10, 0.50),       # Anthropic model table in claude-api skill; live page not re-read
 }
 REPLY_MODEL_PRICE_IN = 0.15             # memory block is extra input on every reply (gpt-4o-mini class, assumed)
 
