@@ -2,6 +2,21 @@
 
 Budget rule from the brief: ≤ 6 h total. Research phase used ≈ 1.5 h (session start 01:46 IST → 03:16 IST, 2026-12-05). **Implementation budget: ≤ 4 h.** Deadline: 2026-12-07 ≈ 00:54 IST.
 
+## Progress (updated 2026-12-05 ~04:45 IST)
+
+| Step | Status |
+|---|---|
+| P1 store | DONE (ed0e11a), + F-11 CHECK fix |
+| P2 extract | DONE; guards G1–G7 from failure analysis; provider = local qwen3:4b (no API key, ADR-02 update) |
+| P3 cli | DONE |
+| P4 forget / view / opt-out hot path | DONE; F-12 narrow evidence, F-13 view intent |
+| P5 eval harness | DONE (eval agent): `eval/score.py`, `eval/match.json`, `eval/report.py`, 59 tests |
+| P6 model comparison | local only (1.7b / 4b / 8b); API models not run (no key) |
+| P7 retrieval A/B | DONE: EXP-05 |
+| System 1 (Jev, Laya) | DONE: ADR-15 |
+| Ablations | rules / slots runs scheduled last (P2 priority) |
+| README / EVALUATION_REPORT | final step |
+
 ## 0. Before code (10 min)
 
 - [ ] Choose extraction provider + set key in `.env` (open question, DECISIONS ADR-02). `.env` in `.gitignore`.
