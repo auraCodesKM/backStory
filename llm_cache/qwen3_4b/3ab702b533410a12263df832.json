@@ -1,0 +1,55 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User's character Brother Aldric is a paladin from a river kingdom who is terrified of water and was born a prince",
+    "category": "project",
+    "slot": "none",
+    "subject": "fictional",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "dnd",
+     "paladin",
+     "backstory",
+     "river"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User is in London and does not drive, so they need meeting places near a tube stop",
+    "category": "project",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "london",
+     "tube",
+     "meeting",
+     "transport"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 38709.43120800075,
+  "input_tokens": 945,
+  "output_tokens": 329,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

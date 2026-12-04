@@ -176,3 +176,4 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 - **Rejected:** Jev for retrieval relevance/abstention (S5, S8). Probabilistic override of hard rules.
 - **Trade-off:** sends memory candidates to another third party → off by default.
 - **Validate:** EXP-08 end-to-end (sensitive leaks, recall loss) with and without the check.
+- **EXP-08 update:** real set: 19 calls, 0 decisions changed. Unseen-wording probe: regex 0/8, Jev 8/8, qwen3:4b label 8/8. Kept off by default: no measured gain over the extractor's own label.

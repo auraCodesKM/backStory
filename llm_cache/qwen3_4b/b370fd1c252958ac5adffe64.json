@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has twins starting first grade in September",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "twins",
+     "first grade",
+     "school",
+     "september"
+    ],
+    "valid_until": "2027-09-01",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 38570.55125001352,
+  "input_tokens": 799,
+  "output_tokens": 168,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

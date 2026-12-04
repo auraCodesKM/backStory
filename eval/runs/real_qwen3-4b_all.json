@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T04:34:27"
+  "run_at": "2026-12-05T04:42:17"
  },
  "runs": {
   "real": {
@@ -42,8 +42,8 @@
     "negative_violations": 0,
     "retrieval_p50_ms": 0.016,
     "retrieval_p95_ms": 0.02,
-    "injected_tokens_p50": 62,
-    "injected_tokens_p95": 66,
+    "injected_tokens_p50": 69,
+    "injected_tokens_p95": 73,
     "extract_latency_p50_ms": 30336.593,
     "extract_latency_p95_ms": 52155.128
    },
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.047,
+    "hot_path_turn_ms_p95": 0.053,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -181,11 +181,11 @@
      "input_tokens": 26541,
      "output_tokens": 6119,
      "cost_per_user_month_usd": {
-      "gpt-4o-mini": 0.00898,
-      "gpt-4.1-mini": 0.02174,
-      "claude-haiku-4-5": 0.05847,
-      "gemini-2.0-flash": 0.00643,
-      "local:qwen3:4b": 0.00133
+      "gpt-4o-mini": 0.00914,
+      "gpt-4.1-mini": 0.02189,
+      "claude-haiku-4-5": 0.05862,
+      "gemini-2.0-flash": 0.00659,
+      "local:qwen3:4b": 0.00149
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },

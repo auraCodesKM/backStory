@@ -57,3 +57,18 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 ## EXP-06 Ablations: rules off, slots off, expiry off (PENDING)
 
 ## EXP-07 System 1 models (Jev, Laya) on decision set (RUNNING, separate agents)
+
+## EXP-08 Jev sensitivity check, end-to-end (DONE)
+- **Hypothesis:** the restrict-only Jev check (ADR-15) lowers sensitive leakage without losing recall.
+- **A. Real set** (`eval/runs/real_qwen3-4b+jev_two_tier.json`): 19 Jev calls (candidates the rules labelled `none`). 18 `none`, 1 `health` at 0.62 (< 0.8 threshold). Every metric identical to the baseline; baseline sensitive leaks were already 0. **Effect: none.**
+- **B. Unseen-wording probe** (12 statements written before any output was seen: 8 sensitive with words absent from the keyword lists, 4 neutral):
+
+| check | sensitive caught (of 8) | neutral kept (of 4) |
+|---|---|---|
+| keyword regex alone | 0 | 4 |
+| Jev (≥ 0.8) | 8 | 4 |
+| qwen3:4b extraction label + rules (the real pipeline) | 8 | not run |
+
+- **Reading:** the keyword lists are a weak backstop on new wording, but the extractor's own label caught every probe. Jev was right every time and changed nothing, because the first line was already right. Its value is as an independent second opinion when the extractor mislabels (F-10 "knee soreness" was such a case; F-09 shows Jev can also be wrong on fiction).
+- **Decision:** keep Jev off by default (no measured gain; a third processor sees memory text). Revisit if the extraction model changes or production failure mining finds sensitive leaks. Probe n = 12, one run.
+- Also fixed: a missing key raised KeyError outside the fail-safe path in `memory/jev.py`.

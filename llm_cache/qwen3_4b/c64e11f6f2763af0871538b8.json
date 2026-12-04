@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User's wife Ana hates seafood",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "other",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "seafood",
+     "dinner",
+     "party",
+     "hate"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11465.616833011154,
+  "input_tokens": 964,
+  "output_tokens": 155,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

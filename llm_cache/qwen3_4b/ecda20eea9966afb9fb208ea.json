@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User runs a bakery in Hackney called Rise & Crumb with business hours from 8am to 4pm, closed Mondays and Tuesdays",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "hours",
+     "opening",
+     "closing"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 7
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12145.664791984018,
+  "input_tokens": 865,
+  "output_tokens": 184,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

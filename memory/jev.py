@@ -47,9 +47,9 @@ def sensitivity(statement: str) -> tuple[str, float]:
     if path and path.exists():
         a = json.loads(path.read_text())
         return a["choice"], a["confidence"]
-    req = urllib.request.Request(URL, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Authorization": "Bearer " + _key(), "Content-Type": "application/json"})
     try:
+        req = urllib.request.Request(URL, data=json.dumps(body).encode(), method="POST",
+                                     headers={"Authorization": "Bearer " + _key(), "Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as r:
             ans = json.load(r)["answers"]["q"]
     except (urllib.error.URLError, KeyError, TimeoutError, json.JSONDecodeError):

@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User now lives in Leeds with a 12-year-old cat named Miso",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cat",
+     "leeds",
+     "senior",
+     "food"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 25
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14620.34812499769,
+  "input_tokens": 919,
+  "output_tokens": 173,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

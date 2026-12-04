@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User lives in Portland",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "portland",
+     "city",
+     "move",
+     "retired"
+    ],
+    "valid_until": "2027-01-03",
+    "source_message_idx": 2,
+    "supersedes_id": 20
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9784.483041992644,
+  "input_tokens": 853,
+  "output_tokens": 164,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}
