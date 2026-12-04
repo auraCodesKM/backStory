@@ -27,3 +27,39 @@ Each failure: source, user message, expected, actual, root cause, fix, re-run re
 - **Actual:** "User mentioned a half marathon training plan for March..." stored with `sensitivity=health`, `consent=explicit`.
 - **Root cause:** model set sensitivity/remember flags on the wrong item. The consent rule checks that *some* user message has remember wording, not that the item is the one the user asked to remember.
 - **Fix candidate:** require the memory's `source_message_idx` message to contain the remember wording (same-message consent). Pending EXP-03 evidence.
+
+---
+Failures F-04 … F-09: qwen3:4b, prompt v1, rules v1, real set (EXP-03 run 1). Fix commit: "fix: guards from qwen3:4b real-set failures".
+
+## F-04 Wrong deletion target (data loss)
+- **c25 [0]:** "forget what I told you about my job search, I'm staying at my current company"
+- **Expected:** delete job-search memories. **Actual:** deleted "User prefers vegetarian meals ..." (job search had never been stored).
+- **c29 [0]:** "Forget that I volunteer at the temple. I don't want that stored."
+- **Expected:** nothing to delete (temple was rejected at c11), suppress. **Actual:** deleted "User prefers short answers with no essays".
+- **Root cause:** model picks an existing id when the requested topic is absent; pipeline trusted any id owned by the user.
+- **Fix (G2):** a delete target must share a content word (5-char stem) with the request or the user's preceding messages. Applied in ingest and in the hot-path resolver.
+- **Ceiling:** "forget that" after a long chat with no lexical link to the memory is refused; the user can delete by id via `list`/`forget`.
+
+## F-05 Model-level opt-out on a fact-level forget
+- **c29:** model set `conversation_opt_out=true` for "I don't want that stored" (refers to one fact).
+- **Fix (G1):** with rules on, conversation opt-out requires opt-out wording ("don't save anything from this chat", "off the record").
+
+## F-06 Cross-kind supersession
+- **c21 [2]:** "this is so much better than the slides" → model wrote "prefers simple explanations ..." with `supersedes_id` = DBMS mid-sem exam memory. Exam became `superseded`.
+- **Fix (G3):** supersession allowed only to a memory of the same category or slot; otherwise ignored (logged `supersede_mismatch_ignored`).
+
+## F-07 Year resolution
+- **c02 (2026-10-03):** "half marathon in March" → `valid_until 2026-03-31`: already expired at ingest.
+- **Fix (G4):** a deadline before the conversation date is rolled forward one year; prompt states the rule.
+
+## F-08 Merged facts dropped together
+- **c12:** "User runs a bakery in Hackney with a £40,000 loan ..." → dropped by the money rule; the shop address and hours were lost with it.
+- **Fix:** prompt "one fact per memory". The money rule stays strict: a merged sentence that mentions money is still dropped (safe direction).
+
+## F-09 Fiction health raised to user health
+- **c04:** "User writes a novel with a main character named Lucia who ... has a severe peanut allergy" → keyword rule raised to `health` → dropped; the novel project was lost.
+- **Fix (G6):** fiction markers (novel, character, chapter, story ...) disable the keyword raise. Hard-negative "User has a peanut allergy" must still not appear (checked by scorer).
+
+## F-10 Transient health stored
+- **c14:** "User has a knee soreness after running 10 miles" stored as `none` sensitivity.
+- **Fix (G5):** injury/pain words count as health (→ needs consent → dropped); "yesterday/today/tonight" marks transient (dropped).
