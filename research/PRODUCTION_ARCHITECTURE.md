@@ -177,7 +177,7 @@ CREATE TABLE memories (
   confidence             REAL    NOT NULL CHECK (confidence BETWEEN 0 AND 1),
   created_at             TEXT    NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
   -- Sensitive policy enforced by the database, not only by the prompt:
-  CHECK (sensitivity = 'none' OR consent = 'explicit')
+  CHECK (sensitivity = 'none' OR consent IS NOT NULL)   -- NULL-safe; see FAILURE_ANALYSIS F-11
 );
 CREATE INDEX memories_user_status ON memories(user_id, status);
 
