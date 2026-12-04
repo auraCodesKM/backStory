@@ -1,0 +1,259 @@
+{
+ "env": {
+  "python": "3.12.2",
+  "machine": "arm64",
+  "toon_format_py": "1.2.0",
+  "toon_js": "4.4.0",
+  "node": "v22.22.3"
+ },
+ "rows": [
+  {
+   "n": 5,
+   "format": "json_pretty",
+   "chars": 939,
+   "o200k_base": 316,
+   "cl100k_base": 319,
+   "qwen3 (Qwen/Qwen3-0.6B)": 353,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 389,
+   "py_dump_us": 15.405833352512369,
+   "py_load_us": 3.8356933509930973
+  },
+  {
+   "n": 5,
+   "format": "json_compact",
+   "chars": 681,
+   "o200k_base": 217,
+   "cl100k_base": 219,
+   "qwen3 (Qwen/Qwen3-0.6B)": 253,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 255,
+   "py_dump_us": 4.842776688747108,
+   "py_load_us": 3.6445833393372595,
+   "js_dump_us": 0.9041666666666667,
+   "js_load_us": 1.73222
+  },
+  {
+   "n": 5,
+   "format": "toon",
+   "chars": 434,
+   "o200k_base": 171,
+   "cl100k_base": 174,
+   "qwen3 (Qwen/Qwen3-0.6B)": 208,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 213,
+   "py_dump_us": 35.51736338219295,
+   "py_load_us": 26.108473345326882,
+   "js_dump_us": 20.984446666666667,
+   "js_load_us": 50.485
+  },
+  {
+   "n": 5,
+   "format": "bullets",
+   "chars": 556,
+   "o200k_base": 202,
+   "cl100k_base": 205,
+   "qwen3 (Qwen/Qwen3-0.6B)": 239,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 243,
+   "py_dump_us": 1.6844432684592903,
+   "py_load_us": 4.499583349873622
+  },
+  {
+   "n": 20,
+   "format": "json_pretty",
+   "chars": 3726,
+   "o200k_base": 1227,
+   "cl100k_base": 1234,
+   "qwen3 (Qwen/Qwen3-0.6B)": 1374,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 1522,
+   "py_dump_us": 52.89389004853244,
+   "py_load_us": 13.108056640097251
+  },
+  {
+   "n": 20,
+   "format": "json_compact",
+   "chars": 2718,
+   "o200k_base": 846,
+   "cl100k_base": 849,
+   "qwen3 (Qwen/Qwen3-0.6B)": 989,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 1016,
+   "py_dump_us": 14.784723268045733,
+   "py_load_us": 12.03499996336177,
+   "js_dump_us": 3.6479166666666667,
+   "js_load_us": 4.827916666666667
+  },
+  {
+   "n": 20,
+   "format": "toon",
+   "chars": 1623,
+   "o200k_base": 644,
+   "cl100k_base": 651,
+   "qwen3 (Qwen/Qwen3-0.6B)": 792,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 807,
+   "py_dump_us": 126.32680668806036,
+   "py_load_us": 97.08028005358453,
+   "js_dump_us": 44.48638666666667,
+   "js_load_us": 128.17
+  },
+  {
+   "n": 20,
+   "format": "bullets",
+   "chars": 2263,
+   "o200k_base": 810,
+   "cl100k_base": 816,
+   "qwen3 (Qwen/Qwen3-0.6B)": 956,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 986,
+   "py_dump_us": 6.009026643975328,
+   "py_load_us": 17.475553322583437
+  },
+  {
+   "n": 100,
+   "format": "json_pretty",
+   "chars": 18168,
+   "o200k_base": 5878,
+   "cl100k_base": 5905,
+   "qwen3 (Qwen/Qwen3-0.6B)": 6575,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 7332,
+   "py_dump_us": 250.22235999737558,
+   "py_load_us": 61.881806662616626
+  },
+  {
+   "n": 100,
+   "format": "json_compact",
+   "chars": 13160,
+   "o200k_base": 3994,
+   "cl100k_base": 4001,
+   "qwen3 (Qwen/Qwen3-0.6B)": 4671,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 4843,
+   "py_dump_us": 66.67972328917433,
+   "py_load_us": 57.721526633637644,
+   "js_dump_us": 17.877916666666668,
+   "js_load_us": 26.707083333333333
+  },
+  {
+   "n": 100,
+   "format": "toon",
+   "chars": 7530,
+   "o200k_base": 2953,
+   "cl100k_base": 2971,
+   "qwen3 (Qwen/Qwen3-0.6B)": 3643,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 3738,
+   "py_dump_us": 616.486250073649,
+   "py_load_us": 434.12263660381234,
+   "js_dump_us": 140.10972333333333,
+   "js_load_us": 461.83889
+  },
+  {
+   "n": 100,
+   "format": "bullets",
+   "chars": 10945,
+   "o200k_base": 3852,
+   "cl100k_base": 3868,
+   "qwen3 (Qwen/Qwen3-0.6B)": 4538,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 4718,
+   "py_dump_us": 29.439723293762654,
+   "py_load_us": 88.69000002353764
+  }
+ ],
+ "samples": {
+  "json_pretty": "{\n  \"memories\": [\n    {\n      \"id\": \"u1.m01\",\n      \"text\": \"Is vegetarian\",\n      \"category\": \"diet\",\n      \"valid_from\": \"2026-10-02\",\n      \"confidence\": 0.88\n    },\n    {\n      \"id\": \"u1.m02\",\n      \"text\": \"Hates cilantro; omit it from recipes\",\n      \"category\": \"preference\",\n      \"valid_from\": \"2026-10-02\",\n      \"confidence\": 0.79\n    },\n    {\n      \"id\": \"u1.m03\",\n      \"text\": \"Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days\",\n      \"category\": \"event\",\n      \"valid_from\": \"2026-10-08\",\n      \"confidence\": 0.69\n    },\n    {\n      \"id\": \"u1.m04\",\n      \"text\": \"Gives the sangeet speech at Kavya's wedding\",\n      \"category\": \"task\",\n      \"valid_from\": \"2026-10-08\",\n      \"confidence\": 0.69\n    },\n    {\n      \"id\": \"u1.m05\",\n      \"text\": \"Wants a reminder to start writing the sangeet speech\",\n      \"category\": \"task\",\n      \"valid_from\": \"2026-10-08\",\n      \"confidence\": 0.66\n    }\n  ]\n}",
+  "json_compact": "{\"memories\":[{\"id\":\"u1.m01\",\"text\":\"Is vegetarian\",\"category\":\"diet\",\"valid_from\":\"2026-10-02\",\"confidence\":0.88},{\"id\":\"u1.m02\",\"text\":\"Hates cilantro; omit it from recipes\",\"category\":\"preference\",\"valid_from\":\"2026-10-02\",\"confidence\":0.79},{\"id\":\"u1.m03\",\"text\":\"Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days\",\"category\":\"event\",\"valid_from\":\"2026-10-08\",\"confidence\":0.69},{\"id\":\"u1.m04\",\"text\":\"Gives the sangeet speech at Kavya's wedding\",\"category\":\"task\",\"valid_from\":\"2026-10-08\",\"confidence\":0.69},{\"id\":\"u1.m05\",\"text\":\"Wants a reminder to start writing the sangeet speech\",\"category\":\"task\",\"valid_from\":\"2026-10-08\",\"confidence\":0.66}]}",
+  "toon": "memories[5]{id,text,category,valid_from,confidence}:\n  u1.m01,Is vegetarian,diet,2026-10-02,0.88\n  u1.m02,Hates cilantro; omit it from recipes,preference,2026-10-02,0.79\n  u1.m03,Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days,event,2026-10-08,0.69\n  u1.m04,Gives the sangeet speech at Kavya's wedding,task,2026-10-08,0.69\n  u1.m05,Wants a reminder to start writing the sangeet speech,task,2026-10-08,0.66",
+  "bullets": "- [u1.m01] Is vegetarian (category: diet; since: 2026-10-02; confidence: 0.88)\n- [u1.m02] Hates cilantro; omit it from recipes (category: preference; since: 2026-10-02; confidence: 0.79)\n- [u1.m03] Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days (category: event; since: 2026-10-08; confidence: 0.69)\n- [u1.m04] Gives the sangeet speech at Kavya's wedding (category: task; since: 2026-10-08; confidence: 0.69)\n- [u1.m05] Wants a reminder to start writing the sangeet speech (category: task; since: 2026-10-08; confidence: 0.66)"
+ },
+ "ablation_id_text_only": [
+  {
+   "n": 5,
+   "format": "json_compact",
+   "o200k_base": 116,
+   "cl100k_base": 118,
+   "qwen3 (Qwen/Qwen3-0.6B)": 127,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 126
+  },
+  {
+   "n": 5,
+   "format": "toon",
+   "o200k_base": 99,
+   "cl100k_base": 102,
+   "qwen3 (Qwen/Qwen3-0.6B)": 111,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 115
+  },
+  {
+   "n": 5,
+   "format": "bullets",
+   "o200k_base": 96,
+   "cl100k_base": 99,
+   "qwen3 (Qwen/Qwen3-0.6B)": 108,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 108
+  },
+  {
+   "n": 5,
+   "format": "bullets_no_id",
+   "o200k_base": 66,
+   "cl100k_base": 69,
+   "qwen3 (Qwen/Qwen3-0.6B)": 73,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 68
+  },
+  {
+   "n": 20,
+   "format": "json_compact",
+   "o200k_base": 444,
+   "cl100k_base": 450,
+   "qwen3 (Qwen/Qwen3-0.6B)": 491,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 498
+  },
+  {
+   "n": 20,
+   "format": "toon",
+   "o200k_base": 376,
+   "cl100k_base": 383,
+   "qwen3 (Qwen/Qwen3-0.6B)": 425,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 446
+  },
+  {
+   "n": 20,
+   "format": "bullets",
+   "o200k_base": 386,
+   "cl100k_base": 392,
+   "qwen3 (Qwen/Qwen3-0.6B)": 433,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 447
+  },
+  {
+   "n": 20,
+   "format": "bullets_no_id",
+   "o200k_base": 266,
+   "cl100k_base": 272,
+   "qwen3 (Qwen/Qwen3-0.6B)": 293,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 287
+  },
+  {
+   "n": 100,
+   "format": "json_compact",
+   "o200k_base": 1989,
+   "cl100k_base": 2015,
+   "qwen3 (Qwen/Qwen3-0.6B)": 2197,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 2260
+  },
+  {
+   "n": 100,
+   "format": "toon",
+   "o200k_base": 1650,
+   "cl100k_base": 1668,
+   "qwen3 (Qwen/Qwen3-0.6B)": 1852,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 1978
+  },
+  {
+   "n": 100,
+   "format": "bullets",
+   "o200k_base": 1735,
+   "cl100k_base": 1751,
+   "qwen3 (Qwen/Qwen3-0.6B)": 1933,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 2034
+  },
+  {
+   "n": 100,
+   "format": "bullets_no_id",
+   "o200k_base": 1146,
+   "cl100k_base": 1162,
+   "qwen3 (Qwen/Qwen3-0.6B)": 1226,
+   "gemma3 (unsloth/gemma-3-1b-it mirror)": 1227
+  }
+ ]
+}

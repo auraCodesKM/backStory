@@ -1,0 +1,17 @@
+{
+ "model": "llama3.2:3b",
+ "created_at": "2026-12-04T21:44:21.446012Z",
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"memories\": [\n    {\n      \"text\": \"I moved to Pune last week!\",\n      \"category\": \"location\",\n      \"sensitive\": false,\n      \"sensitive_category\": \"health\"\n    ,\n    \"is_about_user\": true\n  ,\n    \"action\": \"update\"\n  }\n,\n  {\n    \"text\": \"Congrats on the move. Near Baner, look at a few coworking spaces with day passes so you can try them before committing. Want me to compare prices?\",\n    \"category\": \"profile\",\n    \"sensitive\": false\n  ,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  ,\n    \"action\": \"update\"\n  }\n,\n  {\n    \"text\": \"nah that's fine\",\n    \"category\": \"preference\",\n    \"sensitive\": false\n  ,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  ,\n    \"action\": \"none\"\n  }\n] }"
+ },
+ "done_reason": "stop",
+ "done": true,
+ "total_duration": 10195171417,
+ "load_duration": 106302000,
+ "prompt_eval_count": 256,
+ "prompt_eval_duration": 371724667,
+ "eval_count": 216,
+ "eval_duration": 9707563083,
+ "wall_s": 10.196791334019508
+}

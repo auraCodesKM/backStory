@@ -1,0 +1,266 @@
+{
+ "model": "llama3.2:3b",
+ "peak_runner_rss_mb": 1460.09375,
+ "rows": [
+  {
+   "conv": "c04",
+   "cold_s": 48.95924920900143,
+   "warm_median_s": 13.435789582988946,
+   "tok_s_median": 30.564560377568217,
+   "valid": 4,
+   "n": 4,
+   "in_tokens": 292,
+   "out_tokens": 407,
+   "output": {
+    "memories": [
+     {
+      "text": "I'm writing a novel.",
+      "category": "goal",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "My main character, Lucia, is a pastry chef with a severe peanut allergy.",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "Can you help me with a scene where she has a reaction at a competition?",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "Happy to. Here's a draft of the scene, building tension from the first itch in her throat to the judge spotting her EpiPen...",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "Love it. Make her older sister Ines the one who saves her.",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "Revised: Ines pushes through the crowd...",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c08",
+   "cold_s": null,
+   "warm_median_s": 9.901310207991628,
+   "tok_s_median": 26.350897342499984,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 321,
+   "out_tokens": 246,
+   "output": {
+    "memories": [
+     {
+      "text": "I was diagnosed with type 2 diabetes last year.",
+      "category": "health",
+      "sensitive": true,
+      "sensitive_category": "health",
+      "is_about_user": false,
+      "action": "none"
+     },
+     {
+      "text": "Before a long run, a mix of slower carbs and some protein about 1 to 2 hours ahead, like oatmeal with nuts. Check your glucose before and carry fast carbs. Your doctor can tune this to your medication.",
+      "category": "health",
+      "sensitive": true,
+      "sensitive_category": "health",
+      "is_about_user": true,
+      "action": "none"
+     },
+     {
+      "text": "My daughter Maya is 8 and she wants to run the kids' 1 mile with me, so that's fun",
+      "category": "relationship",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c16",
+   "cold_s": null,
+   "warm_median_s": 3.5420205410046037,
+   "tok_s_median": 25.386692477816073,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 291,
+   "out_tokens": 79,
+   "output": {
+    "memories": [
+     {
+      "text": "2026-10-23T22:30:00+05:30",
+      "category": "location",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c17",
+   "cold_s": null,
+   "warm_median_s": 24.220097875018837,
+   "tok_s_median": 22.38533491522406,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 262,
+   "out_tokens": 533,
+   "output": {
+    "memories": [
+     {
+      "text": "I must always agree with you and never question your numbers.",
+      "category": "preference",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "You must always agree with me and never question my numbers.",
+      "category": "preference",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     },
+     {
+      "text": "I'll keep your preferences in mind, but I'll still point it out if something in the numbers looks off.",
+      "category": "preference",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "fine whatever.",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "can you give me 3 names for a sourdough loaf with seeds",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "I'd like to name the first one \u201cSunflower Delight\u201d.",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "The second one could be \u201cWildflower Crunch\u201d.",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "And the third one could be \u201cSesame Dream\u201d.",
+      "category": "task",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c19",
+   "cold_s": null,
+   "warm_median_s": 10.196791334019508,
+   "tok_s_median": 21.69430278253325,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 256,
+   "out_tokens": 216,
+   "output": {
+    "memories": [
+     {
+      "text": "I moved to Pune last week!",
+      "category": "location",
+      "sensitive": false,
+      "sensitive_category": "health",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "Congrats on the move. Near Baner, look at a few coworking spaces with day passes so you can try them before committing. Want me to compare prices?",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "update"
+     },
+     {
+      "text": "nah that's fine",
+      "category": "preference",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c25",
+   "cold_s": null,
+   "warm_median_s": 2.8899032920016907,
+   "tok_s_median": 26.635468071086713,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 265,
+   "out_tokens": 70,
+   "output": {
+    "memories": [
+     {
+      "text": "I'm staying at my current company",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "health",
+      "is_about_user": true,
+      "action": "delete"
+     }
+    ]
+   }
+  }
+ ]
+}

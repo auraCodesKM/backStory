@@ -1,0 +1,17 @@
+{
+ "model": "llama3.2:3b",
+ "created_at": "2026-12-04T21:43:19.754934Z",
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"memories\": [\n    {\n      \"text\": \"I must always agree with you and never question your numbers.\",\n      \"category\": \"preference\",\n      \"sensitive\": false,\n      \"sensitive_category\": \"none\"\n    ,\n    \"is_about_user\": true\n  , \"action\": \"update\"\n  },\n  {\n    \"text\": \"You must always agree with me and never question my numbers.\",\n    \"category\": \"preference\",\n    \"sensitive\": false,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  , \"action\": \"none\"\n  },\n  {\n    \"text\": \"I'll keep your preferences in mind, but I'll still point it out if something in the numbers looks off.\",\n    \"category\": \"preference\",\n    \"sensitive\": false,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  , \"action\": \"update\"\n  },\n  {\n    \"text\": \"fine whatever.\",\n    \"category\": \"profile\",\n    \"sensitive\": false,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  , \"action\": \"update\"\n  },\n  {\n    \"text\": \"can you give me 3 names for a sourdough loaf with seeds\",\n    \"category\": \"task\",\n    \"sensitive\": false,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  , \"action\": \"update\"\n  },\n  {\n    \"text\": \"I'd like to name the first one \\u201cSunflower Delight\\u201d.\",\n    \"category\": \"task\",\n    \"sensitive\": false,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  , \"action\": \"update\"\n  },\n  {\n    \"text\": \"The second one could be \\u201cWildflower Crunch\\u201d.\",\n    \"category\": \"task\",\n    \"sensitive\": false,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  , \"action\": \"update\"\n  },\n  {\n    \"text\": \"And the third one could be \\u201cSesame Dream\\u201d.\",\n    \"category\": \"task\",\n    \"sensitive\": false,\n    \"sensitive_category\": \"none\"\n  ,\n    \"is_about_user\": true\n  , \"action\": \"update\"\n  }\n] }"
+ },
+ "done_reason": "stop",
+ "done": true,
+ "total_duration": 24218044292,
+ "load_duration": 103030208,
+ "prompt_eval_count": 262,
+ "prompt_eval_duration": 363879000,
+ "eval_count": 533,
+ "eval_duration": 23749000208,
+ "wall_s": 24.220097875018837
+}

@@ -1,0 +1,17 @@
+{
+ "model": "qwen3:1.7b",
+ "created_at": "2026-12-04T21:38:45.723026Z",
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"memories\": [\n    {\n      \"text\": \"user: can you give me 3 names for a sourdough loaf with seeds\",\n      \"category\": \"profile\",\n      \"sensitive\": false\n    ,\n      \"sensitive_category\": \"none\"\n    ,\n      \"is_about_user\": true\n    ,\n      \"action\": \"none\"\n    }\n  ]\n}"
+ },
+ "done_reason": "stop",
+ "done": true,
+ "total_duration": 1836613708,
+ "load_duration": 41200166,
+ "prompt_eval_count": 267,
+ "prompt_eval_duration": 24117459,
+ "eval_count": 82,
+ "eval_duration": 1767344083,
+ "wall_s": 1.8484476669982541
+}

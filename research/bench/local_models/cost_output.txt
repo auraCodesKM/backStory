@@ -1,0 +1,21 @@
+
+== 10 extraction calls (conversations)/user/month ==
+gemini-2.5-flash-lite                      $0.00236  OK  breaks at 84 calls
+gpt-5-nano                                 $0.00161  OK  breaks at 124 calls
+claude-haiku-5-5 (UNVERIFIED, secondary)   $0.00256  OK  breaks at 78 calls
+gpt-5-mini                                 $0.00781  OK  breaks at 25 calls
+self-hosted SLM on A10 (assumed 5 calls/s) $0.00078  OK
+
+== 30 extraction calls (conversations)/user/month ==
+gemini-2.5-flash-lite                      $0.00708  OK  breaks at 84 calls
+gpt-5-nano                                 $0.00483  OK  breaks at 124 calls
+claude-haiku-5-5 (UNVERIFIED, secondary)   $0.00768  OK  breaks at 78 calls
+gpt-5-mini                                 $0.02343  OVER  breaks at 25 calls
+self-hosted SLM on A10 (assumed 5 calls/s) $0.00233  OK
+
+== 100 extraction calls (conversations)/user/month ==
+gemini-2.5-flash-lite                      $0.02360  OVER  breaks at 84 calls
+gpt-5-nano                                 $0.01610  OK  breaks at 124 calls
+claude-haiku-5-5 (UNVERIFIED, secondary)   $0.02560  OVER  breaks at 78 calls
+gpt-5-mini                                 $0.07810  OVER  breaks at 25 calls
+self-hosted SLM on A10 (assumed 5 calls/s) $0.00777  OK

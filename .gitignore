@@ -1,0 +1,14 @@
+.env
+.env.*
+*.db
+*.db-journal
+__pycache__/
+.venv/
+.DS_Store
+# personal contact data in email screenshots
+provided/take home/*.png
+# unrelated file
+provided/JD/
+# large raw download logs
+research/bench/local_models/pull_*.log
+research/bench/local_models/serve.log

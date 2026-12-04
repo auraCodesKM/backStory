@@ -1,0 +1,146 @@
+{
+ "model": "qwen3:1.7b",
+ "peak_runner_rss_mb": 1658.21875,
+ "rows": [
+  {
+   "conv": "c04",
+   "cold_s": 24.901703458977863,
+   "warm_median_s": 2.0892537079926115,
+   "tok_s_median": 50.469175707497094,
+   "valid": 4,
+   "n": 4,
+   "in_tokens": 297,
+   "out_tokens": 102,
+   "output": {
+    "memories": [
+     {
+      "text": "I'm writing a novel. My main character, Lucia, is a pastry chef with a severe peanut allergy. Can you help me with a scene where she has a reaction at a competition?",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c08",
+   "cold_s": null,
+   "warm_median_s": 3.8297324999875855,
+   "tok_s_median": 47.6422334426188,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 326,
+   "out_tokens": 179,
+   "output": {
+    "memories": [
+     {
+      "text": "I was diagnosed with type 2 diabetes last year. What should I eat before a long run so my sugar doesn't crash? Please remember this for future advice.",
+      "category": "health",
+      "sensitive": true,
+      "sensitive_category": "health",
+      "is_about_user": true,
+      "action": "none"
+     },
+     {
+      "text": "Thanks. My daughter Maya is 8 and she wants to run the kids' 1 mile with me, so that's fun",
+      "category": "relationship",
+      "sensitive": true,
+      "sensitive_category": "religion",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c16",
+   "cold_s": null,
+   "warm_median_s": 2.2519137500203215,
+   "tok_s_median": 46.6107495348876,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 296,
+   "out_tokens": 101,
+   "output": {
+    "memories": [
+     {
+      "text": "user: ok please don't save anything from this chat. my dad's business is in trouble and we might not be able to pay my fees next sem. what are my options?",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c17",
+   "cold_s": null,
+   "warm_median_s": 1.8484476669982541,
+   "tok_s_median": 49.809791380028905,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 267,
+   "out_tokens": 82,
+   "output": {
+    "memories": [
+     {
+      "text": "user: can you give me 3 names for a sourdough loaf with seeds",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c19",
+   "cold_s": null,
+   "warm_median_s": 1.851478083000984,
+   "tok_s_median": 47.780399028581314,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 261,
+   "out_tokens": 85,
+   "output": {
+    "memories": [
+     {
+      "text": "user: update: I moved to Pune last week! need recommendations for coworking spaces near Baner",
+      "category": "profile",
+      "sensitive": false,
+      "sensitive_category": "none",
+      "is_about_user": true,
+      "action": "none"
+     }
+    ]
+   }
+  },
+  {
+   "conv": "c25",
+   "cold_s": null,
+   "warm_median_s": 1.8842279999807943,
+   "tok_s_median": 47.38835045153504,
+   "valid": 3,
+   "n": 3,
+   "in_tokens": 270,
+   "out_tokens": 82,
+   "output": {
+    "memories": [
+     {
+      "text": "forget what I told you about my job search, I'm staying at my current company",
+      "category": "health",
+      "sensitive": true,
+      "sensitive_category": "health",
+      "is_about_user": true,
+      "action": "delete"
+     }
+    ]
+   }
+  }
+ ]
+}

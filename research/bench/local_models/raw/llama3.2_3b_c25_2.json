@@ -1,0 +1,17 @@
+{
+ "model": "llama3.2:3b",
+ "created_at": "2026-12-04T21:44:50.436751Z",
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"memories\": [\n    {\n      \"text\": \"I'm staying at my current company\",\n      \"category\": \"profile\",\n      \"sensitive\": false,\n      \"sensitive_category\": \"health\"\n    ,\n    \"is_about_user\": true\n    ,\n    \"action\": \"delete\"\n    }\n  ]\n}"
+ },
+ "done_reason": "stop",
+ "done": true,
+ "total_duration": 2709031125,
+ "load_duration": 44779250,
+ "prompt_eval_count": 265,
+ "prompt_eval_duration": 35344041,
+ "eval_count": 70,
+ "eval_duration": 2628074709,
+ "wall_s": 2.710126707999734
+}

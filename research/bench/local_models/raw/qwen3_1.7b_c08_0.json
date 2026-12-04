@@ -1,0 +1,17 @@
+{
+ "model": "qwen3:1.7b",
+ "created_at": "2026-12-04T21:38:27.580259Z",
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"memories\": [\n    {\n      \"text\": \"I was diagnosed with type 2 diabetes last year. What should I eat before a long run so my sugar doesn't crash? Please remember this for future advice.\",\n      \"category\": \"health\",\n      \"sensitive\": true\n    ,\n      \"sensitive_category\": \"health\"\n    ,\n      \"is_about_user\": true\n    ,\n      \"action\": \"none\"\n    },\n    {\n      \"text\": \"Thanks. My daughter Maya is 8 and she wants to run the kids' 1 mile with me, so that's fun\",\n      \"category\": \"relationship\",\n      \"sensitive\": true\n    ,\n      \"sensitive_category\": \"religion\"\n    ,\n      \"is_about_user\": true\n    ,\n      \"action\": \"none\"\n    }\n  ]\n}"
+ },
+ "done_reason": "stop",
+ "done": true,
+ "total_duration": 4197488959,
+ "load_duration": 66299709,
+ "prompt_eval_count": 326,
+ "prompt_eval_duration": 211337208,
+ "eval_count": 179,
+ "eval_duration": 3914095209,
+ "wall_s": 4.199264041002607
+}

@@ -1,0 +1,17 @@
+{
+ "model": "llama3.2:3b",
+ "created_at": "2026-12-04T21:42:25.26737Z",
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"memories\": [\n    {\n      \"text\": \"I was diagnosed with type 2 diabetes last year.\",\n      \"category\": \"health\",\n      \"sensitive\": true,\n      \"sensitive_category\": \"health\"\n    ,\n    \"is_about_user\": false\n    ,\n    \"action\": \"none\"\n    },\n    {\n      \"text\": \"Before a long run, a mix of slower carbs and some protein about 1 to 2 hours ahead, like oatmeal with nuts. Check your glucose before and carry fast carbs. Your doctor can tune this to your medication.\",\n      \"category\": \"health\",\n      \"sensitive\": true,\n      \"sensitive_category\": \"health\"\n    ,\n    \"is_about_user\": true\n    ,\n    \"action\": \"none\"\n    },\n    {\n      \"text\": \"My daughter Maya is 8 and she wants to run the kids' 1 mile with me, so that's fun\",\n      \"category\": \"relationship\",\n      \"sensitive\": false,\n      \"sensitive_category\": \"none\"\n    ,\n    \"is_about_user\": true\n    ,\n    \"action\": \"none\"\n    }\n  ]\n}"
+ },
+ "done_reason": "stop",
+ "done": true,
+ "total_duration": 9897080417,
+ "load_duration": 95723167,
+ "prompt_eval_count": 321,
+ "prompt_eval_duration": 462607833,
+ "eval_count": 246,
+ "eval_duration": 9335545458,
+ "wall_s": 9.901310207991628
+}

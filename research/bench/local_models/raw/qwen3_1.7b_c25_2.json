@@ -1,0 +1,17 @@
+{
+ "model": "qwen3:1.7b",
+ "created_at": "2026-12-04T21:38:58.610309Z",
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"memories\": [\n    {\n      \"text\": \"forget what I told you about my job search, I'm staying at my current company\",\n      \"category\": \"health\",\n      \"sensitive\": true\n    ,\n      \"sensitive_category\": \"health\"\n    ,\n      \"is_about_user\": true\n    ,\n      \"action\": \"delete\"\n    }\n  ]\n}"
+ },
+ "done_reason": "stop",
+ "done": true,
+ "total_duration": 1803941125,
+ "load_duration": 47433667,
+ "prompt_eval_count": 270,
+ "prompt_eval_duration": 21494291,
+ "eval_count": 82,
+ "eval_duration": 1730383084,
+ "wall_s": 1.8049600829835981
+}
