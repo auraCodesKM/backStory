@@ -28,12 +28,31 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Interpretation:** rules contained the damage, but 1.7B is not an acceptable extractor.
 - **Decision:** reject qwen3:1.7b as primary. Keep as lower bound in EXP-04.
 
-## EXP-03 qwen3:4b full pipeline, real set (RUNNING)
+## EXP-03 qwen3:4b full pipeline, real set (DONE)
+- v1 run → failures F-04..F-10 → guards G1–G6. v2 run → F-11..F-14 (found by the scorer) → fixes. G7 (expiry only event/task/goal) after "moved to Pune last week" got valid_until.
+- Final default config scored in EXP-04/05: `eval/runs/real_qwen3-4b_two_tier.json`.
 
 ## EXP-04 Extraction model comparison on gold (PENDING scorer)
 - Candidates available: qwen3:1.7b, qwen3:4b, llama3.2:3b (local). API models (Claude Haiku 5.5, gemini-2.5-flash-lite, gpt-5-nano) **not run: no key configured.**
 
-## EXP-05 Retrieval A/B: all vs two_tier vs lexical vs lexical_no_tags (PENDING)
+## EXP-05 Retrieval A/B (DONE, real set)
+- **Hypothesis:** two_tier keeps most of inject-all's recall and avoids irrelevant/stale/forbidden injections.
+- **Setup:** same store (qwen3:4b extraction, cached), 20 recall queries + 6 abstention queries from gold, K=5, as-of 2026-12-05. Runs: `eval/runs/real_qwen3-4b_{two_tier,core_profile,all,lexical,lexical_no_tags}.json`. Table: `python -m eval.report`.
+
+| mode | R@5 | MRR | injected precision | abstention | should-not hits | stale | tokens p95 |
+|---|---|---|---|---|---|---|---|
+| all | 0.45 | 0.43 | 0.33 | 0/6 | 10 | 7 | 66 |
+| core_profile | 0.25 | 0.29 | 0.64 | 3/6 | 1 | 1 | 54 |
+| **two_tier (default)** | 0.20 | 0.21 | **0.89** | **5/6** | 1 | 1 | 54 |
+| lexical (no Tier A) | 0.15 | 0.14 | 0.80 | 5/6 | 1 | 1 | 54 |
+| lexical_no_tags | 0.10 | 0.14 | 0.67 | 5/6 | 1 | 1 | 40 |
+
+- **Result:** hypothesis only half held. two_tier is precise but loses 25 points of R@5 to inject-all. Tags (+5) and Tier A (+5) each help.
+- **Failure mining (16 misses, counted by script):** 11 are memories never extracted (cilantro, Kavya wedding, sangeet, household, end-sems, normal level, Lucia pastry chef, vegan, editor deadline, bakery, bullet points). 5 are stored but not retrieved — lexical gaps: "what should I cook" ↛ "vegetarian" (merged memory text); "weekend activities near me" ↛ "Lives in Pune"; "Roth IRA" and "what do you remember" ↛ "Is retired" (the latter is a view request, see F-13); "deliveries this week" ↛ shop hours.
+- **Inject-all failure:** abstention 0/6, 10 "should not" memories, and 7 stale facts (superseded in gold but still active because extraction missed the supersession). At this store size inject-all is cheap (66 tokens p95) — cost is not the argument; creepiness and stale errors are.
+- **core_profile** (non-sensitive preference/location/profile always on) recovers location queries but breaks abstention 5/6 → 3/6.
+- **Decision:** keep two_tier (ADR-04 update). Fix recall upstream first (EXP-04b prompt v3). Embeddings: not justified — most misses have no memory to find. Revisit with location-intent rule ("near me" → home_city) if needed.
+- **Caveat:** 20 queries; one store; Wilson intervals wide.
 
 ## EXP-06 Ablations: rules off, slots off, expiry off (PENDING)
 
