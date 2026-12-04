@@ -85,7 +85,7 @@ how why when where can could would should will shall do does did done have has h
 please thanks thank hey hi hello just some any more most very really also too want need like get
 give make tell know think help let im ive id dont cant wont ok okay yeah new good""".split())
 
-RetrievalMode = Literal["two_tier", "all", "lexical", "lexical_no_tags"]
+RetrievalMode = Literal["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"]
 
 
 @dataclass(frozen=True)
@@ -270,6 +270,7 @@ class Store:
         """Memories to inject for `message` (ADR-04). Never returns superseded or expired rows.
 
         two_tier:        always_on preferences + FTS match on text and tags
+        core_profile:    non-sensitive preference/location/profile memories + FTS match
         all:             every active, unexpired memory (full-context baseline)
         lexical:         FTS match on text and tags only
         lexical_no_tags: FTS match on text only (tag ablation)
@@ -283,6 +284,10 @@ class Store:
         if mode == "two_tier":
             out = [_row(r) for r in self.conn.execute(
                 f"SELECT {_COLS} FROM memories WHERE {live} AND always_on=1 ORDER BY id", (self.user_id, now))]
+        elif mode == "core_profile":   # EXP-05b: who the user is (non-sensitive preference/location/profile) + FTS
+            out = [_row(r) for r in self.conn.execute(
+                f"SELECT {_COLS} FROM memories WHERE {live} AND sensitivity='none' AND (always_on=1 OR "
+                "category IN ('preference','location','profile')) ORDER BY id", (self.user_id, now))]
         q = fts_query(message)
         if q:
             if mode == "lexical_no_tags":

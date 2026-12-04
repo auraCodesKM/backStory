@@ -121,7 +121,7 @@ def main() -> None:
     s = sub.add_parser("list"); s.add_argument("user"); s.add_argument("--all", action="store_true")
     s = sub.add_parser("forget"); s.add_argument("user"); s.add_argument("ids", type=int, nargs="+")
     s = sub.add_parser("context"); s.add_argument("user"); s.add_argument("message")
-    s.add_argument("--mode", default="two_tier", choices=["two_tier", "all", "lexical", "lexical_no_tags"])
+    s.add_argument("--mode", default="two_tier", choices=["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"])
     s = sub.add_parser("chat"); s.add_argument("user"); s.add_argument("--reply", action="store_true")
     s = sub.add_parser("dump"); s.add_argument("--all", action="store_true")
     a = p.parse_args()

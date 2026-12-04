@@ -639,7 +639,7 @@ def main(argv=None) -> int:
     ap.add_argument("--set", choices=["real", "synthetic", "both"], default="both")
     ap.add_argument("--model", default=os.environ.get("MEMORY_MODEL", "qwen3:4b"))
     ap.add_argument("--profile", default="default", help="'default' or k=v,k=v over gold policies")
-    ap.add_argument("--retrieval", choices=["two_tier", "all", "lexical", "lexical_no_tags"], default="two_tier")
+    ap.add_argument("--retrieval", choices=["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"], default="two_tier")
     ap.add_argument("--no-rules", action="store_true")
     ap.add_argument("--no-slots", action="store_true")
     ap.add_argument("--out")

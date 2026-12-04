@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User moved to Pune last week",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "coworking",
+     "space",
+     "baner",
+     "pune"
+    ],
+    "valid_until": "2026-11-02",
+    "source_message_idx": 0,
+    "supersedes_id": 10
+   },
+   {
+    "text": "User prefers vegetarian meals with paneer, spinach, and rice",
+    "category": "preference",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "vegetarian",
+     "paneer",
+     "spinach",
+     "rice"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User dislikes cilantro",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cilantro",
+     "dislike"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 31145.10962498025,
+  "input_tokens": 896,
+  "output_tokens": 426,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}
