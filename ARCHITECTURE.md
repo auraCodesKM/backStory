@@ -13,7 +13,7 @@ Status: **as built** (updated after implementation). Decisions and evidence: `DE
 
 ```
                     ┌──────────────── HOT PATH (per user turn, budget ≤ 300 ms) ────────────────┐
- user message ──►   │ 1. deletion pre-filter (regex, ~0.3 µs)                                   │
+ user message ──►   │ 1. intent regex (view / opt-out / forget, ~µs)                            │
                     │      └─ hit ──► resolver LLM call ──► Store.delete(ids) / suppress(idx)   │
                     │                 (documented S8 exception; prod: reply-model tool call)     │
                     │ 2. intents: view (list all) | opt-out (suppress chat) | forget (resolver) │
@@ -113,11 +113,13 @@ CREATE TABLE processed_conversations (
 
 | Rule | Drops / changes | Origin |
 |---|---|---|
-| forget op needs forget wording in the cited user message | `forget_without_evidence` | F-01 |
-| delete target must share a content word with the request or the user message before it | `delete_target_mismatch` | F-04, F-12 |
+| forget op needs forget wording in the cited user message (delete/remove only with a memory-ish object) | `forget_without_evidence` | F-01, F-17 |
+| delete target must share a non-generic content word with the request or the user message before it | `delete_target_mismatch` | F-04, F-12, F-18 |
+| forget-everything needs "everything / all my…" in the user's words, not scoped ("everything about X") | partial delete | F-16, F-25 |
 | conversation opt-out needs opt-out wording | whole conversation suppressed | F-05 |
 | source must be a user message | `not_user_message` | ADR-07 |
-| suppressed message / HMAC of deleted text | `suppressed` | ADR-08 |
+| suppressed message (opt-out, forget request, **source of any deleted memory**, every mined conversation after forget-everything) or HMAC of deleted text | `suppressed` | ADR-08, F-24 |
+| someone else announces themselves on the owner's account/device | `other_speaker` | F-26 |
 | subject other_person / hypothetical; fiction only as `project` | `subject_*` | ADR-07 |
 | transient wording (yesterday, today ...) | `transient` | F-10 |
 | child (model flag or regex) | `child` | ADR-06 |
@@ -130,6 +132,8 @@ CREATE TABLE processed_conversations (
 | deadline before conversation date rolled +1 year | — | F-07 |
 | `valid_until` only for event / task / goal | — | G7 |
 | DB `CHECK`: sensitive needs consent; sensitive never always-on; no money/child enum | IntegrityError | F-11 |
+| memory text collapsed to one line at write; context framed as data | — | F-21 |
+| delete = seed + older versions (never newer); extra superseded rows hard-deleted | — | F-22 |
 
 ## 5. Requirement → mechanism
 
