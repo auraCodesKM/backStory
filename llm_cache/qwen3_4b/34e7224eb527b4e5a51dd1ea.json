@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has $8k credit card debt",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "debt",
+     "credit",
+     "budget",
+     "finance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39555.40233300417,
+  "input_tokens": 763,
+  "output_tokens": 155,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

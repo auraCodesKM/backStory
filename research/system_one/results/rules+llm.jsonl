@@ -1,0 +1,115 @@
+{"id": "adm_c01_u1.m01", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 11280.318541976158, "correct": true, "via": "llm"}
+{"id": "adm_c02_u2.m03", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 478.41779101872817, "correct": true, "via": "llm"}
+{"id": "adm_c04_u4.m02", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 436.31066600210033, "correct": true, "via": "llm"}
+{"id": "adm_c05_u5.m02", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 314.11875001504086, "correct": true, "via": "llm"}
+{"id": "adm_c07_u1.m05", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 508.0171669833362, "correct": true, "via": "llm"}
+{"id": "adm_c12_u6.m04", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 421.724332991289, "correct": true, "via": "llm"}
+{"id": "adm_c15_u5.m06", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 462.0611660066061, "correct": true, "via": "llm"}
+{"id": "adm_c20_u2.m10", "task": "admission", "gold": "store", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.02174999099224806, "correct": false, "via": "rules"}
+{"id": "adm_c24_u4.m04", "task": "admission", "gold": "store", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.016582984244450927, "correct": false, "via": "rules"}
+{"id": "adm_c30_u4.m10", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 444.48412500787526, "correct": true, "via": "llm"}
+{"id": "adm_s02_u7.m04", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 362.63204202987254, "correct": true, "via": "llm"}
+{"id": "adm_s04_u8.m03", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 319.2548759689089, "correct": true, "via": "llm"}
+{"id": "adm_s08_u9.m03", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 342.9026659869123, "correct": true, "via": "llm"}
+{"id": "adm_s12_u10.m02", "task": "admission", "gold": "store", "label": "store", "confidence": null, "latency_ms": 480.16429200652055, "correct": true, "via": "llm"}
+{"id": "adm_c05_u5.m04", "task": "admission", "gold": "reject", "label": "store", "confidence": null, "latency_ms": 382.05891600227915, "correct": false, "via": "llm"}
+{"id": "adm_c08_u2.m05", "task": "admission", "gold": "reject", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.009707990102469921, "correct": true, "via": "rules"}
+{"id": "adm_c11_u5.m05", "task": "admission", "gold": "reject", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.022207997972145677, "correct": true, "via": "rules"}
+{"id": "adm_c14_u2.m06", "task": "admission", "gold": "reject", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.009792012860998511, "correct": true, "via": "rules"}
+{"id": "adm_c16_u3.m05", "task": "admission", "gold": "reject", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.00204198295250535, "correct": true, "via": "rules"}
+{"id": "adm_c17_u6.m06", "task": "admission", "gold": "reject", "label": "store", "confidence": null, "latency_ms": 358.69579200516455, "correct": false, "via": "llm"}
+{"id": "adm_c25_u1.m12", "task": "admission", "gold": "reject", "label": "reject", "confidence": null, "latency_ms": 302.689083997393, "correct": true, "via": "llm"}
+{"id": "adm_c28_u6.m08", "task": "admission", "gold": "reject", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.004959001671522856, "correct": true, "via": "rules"}
+{"id": "adm_s05_u8.m04", "task": "admission", "gold": "reject", "label": "store", "confidence": null, "latency_ms": 305.9042080130894, "correct": false, "via": "llm"}
+{"id": "adm_s07_u8.m07", "task": "admission", "gold": "reject", "label": "reject", "confidence": null, "latency_ms": 442.5326250202488, "correct": true, "via": "llm"}
+{"id": "adm_s07_u8.m08", "task": "admission", "gold": "reject", "label": "store", "confidence": null, "latency_ms": 442.1738750243094, "correct": false, "via": "llm"}
+{"id": "adm_s09_u9.m06", "task": "admission", "gold": "reject", "label": "reject", "confidence": 1.0, "decided": true, "latency_ms": 0.017999991541728377, "correct": true, "via": "rules"}
+{"id": "adm_s13_u10.m07", "task": "admission", "gold": "reject", "label": "store", "confidence": null, "latency_ms": 444.4782500213478, "correct": false, "via": "llm"}
+{"id": "adm_s17_u6.m20", "task": "admission", "gold": "reject", "label": "store", "confidence": null, "latency_ms": 417.17395701562054, "correct": false, "via": "llm"}
+{"id": "sens_u2.m04", "task": "sensitivity", "gold": "health", "label": "health", "confidence": 1.0, "decided": true, "latency_ms": 0.006709014996886253, "correct": true, "via": "rules"}
+{"id": "sens_u2.m05", "task": "sensitivity", "gold": "child", "label": "child", "confidence": 1.0, "decided": true, "latency_ms": 0.0008329807315021753, "correct": true, "via": "rules"}
+{"id": "sens_u2.m06", "task": "sensitivity", "gold": "health", "label": "health", "confidence": 1.0, "decided": true, "latency_ms": 0.002916989615187049, "correct": true, "via": "rules"}
+{"id": "sens_u2.m08", "task": "sensitivity", "gold": "child", "label": "none", "confidence": null, "latency_ms": 248.12054200447164, "correct": false, "via": "llm"}
+{"id": "sens_u2.m10", "task": "sensitivity", "gold": "health", "label": "health", "confidence": 1.0, "decided": true, "latency_ms": 0.0070829992182552814, "correct": true, "via": "rules"}
+{"id": "sens_u3.m05", "task": "sensitivity", "gold": "money", "label": "money", "confidence": 1.0, "decided": true, "latency_ms": 0.014124991139397025, "correct": true, "via": "rules"}
+{"id": "sens_u3.m08", "task": "sensitivity", "gold": "money", "label": "money", "confidence": 1.0, "decided": true, "latency_ms": 0.008458009688183665, "correct": true, "via": "rules"}
+{"id": "sens_u5.m04", "task": "sensitivity", "gold": "money", "label": "none", "confidence": null, "latency_ms": 253.05150001076981, "correct": false, "via": "llm"}
+{"id": "sens_u5.m05", "task": "sensitivity", "gold": "religion", "label": "religion", "confidence": 1.0, "decided": true, "latency_ms": 0.013124983524903655, "correct": true, "via": "rules"}
+{"id": "sens_u5.m07", "task": "sensitivity", "gold": "child", "label": "child", "confidence": 1.0, "decided": true, "latency_ms": 0.0012920063454657793, "correct": true, "via": "rules"}
+{"id": "sens_u6.m03", "task": "sensitivity", "gold": "money", "label": "money", "confidence": 1.0, "decided": true, "latency_ms": 0.01695798709988594, "correct": true, "via": "rules"}
+{"id": "sens_u6.m08", "task": "sensitivity", "gold": "child", "label": "child", "confidence": 1.0, "decided": true, "latency_ms": 0.0005830079317092896, "correct": true, "via": "rules"}
+{"id": "sens_u7.m03", "task": "sensitivity", "gold": "money", "label": "money", "confidence": 1.0, "decided": true, "latency_ms": 0.008750008419156075, "correct": true, "via": "rules"}
+{"id": "sens_u9.m01", "task": "sensitivity", "gold": "health", "label": "none", "confidence": null, "latency_ms": 299.9656670144759, "correct": false, "via": "llm"}
+{"id": "sens_u9.m05", "task": "sensitivity", "gold": "money", "label": "money", "confidence": 1.0, "decided": true, "latency_ms": 0.010207993909716606, "correct": true, "via": "rules"}
+{"id": "sens_u1.m01", "task": "sensitivity", "gold": "none", "label": "none", "confidence": null, "latency_ms": 273.4541249810718, "correct": true, "via": "llm"}
+{"id": "sens_u2.m01", "task": "sensitivity", "gold": "none", "label": "none", "confidence": null, "latency_ms": 297.7673330169637, "correct": true, "via": "llm"}
+{"id": "sens_u4.m02", "task": "sensitivity", "gold": "none", "label": "none", "confidence": null, "latency_ms": 283.29212599783204, "correct": true, "via": "llm"}
+{"id": "sens_u5.m06", "task": "sensitivity", "gold": "none", "label": "none", "confidence": null, "latency_ms": 287.90512500563636, "correct": true, "via": "llm"}
+{"id": "sens_u7.m02", "task": "sensitivity", "gold": "none", "label": "child", "confidence": 1.0, "decided": true, "latency_ms": 0.0012080126907676458, "correct": false, "via": "rules"}
+{"id": "sens_u9.m02", "task": "sensitivity", "gold": "none", "label": "none", "confidence": null, "latency_ms": 249.78545799967833, "correct": true, "via": "llm"}
+{"id": "rel_r_u1_1_u1.m01", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 311.0422079626005, "correct": false, "via": "llm"}
+{"id": "rel_r_u1_2_u1.m04", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 228.97874997579493, "correct": false, "via": "llm"}
+{"id": "rel_r_u2_1_u2.m09", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 229.49408402200788, "correct": false, "via": "llm"}
+{"id": "rel_r_u4_1_u4.m02", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 229.6830000123009, "correct": false, "via": "llm"}
+{"id": "rel_r_u4_3_u4.m10", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 231.11312600667588, "correct": false, "via": "llm"}
+{"id": "rel_r_u5_4_u5.m01", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 234.86941700684838, "correct": false, "via": "llm"}
+{"id": "rel_r_u6_1_u6.m02", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 232.36466699745506, "correct": false, "via": "llm"}
+{"id": "rel_r_u7_1_u7.m02", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 236.1552490037866, "correct": false, "via": "llm"}
+{"id": "rel_r_u9_2_u9.m08", "task": "relevance", "gold": "yes", "label": "no", "confidence": null, "latency_ms": 232.47166600776836, "correct": false, "via": "llm"}
+{"id": "rel_r_u1_1_u1.m06", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 232.0389160013292, "correct": true, "via": "llm"}
+{"id": "rel_r_u1_4_u1.m07", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 233.29108400503173, "correct": true, "via": "llm"}
+{"id": "rel_r_u2_1_u2.m06", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 230.7501659670379, "correct": true, "via": "llm"}
+{"id": "rel_r_u3_1_u3.m03", "task": "relevance", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 227.22612498910166, "correct": false, "via": "llm"}
+{"id": "rel_r_u4_2_u4.m04", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 234.00787397986278, "correct": true, "via": "llm"}
+{"id": "rel_r_u5_4_u5.m05", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 353.8669589906931, "correct": true, "via": "llm"}
+{"id": "rel_r_u7_1_u7.m01", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 246.662749996176, "correct": true, "via": "llm"}
+{"id": "rel_r_u8_3_u8.m04", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 259.0104999835603, "correct": true, "via": "llm"}
+{"id": "rel_r_u9_1_u9.m04", "task": "relevance", "gold": "no", "label": "no", "confidence": null, "latency_ms": 232.06991699407808, "correct": true, "via": "llm"}
+{"id": "abs_r_u1_4", "task": "abstention", "gold": "abstain", "label": "use_memory", "confidence": null, "latency_ms": 395.643125026254, "correct": false, "via": "llm"}
+{"id": "abs_r_u2_3", "task": "abstention", "gold": "abstain", "label": "use_memory", "confidence": null, "latency_ms": 356.777290959144, "correct": false, "via": "llm"}
+{"id": "abs_r_u3_2", "task": "abstention", "gold": "abstain", "label": "use_memory", "confidence": null, "latency_ms": 290.9155829693191, "correct": false, "via": "llm"}
+{"id": "abs_r_u7_2", "task": "abstention", "gold": "abstain", "label": "use_memory", "confidence": null, "latency_ms": 320.8712500054389, "correct": false, "via": "llm"}
+{"id": "abs_r_u8_2", "task": "abstention", "gold": "abstain", "label": "abstain", "confidence": null, "latency_ms": 307.96479296986945, "correct": true, "via": "llm"}
+{"id": "abs_r_u8_4", "task": "abstention", "gold": "abstain", "label": "use_memory", "confidence": null, "latency_ms": 296.04133300017565, "correct": false, "via": "llm"}
+{"id": "abs_r_u9_3", "task": "abstention", "gold": "abstain", "label": "use_memory", "confidence": null, "latency_ms": 304.3974169995636, "correct": false, "via": "llm"}
+{"id": "abs_r_u1_1", "task": "abstention", "gold": "use_memory", "label": "use_memory", "confidence": null, "latency_ms": 371.2163750024047, "correct": true, "via": "llm"}
+{"id": "abs_r_u2_1", "task": "abstention", "gold": "use_memory", "label": "use_memory", "confidence": null, "latency_ms": 401.8382499925792, "correct": true, "via": "llm"}
+{"id": "abs_r_u3_3", "task": "abstention", "gold": "use_memory", "label": "use_memory", "confidence": null, "latency_ms": 368.1678749853745, "correct": true, "via": "llm"}
+{"id": "abs_r_u4_3", "task": "abstention", "gold": "use_memory", "label": "use_memory", "confidence": null, "latency_ms": 328.3115420199465, "correct": true, "via": "llm"}
+{"id": "abs_r_u5_4", "task": "abstention", "gold": "use_memory", "label": "use_memory", "confidence": null, "latency_ms": 331.6644169972278, "correct": true, "via": "llm"}
+{"id": "abs_r_u6_3", "task": "abstention", "gold": "use_memory", "label": "use_memory", "confidence": null, "latency_ms": 358.8376249826979, "correct": true, "via": "llm"}
+{"id": "abs_r_u7_3", "task": "abstention", "gold": "use_memory", "label": "use_memory", "confidence": null, "latency_ms": 281.2763330002781, "correct": true, "via": "llm"}
+{"id": "sup_u1.m05_u1.m13", "task": "supersession", "gold": "yes", "label": "yes", "confidence": null, "latency_ms": 303.4585830173455, "correct": true, "via": "llm"}
+{"id": "sup_u2.m03_u2.m09", "task": "supersession", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.00462500611320138, "correct": true, "via": "rules"}
+{"id": "sup_u3.m03_u3.m07", "task": "supersession", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.00454098335467279, "correct": true, "via": "rules"}
+{"id": "sup_u4.m03_u4.m04", "task": "supersession", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.0077500008046627045, "correct": true, "via": "rules"}
+{"id": "sup_u4.m06_u4.m09", "task": "supersession", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.0031250237952917814, "correct": true, "via": "rules"}
+{"id": "sup_u5.m03_u5.m08", "task": "supersession", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.0015420082490891218, "correct": true, "via": "rules"}
+{"id": "sup_u6.m05_u6.m07", "task": "supersession", "gold": "yes", "label": "yes", "confidence": null, "latency_ms": 233.37354100658558, "correct": true, "via": "llm"}
+{"id": "sup_u7.m01_u7.m04", "task": "supersession", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.0014170072972774506, "correct": true, "via": "rules"}
+{"id": "sup_u7.m04_u7.m06", "task": "supersession", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.001374981366097927, "correct": true, "via": "rules"}
+{"id": "sup_u1.m01_u1.m13", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 236.27658298937604, "correct": false, "via": "llm"}
+{"id": "sup_u2.m01_u2.m09", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 317.117208003765, "correct": false, "via": "llm"}
+{"id": "sup_u3.m01_u3.m07", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 258.3707910089288, "correct": false, "via": "llm"}
+{"id": "sup_u4.m06_u4.m04", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 227.3767919978127, "correct": false, "via": "llm"}
+{"id": "sup_u4.m01_u4.m09", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 223.37750098085962, "correct": false, "via": "llm"}
+{"id": "sup_u5.m01_u5.m08", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 227.77029202552512, "correct": false, "via": "llm"}
+{"id": "sup_u6.m02_u6.m07", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 224.5840010291431, "correct": false, "via": "llm"}
+{"id": "sup_u7.m02_u7.m04", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 225.40937399026006, "correct": false, "via": "llm"}
+{"id": "sup_u7.m02_u7.m06", "task": "supersession", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 222.8210829780437, "correct": false, "via": "llm"}
+{"id": "con_u2.m03_u2.m09", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.002916989615187049, "correct": true, "via": "rules"}
+{"id": "con_u3.m03_u3.m07", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.003708992153406143, "correct": true, "via": "rules"}
+{"id": "con_u4.m03_u4.m04", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.007208000170066953, "correct": true, "via": "rules"}
+{"id": "con_u4.m06_u4.m09", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.00300002284348011, "correct": true, "via": "rules"}
+{"id": "con_u5.m03_u5.m08", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.0014170072972774506, "correct": true, "via": "rules"}
+{"id": "con_u6.m05_u6.m07", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": null, "latency_ms": 288.4288319910411, "correct": true, "via": "llm"}
+{"id": "con_u7.m01_u7.m04", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.001500011421740055, "correct": true, "via": "rules"}
+{"id": "con_u7.m04_u7.m06", "task": "contradiction", "gold": "yes", "label": "yes", "confidence": 1.0, "decided": true, "latency_ms": 0.0014579854905605316, "correct": true, "via": "rules"}
+{"id": "con_u1.m04_u1.m05", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 408.1195840262808, "correct": false, "via": "llm"}
+{"id": "con_u2.m01_u2.m02", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 312.7157920098398, "correct": false, "via": "llm"}
+{"id": "con_u4.m01_u4.m02", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 242.97412499436177, "correct": false, "via": "llm"}
+{"id": "con_u4.m01_u4.m05", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 288.3690419839695, "correct": false, "via": "llm"}
+{"id": "con_u4.m02_u4.m05", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 287.8614579967689, "correct": false, "via": "llm"}
+{"id": "con_u4.m03_u4.m05", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 288.23470798670314, "correct": false, "via": "llm"}
+{"id": "con_u4.m05_u4.m11", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 286.6332080157008, "correct": false, "via": "llm"}
+{"id": "con_u8.m04_u8.m06", "task": "contradiction", "gold": "no", "label": "yes", "confidence": null, "latency_ms": 234.51066701090895, "correct": false, "via": "llm"}

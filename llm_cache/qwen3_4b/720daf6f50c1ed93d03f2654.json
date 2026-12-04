@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers simple explanations over slides for database concepts",
+    "category": "other",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "simple",
+     "explanation",
+     "database",
+     "concept"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11293.742167006712,
+  "input_tokens": 774,
+  "output_tokens": 158,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

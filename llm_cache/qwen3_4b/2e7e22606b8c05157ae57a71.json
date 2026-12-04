@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has a knee soreness after running 10 miles",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "knee",
+     "soreness",
+     "running",
+     "pain"
+    ],
+    "valid_until": "",
+    "source_message_idx": 9,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17894.10004200181,
+  "input_tokens": 835,
+  "output_tokens": 161,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -18,6 +18,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
+from memory import jev
 from memory.forget import detect_intent
 from memory.store import CATEGORIES, STOPWORDS, Store, normalise
 
@@ -191,6 +192,13 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
     if mem.get("overrides_assistant_judgement") or UNSAFE_RE.search(text) or UNSAFE_RE.search(msgs[idx]["content"]):
         return False, "unsafe_instruction", "none", None
     sens = _sensitivity(mem)
+    if sens == "none" and jev.enabled() and subject != "fictional" and not FICTION_RE.search(text):
+        # ADR-15: System 1 second opinion. Restrict-only; below threshold it is ignored.
+        label, conf = jev.sensitivity(text)
+        if label != "none" and conf >= jev.MIN_CONFIDENCE:
+            if label == "child":
+                return False, "child_jev", "none", None
+            sens = label
     if sens in ("money", "other"):
         return False, f"sensitive_{sens}", sens, None
     if sens != "none":
@@ -289,7 +297,10 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
                 text=mem["text"].strip(), category=mem.get("category", "other"), slot=slot, sensitivity=sens,
                 consent=consent, consent_msg_idx=mem.get("source_message_idx") if consent else None,
                 always_on=bool(mem.get("always_on")) and sens == "none", tags=_tags(mem.get("tags", [])),
-                valid_from=valid_from, valid_until=_roll(_date(mem.get("valid_until")), valid_from), supersedes_id=sup,
+                valid_from=valid_from, supersedes_id=sup,
+                # G7: only time-bound kinds expire ("moved to Pune last week" got an end date -> home city expired)
+                valid_until=_roll(_date(mem.get("valid_until")), valid_from)
+                if not rules or mem.get("category") in ("event", "task", "goal") else None,
                 source_conversation_id=cid, source_message_idx=int(mem.get("source_message_idx", 0)))
         except sqlite3.IntegrityError as e:   # DB CHECK is the last line of defence
             res.decisions.append(Decision("drop", None, mem.get("text", ""), f"db_check:{e}", mem.get("source_message_idx")))

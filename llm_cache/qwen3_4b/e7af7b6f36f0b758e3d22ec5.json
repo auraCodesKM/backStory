@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User runs a bakery in Hackney with a \u00a340,000 loan from Barclays for a second oven",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "loan",
+     "repayment",
+     "cash_flow"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20035.963582980912,
+  "input_tokens": 817,
+  "output_tokens": 181,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

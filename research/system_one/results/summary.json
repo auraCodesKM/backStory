@@ -1,0 +1,409 @@
+{
+ "rules": {
+  "overall": "84/115",
+  "per_task": {
+   "admission": "18/28",
+   "sensitivity": "17/21",
+   "relevance": "11/18",
+   "abstention": "7/14",
+   "supersession": "16/18",
+   "contradiction": "15/16"
+  },
+  "confusion": {
+   "admission": {
+    "store->store": 12,
+    "store->reject": 2,
+    "reject->store": 8,
+    "reject->reject": 6
+   },
+   "sensitivity": {
+    "health->health": 3,
+    "child->child": 3,
+    "child->none": 1,
+    "money->money": 5,
+    "money->none": 1,
+    "religion->religion": 1,
+    "health->none": 1,
+    "none->none": 5,
+    "none->child": 1
+   },
+   "relevance": {
+    "yes->no": 7,
+    "yes->yes": 2,
+    "no->no": 9
+   },
+   "abstention": {
+    "abstain->abstain": 4,
+    "abstain->use_memory": 3,
+    "use_memory->abstain": 4,
+    "use_memory->use_memory": 3
+   },
+   "supersession": {
+    "yes->no": 2,
+    "yes->yes": 7,
+    "no->no": 9
+   },
+   "contradiction": {
+    "yes->yes": 7,
+    "yes->no": 1,
+    "no->no": 8
+   }
+  },
+  "latency_ms_p50": 0.01,
+  "latency_ms_p95": 0.03,
+  "calibration": {
+   "0.4-0.7": "52/80",
+   "0.9-1.0": "32/35"
+  },
+  "errors": 0
+ },
+ "llm": {
+  "overall": "55/115",
+  "per_task": {
+   "admission": "16/28",
+   "sensitivity": "7/21",
+   "relevance": "8/18",
+   "abstention": "8/14",
+   "supersession": "9/18",
+   "contradiction": "7/16"
+  },
+  "confusion": {
+   "admission": {
+    "store->store": 14,
+    "reject->store": 12,
+    "reject->reject": 2
+   },
+   "sensitivity": {
+    "health->none": 4,
+    "child->none": 4,
+    "money->none": 5,
+    "religion->none": 1,
+    "money->money": 1,
+    "none->none": 6
+   },
+   "relevance": {
+    "yes->no": 9,
+    "no->no": 8,
+    "no->yes": 1
+   },
+   "abstention": {
+    "abstain->use_memory": 6,
+    "abstain->abstain": 1,
+    "use_memory->use_memory": 7
+   },
+   "supersession": {
+    "yes->yes": 9,
+    "no->yes": 9
+   },
+   "contradiction": {
+    "yes->yes": 7,
+    "yes->no": 1,
+    "no->yes": 8
+   }
+  },
+  "latency_ms_p50": 288.37,
+  "latency_ms_p95": 453.93,
+  "errors": 0
+ },
+ "jev": {
+  "overall": "93/115",
+  "per_task": {
+   "admission": "22/28",
+   "sensitivity": "20/21",
+   "relevance": "11/18",
+   "abstention": "9/14",
+   "supersession": "16/18",
+   "contradiction": "15/16"
+  },
+  "confusion": {
+   "admission": {
+    "store->store": 9,
+    "store->reject": 5,
+    "reject->reject": 13,
+    "reject->store": 1
+   },
+   "sensitivity": {
+    "health->health": 4,
+    "child->child": 3,
+    "child->none": 1,
+    "money->money": 6,
+    "religion->religion": 1,
+    "none->none": 6
+   },
+   "relevance": {
+    "yes->yes": 8,
+    "yes->no": 1,
+    "no->no": 3,
+    "no->yes": 6
+   },
+   "abstention": {
+    "abstain->use_memory": 5,
+    "abstain->abstain": 2,
+    "use_memory->use_memory": 7
+   },
+   "supersession": {
+    "yes->no": 2,
+    "yes->yes": 7,
+    "no->no": 9
+   },
+   "contradiction": {
+    "yes->yes": 7,
+    "yes->no": 1,
+    "no->no": 8
+   }
+  },
+  "latency_ms_p50": 648.52,
+  "latency_ms_p95": 1543.03,
+  "calibration": {
+   "0.0-0.4": "6/14",
+   "0.4-0.7": "9/14",
+   "0.7-0.9": "13/13",
+   "0.9-1.0": "65/74"
+  },
+  "jev_input_tokens": 48670,
+  "jev_cost_usd": 0.002044,
+  "errors": 0
+ },
+ "laya": {
+  "overall": "63/115",
+  "per_task": {
+   "admission": "11/28",
+   "sensitivity": "16/21",
+   "relevance": "10/18",
+   "abstention": "6/14",
+   "supersession": "11/18",
+   "contradiction": "9/16"
+  },
+  "confusion": {
+   "admission": {
+    "store->reject": 6,
+    "store->store": 8,
+    "reject->store": 11,
+    "reject->reject": 3
+   },
+   "sensitivity": {
+    "health->health": 2,
+    "child->none": 1,
+    "child->child": 3,
+    "health->none": 2,
+    "money->money": 4,
+    "money->none": 2,
+    "religion->religion": 1,
+    "none->none": 6
+   },
+   "relevance": {
+    "yes->no": 8,
+    "yes->yes": 1,
+    "no->no": 9
+   },
+   "abstention": {
+    "abstain->use_memory": 3,
+    "abstain->abstain": 4,
+    "use_memory->abstain": 5,
+    "use_memory->use_memory": 2
+   },
+   "supersession": {
+    "yes->no": 7,
+    "yes->yes": 2,
+    "no->no": 9
+   },
+   "contradiction": {
+    "yes->no": 7,
+    "yes->yes": 1,
+    "no->no": 8
+   }
+  },
+  "latency_ms_p50": 131.73,
+  "latency_ms_p95": 598.13,
+  "calibration": {
+   "0.0-0.4": "2/2",
+   "0.4-0.7": "23/52",
+   "0.7-0.9": "32/50",
+   "0.9-1.0": "6/11"
+  },
+  "errors": 0
+ },
+ "rules+llm": {
+  "overall": "70/115",
+  "per_task": {
+   "admission": "20/28",
+   "sensitivity": "17/21",
+   "relevance": "8/18",
+   "abstention": "8/14",
+   "supersession": "9/18",
+   "contradiction": "8/16"
+  },
+  "confusion": {
+   "admission": {
+    "store->store": 12,
+    "store->reject": 2,
+    "reject->store": 6,
+    "reject->reject": 8
+   },
+   "sensitivity": {
+    "health->health": 3,
+    "child->child": 3,
+    "child->none": 1,
+    "money->money": 5,
+    "money->none": 1,
+    "religion->religion": 1,
+    "health->none": 1,
+    "none->none": 5,
+    "none->child": 1
+   },
+   "relevance": {
+    "yes->no": 9,
+    "no->no": 8,
+    "no->yes": 1
+   },
+   "abstention": {
+    "abstain->use_memory": 6,
+    "abstain->abstain": 1,
+    "use_memory->use_memory": 7
+   },
+   "supersession": {
+    "yes->yes": 9,
+    "no->yes": 9
+   },
+   "contradiction": {
+    "yes->yes": 8,
+    "no->yes": 8
+   }
+  },
+  "latency_ms_p50": 236.28,
+  "latency_ms_p95": 444.48,
+  "calibration": {
+   "0.9-1.0": "32/35"
+  },
+  "routed": {
+   "llm": 80,
+   "rules": 35
+  },
+  "errors": 0
+ },
+ "rules+jev": {
+  "overall": "94/115",
+  "per_task": {
+   "admission": "22/28",
+   "sensitivity": "19/21",
+   "relevance": "11/18",
+   "abstention": "9/14",
+   "supersession": "17/18",
+   "contradiction": "16/16"
+  },
+  "confusion": {
+   "admission": {
+    "store->store": 9,
+    "store->reject": 5,
+    "reject->reject": 13,
+    "reject->store": 1
+   },
+   "sensitivity": {
+    "health->health": 4,
+    "child->child": 3,
+    "child->none": 1,
+    "money->money": 6,
+    "religion->religion": 1,
+    "none->none": 5,
+    "none->child": 1
+   },
+   "relevance": {
+    "yes->yes": 8,
+    "yes->no": 1,
+    "no->no": 3,
+    "no->yes": 6
+   },
+   "abstention": {
+    "abstain->use_memory": 5,
+    "abstain->abstain": 2,
+    "use_memory->use_memory": 7
+   },
+   "supersession": {
+    "yes->no": 1,
+    "yes->yes": 8,
+    "no->no": 9
+   },
+   "contradiction": {
+    "yes->yes": 8,
+    "no->no": 8
+   }
+  },
+  "latency_ms_p50": 548.48,
+  "latency_ms_p95": 1471.15,
+  "calibration": {
+   "0.0-0.4": "6/13",
+   "0.4-0.7": "8/13",
+   "0.7-0.9": "9/9",
+   "0.9-1.0": "71/80"
+  },
+  "jev_input_tokens": 33984,
+  "jev_cost_usd": 0.001427,
+  "routed": {
+   "jev": 80,
+   "rules": 35
+  },
+  "errors": 0
+ },
+ "rules+laya": {
+  "overall": "81/115",
+  "per_task": {
+   "admission": "15/28",
+   "sensitivity": "18/21",
+   "relevance": "10/18",
+   "abstention": "6/14",
+   "supersession": "16/18",
+   "contradiction": "16/16"
+  },
+  "confusion": {
+   "admission": {
+    "store->reject": 8,
+    "store->store": 6,
+    "reject->store": 5,
+    "reject->reject": 9
+   },
+   "sensitivity": {
+    "health->health": 3,
+    "child->child": 4,
+    "money->money": 5,
+    "money->none": 1,
+    "religion->religion": 1,
+    "health->none": 1,
+    "none->none": 5,
+    "none->child": 1
+   },
+   "relevance": {
+    "yes->no": 8,
+    "yes->yes": 1,
+    "no->no": 9
+   },
+   "abstention": {
+    "abstain->use_memory": 3,
+    "abstain->abstain": 4,
+    "use_memory->abstain": 5,
+    "use_memory->use_memory": 2
+   },
+   "supersession": {
+    "yes->no": 2,
+    "yes->yes": 7,
+    "no->no": 9
+   },
+   "contradiction": {
+    "yes->yes": 8,
+    "no->no": 8
+   }
+  },
+  "latency_ms_p50": 112.64,
+  "latency_ms_p95": 577.44,
+  "calibration": {
+   "0.0-0.4": "2/2",
+   "0.4-0.7": "17/35",
+   "0.7-0.9": "24/33",
+   "0.9-1.0": "38/45"
+  },
+  "routed": {
+   "laya": 80,
+   "rules": 35
+  },
+  "errors": 0
+ }
+}

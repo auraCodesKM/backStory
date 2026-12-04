@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has a database management systems mid-term exam on 2:00 PM October 10, 2026",
+    "category": "event",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "exam",
+     "database",
+     "midterm",
+     "study",
+     "coursework"
+    ],
+    "valid_until": "2026-10-10",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25044.51137498836,
+  "input_tokens": 867,
+  "output_tokens": 200,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

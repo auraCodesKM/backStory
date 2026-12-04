@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User runs a bakery in Hackney called Rise & Crumb",
+    "category": "project",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "hackney",
+     "cardamom",
+     "buns"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36138.80108302692,
+  "input_tokens": 901,
+  "output_tokens": 172,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

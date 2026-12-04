@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers to receive responses in English for their current work tasks",
+    "category": "other",
+    "slot": "answer_format",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "english",
+     "language",
+     "work",
+     "editing"
+    ],
+    "valid_until": "2026-12-15",
+    "source_message_idx": 0,
+    "supersedes_id": 8
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20649.381791998167,
+  "input_tokens": 743,
+  "output_tokens": 170,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}
