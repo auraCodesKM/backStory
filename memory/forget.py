@@ -17,10 +17,13 @@ from memory.store import Memory, RetrievalMode, Store, format_context
 OPT_OUT_RE = re.compile(r"\b(don'?t|do not|please don'?t|never) (save|store|remember|keep|record) "
                         r"(anything|any of (this|it)|this|that|it)\b|\boff the record\b", re.I)
 # High recall on purpose: the resolver may answer "nothing to delete".
+VIEW_RE = re.compile(r"\bwhat (do|did) you (remember|know|have (saved|stored))\b|\b(show|list) (me )?(my|your) memor", re.I)
 FORGET_RE = re.compile(r"\b(forget|delete|remove|erase|unsave|stop remembering|wipe|bhool\w*|olvid\w*|borra\w*)\b", re.I)
 
 
 def detect_intent(text: str) -> str | None:
+    if VIEW_RE.search(text):
+        return "view"
     if OPT_OUT_RE.search(text):
         return "opt_out"
     if FORGET_RE.search(text):
@@ -82,7 +85,10 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
                 res.deleted_ids = store.delete_all()
             else:
                 # G2: a target must share a content word with the request or the user's recent messages.
-                evidence = " ".join(m["content"] for m in messages[-5:] if m["role"] == "user")
+                # Only the request and the user message right before it ("forget that" = the last thing said).
+                # Eval: a 5-message window let "forget that, I'm just venting" delete unrelated memories.
+                users = [m["content"] for m in messages if m["role"] == "user"]
+                evidence = " ".join(users[-2:])
                 res.deleted_ids = store.delete([i for i in parsed.get("delete_ids", [])
                                                 if i in ids and _overlap(store.get(i), evidence)])
             user_idxs = {i for i, m in enumerate(messages[:-1]) if m["role"] == "user"}
@@ -91,6 +97,13 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
                     store.suppress(conversation_id, i)
                     res.suppressed_idxs.append(i)
             store.suppress(conversation_id, len(messages) - 1)   # the request itself is never a memory source
+    if intent == "view":   # R3: "what do you remember about me?" -> show everything, with ids
+        res.retrieved = store.list()
+        res.context = "The user asked what you remember. List these memories with their ids and say they can delete any:\n" + \
+            "\n".join(f"- [m{m.id}] {m.text}" for m in res.retrieved) if res.retrieved else \
+            "The user asked what you remember. Nothing is stored about them."
+        res.memory_ms = (time.perf_counter() - t0) * 1000
+        return res
     res.retrieved = store.retrieve(text, now, mode)
     res.context = format_context(res.retrieved)
     res.memory_ms = (time.perf_counter() - t0) * 1000 - res.resolver_ms

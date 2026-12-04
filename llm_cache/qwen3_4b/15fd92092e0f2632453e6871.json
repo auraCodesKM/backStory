@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers to run 18 km at an easy pace this week",
+    "category": "other",
+    "slot": "distance_units",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "mile",
+     "training",
+     "plan"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9954.001332982443,
+  "input_tokens": 806,
+  "output_tokens": 161,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

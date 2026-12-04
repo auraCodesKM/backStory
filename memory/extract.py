@@ -250,7 +250,8 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
             continue
         targets = [t for t in f.get("target_ids", []) if t in active_ids]   # never trust ids blindly
         if rules:   # G2: target must share a content word with the request or the user message before it
-            evidence = " ".join(m["content"] for m in msgs[max(0, idx - 2):idx + 1] if m["role"] == "user")
+            prev_user = [m["content"] for m in msgs[:idx] if m["role"] == "user"][-1:]
+            evidence = " ".join(prev_user + [msgs[idx]["content"]])
             for t in [t for t in targets if not _overlap(store.get(t), evidence)]:
                 targets.remove(t)
                 res.decisions.append(Decision("drop", t, f.get("about", ""), "delete_target_mismatch", idx))

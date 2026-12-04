@@ -44,7 +44,8 @@ CREATE TABLE IF NOT EXISTS memories (
   source_message_idx     INTEGER NOT NULL,
   confidence             REAL NOT NULL DEFAULT 1.0 CHECK (confidence BETWEEN 0 AND 1),
   created_at             TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
-  CHECK (sensitivity = 'none' OR consent = 'explicit'),
+  -- NULL-safe: `consent = 'explicit'` is NULL (= pass) when consent IS NULL. Found by the eval agent's test.
+  CHECK (sensitivity = 'none' OR consent IS NOT NULL),
   CHECK (sensitivity = 'none' OR always_on = 0)
 );
 CREATE INDEX IF NOT EXISTS memories_user_status ON memories(user_id, status);
@@ -273,6 +274,7 @@ class Store:
         lexical:         FTS match on text and tags only
         lexical_no_tags: FTS match on text only (tag ablation)
         """
+        now = now[:10]   # dates are stored as YYYY-MM-DD; a full timestamp would expire same-day memories
         live = "user_id=? AND status='active' AND (valid_until IS NULL OR valid_until >= ?)"
         if mode == "all":
             return [_row(r) for r in self.conn.execute(

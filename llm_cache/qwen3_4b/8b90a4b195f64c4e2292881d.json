@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "health",
+    "target_ids": [
+     21
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User prefers to run 18 km at an easy pace this week",
+    "category": "other",
+    "slot": "distance_units",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "run",
+     "pace",
+     "distance",
+     "easy"
+    ],
+    "valid_until": "2026-12-02",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12250.527915981365,
+  "input_tokens": 753,
+  "output_tokens": 215,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

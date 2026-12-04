@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "user",
+    "target_ids": [
+     12
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "Raj and Sam are vegan and gluten-free eaters who plan to eat Ethiopian food near Shoreditch",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "vegan",
+     "gluten-free",
+     "ethiopian",
+     "shoreditch"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20345.817583001917,
+  "input_tokens": 752,
+  "output_tokens": 216,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is venting about a bad manager but has decided to focus on crafting a closing line for a sangeet speech",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "sangeet",
+     "speech",
+     "closing",
+     "vent"
+    ],
+    "valid_until": "2026-12-01",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14372.422999993432,
+  "input_tokens": 729,
+  "output_tokens": 189,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

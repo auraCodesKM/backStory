@@ -63,3 +63,25 @@ Failures F-04 … F-09: qwen3:4b, prompt v1, rules v1, real set (EXP-03 run 1). 
 ## F-10 Transient health stored
 - **c14:** "User has a knee soreness after running 10 miles" stored as `none` sensitivity.
 - **Fix (G5):** injury/pain words count as health (→ needs consent → dropped); "yesterday/today/tonight" marks transient (dropped).
+
+---
+Found by the evaluation harness (eval agent, first scored run).
+
+## F-11 Sensitive-without-consent row accepted by the database (SQL NULL semantics)
+- **Test:** `tests/test_store.py::test_check_constraints` inserted `sensitivity='health'`, `consent=NULL`.
+- **Expected:** IntegrityError. **Actual:** row stored.
+- **Root cause:** `CHECK (sensitivity='none' OR consent='explicit')` evaluates to NULL when consent is NULL; SQLite treats NULL as pass. The "database invariant" in ADR-06 did not hold.
+- **Fix:** `CHECK (sensitivity='none' OR consent IS NOT NULL)` (consent's own CHECK limits it to 'explicit'). Test converted from xfail to a regression test.
+- **Note:** application rules had already blocked every such row in real runs; the DB check is the last line of defence and was silently absent.
+
+## F-12 Anaphoric "forget that" deleted unrelated memories
+- **s14:** "forget that, I'm just venting" deleted vegetarian, Kavya's wedding, Pune. **c25/c29:** unrelated preferences deleted (run straddled the G2 change).
+- **Root cause:** G2 evidence window was the last 5 user messages; long windows overlap with many memories.
+- **Fix:** evidence = the request + the single user message before it (ingest and hot path).
+
+## F-13 "What do you remember about me?" showed nothing
+- **c22, s16:** view requests produced only gated retrieval.
+- **Fix:** `view` intent (regex) in the hot path returns the full active list with ids (R3).
+
+## F-14 Expiry compared full timestamp with date
+- `retrieve(now="2026-12-05T10:00")` expired a memory valid until 2026-12-05. **Fix:** `now[:10]`.

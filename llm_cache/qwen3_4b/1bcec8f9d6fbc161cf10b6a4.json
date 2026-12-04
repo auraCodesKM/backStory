@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has a sister Kavya marrying in Udaipur on 12 December",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "wedding",
+     "sister",
+     "sangeet",
+     "Udaipur",
+     "December"
+    ],
+    "valid_until": "2026-12-12",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11234.465541987447,
+  "input_tokens": 798,
+  "output_tokens": 191,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

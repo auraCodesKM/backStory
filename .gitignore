@@ -12,3 +12,4 @@ provided/JD/
 # large raw download logs
 research/bench/local_models/pull_*.log
 research/bench/local_models/serve.log
+.venv/
