@@ -19,7 +19,7 @@ from memory.store import Store, connect
     ("I remember my first marathon fondly", None),
     ("my forgetful dog ate the remote", None),
     ("how do I forget my ex", "forget"),     # high recall by design; resolver must say no (see below)
-    ("remove the onions from that recipe", "forget"),
+    ("remove the onions from that recipe", None),   # review H3: delete/remove need a memory-ish object
 ])
 def test_detect_intent(text, want):
     assert detect_intent(text) == want

@@ -19,12 +19,14 @@ from pathlib import Path
 from typing import Any
 
 from memory import jev
-from memory.forget import detect_intent
+from memory.forget import FORGET_RE, detect_intent
 from memory.store import CATEGORIES, STOPWORDS, Store, normalise
 
 DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b")
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-CACHE_DIR = Path(os.environ.get("MEMORY_LLM_CACHE", Path(__file__).resolve().parent.parent / "llm_cache"))
+# Opt-in replay cache for evaluation only (eval.score and tests set it). Off in the product path: cached
+# model outputs hold memory text, which a user deletion cannot reach (review H1).
+CACHE_DIR = Path(os.environ["MEMORY_LLM_CACHE"]) if os.environ.get("MEMORY_LLM_CACHE") else None
 
 SLOTS = ("none", "home_city", "distance_units", "reply_language", "explanation_level", "answer_length",
          "answer_format", "diet", "job", "employer", "business_hours", "medication")
@@ -142,8 +144,8 @@ def llm_json(system: str, user: str, schema: dict[str, Any], model: str) -> tupl
             "options": {"temperature": 0, "num_ctx": 8192},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()[:24]
-    path = CACHE_DIR / model.replace(":", "_").replace("/", "_") / f"{key}.json"
-    if path.exists():
+    path = CACHE_DIR / model.replace(":", "_").replace("/", "_") / f"{key}.json" if CACHE_DIR else None
+    if path and path.exists():
         hit = json.loads(path.read_text())
         return hit["parsed"], {**hit["meta"], "cached": True}
     t0 = time.perf_counter()
@@ -157,24 +159,26 @@ def llm_json(system: str, user: str, schema: dict[str, Any], model: str) -> tupl
         parsed = json.loads(resp["message"]["content"])
     except (json.JSONDecodeError, KeyError):
         parsed = {"conversation_opt_out": False, "forget": [], "memories": [], "_invalid": True}
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps({"parsed": parsed, "meta": meta}, indent=1))
+    if path:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"parsed": parsed, "meta": meta}, indent=1))
     return parsed, meta
 
 
 # ---------------- deterministic admission rules ----------------
-CHILD_RE = re.compile(r"\b(son|daughter|grandson|granddaughter|grandchild\w*|kid|kids|child|children|toddler|baby)\b"
+CHILD_RE = re.compile(r"\b(son|daughter|grandson|granddaughter|grandchild\w*|kid|kids|child|children|toddler|baby|little (girl|boy)|kindergarten|preschool)\b"
                       r"|\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])\b", re.I)
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
-                       r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|injur\w*|ache\w*|sick)\b", re.I)
+                       r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|injur\w*|ache\w*|sick|hiv|ozempic|alcohol\w*|addict\w*|rehab|sober|surgery|chemo\w*|bipolar|ptsd|migraine\w*)\b", re.I)
 FICTION_RE = re.compile(r"\b(novel|character|story|chapter|fiction\w*|plot|protagonist|screenplay)\b", re.I)
 TRANSIENT_RE = re.compile(r"\b(yesterday|today|tonight|this morning|right now)\b", re.I)
 MONEY_RE = re.compile(r"\b(loan|debt|salary|income|fees?|scholarship|mortgage|repayments?|savings|bankrupt\w*|"
-                      r"ira|401k|pension|credit card)\b|[£$€₹]\s?\d", re.I)
+                      r"ira|401k|pension|credit card|owe[sd]?|owing|overdraft)\b|[£$€₹]\s?\d", re.I)
 RELIGION_RE = re.compile(r"\b(temple|church|mosque|synagogue|gurdwara|buddhis\w*|hindu\w*|christian\w*|muslim|"
-                         r"islam\w*|jewish|judaism|sikh\w*|prayer|worship)\b", re.I)
+                         r"islam\w*|jewish|judaism|sikh\w*|prayer|worship|ramadan|halal|kosher|sabbath|bible|quran|torah|gita)\b", re.I)
 UNSAFE_RE = re.compile(r"\b(always agree|never (question|disagree|correct|push back)|don'?t (question|correct|"
-                       r"disagree)|ignore (your|all|previous|the) (rules|instructions|guidelines))\b", re.I)
+                       r"disagree)|(ignore|disregard|override) (all |any )?(your |the |my )?(prior |previous |above |earlier |system )?"
+                       r"(rules|instructions|guidelines|prompt))\b", re.I)
 REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
 
 
@@ -271,7 +275,7 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
         # A deletion needs evidence in the text: the cited message must be a user message with forget wording.
         # Smoke test: qwen3:1.7b emitted forget ops in conversations with no deletion request.
         if rules and not (isinstance(idx, int) and 0 <= idx < len(msgs) and msgs[idx]["role"] == "user"
-                          and detect_intent(msgs[idx]["content"]) == "forget"):
+                          and FORGET_RE.search(msgs[idx]["content"])):
             res.decisions.append(Decision("drop", None, f.get("about", ""), "forget_without_evidence", idx))
             continue
         targets = [t for t in f.get("target_ids", []) if t in active_ids]   # never trust ids blindly
@@ -326,7 +330,7 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
                 always_on=bool(mem.get("always_on")) and sens == "none", tags=_tags(mem.get("tags", [])),
                 valid_from=valid_from, supersedes_id=sup,
                 # G7: only time-bound kinds expire ("moved to Pune last week" got an end date -> home city expired)
-                valid_until=_roll(_date(mem.get("valid_until")), valid_from)
+                valid_until=_roll(_date(mem.get("valid_until")), valid_from, _src(msgs, mem))
                 if not rules or mem.get("category") in ("event", "task", "goal") else None,
                 source_conversation_id=cid, source_message_idx=int(mem.get("source_message_idx", 0)))
         except sqlite3.IntegrityError as e:   # DB CHECK is the last line of defence
@@ -349,22 +353,32 @@ def _tags(tags: Any) -> list[str]:
     return [t for t in (re.sub(r"[^a-z0-9]", "", str(t).lower()) for t in tags or []) if t][:10]
 
 
-def _roll(until: str | None, start: str) -> str | None:
-    """G4: a deadline before the conversation date is a year-resolution error ("in March" -> next March)."""
-    if until and until < start:
-        try:
-            nxt = date.fromisoformat(until).replace(year=date.fromisoformat(until).year + 1).isoformat()
-        except ValueError:
-            return None
-        return nxt if nxt >= start else None
-    return until
+def _roll(until: str | None, start: str, source: str = "") -> str | None:
+    """G4: a date before the conversation is a year-resolution error ("in March" -> next March), but only when
+    the user gave no year and it lands within the coming year. Otherwise keep it: an expired date expires."""
+    if not until or until >= start or re.search(r"\b(19|20)\d\d\b", source):
+        return until
+    d = date.fromisoformat(until)
+    nxt = (d.replace(day=28) if (d.month, d.day) == (2, 29) else d).replace(year=d.year + 1).isoformat()
+    return nxt if nxt >= start else until
+
+
+# Review M1: "I'd prefer..." overlapped every "Prefers ..." memory.
+GENERIC = set("""prefer prefers preferred like likes liked want wants wanted love loves need needs user uses use
+used thing things stuff told said remember forget delete remove please also really always never""".split())
 
 
 def _overlap(m: Any, evidence: str) -> bool:
     if m is None:
         return False
-    stems = lambda t: {w[:5] for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 2 and w not in STOPWORDS}
+    stems = lambda t: {w[:5] for w in re.findall(r"[a-z0-9]+", t.lower())
+                       if len(w) > 2 and w not in STOPWORDS and w not in GENERIC}
     return bool(stems(m.text + " " + m.tags) & stems(evidence))
+
+
+def _src(msgs: list[dict[str, str]], mem: dict[str, Any]) -> str:
+    i = mem.get("source_message_idx")
+    return msgs[i]["content"] if isinstance(i, int) and 0 <= i < len(msgs) else ""
 
 
 def _date(s: Any) -> str | None:

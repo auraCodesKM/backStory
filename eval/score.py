@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+os.environ.setdefault("MEMORY_LLM_CACHE", str(ROOT / "llm_cache"))   # replayable runs; see memory/extract.py
 
 from memory.store import Store, connect, format_context  # noqa: E402
 

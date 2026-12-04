@@ -18,7 +18,10 @@ OPT_OUT_RE = re.compile(r"\b(don'?t|do not|please don'?t|never) (save|store|reme
                         r"(anything|any of (this|it)|this|that|it)\b|\boff the record\b", re.I)
 # High recall on purpose: the resolver may answer "nothing to delete".
 VIEW_RE = re.compile(r"\bwhat (do|did) you (remember|know|have (saved|stored))\b|\b(show|list) (me )?(my|your) memor", re.I)
-FORGET_RE = re.compile(r"\b(forget|delete|remove|erase|unsave|stop remembering|wipe|bhool\w*|olvid\w*|borra\w*)\b", re.I)
+# "remove the onions from that recipe" is not a memory request (review H3): delete/remove need a memory-ish object.
+FORGET_RE = re.compile(r"\b(forget|erase|unsave|stop remembering|wipe|bhool\w*|olvid\w*|borra\w*)\b|"
+                       r"\b(delete|remove)\s+(that|it|this|what i|everything|all|my|the (fact|memory|memories|note))\b", re.I)
+EVERYTHING_RE = re.compile(r"\b(everything|all (of )?(it|my|about me|you know|memories|that you)|all my data)\b", re.I)
 
 
 def detect_intent(text: str) -> str | None:
@@ -71,7 +74,7 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
     if intent == "opt_out":
         store.suppress(conversation_id)
         res.opted_out = True
-    elif intent == "forget":
+    if intent == "forget" or (intent == "opt_out" and FORGET_RE.search(text)):
         active = store.list()
         prompt = ("Existing memories:\n" + ("\n".join(f"  id={m.id}: {m.text}" for m in active) or "  (none)") +
                   "\n\nConversation so far:\n" +
@@ -81,7 +84,7 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
         res.resolver_ms = (time.perf_counter() - r0) * 1000
         if parsed.get("is_deletion_request"):
             ids = {m.id for m in active}
-            if parsed.get("forget_everything"):
+            if parsed.get("forget_everything") and EVERYTHING_RE.search(text):
                 res.deleted_ids = store.delete_all()
             else:
                 # G2: a target must share a content word with the request or the user's recent messages.
