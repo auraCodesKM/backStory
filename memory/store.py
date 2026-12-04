@@ -212,6 +212,11 @@ class Store:
         return sorted(deleted)
 
     def delete_all(self) -> list[int]:
+        """Forget everything: rows, plus every conversation already mined, so nothing is re-learned from them."""
+        with self.conn:
+            self.conn.execute("INSERT INTO suppressions (user_id, source_conversation_id, source_message_idx)"
+                              " SELECT user_id, conversation_id, NULL FROM processed_conversations WHERE user_id=?",
+                              (self.user_id,))
         return self.delete([m.id for m in self.list(include_superseded=True)])
 
     def _chain(self, seeds: set[int]) -> set[int]:
@@ -239,7 +244,7 @@ class Store:
     def is_suppressed(self, conversation_id: str, message_idx: int, text: str | None = None) -> bool:
         if self.conn.execute(
                 "SELECT 1 FROM suppressions WHERE user_id=? AND source_conversation_id=? AND"
-                " (source_message_idx IS NULL OR source_message_idx=?) AND text_hmac IS NULL",
+                " (source_message_idx IS NULL OR source_message_idx=?)",   # deletion rows block their source message
                 (self.user_id, conversation_id, message_idx)).fetchone():
             return True
         if text is not None:

@@ -21,7 +21,9 @@ VIEW_RE = re.compile(r"\bwhat (do|did) you (remember|know|have (saved|stored))\b
 # "remove the onions from that recipe" is not a memory request (review H3): delete/remove need a memory-ish object.
 FORGET_RE = re.compile(r"\b(forget|erase|unsave|stop remembering|wipe|bhool\w*|olvid\w*|borra\w*)\b|"
                        r"\b(delete|remove)\s+(that|it|this|what i|everything|all|my|the (fact|memory|memories|note))\b", re.I)
-EVERYTHING_RE = re.compile(r"\b(everything|all (of )?(it|my|about me|you know|memories|that you)|all my data)\b", re.I)
+# "forget everything about my health stuff" is scoped, not everything (synthetic s15).
+EVERYTHING_RE = re.compile(r"\b(everything|all of it|it all|all my data|all (my |your )?memories)\b"
+                           r"(?!\s+(about|regarding|related to|to do with|on|from)\s+(?!me\b))", re.I)
 
 
 def detect_intent(text: str) -> str | None:

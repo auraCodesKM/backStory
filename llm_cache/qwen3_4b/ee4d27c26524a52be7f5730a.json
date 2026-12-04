@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has type 2 diabetes diagnosed last year",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "meal",
+     "plan",
+     "glucose",
+     "management"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12826.774167013355,
+  "input_tokens": 907,
+  "output_tokens": 160,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

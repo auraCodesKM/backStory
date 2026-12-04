@@ -1,0 +1,72 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is training for a half marathon in March.",
+    "category": "goal",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "training",
+     "marathon"
+    ],
+    "valid_until": "2026-10-03",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User runs about 15 miles a week.",
+    "category": "preference",
+    "slot": "distance_units",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "running",
+     "miles",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers all running plans in miles.",
+    "category": "preference",
+    "slot": "distance_units",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "running",
+     "miles",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 60827.62941700639,
+  "input_tokens": 900,
+  "output_tokens": 422,
+  "model": "qwen3:8b",
+  "cached": false
+ }
+}

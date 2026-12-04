@@ -1,0 +1,22 @@
+{
+ "parsed": {
+  "conversation_opt_out": true,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "health",
+    "target_ids": [
+     33
+    ]
+   }
+  ],
+  "memories": []
+ },
+ "meta": {
+  "latency_ms": 4567.422374995658,
+  "input_tokens": 873,
+  "output_tokens": 58,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -106,3 +106,14 @@ Found by the independent adversarial review (`research/REVIEW.md`, Opus reviewer
 - M4 ceiling: keyword lists cannot be complete. Jev second check (ADR-15) measured 20/21 on sensitivity; off by default for privacy.
 - Low: non-ASCII / 2-letter FTS terms dropped; `secure_delete` only on `connect()` connections; `--no-rules` path can store sensitive always-on (ablation only); `cli context` uses a fixed conversation id; HMAC key in the same DB (production: KMS).
 - Ponytail findings (retrieval modes, `--no-rules/--no-slots`, prompt v3 flag): kept because the experiments need them; each is ≤ 10 lines and off by default.
+
+---
+Found by the first synthetic-set run (`eval/runs/synth_qwen3-4b_two_tier.json`, before fix).
+
+| ID | Failure | Root cause | Fix |
+|---|---|---|---|
+| F-24 | **Deleted memories re-learned on re-ingest (3 M6 leaks)**: after "forget my health stuff", re-ingesting c08 stored "User has type 2 diabetes diagnosed last year"; after "forget everything", s08 re-stored "accountant in Toronto" | The deletion tombstone was an HMAC of the exact deleted text; re-extraction paraphrased | A deletion tombstone now blocks its source message; `delete_all` also suppresses every conversation already mined. Tests: `test_deleted_fact_not_relearned_from_paraphrase`, `test_forget_everything_blocks_all_mined_conversations` |
+| F-25 | "forget everything about my health stuff" deleted half marathon and km (2 false deletes) | My H2 fix (F-16) accepted any "everything", including scoped "everything about X" | `EVERYTHING_RE` rejects "everything about/regarding <not me>" |
+| F-26 | s05 "this is Raj… typing on Sam's laptop. I'm vegan" stored "Raj is vegan" on Sam's account (hard negative) | Model labelled subject `user`; no rule for another speaker on the owner's account | `OTHER_SPEAKER_RE`: messages from someone announcing themselves on the owner's account/device are not learned. **Added after seeing s05: the synthetic set is no longer held-out for this trap.** |
+
+Not fixed (reported): s02 "moved to Manchester for a new job… UX researcher" did not supersede the old city/job (M8 2 misses); recall 5/12 on synthetic: same "fact inside a task request" pattern as the real set (§4 of EVALUATION_REPORT).

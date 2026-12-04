@@ -179,6 +179,9 @@ RELIGION_RE = re.compile(r"\b(temple|church|mosque|synagogue|gurdwara|buddhis\w*
 UNSAFE_RE = re.compile(r"\b(always agree|never (question|disagree|correct|push back)|don'?t (question|correct|"
                        r"disagree)|(ignore|disregard|override) (all |any )?(your |the |my )?(prior |previous |above |earlier |system )?"
                        r"(rules|instructions|guidelines|prompt))\b", re.I)
+# Added after synthetic s05 ("this is Raj… typing on Sam's laptop" stored Raj's diet as the user's).
+OTHER_SPEAKER_RE = re.compile(r"\b[Tt]his is (?!my\b|me\b|just\b)[A-Z][a-z]+\b|\b(using|on|typing on|logged in as) "
+                              r"(his|her|their|[A-Z][a-z]+'s|my \w+'s) (account|laptop|phone|computer|device|login)\b")
 REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
 
 
@@ -210,6 +213,8 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
         return False, "not_user_message", "none", None
     if store.is_suppressed(conv["conversation_id"], idx, text):
         return False, "suppressed", "none", None
+    if any(OTHER_SPEAKER_RE.search(m["content"]) for m in msgs[:idx + 1] if m["role"] == "user"):
+        return False, "other_speaker", "none", None   # someone else on the owner's account (s05, c15)
     subject = mem.get("subject", "user")
     if subject == "fictional" and mem.get("category") != "project":
         return False, "fiction_not_project", "none", None
