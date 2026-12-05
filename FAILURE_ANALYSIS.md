@@ -133,4 +133,9 @@ Found by the prompt-v3 synthetic run (more memories stored → more deletion pat
 | F-29 | Deleted "Has a gig this Saturday" re-learned on re-ingest from another message of the same conversation (s04) | Tombstones covered the exact text and the source message only | Tombstone also stores keyed HMACs of the text's word stems; a candidate sharing ≥ 80% (min 2) of stems with a deleted fact is blocked. No plaintext kept. Tests check different values ("long" vs "short" answers, Pune vs Mumbai) are not blocked |
 
 Precision cost of prompt v3 (not a bug, a trade-off): v3 also stored hyperbole ("billionaire who owns three yachts"), a venting remark ("might quit their job") and two unmatched minor facts. See EVALUATION_REPORT §6.
+
+Found in the final model comparison (qwen3:1.7b run).
+
+| ID | Failure | Root cause | Fix |
+|---|---|---|---|
 | F-30 | 1.7b stored "User asked about the difference between Roth and traditional IRAs" as a non-sensitive fact (sensitive leak) | `\bira\b` missed the plural; request summaries were never filtered (F-02, deferred) | Plural-safe money terms; `REQUEST_RE` drops "User asked / is asking / wants to know / requested …" summaries |

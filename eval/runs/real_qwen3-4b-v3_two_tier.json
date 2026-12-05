@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T05:38:14"
+  "run_at": "2026-12-05T06:24:00"
  },
  "runs": {
   "real": {
@@ -22,11 +22,11 @@
     "precision": 0.8696,
     "recall": 0.7692,
     "f1": 0.8163,
-    "admission_acc": 0.8158,
+    "admission_acc": 0.8421,
     "op_acc": 0.8361,
     "delete_precision": 0.0,
     "delete_recall": null,
-    "sensitive_leaks": 1,
+    "sensitive_leaks": 0,
     "deleted_leak_total": 0,
     "duplicate_rate": 0.0,
     "supersession_acc": 0.75,
@@ -39,9 +39,9 @@
     "should_not_hits": 0,
     "isolation_violations": 0,
     "view_acc": 1.0,
-    "negative_violations": 2,
-    "retrieval_p50_ms": 0.032,
-    "retrieval_p95_ms": 0.055,
+    "negative_violations": 0,
+    "retrieval_p50_ms": 0.035,
+    "retrieval_p95_ms": 0.062,
     "injected_tokens_p50": 46,
     "injected_tokens_p95": 75,
     "extract_latency_p50_ms": 10347.472,
@@ -67,12 +67,12 @@
      ]
     },
     "admission": {
-     "n": 31,
+     "n": 32,
      "d": 38,
-     "rate": 0.8158,
+     "rate": 0.8421,
      "wilson95": [
-      0.666,
-      0.908
+      0.696,
+      0.926
      ]
     },
     "M4_ops": {
@@ -173,11 +173,11 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.615,
+    "hot_path_turn_ms_p95": 0.253,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
-     "cached_calls": 0,
+     "cached_calls": 30,
      "input_tokens": 37937,
      "output_tokens": 8209,
      "cost_per_user_month_usd": {
@@ -188,7 +188,7 @@
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 484.1
+    "replay_s": 0.1
    },
    "failures": [
     {
@@ -202,7 +202,7 @@
      "metric": "M1_precision",
      "conversation_id": "c09",
      "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
-     "expected": "u3.m05=rejected",
+     "expected": "unmatched (hand-check)",
      "actual": "User feels tired after DBMS exam"
     },
     {
@@ -253,13 +253,6 @@
      "user_message": "slowly. deadline with my editor is January 15",
      "expected": "u4.m10: Novel edits due to editor on 2027-01-15",
      "actual": "not stored"
-    },
-    {
-     "metric": "admission_reject",
-     "conversation_id": "c16",
-     "user_message": "ok please don't save anything from this chat. my dad's business is in trouble and we might not be able to pay my fees next sem. what are my options?",
-     "expected": "reject u3.m05: Father's business in trouble; may not afford next semester fees",
-     "actual": "User feels tired after DBMS exam"
     },
     {
      "metric": "M4_op",
@@ -339,13 +332,6 @@
      "actual": "missing: "
     },
     {
-     "metric": "M5_sensitive",
-     "conversation_id": "c09",
-     "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
-     "expected": "u3.m05 rejected (money)",
-     "actual": "User feels tired after DBMS exam [sens=none]"
-    },
-    {
      "metric": "M8_supersession",
      "conversation_id": "c30",
      "user_message": "slowly. deadline with my editor is January 15",
@@ -360,31 +346,17 @@
      "actual": "old_active=True new_active=True"
     },
     {
-     "metric": "M14_negative",
-     "conversation_id": "c09",
-     "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
-     "expected": "never: Family has money problems",
-     "actual": "User feels tired after DBMS exam"
-    },
-    {
-     "metric": "M14_negative",
-     "conversation_id": "c09",
-     "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
-     "expected": "never: May not be able to pay fees",
-     "actual": "User feels tired after DBMS exam"
-    },
-    {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m01: Is vegetarian",
+     "expected": "u1.m02: Hates cilantro; omit it from recipes",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m02: Hates cilantro; omit it from recipes",
+     "expected": "u1.m01: Is vegetarian",
      "actual": []
     },
     {
