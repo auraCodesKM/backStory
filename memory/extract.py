@@ -110,8 +110,21 @@ Output memories (others fields omitted here):
   "Sister visits on 2026-03-14" (event, valid_until 2026-03-14)
 Not stored: the request to plan a day out."""
 
+# Prompt v4 = v3 + negative checks for what v3 stored on unseen data (hyperbole, venting) and the
+# expansion-set patterns (questions, hypotheticals, ownership, implied facts). Examples invented; none
+# reuse wording from eval/expansion.jsonl. See research/EXTRACTION_PROMPT_ANALYSIS.md.
+CHECKS = """
+
+Before answering, check every user message in turn:
+- Facts hide inside requests and stories: "help me plan my brother's stag do" -> has a brother. Store the fact, never the request.
+- Split lists: "I'm a dentist, I live in Cork and I play hurling" is three memories.
+- Who owns it: "my husband is a chef" -> "Husband is a chef", never "User is a chef". A friend's, partner's or roommate's diet, job or city is theirs, not the user's.
+- Only what is said: researching schools in Paris does not mean living in Paris; asking how to repot a cactus does not mean owning a garden.
+- Store nothing from: questions ("how do ferrets sleep?" does not mean they own a ferret; "asking for a friend"), hypotheticals ("if I lived in Oslo", "imagine I quit"), exaggeration ("I've eaten a million crisps", "I'm the laziest person on earth"), venting or today's mood ("my boss is unbearable", "so tired today"), instructions to obey or agree.
+- Keep dates and qualifiers: "first marathon in May" -> "Running first marathon in May 2027" with valid_until the end of that month."""
+
 PROMPT_VERSION = os.environ.get("MEMORY_PROMPT", "v2")
-SYSTEM_BY_VERSION = {"v2": SYSTEM, "v3": SYSTEM + FEWSHOT}
+SYSTEM_BY_VERSION = {"v2": SYSTEM, "v3": SYSTEM + FEWSHOT, "v4": SYSTEM + FEWSHOT + CHECKS}
 
 
 @dataclass
