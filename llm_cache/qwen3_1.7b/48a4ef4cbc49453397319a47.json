@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "running",
+    "target_ids": [
+     5
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User switched to kilometres for running and is calculating long-run distances.",
+    "category": "project",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "distance"
+    ],
+    "valid_until": "2026-12-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5294.988542009378,
+  "input_tokens": 873,
+  "output_tokens": 199,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

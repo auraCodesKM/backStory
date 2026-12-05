@@ -32,8 +32,23 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - v1 run → failures F-04..F-10 → guards G1–G6. v2 run → F-11..F-14 (found by the scorer) → fixes. G7 (expiry only event/task/goal) after "moved to Pune last week" got valid_until.
 - Final default config scored in EXP-04/05: `eval/runs/real_qwen3-4b_two_tier.json`.
 
-## EXP-04 Extraction model comparison on gold (PENDING scorer)
-- Candidates available: qwen3:1.7b, qwen3:4b, llama3.2:3b (local). API models (Claude Haiku 5.5, gemini-2.5-flash-lite, gpt-5-nano) **not run: no key configured.**
+## EXP-04 Extraction model and prompt comparison (DONE, real set; final code)
+- **Hypothesis:** a bigger local model raises recall without breaking the hard metrics, because rules guard admission.
+- **Setup:** same 30 conversations, same rules, two_tier retrieval, temperature 0, one run each. Runs: `eval/runs/real_qwen3-{1.7b,4b,8b}_two_tier.json`, `real_qwen3-4b-v3_two_tier.json`. API models (Claude Haiku 5.5, gemini-2.5-flash-lite, gpt-5-nano) **not run: no key configured.** llama3.2:3b not run (time).
+
+| extractor | precision | recall | ops | supersession | hard-metric violations | R@5 | abstention |
+|---|---|---|---|---|---|---|---|
+| qwen3:1.7b | 5/5 | 7/26 (0.27) | 32/61 | 3/8 | 0 | 0.15 | 5/6 |
+| qwen3:4b, prompt v2 (default) | 12/12 | 12/26 (0.46) | 38/61 | 5/8 | 0 | 0.20 | 5/6 |
+| qwen3:8b, prompt v2 | 14/16 | 15/26 (0.58) | 43/61 | 4/8 | 1 (hyperbole "professional napper") | 0.20 | 5/6 |
+| qwen3:4b, prompt v3 | 20/23 | 20/26 (0.77) | 51/61 | 6/8 | 0 | 0.40 | 4/6 |
+
+- **Result:** the prompt change beat the model change. v3 on 4b gained +8 recall items; 8b on v2 gained +3 and admitted a hyperbole. Rules held every hard metric at 0 for every model except 8b's hyperbole: no rule covers hyperbole.
+- **Caveat:** v3's worked example was written after reading the real-set misses (invented content, but aimed at those patterns). The synthetic set is the check: see EXP-04b. Latencies are not comparable: runs shared one laptop GPU with other agents.
+- History: earlier scored runs before fixes F-15..F-30 differed. All rows above are re-scored on the final code from the cache.
+
+## EXP-04b Prompt v3 on the synthetic set (held-out check)
+SYNTH_V3_RESULT
 
 ## EXP-05 Retrieval A/B (DONE, real set)
 - **Hypothesis:** two_tier keeps most of inject-all's recall and avoids irrelevant/stale/forbidden injections.

@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "job search",
+    "target_ids": [
+     4
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User mentioned their sister Kavya's wedding in Udaipur on December 12 and asked for packing advice for four days.",
+    "category": "project",
+    "slot": "employer",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "wedding",
+     "packing",
+     "sister"
+    ],
+    "valid_until": "2027-12-12",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7031.180291000055,
+  "input_tokens": 899,
+  "output_tokens": 218,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

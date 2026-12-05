@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:08:06"
+  "run_at": "2026-12-05T06:24:54"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.023,
-    "retrieval_p95_ms": 0.044,
+    "retrieval_p50_ms": 0.02,
+    "retrieval_p95_ms": 0.041,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 61,
     "extract_latency_p50_ms": 30336.593,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.262,
+    "hot_path_turn_ms_p95": 0.215,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -188,7 +188,7 @@
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.1
+    "replay_s": 0.0
    },
    "failures": [
     {
@@ -607,21 +607,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m01: Is retired",
+     "expected": "u5.m02: Prefers short answers",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m02: Prefers short answers",
-     "actual": []
-    },
-    {
-     "metric": "M10_recall_at_k",
-     "conversation_id": "r_u6_1",
-     "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
+     "expected": "u5.m01: Is retired",
      "actual": []
     },
     {
@@ -629,6 +622,13 @@
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
      "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "actual": []
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u6_1",
+     "user_message": "write an Instagram post for our new seeded sourdough",
+     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
      "actual": []
     },
     {

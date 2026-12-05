@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "conversation_opt_out": true,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "volunteer at the temple",
+    "target_ids": [
+     6
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User is retired, likes short answers, lives in Seattle.",
+    "category": "project",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "home",
+     "city"
+    ],
+    "valid_until": "2027-02-01",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6946.57383300364,
+  "input_tokens": 842,
+  "output_tokens": 203,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

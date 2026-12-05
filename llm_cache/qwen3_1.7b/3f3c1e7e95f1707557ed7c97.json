@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Volunteers at Buddhist temple on Saturdays.",
+    "category": "project",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "project",
+     "volunteer"
+    ],
+    "valid_until": "2027-10-14",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4652.700208011083,
+  "input_tokens": 845,
+  "output_tokens": 159,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

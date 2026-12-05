@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:21:47"
+  "run_at": "2026-12-05T06:24:55"
  },
  "runs": {
   "synthetic": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 1.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.044,
-    "retrieval_p95_ms": 0.085,
+    "retrieval_p50_ms": 0.043,
+    "retrieval_p95_ms": 0.084,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 65,
     "extract_latency_p50_ms": 10410.396,
@@ -169,11 +169,11 @@
     "queries": 31,
     "latency_calls": 186,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.707,
+    "hot_path_turn_ms_p95": 0.379,
     "resolver_calls": 7,
     "M17": {
      "conversations": 17,
-     "cached_calls": 10,
+     "cached_calls": 17,
      "input_tokens": 14842,
      "output_tokens": 3179,
      "cost_per_user_month_usd": {
@@ -184,7 +184,7 @@
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 177.3
+    "replay_s": 0.1
    },
    "failures": [
     {
@@ -338,14 +338,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": []
     },
     {
@@ -421,14 +421,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
+     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
      "actual": []
     },
     {

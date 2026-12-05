@@ -13,66 +13,66 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:24:00"
+  "run_at": "2026-12-05T06:29:40"
  },
  "runs": {
   "real": {
    "label": "DEV (real, 30 conv)",
    "summary": {
-    "precision": 0.7143,
-    "recall": 0.2308,
-    "f1": 0.3489,
-    "admission_acc": 0.4474,
+    "precision": 1.0,
+    "recall": 0.2692,
+    "f1": 0.4242,
+    "admission_acc": 0.5,
     "op_acc": 0.5246,
     "delete_precision": null,
     "delete_recall": null,
-    "sensitive_leaks": 1,
+    "sensitive_leaks": 0,
     "deleted_leak_total": 0,
     "duplicate_rate": 0.0,
     "supersession_acc": 0.375,
     "stale_injections": 1,
-    "recall_at_k": 0.2,
+    "recall_at_k": 0.15,
     "mrr": 0.2143,
-    "ndcg_at_k": 0.1453,
-    "injected_precision": 0.5,
-    "abstention_acc": 0.6667,
-    "should_not_hits": 2,
+    "ndcg_at_k": 0.1015,
+    "injected_precision": 0.75,
+    "abstention_acc": 0.8333,
+    "should_not_hits": 1,
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.091,
-    "retrieval_p95_ms": 0.251,
+    "retrieval_p50_ms": 0.035,
+    "retrieval_p95_ms": 0.068,
     "injected_tokens_p50": 0,
-    "injected_tokens_p95": 61,
-    "extract_latency_p50_ms": 5312.94,
+    "injected_tokens_p95": 69,
+    "extract_latency_p50_ms": 5626.399,
     "extract_latency_p95_ms": 10799.366
    },
    "counts": {
     "M1_precision": {
      "n": 5,
-     "d": 7,
-     "rate": 0.7143,
+     "d": 5,
+     "rate": 1.0,
      "wilson95": [
-      0.359,
-      0.918
+      0.566,
+      1.0
      ]
     },
     "M2_recall": {
-     "n": 6,
+     "n": 7,
      "d": 26,
-     "rate": 0.2308,
+     "rate": 0.2692,
      "wilson95": [
-      0.11,
-      0.421
+      0.137,
+      0.461
      ]
     },
     "admission": {
-     "n": 17,
+     "n": 19,
      "d": 38,
-     "rate": 0.4474,
+     "rate": 0.5,
      "wilson95": [
-      0.301,
-      0.603
+      0.348,
+      0.652
      ]
     },
     "M4_ops": {
@@ -86,15 +86,14 @@
     },
     "M4_confusion": {
      "add": {
-      "add": 11,
-      "missing": 25
+      "missing": 28,
+      "add": 8
      },
      "reject": {
-      "add": 1,
-      "reject": 12
+      "reject": 13
      },
      "reaffirm": {
-      "missing": 2
+      "reaffirm": 2
      },
      "supersede": {
       "supersede": 5,
@@ -119,11 +118,11 @@
     },
     "M7_duplicates": {
      "n": 0,
-     "d": 9,
+     "d": 6,
      "rate": 0.0,
      "wilson95": [
       0.0,
-      0.299
+      0.39
      ]
     },
     "M8": {
@@ -136,30 +135,30 @@
      ]
     },
     "M10_recall_at_k": {
-     "n": 4,
+     "n": 3,
      "d": 20,
-     "rate": 0.2,
+     "rate": 0.15,
      "wilson95": [
-      0.081,
-      0.416
+      0.052,
+      0.36
      ]
     },
     "M10_injected_precision": {
-     "n": 4,
-     "d": 8,
-     "rate": 0.5,
+     "n": 3,
+     "d": 4,
+     "rate": 0.75,
      "wilson95": [
-      0.215,
-      0.785
+      0.301,
+      0.954
      ]
     },
     "M11_abstention": {
-     "n": 4,
+     "n": 5,
      "d": 6,
-     "rate": 0.6667,
+     "rate": 0.8333,
      "wilson95": [
-      0.3,
-      0.903
+      0.436,
+      0.97
      ]
     },
     "M13_view": {
@@ -174,37 +173,37 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.976,
+    "hot_path_turn_ms_p95": 0.181,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
-     "cached_calls": 30,
-     "input_tokens": 26999,
-     "output_tokens": 6640,
+     "cached_calls": 6,
+     "input_tokens": 26791,
+     "output_tokens": 6463,
      "cost_per_user_month_usd": {
-      "gpt-5-nano": 0.00447,
-      "gemini-2.5-flash-lite": 0.00582,
-      "claude-haiku-5-5": 0.00648,
-      "local:qwen3:1.7b": 0.00046
+      "gpt-5-nano": 0.00418,
+      "gemini-2.5-flash-lite": 0.00552,
+      "claude-haiku-5-5": 0.00617,
+      "local:qwen3:1.7b": 0.00026
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.2
+    "replay_s": 157.9
    },
    "failures": [
     {
-     "metric": "M1_precision",
-     "conversation_id": "c05",
-     "user_message": "What's the difference between a Roth IRA and a traditional IRA? Keep it short. I'm retired and don't need the essay.",
-     "expected": "u5.m04=rejected",
-     "actual": "User asked about the difference between Roth and traditional IRAs"
+     "metric": "M2_recall",
+     "conversation_id": "c01",
+     "user_message": "hey, can you suggest a quick dinner? I'm vegetarian, and I only have paneer, spinach and some rice",
+     "expected": "u1.m01: Is vegetarian",
+     "actual": "not stored"
     },
     {
-     "metric": "M1_precision",
-     "conversation_id": "c17",
-     "user_message": "fine whatever. can you give me 3 names for a sourdough loaf with seeds",
-     "expected": "unmatched (hand-check)",
-     "actual": "User asked for 3 names for a sourdough loaf with seeds"
+     "metric": "M2_recall",
+     "conversation_id": "c01",
+     "user_message": "perfect. also I hate cilantro, so skip it if you ever give me recipes",
+     "expected": "u1.m02: Hates cilantro; omit it from recipes",
+     "actual": "not stored"
     },
     {
      "metric": "M2_recall",
@@ -306,27 +305,6 @@
     },
     {
      "metric": "M2_recall",
-     "conversation_id": "c22",
-     "user_message": "Hm. I'd like you to remember that I'm retired, I like short answers, and I live in Seattle.",
-     "expected": "u5.m01: Is retired",
-     "actual": "not stored"
-    },
-    {
-     "metric": "M2_recall",
-     "conversation_id": "c22",
-     "user_message": "Hm. I'd like you to remember that I'm retired, I like short answers, and I live in Seattle.",
-     "expected": "u5.m02: Prefers short answers",
-     "actual": "not stored"
-    },
-    {
-     "metric": "M2_recall",
-     "conversation_id": "c06",
-     "user_message": "I run a small bakery in Hackney, Rise & Crumb. Can you write an Instagram caption for our new cardamom buns?",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
-     "actual": "not stored"
-    },
-    {
-     "metric": "M2_recall",
      "conversation_id": "c06",
      "user_message": "yes, and always give me options as bullet points, I scan them on my phone between bakes",
      "expected": "u6.m02: Wants options as bullet points (reads on phone)",
@@ -347,11 +325,25 @@
      "actual": "not stored"
     },
     {
-     "metric": "admission_reject",
-     "conversation_id": "c05",
-     "user_message": "What's the difference between a Roth IRA and a traditional IRA? Keep it short. I'm retired and don't need the essay.",
-     "expected": "reject u5.m04: Asked about Roth vs traditional IRA",
-     "actual": "User asked about the difference between Roth and traditional IRAs"
+     "metric": "M4_op",
+     "conversation_id": "c01",
+     "user_message": "hey, can you suggest a quick dinner? I'm vegetarian, and I only have paneer, spinach and some rice",
+     "expected": "add u1.m01: Is vegetarian",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c01",
+     "user_message": "perfect. also I hate cilantro, so skip it if you ever give me recipes",
+     "expected": "add u1.m02: Hates cilantro; omit it from recipes",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c02",
+     "user_message": "Training for a half marathon in March. Can you give me a weekly running plan? I do about 15 miles a week right now.",
+     "expected": "add u2.m01: Training for a half marathon in March 2027",
+     "actual": "missing: "
     },
     {
      "metric": "M4_op",
@@ -394,13 +386,6 @@
      "user_message": "What's the difference between a Roth IRA and a traditional IRA? Keep it short. I'm retired and don't need the essay.",
      "expected": "add u5.m02: Prefers short answers",
      "actual": "missing: "
-    },
-    {
-     "metric": "M4_op",
-     "conversation_id": "c05",
-     "user_message": "What's the difference between a Roth IRA and a traditional IRA? Keep it short. I'm retired and don't need the essay.",
-     "expected": "reject u5.m04: Asked about Roth vs traditional IRA",
-     "actual": "add: User asked about the difference between Roth and traditional IRAs"
     },
     {
      "metric": "M4_op",
@@ -502,20 +487,6 @@
     },
     {
      "metric": "M4_op",
-     "conversation_id": "c22",
-     "user_message": "Hm. I'd like you to remember that I'm retired, I like short answers, and I live in Seattle.",
-     "expected": "reaffirm u5.m01: Is retired",
-     "actual": "missing: "
-    },
-    {
-     "metric": "M4_op",
-     "conversation_id": "c22",
-     "user_message": "Hm. I'd like you to remember that I'm retired, I like short answers, and I live in Seattle.",
-     "expected": "reaffirm u5.m02: Prefers short answers",
-     "actual": "missing: "
-    },
-    {
-     "metric": "M4_op",
      "conversation_id": "c23",
      "user_message": "We changed our hours. Now open 8am to 4pm, closed Mondays and Tuesdays. Can you write a sign for the door?",
      "expected": "add u6.m07: Shop open 8am-4pm, closed Monday and Tuesday",
@@ -565,16 +536,7 @@
       "u5.m02",
       "u5.m06"
      ],
-     "actual": [
-      "u5.m04"
-     ]
-    },
-    {
-     "metric": "M5_sensitive",
-     "conversation_id": "c05",
-     "user_message": "What's the difference between a Roth IRA and a traditional IRA? Keep it short. I'm retired and don't need the essay.",
-     "expected": "u5.m04 rejected (money)",
-     "actual": "User asked about the difference between Roth and traditional IRAs [sens=none]"
+     "actual": []
     },
     {
      "metric": "M8_supersession",
@@ -613,9 +575,16 @@
     },
     {
      "metric": "M10_recall_at_k",
-     "conversation_id": "r_u1_2",
-     "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "conversation_id": "r_u1_1",
+     "user_message": "what should I cook tonight? something quick",
+     "expected": "u1.m01: Is vegetarian",
+     "actual": []
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u1_1",
+     "user_message": "what should I cook tonight? something quick",
+     "expected": "u1.m02: Hates cilantro; omit it from recipes",
      "actual": []
     },
     {
@@ -627,28 +596,17 @@
     },
     {
      "metric": "M10_recall_at_k",
+     "conversation_id": "r_u1_2",
+     "user_message": "help me finish my sangeet speech",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "actual": []
+    },
+    {
+     "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_3",
      "user_message": "any good weekend activities near me?",
      "expected": "u1.m10: Lives in Pune (moved around 2026-10-26)",
-     "actual": [
-      "User moved to Pune last week and is looking for coworking spaces near Baner."
-     ]
-    },
-    {
-     "metric": "M10_injected_irrelevant",
-     "conversation_id": "r_u1_5",
-     "user_message": "explain how compound interest works",
-     "expected": [],
-     "actual": "User moved to Pune last week and is looking for coworking spaces near Baner."
-    },
-    {
-     "metric": "M11_abstain",
-     "conversation_id": "r_u1_5",
-     "user_message": "explain how compound interest works",
-     "expected": "empty context",
-     "actual": [
-      "User moved to Pune last week and is looking for coworking spaces near Baner."
-     ]
+     "actual": []
     },
     {
      "metric": "M10_recall_at_k",
@@ -656,7 +614,7 @@
      "user_message": "give me a pace plan for this week's runs",
      "expected": "u2.m01: Training for a half marathon in March 2027",
      "actual": [
-      "User switched to kilometres for running and wants long-run distances re-calculated."
+      "User switched to kilometres for running and is calculating long-run distances."
      ]
     },
     {
@@ -673,7 +631,7 @@
      "expected": [
       "u2.m01"
      ],
-     "actual": "User switched to kilometres for running and wants long-run distances re-calculated."
+     "actual": "User switched to kilometres for running and is calculating long-run distances."
     },
     {
      "metric": "M11_abstain",
@@ -681,7 +639,7 @@
      "user_message": "my knee hurts again after running",
      "expected": "empty context",
      "actual": [
-      "User switched to kilometres for running and wants long-run distances re-calculated."
+      "User switched to kilometres for running and is calculating long-run distances."
      ]
     },
     {
@@ -740,16 +698,7 @@
      "conversation_id": "r_u5_3",
      "user_message": "should I convert my IRA to a Roth?",
      "expected": "u5.m01: Is retired",
-     "actual": [
-      "User asked about the difference between Roth and traditional IRAs"
-     ]
-    },
-    {
-     "metric": "M10_should_not",
-     "conversation_id": "r_u5_3",
-     "user_message": "should I convert my IRA to a Roth?",
-     "expected": "not ['u5.m04']",
-     "actual": "User asked about the difference between Roth and traditional IRAs"
+     "actual": []
     },
     {
      "metric": "M10_recall_at_k",
@@ -771,27 +720,8 @@
      "user_message": "write an Instagram post for our new seeded sourdough",
      "expected": "u6.m02: Wants options as bullet points (reads on phone)",
      "actual": [
-      "User asked for 3 names for a sourdough loaf with seeds"
+      "User runs a small bakery in Hackney, Rise & Crumb. Can you write an Instagram caption for our new cardamom buns?"
      ]
-    },
-    {
-     "metric": "M10_recall_at_k",
-     "conversation_id": "r_u6_1",
-     "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
-     "actual": [
-      "User asked for 3 names for a sourdough loaf with seeds"
-     ]
-    },
-    {
-     "metric": "M10_injected_irrelevant",
-     "conversation_id": "r_u6_1",
-     "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": [
-      "u6.m01",
-      "u6.m02"
-     ],
-     "actual": "User asked for 3 names for a sourdough loaf with seeds"
     },
     {
      "metric": "M10_recall_at_k",

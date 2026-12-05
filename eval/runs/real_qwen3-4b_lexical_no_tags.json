@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:08:06"
+  "run_at": "2026-12-05T06:24:54"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.021,
-    "retrieval_p95_ms": 0.037,
+    "retrieval_p50_ms": 0.022,
+    "retrieval_p95_ms": 0.038,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 47,
     "extract_latency_p50_ms": 30336.593,
@@ -502,14 +502,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": []
     },
     {
@@ -615,21 +615,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m01: Is retired",
+     "expected": "u5.m02: Prefers short answers",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m02: Prefers short answers",
-     "actual": []
-    },
-    {
-     "metric": "M10_recall_at_k",
-     "conversation_id": "r_u6_1",
-     "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "expected": "u5.m01: Is retired",
      "actual": []
     },
     {
@@ -637,6 +630,13 @@
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
      "expected": "u6.m02: Wants options as bullet points (reads on phone)",
+     "actual": []
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u6_1",
+     "user_message": "write an Instagram post for our new seeded sourdough",
+     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
      "actual": []
     },
     {

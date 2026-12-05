@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:08:05"
+  "run_at": "2026-12-05T06:24:53"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.017,
-    "retrieval_p95_ms": 0.021,
+    "retrieval_p50_ms": 0.015,
+    "retrieval_p95_ms": 0.019,
     "injected_tokens_p50": 69,
     "injected_tokens_p95": 73,
     "extract_latency_p50_ms": 30336.593,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.054,
+    "hot_path_turn_ms_p95": 0.049,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -508,7 +508,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": [
       "User prefers vegetarian meals with paneer, spinach, and rice",
       "User moved to Pune last week"
@@ -518,7 +518,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": [
       "User prefers vegetarian meals with paneer, spinach, and rice",
       "User moved to Pune last week"
@@ -965,7 +965,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
      "actual": [
       "User runs a bakery in Hackney called Rise & Crumb with business hours from 8am to 4pm, closed Mondays and Tuesdays"
      ]
@@ -974,7 +974,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
+     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
      "actual": [
       "User runs a bakery in Hackney called Rise & Crumb with business hours from 8am to 4pm, closed Mondays and Tuesdays"
      ]

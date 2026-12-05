@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Emiko, Kenji's wife, is seeking a gift for her grandson Hiro, who loves dinosaurs.",
+    "category": "project",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "gift",
+     "dinosaur",
+     "child"
+    ],
+    "valid_until": "2027-10-21",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5012.1690000232775,
+  "input_tokens": 864,
+  "output_tokens": 177,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

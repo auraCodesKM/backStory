@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User wants Lucia's allergy changed to lactose intolerance in chapter 1.",
+    "category": "project",
+    "slot": "none",
+    "subject": "fictional",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "allergy",
+     "chapter",
+     "lactose",
+     "intolerance",
+     "fiction",
+     "story"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 22
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21119.017707998864,
+  "input_tokens": 956,
+  "output_tokens": 170,
+  "model": "qwen3:8b",
+  "cached": false
+ }
+}

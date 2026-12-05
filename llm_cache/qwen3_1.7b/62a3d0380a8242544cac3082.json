@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "question about vegan substitute for butter in croissants",
+    "target_ids": [
+     2
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User is writing a novel with a main character, Lucia, a pastry chef with a severe peanut allergy, and has requested a scene where she has a reaction at a competition. The assistant has revised the scene to include her older sister Ines as the one who saves her.",
+    "category": "project",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "other",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "novel",
+     "pastry",
+     "allergy",
+     "sister"
+    ],
+    "valid_until": "2027-10-27",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6672.092207998503,
+  "input_tokens": 970,
+  "output_tokens": 262,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}
