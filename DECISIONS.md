@@ -155,7 +155,7 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 
 ## ADR-02 update: extractor = local qwen3:4b (API models not run)
 - **Change:** no extraction API key was configured, so the cheap-API option could not be measured. Default `MEMORY_MODEL=qwen3:4b` via Ollama.
-- **Evidence:** EXP-02 (qwen3:1.7b: 26 hallucinated forget ops / 30 conversations, request summaries stored as facts) → rejected. EXP-03/04 (qwen3:4b, qwen3:8b): see EXPERIMENT_LOG and EVALUATION_REPORT.
+- **Evidence:** EXP-02 (qwen3:1.7b: 26 hallucinated forget ops / 30 conversations, request summaries stored as facts) → rejected. EXP-03/04 (qwen3:4b, qwen3:8b): see research/EXPERIMENT_LOG.md and EVALUATION_REPORT.
 - **Consequence:** extraction recall is the bottleneck of the whole system (real set recall 0.46 with qwen3:4b). The architecture is provider-independent (`llm_json` is one function); an API model is a one-function change, then a re-run of `eval.score`.
 - **Status:** Accepted-pending-test (API comparison is the first follow-up).
 

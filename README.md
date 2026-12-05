@@ -120,6 +120,6 @@ Expansion (val2, heldout2), prompt and cloud-extractor results are kept separate
 |---|---|
 | [DECISIONS.md](DECISIONS.md) | ADR-01..23 with evidence |
 | [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md) | F-01..F-49: failures, root causes, fixes |
-| [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md) | EXP-00..12 |
+| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | EXP-00..12 |
 | `research/` | Research, System 1 benchmark, adversarial review, engineering audit |
 | `sessions/` | Every Claude Code transcript |

@@ -1,6 +1,6 @@
 # Architecture: Harmony Memory Layer
 
-Status: **as built** (updated after implementation). Decisions and evidence: `DECISIONS.md`. Experiments: `EXPERIMENT_LOG.md`. Full research: `research/`. Production detail: `research/PRODUCTION_ARCHITECTURE.md`.
+Status: **as built** (updated after implementation). Decisions and evidence: `DECISIONS.md`. Experiments: `research/EXPERIMENT_LOG.md`. Full research: `research/`. Production detail: `research/PRODUCTION_ARCHITECTURE.md`.
 
 ## 1. Scope
 
