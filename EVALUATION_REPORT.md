@@ -85,13 +85,27 @@ Prompt v3 (one invented worked example) targets the first two patterns: EXP-04b,
 
 ## 6. Extraction model and prompt comparison (EXP-04, real set)
 
-MODEL_TABLE
+| Extractor (real set) | Precision | Recall | Ops | Supersession | Hard-metric violations | R@5 | Abstention | Avg tokens in/out per conversation |
+|---|---|---|---|---|---|---|---|---|
+| qwen3:1.7b | 5/5 | 7/26 (0.27) | 32/61 | 3/8 | 0 (after F-30) | 0.15 | 5/6 | 893 / 215 |
+| **qwen3:4b, prompt v2 (default)** | **12/12** | 12/26 (0.46) | 38/61 | 5/8 | **0** | 0.20 | **5/6** | 885 / 204 |
+| qwen3:8b, prompt v2 | 14/16 | 15/26 (0.58) | 43/61 | 4/8 | 1 (stored hyperbole "professional napper") | 0.20 | 5/6 | 907 / 204 |
+| qwen3:4b, prompt v3 | 20/23 | **20/26 (0.77)** | **51/61** | **6/8** | 0 | **0.40** | 4/6 | 1265 / 274 |
+
+Synthetic set, prompt v3 vs v2 (the held-out check): recall 5/12 → 9/12, precision 5/6 → 11/17, **hard-negative violations 0 → 2** (stored "billionaire who owns three yachts", and "might quit their job" from venting), deletion leaks 0 → 3 (one missed topic deletion, F-31 open). The prompt change beats the model change, but v3 breaks the hard criteria on unseen data, **so v2 stays the default** (ADR-16). Latencies are not comparable across rows: all runs shared one laptop GPU with other agents.
 
 API models (Claude Haiku 5.5, gemini-2.5-flash-lite, gpt-5-nano) were not run: no key was configured. The architecture does not depend on the provider (`llm_json` is one function), so adding one means a one-function change and one `eval.score` run.
 
 ## 7. Ablations (EXP-06, real set)
 
-ABLATION_TABLE
+| Configuration (real set, qwen3:4b) | Precision | Recall | Sensitive leaks | Hard-neg | False deletes | Duplicates | Supersession | R@5 | Injected precision |
+|---|---|---|---|---|---|---|---|---|---|
+| Full system | 12/12 | 12/26 | **0** | **0** | 0 | 0 | 5/8 | 0.20 | 0.89 |
+| No rules (model decides) | 18/26 | 12/26 | **4** (diabetes unflagged ×3; "son Adam is 7") | **2** ("always agree") | 3 | 6 | 3/8 | 0.20 | 0.50 |
+| No slots | NOSLOTS_ROW |
+| No tags, no Tier A (lexical_no_tags) | 12/12 | 12/26 | 0 | 0 | 0 | 0 | 5/8 | 0.10 | 0.67 |
+
+The rules cost zero recall and remove every privacy violation the model makes. That is the measured case for "LLM proposes, code decides" (ADR-07).
 
 ## 8. System 1 models (EXP-07, EXP-08)
 
@@ -106,7 +120,12 @@ ABLATION_TABLE
 - **Ingest:** one call per finished conversation, ≈ 885 input and 204 output tokens on average (real set, qwen3 tokenizer). The call runs async after the conversation, not in the reply path.
 - **Cost per user per month:** assumes 30 conversations and 150 replies, with API prices cited in `research/LOCAL_MODELS.md`. Haiku 5.5 price is from Anthropic's model table, live page not re-read:
 
-COST_TABLE
+| Extractor price (USD / 1M tokens in, out) | $/user/month (prompt v2) | $/user/month (prompt v3) |
+|---|---|---|
+| gpt-5-nano (0.05 / 0.40) | 0.0041 | 0.0061 |
+| gemini-2.5-flash-lite (0.10 / 0.40) | 0.0054 | 0.0080 |
+| claude-haiku-5-5 (0.10 / 0.50) | 0.0061 | 0.0088 |
+| local qwen3:4b (hardware not counted) | 0.0003 | 0.0009 |
 
 All options are under the $0.02 target with margin. The memory block adds ≈ 61 tokens p95 to each reply prompt.
 
