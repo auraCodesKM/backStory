@@ -96,9 +96,9 @@ def test_forget_everything_blocks_all_mined_conversations(tmp_path):
 
 
 def test_scoped_everything_is_not_everything():
-    from memory.forget import EVERYTHING_RE
-    assert not EVERYTHING_RE.search("forget everything about my health stuff")
-    assert EVERYTHING_RE.search("Forget everything you know about me. Clean slate please.")
+    from memory.forget import parse_request
+    assert parse_request("forget everything about my health stuff").kind == "topic"
+    assert parse_request("Forget everything you know about me. Clean slate please.").kind == "everything"
 
 
 def test_other_speaker_message_not_learned():

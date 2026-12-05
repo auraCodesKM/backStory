@@ -12,6 +12,7 @@ import json
 import os
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,15 +40,15 @@ def fill(store: Store, n: int) -> None:
 
 
 def turns(n_memories: int, reps: int) -> dict:
-    conn = connect(":memory:")
+    conn = connect(os.path.join(tempfile.mkdtemp(), "m.db"))   # a file: commits pay for the disk sync
     fill(Store(conn, "u"), n_memories)
     normal, forget_ms = [], []
-    for r in range(reps):
+    for r in range(reps):   # memory_ms = all synchronous work of handle_user_turn (pending check, intents, SQL)
         q = QUERIES[r % len(QUERIES)]
         normal.append(forget.handle_user_turn(conn, "u", f"q{r}", [{"role": "user", "content": q}], now=NOW).memory_ms)
     for r in range(min(reps, n_memories)):   # deletes one memory per turn; no model (related=False)
         msgs = [{"role": "user", "content": f"please forget t{r}"}]
-        forget_ms.append(forget.handle_user_turn(conn, "u", f"f{r}", msgs, now=NOW, related=False).memory_ms)
+        forget_ms.append(forget.handle_user_turn(conn, "u", f"f{r}", msgs, now=NOW).memory_ms)
     return {"memories": n_memories, "normal_turn_ms_p50": pct(normal, .5), "normal_turn_ms_p95": pct(normal, .95),
             "forget_turn_ms_p50": pct(forget_ms, .5), "forget_turn_ms_p95": pct(forget_ms, .95), "turns": len(normal)}
 
@@ -74,19 +75,22 @@ def live_suggestion_latency(model: str) -> dict:
     cases = json.loads((ROOT / "eval" / "deletion_cases.json").read_text())["cases"]
     ms, total = [], []
     for c in cases:
-        conn = connect(":memory:")
+        conn = connect(os.path.join(tempfile.mkdtemp(), "m.db"))
         st = Store(conn, "u")
         for m in c["memories"]:
             sens = m.get("sensitivity", "none")
             st.add(text=m["text"], category="other", valid_from="2026-11-01", source_conversation_id="setup",
                    source_message_idx=m["src"], tags=m["tags"].split(), sensitivity=sens,
                    consent="explicit" if sens != "none" else None)
-        r = forget.handle_user_turn(conn, "u", "c", [{"role": "user", "content": c["request"]}], now=NOW, model=model)
-        ms.append(r.model_ms)
-        total.append(r.memory_ms + r.model_ms)
-    return {"model": model, "forget_turns": len(ms), "suggestion_call_ms_p50": pct(ms, .5),
-            "suggestion_call_ms_p95": pct(ms, .95), "forget_turn_total_ms_p50": pct(total, .5),
-            "forget_turn_total_ms_p95": pct(total, .95)}
+        t0 = time.perf_counter()
+        r = forget.handle_user_turn(conn, "u", "c", [{"role": "user", "content": c["request"]}], now=NOW)
+        total.append((time.perf_counter() - t0) * 1000)          # everything on the reply path (wall clock)
+        t1 = time.perf_counter()
+        forget.suggest_related(conn, "u", "c", c["request"], r.deleted, model)
+        ms.append((time.perf_counter() - t1) * 1000)            # off the reply path
+    return {"model": model, "forget_turns": len(ms), "forget_turn_reply_path_ms_p50": pct(total, .5),
+            "forget_turn_reply_path_ms_p95": pct(total, .95), "suggestion_off_path_ms_p50": pct(ms, .5),
+            "suggestion_off_path_ms_p95": pct(ms, .95)}
 
 
 def main() -> None:

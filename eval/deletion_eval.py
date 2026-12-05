@@ -2,8 +2,8 @@
 
   python -m eval.deletion_eval [--method baseline|related|tags] [--split dev|heldout|all] [--model M]
 
-baseline = immediate deletion only (forget.apply: deterministic content-word match), nothing proposed.
-related  = baseline + same-topic proposals from the local model, deleted on "yes" (production default).
+baseline = immediate deletion only (forget.apply: deterministic), plus any clarification it asks, answered "yes".
+related  = baseline + the off-path same-topic suggestion (local model), asked next turn, answered "yes".
 Before ADR-20 the immediate step was an LLM resolver + the same lexical check; its results are in
 eval/deletion_runs/ and research/DELETION_RESOLUTION.md.
 tags     = baseline + proposals from >=2 shared text/tag stems with a deleted memory (local, no LLM).
@@ -49,16 +49,21 @@ def run_case(case: dict, method: str, model: str) -> dict:
                    consent_msg_idx=m["src"] if sens != "none" else None)] = m
     before = {i: m for i, m in key.items()}
     msgs = [{"role": "user", "content": case["request"]}]
-    r = forget.handle_user_turn(conn, "u", "c-forget", msgs, now=NOW, model=model, related=(method == "related"))
+    turn = lambda m: forget.handle_user_turn(conn, "u", "c-forget", m, now=NOW)
+    r = turn(msgs)
     deleted_now = set(r.deleted_ids)
-    proposed = set(r.proposed_ids)
+    proposed = set(r.proposed_ids)                       # clarification asked in this reply
+    if method == "related" and not proposed:             # off-path suggestion, asked on the next turn
+        proposed = set(forget.suggest_related(conn, "u", "c-forget", case["request"], r.deleted, model))
+        if proposed:
+            msgs += [{"role": "assistant", "content": "Done."}, {"role": "user", "content": "thanks"}]
+            turn(msgs)
     if method == "tags":
         gone = [before[i] for i in deleted_now]
         proposed = {i for i, m in before.items() if i not in deleted_now and
                     any(len(_stems(m["text"] + " " + m["tags"]) & _stems(g["text"] + " " + g["tags"])) >= 2 for g in gone)}
         st.propose_deletion(proposed, "c-forget")
-    r2 = forget.handle_user_turn(conn, "u", "c-forget", msgs + [{"role": "assistant", "content": "Done. Also forget those?"},
-                                                               {"role": "user", "content": "yes"}], now=NOW, model=model)
+    r2 = turn(msgs + [{"role": "assistant", "content": "Also forget those?"}, {"role": "user", "content": "yes"}])
     final = deleted_now | set(r2.deleted_ids)
     leaks = [before[i]["k"] for i in final if not st.is_suppressed("c-reingest", 0, "User " + before[i]["text"].lower())]
     g = lambda ids, gold: sorted(before[i]["k"] for i in ids if before[i]["gold"] == gold)

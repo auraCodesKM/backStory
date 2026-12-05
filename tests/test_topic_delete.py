@@ -27,28 +27,45 @@ def _turn(conn, msgs):
     return forget.handle_user_turn(conn, "u", "c9", msgs, now="2026-12-05")
 
 
+def _forget_then_suggest(conn, msgs=None):
+    """The live turn deletes; the caller then runs the suggestion off the reply path (as cli.py does)."""
+    msgs = msgs or ASK
+    r = _turn(conn, msgs)
+    return r, forget.suggest_related(conn, "u", "c9", msgs[-1]["content"], r.deleted)
+
+
 ASK = [{"role": "user", "content": "please forget the stuff about my band"}]
-THEN = lambda reply: ASK + [{"role": "assistant", "content": "Done. Also forget the gig?"}, {"role": "user", "content": reply}]
+THEN = lambda *replies: ASK + [x for t in replies for x in ({"role": "assistant", "content": "ok"},
+                                                            {"role": "user", "content": t})]
 
 
 def test_related_is_proposed_not_deleted_then_yes_deletes(monkeypatch):
     conn, st, ids = _store()
     _stub(monkeypatch, ids, ["gig"])
-    r = _turn(conn, ASK)
-    assert r.deleted_ids == [ids["band"]] and r.proposed_ids == [ids["gig"]]
-    assert st.get(ids["gig"]) is not None and "Has a gig" in r.context
-    r2 = _turn(conn, THEN("yes please"))
+    r, suggested = _forget_then_suggest(conn)
+    assert r.deleted_ids == [ids["band"]] and suggested == [ids["gig"]] and st.get(ids["gig"]) is not None
+    r1 = _turn(conn, THEN("thanks"))                          # next turn asks
+    assert r1.proposed_ids == [ids["gig"]] and "Has a gig" in r1.context and r1.deleted_ids == []
+    r2 = _turn(conn, THEN("thanks", "yes please"))             # the answer
     assert r2.deleted_ids == [ids["gig"]] and st.get(ids["gig"]) is None and st.get(ids["run"]) is not None
     # paraphrased re-learning of the confirmed deletion is blocked
     assert st.is_suppressed("c-new", 0, "User has a gig at the Fox pub on Saturday")
 
 
+def test_yes_before_being_asked_confirms_nothing(monkeypatch):
+    conn, st, ids = _store()
+    _stub(monkeypatch, ids, ["gig"])
+    _forget_then_suggest(conn)
+    r = _turn(conn, THEN("yes, and what about Kafka?"))       # suggestion not shown yet: this is not an answer
+    assert r.deleted_ids == [] and st.get(ids["gig"]) is not None and r.proposed_ids == [ids["gig"]]
+
+
 def test_no_keeps_and_other_turn_expires(monkeypatch):
     conn, st, ids = _store()
     _stub(monkeypatch, ids, ["gig"])
-    _turn(conn, ASK)
-    assert _turn(conn, THEN("no, keep it")).deleted_ids == [] and st.get(ids["gig"]) is not None
-    _turn(conn, ASK[:0] + [{"role": "user", "content": "forget my band"}])   # band already gone: nothing proposed
+    _forget_then_suggest(conn)
+    _turn(conn, THEN("thanks"))
+    assert _turn(conn, THEN("thanks", "no, keep it")).deleted_ids == [] and st.get(ids["gig"]) is not None
     st.propose_deletion([ids["gig"]], "c9")
     _turn(conn, [{"role": "user", "content": "what should I cook tonight?"}])
     assert st.pending_deletion() == [] and st.get(ids["gig"]) is not None
@@ -56,10 +73,9 @@ def test_no_keeps_and_other_turn_expires(monkeypatch):
 
 def test_category_request_never_proposes_fitness(monkeypatch):
     conn, st, ids = _store()
-
     _stub(monkeypatch, ids, ["run"])
-    r = _turn(conn, [{"role": "user", "content": "please forget my health information"}])
-    assert r.deleted_ids == [ids["asthma"]] and r.proposed_ids == []
+    r, suggested = _forget_then_suggest(conn, [{"role": "user", "content": "please forget my health information"}])
+    assert r.deleted_ids == [ids["asthma"]] and suggested == []
 
 
 def test_hallucinated_or_foreign_ids_are_ignored(monkeypatch):
@@ -68,13 +84,14 @@ def test_hallucinated_or_foreign_ids_are_ignored(monkeypatch):
                                             source_conversation_id="x", source_message_idx=0)
     monkeypatch.setattr(llm, "llm_json", lambda *a, **k: (
         {"memories": [{"id": other, "same_topic": True}, {"id": 999, "same_topic": True}]}, {}))
-    assert _turn(conn, ASK).proposed_ids == []
+    assert _forget_then_suggest(conn)[1] == []
 
 
 def test_yes_in_another_conversation_confirms_nothing(monkeypatch):
     conn, st, ids = _store()
     _stub(monkeypatch, ids, ["gig"])
-    assert _turn(conn, ASK).proposed_ids == [ids["gig"]]
+    _forget_then_suggest(conn)
+    _turn(conn, THEN("thanks"))                               # asked in c9
     r = forget.handle_user_turn(conn, "u", "c-next-day", [{"role": "user", "content": "yes, a pasta recipe please"}],
                                 now="2026-12-06")
     assert r.deleted_ids == [] and st.get(ids["gig"]) is not None and st.pending_deletion() == []
@@ -86,8 +103,8 @@ def test_suggestion_failure_keeps_the_deletion(monkeypatch):
     def slow(*a, **k):
         raise llm.LLMError("timed out")
     monkeypatch.setattr(llm, "llm_json", slow)
-    r = _turn(conn, ASK)
-    assert r.deleted_ids == [ids["band"]] and r.proposed_ids == [] and st.pending_deletion() == []
+    r, suggested = _forget_then_suggest(conn)
+    assert r.deleted_ids == [ids["band"]] and suggested == [] and st.pending_deletion() == []
 
 
 def _admit(text, category="other"):

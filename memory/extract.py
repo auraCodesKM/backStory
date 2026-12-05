@@ -239,7 +239,7 @@ def _apply(store: Store, conv: dict[str, Any], parsed: dict[str, Any], res: Inge
     #    A request already handled on the live turn has its message suppressed: not applied twice, so a late
     #    ingest cannot delete what the user said after the request.
     for i, m in enumerate(msgs):
-        if m["role"] == "user" and forget.wants_forget(m["content"]) and not store.is_suppressed(cid, i):
+        if m["role"] == "user" and forget.parse_request(m["content"]) and not store.is_suppressed(cid, i):
             for mid in forget.apply(store, cid, msgs[:i + 1]).deleted_ids:
                 res.decisions.append(Decision("delete", mid, "", "user_request", i))
 

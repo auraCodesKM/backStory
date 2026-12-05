@@ -3,26 +3,26 @@
  "turns": [
   {
    "memories": 30,
-   "normal_turn_ms_p50": 0.041,
-   "normal_turn_ms_p95": 0.047,
-   "forget_turn_ms_p50": 0.224,
-   "forget_turn_ms_p95": 0.313,
+   "normal_turn_ms_p50": 0.052,
+   "normal_turn_ms_p95": 0.063,
+   "forget_turn_ms_p50": 0.766,
+   "forget_turn_ms_p95": 1.141,
    "turns": 200
   },
   {
    "memories": 300,
-   "normal_turn_ms_p50": 0.065,
-   "normal_turn_ms_p95": 0.073,
-   "forget_turn_ms_p50": 1.412,
-   "forget_turn_ms_p95": 1.85,
+   "normal_turn_ms_p50": 0.078,
+   "normal_turn_ms_p95": 0.092,
+   "forget_turn_ms_p50": 2.11,
+   "forget_turn_ms_p95": 2.681,
    "turns": 200
   },
   {
    "memories": 3000,
-   "normal_turn_ms_p50": 0.233,
-   "normal_turn_ms_p95": 0.241,
-   "forget_turn_ms_p50": 17.185,
-   "forget_turn_ms_p95": 17.744,
+   "normal_turn_ms_p50": 0.241,
+   "normal_turn_ms_p95": 0.256,
+   "forget_turn_ms_p50": 18.118,
+   "forget_turn_ms_p95": 19.93,
    "turns": 200
   }
  ],
@@ -45,9 +45,9 @@
  "live_model_calls": {
   "model": "qwen3:4b",
   "forget_turns": 10,
-  "suggestion_call_ms_p50": 2496.385,
-  "suggestion_call_ms_p95": 3115.834,
-  "forget_turn_total_ms_p50": 2497.114,
-  "forget_turn_total_ms_p95": 3116.862
+  "forget_turn_reply_path_ms_p50": 0.893,
+  "forget_turn_reply_path_ms_p95": 3.967,
+  "suggestion_off_path_ms_p50": 2659.385,
+  "suggestion_off_path_ms_p95": 3254.053
  }
 }

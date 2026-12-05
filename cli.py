@@ -13,13 +13,14 @@ import argparse
 import json
 import os
 import sys
+import threading
 import urllib.request
 from dataclasses import asdict
 from datetime import datetime, timezone
 
 from memory.extract import ingest_conversation, ingest_file
 from memory.llm import DEFAULT_MODEL, OLLAMA_URL
-from memory.forget import handle_user_turn
+from memory.forget import handle_user_turn, suggest_related
 from memory.store import KeyConfigError, Store, connect, export_legacy_key
 
 
@@ -63,7 +64,7 @@ def cmd_context(conn, a) -> None:  # noqa: ANN001
     r = handle_user_turn(conn, a.user, "adhoc", [{"role": "user", "content": a.message}],
                          now=_now(), model=a.model, mode=a.mode)
     print(r.context or "(no memory injected)")
-    print(f"\nmemory work: {r.memory_ms:.2f} ms" + (f" + model suggestion {r.model_ms:.0f} ms" if r.model_ms else ""))
+    print(f"\nmemory work: {r.memory_ms:.2f} ms")
 
 
 def _reply(model: str, context: str, messages: list[dict[str, str]]) -> str:
@@ -90,15 +91,18 @@ def cmd_chat(conn, a) -> None:  # noqa: ANN001
         if not text:
             continue
         messages.append({"role": "user", "content": text})
-        r = handle_user_turn(conn, a.user, cid, messages, now=_now(), model=a.model)
-        if r.deleted_ids or r.suppressed_idxs:
-            print(f"[memory] deleted {r.deleted_ids}, suppressed messages {r.suppressed_idxs}")
+        r = handle_user_turn(conn, a.user, cid, messages, now=_now())
+        if r.deleted_ids or r.suppressed_idxs or r.proposed_ids:
+            print(f"[memory] deleted {r.deleted_ids}, suppressed messages {r.suppressed_idxs}, asking about {r.proposed_ids}")
         if r.opted_out:
             print("[memory] nothing from this conversation will be saved")
         print(f"[memory] injected {len(r.retrieved)} ({r.memory_ms:.2f} ms): {[m.id for m in r.retrieved]}")
         answer = _reply(a.model, r.context, messages) if a.reply else "(reply generation off; use --reply)"
         messages.append({"role": "assistant", "content": answer})
         print(f"assistant: {answer}")
+        if r.deleted:   # same-topic suggestion off the reply path; asked on the next turn if it finds any
+            threading.Thread(target=lambda req=text, gone=r.deleted: suggest_related(
+                connect(a.db), a.user, cid, req, gone, a.model), daemon=True).start()
     if messages:
         res = ingest_conversation(conn, {"conversation_id": cid, "user_id": a.user,
                                          "started_at": datetime.now(timezone.utc).isoformat(), "messages": messages},

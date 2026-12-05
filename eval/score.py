@@ -180,7 +180,7 @@ def user_msg(conv: dict | None, idx: int | None = None, item: str | None = None)
 # ---------------- replay ----------------
 def replay(conn, convs, *, model, retrieval, gold_ops, deleted_by_conv):
     from memory.extract import ingest_conversation
-    from memory.forget import handle_user_turn
+    from memory.forget import handle_user_turn, suggest_related
 
     log = {"ingest": [], "turn_ms": [], "model_ms": [], "per_conv": {}, "m6_immediate": [], "views": {}}
     for conv in convs:
@@ -190,10 +190,12 @@ def replay(conn, convs, *, model, retrieval, gold_ops, deleted_by_conv):
         for i, m in enumerate(conv["messages"]):
             if m["role"] != "user":
                 continue
-            tr = handle_user_turn(conn, uid, cid, conv["messages"][:i + 1], now=AS_OF, model=model, mode=retrieval)
+            tr = handle_user_turn(conn, uid, cid, conv["messages"][:i + 1], now=AS_OF, mode=retrieval)
             log["turn_ms"].append(tr.memory_ms)
-            if tr.model_ms:
-                log["model_ms"].append(tr.model_ms)
+            if tr.deleted:   # the off-path suggestion, run where a background worker would run it
+                t_s = time.perf_counter()
+                suggest_related(conn, uid, cid, conv["messages"][i]["content"], tr.deleted, model)
+                log["model_ms"].append((time.perf_counter() - t_s) * 1000)
             if tr.deleted_ids:   # M6 a-c, probed before the next turn
                 for gid in deleted_by_conv.get(cid, []):
                     for r in all_rows(conn):

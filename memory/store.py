@@ -88,6 +88,7 @@ CREATE TABLE IF NOT EXISTS child_names (
 -- conversation (F-31). Ids only. A turn in any other conversation drops the proposal.
 CREATE TABLE IF NOT EXISTS pending_deletions (
   user_id TEXT NOT NULL, memory_id INTEGER NOT NULL, conversation_id TEXT,
+  asked INTEGER NOT NULL DEFAULT 1,   -- 0 = suggestion not shown yet: asked on the next turn, answered on the one after
   PRIMARY KEY (user_id, memory_id)
 );
 
@@ -193,6 +194,7 @@ def connect(path: str = "memory.db", key: bytes | None = None) -> sqlite3.Connec
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
     conn.executescript(SCHEMA)
     for table, col in (("suppressions", "stems_hmac TEXT"), ("pending_deletions", "conversation_id TEXT"),
+                       ("pending_deletions", "asked INTEGER NOT NULL DEFAULT 1"),
                        ("processed_conversations", "state TEXT NOT NULL DEFAULT 'done'"),
                        ("processed_conversations", "lease_until REAL"), ("processed_conversations", "token TEXT")):
         try:   # databases created before the column existed (old rows = done)
@@ -337,22 +339,34 @@ class Store:
             f"SELECT 1 FROM child_names WHERE user_id=? AND name_hmac IN ({','.join('?' * len(names))})",
             (self.user_id, *names)).fetchone() is not None
 
-    def propose_deletion(self, ids: Iterable[int], conversation_id: str) -> None:
+    def propose_deletion(self, ids: Iterable[int], conversation_id: str, asked: bool = True,
+                         replace: bool = True) -> bool:
+        """Store a proposal (ids only) for this conversation. replace=False never overwrites one already pending."""
         with self.transaction():
+            if not replace and self.pending_deletion():
+                return False
             self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
-            self.conn.executemany("INSERT OR IGNORE INTO pending_deletions VALUES (?,?,?)",
-                                  [(self.user_id, i, conversation_id) for i in ids if self._active(i)])
+            rows = [(self.user_id, i, conversation_id, int(asked)) for i in ids if self._active(i)]
+            self.conn.executemany("INSERT OR IGNORE INTO pending_deletions VALUES (?,?,?,?)", rows)
+        return bool(rows)
 
-    def take_pending(self, conversation_id: str) -> list[int]:
-        """Pop the proposal. Returns its ids only if it was made in this conversation; it never outlives one turn."""
-        if not self.conn.execute("SELECT 1 FROM pending_deletions WHERE user_id=? LIMIT 1", (self.user_id,)).fetchone():
-            return []   # normal turn: read only, no write lock
+    def pending_for(self, conversation_id: str) -> tuple[list[int], bool]:
+        """(ids, asked) of the proposal made in this conversation. One from any other conversation is dropped:
+        it can never be confirmed elsewhere. Read-only when nothing is pending (normal turns)."""
+        rows = self.conn.execute("SELECT memory_id, conversation_id, asked FROM pending_deletions WHERE user_id=?"
+                                 " ORDER BY memory_id", (self.user_id,)).fetchall()
+        if rows and any(r[1] != conversation_id for r in rows):
+            self.clear_pending()
+            return [], False
+        return [r[0] for r in rows], bool(rows) and all(r[2] for r in rows)
+
+    def mark_asked(self) -> None:
         with self.transaction():
-            ids = [r[0] for r in self.conn.execute(
-                "SELECT memory_id FROM pending_deletions WHERE user_id=? AND conversation_id=? ORDER BY memory_id",
-                (self.user_id, conversation_id))]
+            self.conn.execute("UPDATE pending_deletions SET asked=1 WHERE user_id=?", (self.user_id,))
+
+    def clear_pending(self) -> None:
+        with self.transaction():
             self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
-        return ids
 
     def pending_deletion(self) -> list[int]:
         return [r[0] for r in self.conn.execute("SELECT memory_id FROM pending_deletions WHERE user_id=?"
