@@ -1,0 +1,19 @@
+# Claude Code session transcripts
+
+Copied unedited from `~/.claude/projects/-Users-kavinthakur-Desktop-useHarmony/`. Only API keys and passwords would be redacted (`[REDACTED_API_KEY]`); the scan found none. `subagents/` = in-process subagents of that session; other top-level files = teammate pane sessions (research agents, eval agent, jev, laya, reviewer) and the orchestrator (largest file).
+
+| file | KB | started (UTC) | agent | first user message |
+|---|---|---|---|---|
+| `000c112b-f354-45bd-a0ce-49727f008a79.jsonl` | 1281 | 2026-12-04T22:03 | laya | Base directory for this skill: /Users/kavinthakur/.claude/plugins/cache/typesafe-ai/typesa |
+| `151a8542-ba47-45d4-9735-885705767031.jsonl` | 1387 | 2026-12-04T21:17 | localmodels |  |
+| `2cada196-ca55-41a3-a7a1-4e6cab1b66f1.jsonl` | 1288 | 2026-12-04T21:18 | architect | Base directory for this skill: /Users/kavinthakur/.claude/plugins/cache/caveman/caveman/25 |
+| `2f3e1201-35a5-41a3-98a4-2a6bdcf6e744.jsonl` | 1206 | 2026-12-04T21:16 | academic | Base directory for this skill: /Users/kavinthakur/.claude/plugins/cache/caveman/caveman/25 |
+| `2f3e1201-35a5-41a3-98a4-2a6bdcf6e744/subagents/agent-a71741791b6d2143f.jsonl` | 543 | 2026-12-04T21:19 |  | Read and report exact facts (title, authors, date, contribution, dataset, key numbers with |
+| `2f3e1201-35a5-41a3-98a4-2a6bdcf6e744/subagents/agent-ad3ca8ab0d5d9510f.jsonl` | 410 | 2026-12-04T21:17 |  | Read these pages and report exact facts with table/figure references. Do not guess; say "n |
+| `2f3e1201-35a5-41a3-98a4-2a6bdcf6e744/subagents/agent-ad8c3d3ec40ff8af8.jsonl` | 646 | 2026-12-04T21:17 |  | Read these pages and report exact facts (title, authors, date, contribution, dataset, key  |
+| `2f57320c-bc6d-4afd-86a5-901f1a195ee3.jsonl` | 1624 | 2026-12-04T22:02 | jev | Base directory for this skill: /Users/kavinthakur/.claude/plugins/cache/caveman/caveman/25 |
+| `31817174-0f5e-48b1-8841-42e702391598.jsonl` | 10867 | 2026-12-04T21:01 | orchestrator (main) | Base directory for this skill: /Users/kavinthakur/.claude/plugins/cache/caveman/caveman/25 |
+| `31817174-0f5e-48b1-8841-42e702391598/subagents/agent-a3e0abf13358354c4.jsonl` | 1300 | 2026-12-04T21:18 |  | You are Agent 4 (evaluation, benchmarks, serialization) for a take-home: build a memory la |
+| `8a94a584-c793-41fc-968f-c1acb733733b.jsonl` | 1270 | 2026-12-04T21:16 | competitors | Base directory for this skill: /Users/kavinthakur/.claude/plugins/cache/caveman/caveman/25 |
+| `ca96341c-7e25-42a2-9739-6a214c3acc08.jsonl` | 1705 | 2026-12-04T22:05 | evaleng |  |
+| `dc6bb136-4ffc-4784-a074-13f9269a20cf.jsonl` | 1473 | 2026-12-04T23:04 | reviewer | Base directory for this skill: /Users/kavinthakur/.claude/plugins/cache/caveman/caveman/25 |
