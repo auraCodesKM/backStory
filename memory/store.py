@@ -273,6 +273,8 @@ class Store:
 
     def take_pending(self, conversation_id: str) -> list[int]:
         """Pop the proposal. Returns its ids only if it was made in this conversation; it never outlives one turn."""
+        if not self.conn.execute("SELECT 1 FROM pending_deletions WHERE user_id=? LIMIT 1", (self.user_id,)).fetchone():
+            return []   # normal turn: read only, no write lock
         with self.conn:
             ids = [r[0] for r in self.conn.execute(
                 "SELECT memory_id FROM pending_deletions WHERE user_id=? AND conversation_id=? ORDER BY memory_id",
