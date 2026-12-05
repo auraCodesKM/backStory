@@ -153,3 +153,11 @@ def test_g7_only_time_bound_kinds_expire(tmp_path, monkeypatch):
                                        "messages": [{"role": "user", "content": "moved to Pune last week; dentist on 8 Nov"}]})
     got = {m.text: m.valid_until for m in Store(conn, "u").list()}
     assert got == {"Lives in Pune": None, "Dentist appointment on 8 November": "2026-11-08"}
+
+
+def test_keyword_check_takes_the_strictest_label():
+    """A consented-health memory that also states an amount is money (never stored); dev corpus p09."""
+    s = lambda text, label="none": extract._sensitivity({"text": text, "sensitivity": label, "subject": "user"})
+    assert s("Has asthma and spends £40 a month on inhalers", "health") == "money"
+    assert s("Goes to the gym after Sunday mass") == "religion"
+    assert s("Has asthma", "health") == "health" and s("Studies physics: mass and energy") == "none"

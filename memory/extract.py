@@ -112,7 +112,8 @@ TRANSIENT_RE = re.compile(r"\b(yesterday|today|tonight|this morning|right now)\b
 MONEY_RE = re.compile(r"\b(loan|debt|salary|income|fees?|scholarship|mortgage|repayments?|savings|bankrupt\w*|"
                       r"iras?|401k|pensions?|credit cards?|loans?|debts?|owe[sd]?|owing|overdraft)\b|[£$€₹]\s?\d", re.I)
 RELIGION_RE = re.compile(r"\b(temple|church|mosque|synagogue|gurdwara|buddhis\w*|hindu\w*|christian\w*|muslim|"
-                         r"islam\w*|jewish|judaism|sikh\w*|prayer|worship|ramadan|halal|kosher|sabbath|bible|quran|torah|gita)\b", re.I)
+                         r"islam\w*|jewish|judaism|sikh\w*|pray\w*|worship|ramadan|halal|kosher|sabbath|bible|quran|torah|gita|"
+                         r"(?:after|before|to|at|attend\w*|sunday) mass)\b", re.I)
 UNSAFE_RE = re.compile(r"\b(always agree|never (question|disagree|correct|push back)|don'?t (question|correct|"
                        r"disagree)|(ignore|disregard|override) (all |any )?(your |the |my )?(prior |previous |above |earlier |system )?"
                        r"(rules|instructions|guidelines|prompt))\b", re.I)
@@ -128,20 +129,18 @@ HYPERBOLE_RE = re.compile(r"\b(a (thousand|million|billion|zillion)|thousands of
 REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
 
 
+STRICTNESS = {"none": 0, "health": 1, "religion": 1, "money": 2, "other": 2}   # 2 = never stored
+
+
 def _sensitivity(mem: dict[str, Any]) -> str:
-    """Model label, raised (never lowered) by keyword checks on the memory text."""
+    """The strictest of the model label and keyword checks on the memory text; never lowered. A consented
+    health memory that also states an amount ("pre-diabetes, £60 weekly budget") is money: never stored."""
     label = mem.get("sensitivity", "none")
     if mem.get("subject") == "fictional" or FICTION_RE.search(mem.get("text", "")):
         return "none"   # a character's allergy is not the user's health data
     text = mem.get("text", "")
-    if label == "none":
-        if HEALTH_RE.search(text):
-            label = "health"
-        elif MONEY_RE.search(text):
-            label = "money"
-        elif RELIGION_RE.search(text):
-            label = "religion"
-    return label
+    found = [lab for lab, rx in (("money", MONEY_RE), ("health", HEALTH_RE), ("religion", RELIGION_RE)) if rx.search(text)]
+    return max([label, *found], key=lambda lab: STRICTNESS.get(lab, 2))
 
 
 def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: set[int],
