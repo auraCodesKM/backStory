@@ -139,3 +139,4 @@ Found in the final model comparison (qwen3:1.7b run).
 | ID | Failure | Root cause | Fix |
 |---|---|---|---|
 | F-30 | 1.7b stored "User asked about the difference between Roth and traditional IRAs" as a non-sensitive fact (sensitive leak) | `\bira\b` missed the plural; request summaries were never filtered (F-02, deferred) | Plural-safe money terms; `REQUEST_RE` drops "User asked / is asking / wants to know / requested …" summaries |
+| F-31 | "please forget the stuff about my band" deleted the band memory but left "Has a gig this Saturday" stored and retrievable (synthetic s06, prompt v3) | G2 needs a shared word; the gig memory has none with the request | A model-proposed target that fails overlap is still deleted when it came from the same user message as a target that passed. **Trade-off:** if the model over-targets, co-sourced facts go too; deletion errs toward privacy. Test: `test_co_sourced_target_deleted_with_anchor` |

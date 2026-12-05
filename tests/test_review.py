@@ -16,7 +16,8 @@ def _add(s, text, **kw):
 
 def test_h2_forget_everything_needs_user_words(tmp_path, monkeypatch):
     conn = connect(str(tmp_path / "m.db")); s = Store(conn, "u")
-    ids = [_add(s, t) for t in ("Hates onions", "Lives in Pune", "Is vegetarian")]
+    ids = [s.add(text=t, category="preference", valid_from="2026-11-01", source_conversation_id=f"c{n}",
+                 source_message_idx=0) for n, t in enumerate(("Hates onions", "Lives in Pune", "Is vegetarian"))]
     monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": True, "forget_everything": True,
                                                      "delete_ids": ids, "suppress_message_idxs": []}))
     r = handle_user_turn(conn, "u", "c9", [{"role": "user", "content": "forget the onions part"}], now="2026-12-05")
@@ -137,3 +138,17 @@ def test_request_summary_not_stored_and_plural_money():
     assert extract.REQUEST_RE.search("User asked about the difference between Roth and traditional IRAs")
     assert not extract.REQUEST_RE.search("Wants options as bullet points")
     assert extract._sensitivity({"text": "Has two IRAs", "sensitivity": "none", "subject": "user"}) == "money"
+
+
+def test_co_sourced_target_deleted_with_anchor(tmp_path, monkeypatch):
+    conn = connect(str(tmp_path / "m.db")); s = Store(conn, "u")
+    kw = dict(valid_from="2026-10-01", source_conversation_id="s04", source_message_idx=0)
+    band = s.add(text="Plays bass in a band called The Static Hum", category="profile", **kw)
+    gig = s.add(text="Has a gig this Saturday", category="event", **kw)
+    job = s.add(text="Works as a data engineer", category="profile", valid_from="2026-10-01",
+                source_conversation_id="s01", source_message_idx=0)
+    monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": True, "forget_everything": False,
+                                                     "delete_ids": [band, gig, job], "suppress_message_idxs": []}))
+    r = handle_user_turn(conn, "u", "s06", [{"role": "user", "content": "please forget the stuff about my band"}],
+                         now="2026-12-05")
+    assert r.deleted_ids == sorted([band, gig])     # job: no overlap, different source -> kept
