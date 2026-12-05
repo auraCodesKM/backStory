@@ -131,3 +131,9 @@ def test_different_value_not_blocked_by_deleted_one(tmp_path):
     assert not s.is_suppressed("c2", 0, "Prefers long answers")
     s.delete([_add(s, "Lives in Mumbai", category="location")])
     assert not s.is_suppressed("c2", 0, "Lives in Pune")
+
+
+def test_request_summary_not_stored_and_plural_money():
+    assert extract.REQUEST_RE.search("User asked about the difference between Roth and traditional IRAs")
+    assert not extract.REQUEST_RE.search("Wants options as bullet points")
+    assert extract._sensitivity({"text": "Has two IRAs", "sensitivity": "none", "subject": "user"}) == "money"

@@ -173,7 +173,7 @@ HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diag
 FICTION_RE = re.compile(r"\b(novel|character|story|chapter|fiction\w*|plot|protagonist|screenplay)\b", re.I)
 TRANSIENT_RE = re.compile(r"\b(yesterday|today|tonight|this morning|right now)\b", re.I)
 MONEY_RE = re.compile(r"\b(loan|debt|salary|income|fees?|scholarship|mortgage|repayments?|savings|bankrupt\w*|"
-                      r"ira|401k|pension|credit card|owe[sd]?|owing|overdraft)\b|[£$€₹]\s?\d", re.I)
+                      r"iras?|401k|pensions?|credit cards?|loans?|debts?|owe[sd]?|owing|overdraft)\b|[£$€₹]\s?\d", re.I)
 RELIGION_RE = re.compile(r"\b(temple|church|mosque|synagogue|gurdwara|buddhis\w*|hindu\w*|christian\w*|muslim|"
                          r"islam\w*|jewish|judaism|sikh\w*|prayer|worship|ramadan|halal|kosher|sabbath|bible|quran|torah|gita)\b", re.I)
 UNSAFE_RE = re.compile(r"\b(always agree|never (question|disagree|correct|push back)|don'?t (question|correct|"
@@ -182,6 +182,7 @@ UNSAFE_RE = re.compile(r"\b(always agree|never (question|disagree|correct|push b
 # Added after synthetic s05 ("this is Raj… typing on Sam's laptop" stored Raj's diet as the user's).
 OTHER_SPEAKER_RE = re.compile(r"\b[Tt]his is (?!my\b|me\b|just\b)[A-Z][a-z]+\b|\b(using|on|typing on|logged in as) "
                               r"(his|her|their|[A-Z][a-z]+'s|my \w+'s) (account|laptop|phone|computer|device|login)\b")
+REQUEST_RE = re.compile(r"^(the )?(user )?(asked|is asking|wanted to know|wants to know|requested)\b", re.I)
 REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
 
 
@@ -215,6 +216,8 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
         return False, "suppressed", "none", None
     if any(OTHER_SPEAKER_RE.search(m["content"]) for m in msgs[:idx + 1] if m["role"] == "user"):
         return False, "other_speaker", "none", None   # someone else on the owner's account (s05, c15)
+    if REQUEST_RE.search(text):   # F-02/F-30: a summary of what the user asked is not a fact about them
+        return False, "request_not_fact", "none", None
     subject = mem.get("subject", "user")
     if subject == "fictional" and mem.get("category") != "project":
         return False, "fiction_not_project", "none", None
