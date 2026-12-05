@@ -184,3 +184,25 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 - **Decision:** keep v2 as default (`MEMORY_PROMPT=v3` opt-in). Our success criteria (IMPLEMENTATION_PLAN §4, set before any run) make hard-metric violations disqualifying, and the held-out set shows them. v3 was also written after reading real-set misses, so its real-set gain is optimistic.
 - **Next:** a hyperbole/venting admission guard (model flag + rule), then flip the default if both sets keep hard metrics at 0.
 - **Alternatives:** qwen3:8b on v2 (+3 recall, but admitted a hyperbole too); an API model (not measurable without a key).
+
+## ADR-17 Cloud extraction is optional, privacy-filtered and budget-capped
+- **Context:** a free-tier Gemini key became available. Free-tier content is used by Google to improve its products (pricing page, read 2026-12-05).
+- **Decision:** `memory/gemini.py` is a second provider behind the same `llm_json` call, used only when the model id starts with `gemini-`. Before a request is built, the local health / money / religion / child detectors refuse the text. A persisted ledger enforces request and token caps (every attempt counts, retries included); zero-quota 429s are not retried; single turn, no tools, least thinking each model allows. The key is read from the environment or gitignored `.env` and sent only in a header.
+- **Consequence:** the cloud experiment was limited to 7 invented conversations; no real conversation was sent. Sensitive-data, deletion and isolation evaluation stays local.
+
+## ADR-18 Final extractor: local qwen3:4b + prompt v2 + deterministic policy (unchanged default)
+- **Options compared (EXP-09, EXP-10):** qwen3:4b + v2 (default), qwen3:4b + v4, gemini-3.8-flash + v2, gemini-3.8-flash + v4, gemini-3.5-flash-lite + v4; hybrid local-with-cloud-fallback and cloud-with-local-validation considered on the same evidence.
+- **Evidence:**
+  - Paired cloud subset (n=7): TP/FP/FN 6/1/1 (qwen v2), 4/2/3 (qwen v4), 6/0/1 (Flash v2), 5/0/2 (Flash v4), 6/0/1 (Flash-Lite v4). No paired interval excludes 0.
+  - qwen v4 on held-out heldout2 (n=15): 11/2/5 vs v2 13/1/3, worse in direction, after being better on val2 (16/0/4 vs 14/0/6) and real (27/6/11 vs 24/3/14).
+  - Cost at paid prices: $0.030–0.057 / user / month for Gemini vs the $0.02 target; local ≈ 0. Latency p50: Flash 9–12 s, Flash-Lite 3.3 s, local qwen 6.6–7.4 s (all off the reply path).
+  - Privacy: the free tier trains on content; a paid tier would need a data agreement.
+- **Decision:** keep qwen3:4b + v2 as the default. Gemini stays optional and off. v4 stays opt-in (`MEMORY_PROMPT=v4`). Hybrid options are not adopted: neither cloud model showed a recall gain to fall back to, and "cloud with local validation" is what already happens, because every extractor's output goes through the same deterministic admission rules.
+- **Retained deterministic enforcement, whatever the extractor:** consent (rule + DB CHECK), sensitive categories (regex + model flag, restrict-only), user isolation (`Store(user_id)`), deletion (hard delete + tombstones + stem hashes + child-name hashes), supersession (slot + same-kind guard), retention (`valid_until`, expiry filter).
+- **Revisit when:** a cloud model shows a paired recall gain with an interval above 0 on a fresh held-out set, under a no-training data agreement, at ≤ $0.02 / user / month.
+
+## ADR-19 Topic deletion proposes related memories and deletes them only on confirmation
+- **Problem:** F-31: lexical guard G2 is right to stop unrelated deletions, but misses same-topic memories that share no word ("band" vs "gig").
+- **Evidence (EXP-11, `research/DELETION_RESOLUTION.md`):** embeddings (qwen3:4b, all-minilm, nomic-embed-text) rank another city above the user's own topic, so no threshold works. Tag overlap: 2 false proposals on dev. A per-memory yes/no local call: dev 12/13 recall if confirmed, 0/12 false deletions, proposals 3/3; held-out 7/8, 0/8, 2/2 (baseline 9/13 and 5/8).
+- **Decision:** direct targets keep the old path (resolver + G2, immediate). Same-topic memories are proposed in the reply ("also forget these? yes/no"), stored as ids in `pending_deletions`, and deleted on an explicit yes on the next turn; anything else cancels. A category request ("my health information") proposes only that category.
+- **Rejected:** deleting co-sourced memories (F-31 attempt: false deletion), auto-deleting model-proposed targets, embeddings.

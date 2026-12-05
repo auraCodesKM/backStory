@@ -64,6 +64,7 @@ Commit after each step (small commits; history is graded).
 | B | Extraction model comparison on gold | M1, M2, M4, M5, M14, latency, cost/call | P6 |
 | C | Retrieval tiering A/B | M10, M11, M6, M9 | P7 |
 | D | Fine-tuning gap | — | Not run; criteria in LOCAL_MODELS §7 |
+| E | Round 2: prompt v4, Gemini extraction, topic deletion, expansion set | P/R/F1 + raw counts, deletion P/R | DONE: EXP-09..12, research/*.md |
 
 ## 4. Success criteria (from research/EVALUATION_PLAN.md §5, trimmed)
 

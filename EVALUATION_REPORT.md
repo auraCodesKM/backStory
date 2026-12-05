@@ -7,11 +7,11 @@ All numbers below come from `eval/runs/*.json` (regenerate the table with `pytho
 | Item | Value |
 |---|---|
 | Real set | 30 provided conversations, 6 users (u1–u6) |
-| Synthetic set | 17 conversations, users u7+, written during research before any system output (proxy for unseen data) |
+| Synthetic set | 17 conversations, users u7+, written during research before any system output. No longer fully unseen: fixes F-24/25/26/29 were made after reading it (EVALUATION_METHODOLOGY §1) |
 | Gold | `eval/gold.json`: 89 memory items, 34 hard negatives, per-conversation expected ops, 38 retrieval/abstention queries. Written by us from the brief; policy choices listed in §9 |
 | Matching | Deterministic keyword matchers with subject veto words (`eval/match.json`), each tested against its gold text (`tests/test_match.py`). No LLM judge |
 | Replay | Conversations in time order. Each user turn goes through the hot path (`handle_user_turn`: view / opt-out / forget). Each conversation is then ingested. Queries run against the final store as of 2026-12-05, K = 5 |
-| Extractor | qwen3:4b via Ollama (local, temperature 0, JSON schema). No API key was available: API models are **not measured** |
+| Extractor | qwen3:4b via Ollama (local, temperature 0, JSON schema). Gemini Flash / Flash-Lite measured on a 7-conversation invented subset in §12 (no real conversation sent) |
 | Policy profile | default: sensitive needs consent; children and money rejected; broad deletion scope |
 
 ## 2. Headline: default system (qwen3:4b, two_tier, rules on)
@@ -139,8 +139,44 @@ All options are under the $0.02 target with margin. The memory block adds ≈ 61
 
 ## 11. Next, in order of expected gain
 
-1. A hyperbole/venting admission guard, then re-test prompt v3 as default (ADR-16): the measured +8 recall items are available now.
-2. Measure one cheap API extractor (`llm_json` swap) on both sets.
-3. Topic deletion via a reply-model `forget` tool with confirmation (F-31 open).
-4. A location intent rule ("near me" → home_city) before considering embeddings.
-5. Production hardening per ARCHITECTURE §6.
+1. A fresh held-out extraction split by a different author; heldout2 is spent for v4.
+2. A source-message check for questions rephrased as preferences (heldout2 e21), the remaining false admission of the default.
+3. Resolve F-33 (relationship facts labelled `other_person`) on new validation data, then re-test a cloud extractor under a no-training data agreement.
+4. A reply-model `forget(ids)` tool with UI confirmation, replacing the yes/no regex (ADR-19).
+5. A location intent rule ("near me" → home_city); production hardening per ARCHITECTURE §6.
+
+## 12. Round 2 (2026-12-05): extraction experiments, cloud benchmark, topic deletion
+
+Full write-ups: `research/EXTRACTION_PROMPT_ANALYSIS.md`, `research/GEMINI_EXTRACTION_BENCHMARK.md`, `research/DELETION_RESOLUTION.md`, `research/EVALUATION_METHODOLOGY.md`. All COMPLETED unless marked.
+
+**Original evaluation, re-run on the final code:** every metric in §2 is unchanged (byte-identical run files), so the production default is preserved.
+
+**Standalone extraction** (one conversation, empty store, rules on; TP / FP / FN; TN of labelled negatives):
+
+| Set (role) | n | qwen3:4b + v2 (default) | qwen3:4b + v4 | gemini-3.8-flash + v2 | gemini-3.8-flash + v4 | gemini-3.5-flash-lite + v4 |
+|---|---|---|---|---|---|---|
+| real (dev) | 30 | 24 / 3 / 14; TN 10/13; P .89 R .63 F1 .74 | 27 / 6 / 11; TN 12/13; P .82 R .71 F1 .76 | not sent | not sent | not sent |
+| val2 (validation) | 15 | 14 / 0 / 6; TN 13/13; F1 .82 | 16 / 0 / 4; TN 13/13; F1 .89 | not sent | not sent | not sent |
+| heldout2 (held-out) | 15 | 13 / 1 / 3; TN 8/9; F1 .87 | 11 / 2 / 5; TN 8/9; F1 .76 | not sent | not sent | not sent |
+| heldout2 cloud subset | 7 | 6 / 1 / 1; TN 4/5; F1 .86 | 4 / 2 / 3; TN 4/5; F1 .62 | 6 / 0 / 1; TN 5/5; F1 .92 | 5 / 0 / 2; TN 5/5; F1 .83 | 6 / 0 / 1; TN 5/5; F1 .92 |
+
+- No paired bootstrap interval excludes 0 for any comparison. v4 is better on the data it was written against and worse on held-out data (F-36), so v2 stays the default.
+- Gemini: 0 false admissions in 21 calls, recall equal to the default on the subset; its misses were our rules rejecting a relationship and a "school chess club" fact (F-33). $0.030–0.057 / user / month at paid prices; free tier trains on content. Optional, off (ADR-17, ADR-18).
+- Sensitive leaks: 0 in every run except standalone real + v2 (1: the c20 "Maya" child fact, F-32, now blocked in the replayed system by child-name tombstones; the standalone harness has no earlier conversation to learn the name from).
+- Schema validity 100% in all runs. Latency p50: qwen 6.6–9.3 s (laptop), Flash 9.1–12.5 s, Flash-Lite 3.3 s; all off the reply path.
+- Gemini budget: 23 / 40 requests, 26,757 / 30,000 input tokens, 4,678 / 8,000 output tokens. Google-side remaining free-tier quota is not exposed by the API.
+
+**Admission rules added:** question / hypothetical / exaggeration text rules (F-34; val2 FP 2→0 and 3→0, no TP lost) and child-name tombstones (F-32).
+
+**Topic deletion (ADR-19):** related memories are proposed and deleted only on the user's yes.
+
+| Split | Method | Recall now | Recall if user says yes | False deletes if yes | Proposals correct | Re-ingest leaks |
+|---|---|---|---|---|---|---|
+| dev (6 cases) | baseline | 9/13 | 9/13 | 0/12 | – | 0 |
+| dev | per-memory LLM + confirm | 9/13 | 12/13 | 0/12 | 3/3 | 0 |
+| held-out (4 cases) | baseline | 5/8 | 5/8 | 0/8 | – | 0 |
+| held-out | per-memory LLM + confirm | 5/8 | 7/8 | 0/8 | 2/2 | 0 |
+
+Rejected after measuring: embeddings (no separating threshold), tag overlap (2/12 false deletes if confirmed).
+
+**Tests:** 91 pass (85 before; +6 for topic deletion, text rules and child names).

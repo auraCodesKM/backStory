@@ -99,3 +99,25 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Reading:** the keyword lists are a weak backstop on new wording, but the extractor's own label caught every probe. Jev was right every time and changed nothing, because the first line was already right. Its value is as an independent second opinion when the extractor mislabels (F-10 "knee soreness" was such a case; F-09 shows Jev can also be wrong on fiction).
 - **Decision:** keep Jev off by default (no measured gain; a third processor sees memory text). Revisit if the extraction model changes or production failure mining finds sensitive leaks. Probe n = 12, one run.
 - Also fixed: a missing key raised KeyError outside the fail-safe path in `memory/jev.py`.
+
+## EXP-09 Prompt v4 vs v2, qwen3:4b, standalone extraction (COMPLETED)
+- **Hypothesis:** six short checks (facts in requests, list splitting, ownership, implied facts, negatives, dates) raise recall without new false admissions.
+- **Setup:** `eval/extract_bench.py`, empty store per conversation, rules on. Splits: real (dev), val2 (validation), heldout2 (scored once after v4 and F-34 were frozen).
+- **Result (TP/FP/FN):** real 24/3/14 → 27/6/11; val2 14/0/6 → 16/0/4; **heldout2 13/1/3 → 11/2/5**. Paired bootstrap: no interval excludes 0; heldout2 direction negative for P, R and F1.
+- **Decision:** v2 stays default (F-36, ADR-18). Details: `research/EXTRACTION_PROMPT_ANALYSIS.md`.
+
+## EXP-10 Gemini extraction, restricted cloud subset (COMPLETED)
+- **Setup:** 7 invented heldout2 conversations (no sensitive content), identical across configs; `gemini-3.8-flash` (v2, v4), `gemini-3.5-flash-lite` (v4), against qwen3:4b (v2, v4). Budget ledger: 23 / 40 requests, 26,757 / 30,000 input, 4,678 / 8,000 output tokens; one 503 retried.
+- **Result (TP/FP/FN, TN of 5):** qwen v2 6/1/1, 4; qwen v4 4/2/3, 4; Flash v2 6/0/1, 5; Flash v4 5/0/2, 5; Flash-Lite v4 6/0/1, 5. All Gemini misses were facts rejected by our rules (F-33). Schema validity 7/7 for all. No paired interval excludes 0.
+- **Cost:** $0.030–0.057 / user / month at paid prices (target $0.02).
+- **Decision:** Gemini optional, off by default (ADR-17, ADR-18). Details: `research/GEMINI_EXTRACTION_BENCHMARK.md`.
+
+## EXP-11 Topic deletion with confirmation (COMPLETED)
+- **Setup:** `eval/deletion_eval.py` on 6 dev + 4 held-out cases (`eval/deletion_cases.json`, committed before any method).
+- **Explored:** qwen3:4b / all-minilm / nomic-embed-text embeddings (no separating threshold: Munich vs Berlin is the most similar pair); tag overlap ≥2 (dev: 2 false proposals); LLM "list related ids" (qwen3:4b: empty every time).
+- **Result, per-memory yes/no + confirm:** dev recall if confirmed 9/13 → 12/13, false deletes 0/12, proposals 3/3; held-out 5/8 → 7/8, 0/8, 2/2; re-ingest leaks 0.
+- **Decision:** adopted (ADR-19, F-31).
+
+## EXP-12 Deterministic text rules and child-name tombstones (COMPLETED)
+- **F-34 rules:** val2 FP 2 → 0 (v2) and 3 → 0 (v4), TP unchanged. **F-32:** blocks a child named in an earlier rejected memory.
+- **Regression:** original replay eval (`eval.score --set both`) metrics byte-identical before and after both changes; 91 tests pass.

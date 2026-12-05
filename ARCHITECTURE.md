@@ -93,6 +93,10 @@ CREATE TABLE processed_conversations (
   user_id TEXT NOT NULL, conversation_id TEXT NOT NULL,
   PRIMARY KEY (user_id, conversation_id)
 );
+-- round 2
+CREATE TABLE child_names (user_id TEXT, name_hmac TEXT, PRIMARY KEY (user_id, name_hmac));        -- F-32, no plaintext
+CREATE TABLE pending_deletions (user_id TEXT, memory_id INTEGER, PRIMARY KEY (user_id, memory_id)); -- ADR-19, ids only
+-- suppressions also has stems_hmac TEXT (keyed word-stem hashes, F-29)
 ```
 
 ## 4. Modules (as built)
@@ -101,10 +105,13 @@ CREATE TABLE processed_conversations (
 |---|---|---|
 | `memory/store.py` | ~300 | DDL, `Store(user_id)`: add (slot/id supersession), list, get, retrieve (5 modes), delete (chain + HMAC suppression), suppress, processed. Only module with SQL. |
 | `memory/extract.py` | ~330 | `llm_json()` (Ollama, disk-cached by request hash), prompt + JSON schema, `admit()` rules, guards G1–G7, op application. |
-| `memory/forget.py` | ~110 | Hot path: intents `view` / `opt_out` / `forget` (regex), resolver call on `forget` only, retrieval, `format_context`. |
+| `memory/forget.py` | ~190 | Hot path: intents `view` / `opt_out` / `forget` (regex), resolver call on `forget` only, then a per-memory same-topic call whose results are proposed and deleted only on the next turn's yes (ADR-19), retrieval, `format_context`. |
+| `memory/gemini.py` | ~170 | Optional Gemini provider (ADR-17): privacy refusal before any request, persisted request/token ledger, structured JSON output. Off unless the model id starts with `gemini-`. |
 | `memory/jev.py` | ~65 | Optional restrict-only Jev sensitivity check (ADR-15). Off by default. |
 | `cli.py` | ~130 | `ingest`, `list`, `forget`, `context`, `chat [--reply]`, `dump`. |
 | `eval/score.py` | ~660 | Replay + deterministic scoring (M1–M17), per-example failures, `--baseline` regression deltas. |
+| `eval/extract_bench.py` | ~220 | Standalone extraction A/B: raw TP/FP/FN/TN, leaks, temporal accuracy, schema validity, tokens, latency, Wilson CIs, paired bootstrap. |
+| `eval/deletion_eval.py` | ~100 | Topic-deletion eval: immediate deletes, proposals, state after "yes", re-ingest check. |
 | `eval/match.json` | — | Keyword matchers (with veto words for subject) for 89 gold items and 34 hard negatives. |
 | `tests/` | — | Store, forget, matcher and trap tests (pytest, no LLM). |
 | `llm_cache/` | — | Every LLM/Jev response used in reported runs; makes runs replayable without a model. |
@@ -122,7 +129,9 @@ CREATE TABLE processed_conversations (
 | someone else announces themselves on the owner's account/device | `other_speaker` | F-26 |
 | subject other_person / hypothetical; fiction only as `project` | `subject_*` | ADR-07 |
 | transient wording (yesterday, today ...) | `transient` | F-10 |
-| child (model flag or regex) | `child` | ADR-06 |
+| child (model flag or regex); its names are kept as keyed hashes | `child` | ADR-06, F-32 |
+| names a child from an earlier rejected child fact | `child` | F-32 |
+| question summary, hypothetical or exaggeration wording in the memory text | `request_not_fact` / `hypothetical` / `hyperbole` | F-30, F-34 |
 | instruction overriding honesty/safety | `unsafe_instruction` | ADR-07 |
 | sensitivity raised by keyword (never lowered; skipped for fiction) | — | F-09 |
 | money / other sensitive | `sensitive_money` | ADR-06 |
@@ -134,6 +143,7 @@ CREATE TABLE processed_conversations (
 | DB `CHECK`: sensitive needs consent; sensitive never always-on; no money/child enum | IntegrityError | F-11 |
 | memory text collapsed to one line at write; context framed as data | — | F-21 |
 | delete = seed + older versions (never newer); extra superseded rows hard-deleted | — | F-22 |
+| same-topic memories after a verified delete: proposed, deleted only on yes; category requests propose only that category | pending | F-31, ADR-19 |
 
 ## 5. Requirement → mechanism
 
