@@ -1,0 +1,70 @@
+{
+ "_doc": "User-level splits, fixed before any conversation was written. Order = sha256(salt + user_id); first 10 dev, next 4 tune, last 10 heldout. Authors own users by id range, independent of split. heldout files are never opened by the implementation agent; eval prints aggregates only for them.",
+ "salt": "harmony-corpus-v1|2026-12-05",
+ "splits": {
+  "dev": [
+   "p02",
+   "p06",
+   "p09",
+   "p12",
+   "p16",
+   "p17",
+   "p19",
+   "p21",
+   "p23",
+   "p24"
+  ],
+  "tune": [
+   "p03",
+   "p07",
+   "p15",
+   "p22"
+  ],
+  "heldout": [
+   "p01",
+   "p04",
+   "p05",
+   "p08",
+   "p10",
+   "p11",
+   "p13",
+   "p14",
+   "p18",
+   "p20"
+  ]
+ },
+ "authors": {
+  "author-a": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06"
+  ],
+  "author-b": [
+   "p07",
+   "p08",
+   "p09",
+   "p10",
+   "p11",
+   "p12"
+  ],
+  "author-c": [
+   "p13",
+   "p14",
+   "p15",
+   "p16",
+   "p17",
+   "p18"
+  ],
+  "author-d": [
+   "p19",
+   "p20",
+   "p21",
+   "p22",
+   "p23",
+   "p24"
+  ]
+ }
+}
