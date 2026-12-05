@@ -177,3 +177,10 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 - **Trade-off:** sends memory candidates to another third party → off by default.
 - **Validate:** EXP-08 end-to-end (sensitive leaks, recall loss) with and without the check.
 - **EXP-08 update:** real set: 19 calls, 0 decisions changed. Unseen-wording probe: regex 0/8, Jev 8/8, qwen3:4b label 8/8. Kept off by default: no measured gain over the extractor's own label.
+
+## ADR-16 Default extraction prompt stays v2; v3 is the recall path, blocked on a hyperbole/venting guard
+- **Problem:** extraction recall is the bottleneck (real 12/26). Prompt v3 adds one invented worked example aimed at the two dominant miss patterns (second fact in a follow-up turn; fact inside a task request).
+- **Evidence (EXP-04, EXP-04b; final code):** real set recall 12/26 → 20/26, precision 12/12 → 20/23, R@5 0.20 → 0.40, abstention 5/6 → 4/6, hard metrics 0 → 0. Synthetic set recall 5/12 → 9/12, precision 5/6 → 11/17, **hard-negative violations 0 → 2** (stored "billionaire who owns three yachts", "might quit their job" from venting).
+- **Decision:** keep v2 as default (`MEMORY_PROMPT=v3` opt-in). Our success criteria (IMPLEMENTATION_PLAN §4, set before any run) make hard-metric violations disqualifying, and the held-out set shows them. v3 was also written after reading real-set misses, so its real-set gain is optimistic.
+- **Next:** a hyperbole/venting admission guard (model flag + rule), then flip the default if both sets keep hard metrics at 0.
+- **Alternatives:** qwen3:8b on v2 (+3 recall, but admitted a hyperbole too); an API model (not measurable without a key).
