@@ -117,3 +117,9 @@ Found by the first synthetic-set run (`eval/runs/synth_qwen3-4b_two_tier.json`, 
 | F-26 | s05 "this is Raj… typing on Sam's laptop. I'm vegan" stored "Raj is vegan" on Sam's account (hard negative) | Model labelled subject `user`; no rule for another speaker on the owner's account | `OTHER_SPEAKER_RE`: messages from someone announcing themselves on the owner's account/device are not learned. **Added after seeing s05: the synthetic set is no longer held-out for this trap.** |
 
 Not fixed (reported): the 2 s02 supersession misses are upstream extraction losses, not supersession logic: "Lives in Leeds" and "12-year-old cat Miso" (s01) and "UX researcher at a fintech" (s02) were never stored, so there was nothing to supersede. Synthetic recall 5/12 shows the same "fact inside a task request" pattern as the real set (EVALUATION_REPORT §4).
+
+## F-27 Scorer bug: wildcard stems over-matched (found in the prompt-v3 run)
+- **Symptom:** v3 run reported 1 sensitive leak and 2 hard-negative violations for "User feels tired after DBMS exam".
+- **Root cause:** matcher `fee*` matched "feels", which made the memory look like the money item u3.m05 and its negatives. The same class of risk existed for `nap*` (napkin), `jan*` (janitor) and `mile*` (milestone).
+- **Fix:** explicit word lists (`fee, fees`; `nap, naps, napper, napping`; `jan, january`; `mile, miles`). Matcher tests pass. All runs are re-scored with the fixed matchers.
+- **Lesson:** `test_match.py` checks that each matcher finds its own gold text, but not that it rejects unrelated memories. A false-positive leak looks exactly like a real one; every hard-metric failure is now read by hand before it is reported.
