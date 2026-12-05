@@ -18,7 +18,7 @@ Does a stronger cloud extractor (Gemini Flash / Flash-Lite) improve memory extra
 
 Docs read 2026-12-05 (ai.google.dev redirects to aistudio.google.com/docs): rate-limits, thinking, pricing, structured-output. The rate-limit page does not list per-model free-tier quotas (it points to AI Studio), so **remaining Google-side quota is not observable through the API**. All 22 generate calls succeeded without billing enabled; no 429 was returned.
 
-## 3. Budget (hard caps in `memory/gemini.py`, persisted ledger `research/gemini/ledger.json`)
+## 3. Budget (hard caps in `eval/gemini.py`, formerly `memory/gemini.py`; persisted ledger `research/gemini/ledger.json`)
 
 | | Cap | Used | Remaining |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Both paid Gemini options exceed the S7 target of $0.02 / user / month on their o
 - **Did Gemini improve extraction? Not measurably.** Same recall as the production default on the paired subset (6/7 vs 6/7); fewer false admissions (0 vs 1 and 0 vs 2) but the intervals overlap.
 - Gemini's errors were the safe kind (facts rejected by our rules), qwen's the unsafe kind (questions stored). That is a direction worth a larger, paid, privacy-reviewed test, not a basis for switching.
 - Gemini is slower than local qwen at Flash (thinking cannot be fully disabled on 3.8 Flash), faster at Flash-Lite, and costs 1.5–4.5× the per-user budget at paid prices.
-- **Decision (ADR-18): qwen3:4b + v2 + deterministic policy stays the default. Gemini stays an optional, off-by-default provider** (`--model gemini-…` / `MEMORY_MODEL`), behind the privacy filter and budget ledger.
+- **Decision (ADR-18): qwen3:4b + v2 + deterministic policy stays the default. Gemini stays an optional, off-by-default provider** (`--model gemini-…` / `MEMORY_MODEL`), behind the privacy filter and budget ledger. **Update (ADR-20):** moved out of the product into `eval/gemini.py`; reachable only through `eval.extract_bench --model gemini-…`.
 
 ## 8. Limitations
 

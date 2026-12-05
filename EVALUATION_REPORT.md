@@ -118,7 +118,7 @@ The rules cost zero recall and remove every privacy violation the model makes. T
 
 ## 9. Latency and cost
 
-- **Hot path:** 0 LLM calls on normal turns. Memory work p95 is 0.24 ms per turn, and retrieval plus formatting 0.05 ms, against a 300 ms budget. A "forget" turn adds one resolver call (local qwen3:4b ≈ 10–30 s here; an API model ≈ 1 s), which is the documented exception.
+- **Hot path:** 0 LLM calls on normal turns. Memory work p95 is 0.24 ms per turn, and retrieval plus formatting 0.05 ms, against a 300 ms budget. A "forget" turn added one resolver call (local qwen3:4b ≈ 10–30 s here; an API model ≈ 1 s), the documented exception. **Since ADR-20 the resolver is gone: see §13.**
 - **Ingest:** one call per finished conversation, ≈ 885 input and 204 output tokens on average (real set, qwen3 tokenizer). The call runs async after the conversation, not in the reply path.
 - **Cost per user per month:** assumes 30 conversations and 150 replies, with API prices cited in `research/LOCAL_MODELS.md`. Haiku 5.5 price is from Anthropic's model table, live page not re-read:
 
@@ -180,3 +180,47 @@ Full write-ups: `research/EXTRACTION_PROMPT_ANALYSIS.md`, `research/GEMINI_EXTRA
 Rejected after measuring: embeddings (no separating threshold), tag overlap (2/12 false deletes if confirmed).
 
 **Tests:** 91 pass (85 before; +6 for topic deletion, text rules and child names).
+
+## 13. Simplification (ADR-20, `research/ENGINEERING_AUDIT.md`): before `a7d0ed5`, after this round
+
+All numbers from the cached runs unless marked live. Original eval, expansion, tuning, held-out and synthetic results above are unchanged and kept separate; nothing here was tuned on any of them.
+
+**Original replay eval (real dev set n=30, synthetic former held-out n=17): identical.** Every quality metric and all 105 per-example failure records match the baseline (`python -m eval.score --set both`). Real: P 12/12, R 12/26, F1 0.63, sensitive leaks 0, deleted-fact leaks 0, isolation violations 0, negative violations 0, abstention 5/6, injected precision 8/9. Synthetic: P 5/6, R 5/12, delete P/R 1/1, leaks 0, abstention 11/13. Only the timing columns move (retrieval p95 0.044 → 0.042 ms, real).
+
+**Standalone extraction bench (`eval/extract_bench.py`, cached, offline incl. the two Gemini runs):** heldout2 v2/v4, val2 v4 and both Gemini cloud runs reproduce exactly. Real-set v2 changes in one conversation: c25's side fact "User is staying at their current company" (gold: reject) is no longer stored, because ingest now applies the user's "forget … job search" request with the same code as the live turn and blocks the earlier same-topic message. TP/FP/FN 24/3/14 → 24/2/14. The committed `eval/bench/*.json` files are the pre-ADR-20 runs.
+
+**Topic deletion (`eval/deletion_eval.py`, 10 cases: dev 6 + held-out 4, 21 to delete, 20 to keep):**
+
+| | Before (resolver LLM + check) | After (code + suggestion) |
+|---|---|---|
+| Deleted immediately | 14/21 | 14/21 |
+| False deletions, immediate | 0/20 | 0/20 |
+| Proposals correct | 5/5 | 4/4 |
+| Deleted if the user confirms every proposal | 19/21 | **18/21** |
+| False deletions if the user confirms everything | 0/20 | 0/20 |
+| Re-ingest leaks | 0 | 0 |
+
+The one loss is held-out h1 ("episode recording" for "forget about my podcast"): only the resolver named it. Not tuned back, because h1 is held-out.
+
+**Latency.** Normal turns make no model call; forget turns make no model call to decide what is deleted. Measured with `python -m eval.latency` on Apple silicon, Python 3.12, synthetic store, 200 turns each:
+
+| Memories in store | Normal turn p50 / p95 | Forget turn, code only p50 / p95 |
+|---|---|---|
+| 30 | 0.04 / 0.05 ms | 0.22 / 0.31 ms |
+| 300 | 0.07 / 0.07 ms | 1.4 / 1.9 ms |
+| 3,000 | 0.23 / 0.24 ms | 17 / 18 ms (linear scan; budget 300 ms) |
+
+Model calls, reported separately (live, local qwen3:4b, cache off, same 10 deletion cases, same laptop):
+
+| | Before | After |
+|---|---|---|
+| Model calls per forget turn that deletes something | 2 (resolver + suggestion) | 1 (suggestion only, after the delete commits) |
+| Forget turn total p50 / p95 | 4.8 s / 5.6 s (resolver alone 2.1 / 2.4 s) | 2.5 s / 3.1 s |
+| Model calls on hot path in the replay (real + synthetic) | 9 resolver calls + suggestions | 2 suggestion calls |
+| Extraction call (async, off the reply path) p50 / p95, real set | 30.3 / 52.2 s | unchanged (same recorded outputs) |
+
+**Cost per user per month** (assumptions unchanged: 30 conversations and 150 replies a month; measured real-set tokens 885 in / 204 out per extraction; memory block 61 tokens p95 on each reply, priced as reply-model input at $0.15/1M). Extraction cost is unchanged: local qwen3:4b $0.0003 (reply-prompt tokens only, hardware not counted); if the extraction call were bought from an API at the listed prices, $0.0039–0.0061. The resolver call is gone from every forget turn. Forget turns are rare in the data (9 in 47 conversations); at API prices one suggestion call (≈ 300 tokens in, 60 out) costs under $0.0001.
+
+**Storage growth** (`eval/latency.py`): 240–330 bytes per memory including the FTS index; a deleted memory leaves a tombstone of keyed hashes only. The real set stored 12 memories from 30 conversations (0.4 per conversation), so at 30 conversations a month a user adds ≈ 12 memories ≈ 4 KB a month; 10,000 users ≈ 40 MB a month before deletions. Tombstones are never pruned (A7, open).
+
+**Not production-ready.** Unchanged limits: n is small everywhere; gold was written by us; one model run per configuration; SQLite file with the HMAC key in the same file; no lease on a crashed ingest's claim; production items in ARCHITECTURE §6 are designed, not built.

@@ -1,102 +1,113 @@
 # Harmony Memory Layer (take-home)
 
-The assistant learns durable facts from finished conversations. It uses them only when they help, lets the user view and delete them ("forget that"), and keeps them current ("I moved to Pune").
+## What it solves
 
-Python 3.12 · SQLite + FTS5 · one LLM call per finished conversation · no LLM on normal turns · deterministic evaluation.
+A chat assistant that remembers durable facts about a user across conversations ("I use km", "I moved to Pune"), uses them only when they help the current message, lets the user see and delete them ("what do you remember?", "forget that"), keeps them current, and never stores what it must not (children, money; health and religion only with explicit consent).
 
-| Read next | For |
-|---|---|
-| [EVALUATION_REPORT.md](EVALUATION_REPORT.md) | Measured results, model and retrieval comparisons, limits |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | Data flow, schema and modules as built |
-| [DECISIONS.md](DECISIONS.md) | ADR-01..19, each with the evidence behind it (ADR-18: final extractor decision) |
-| [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md) | F-01..F-36: every failure found, its root cause and fix (or why it stays open) |
-| [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md) | EXP-00..12 |
-| `research/` | Phase 1 research, System 1 (Jev/Laya) benchmark, adversarial review; round 2: [Gemini benchmark](research/GEMINI_EXTRACTION_BENCHMARK.md), [prompt analysis](research/EXTRACTION_PROMPT_ANALYSIS.md), [topic deletion](research/DELETION_RESOLUTION.md), [evaluation methodology](research/EVALUATION_METHODOLOGY.md) |
-| `sessions/` | Every Claude Code transcript (orchestrator, subagents, teammate panes) |
+Python 3.12 · stdlib only · SQLite + FTS5 · one local model call per finished conversation · no model call to answer, retrieve or delete.
 
-## Run it (≈ 3 minutes, no model needed)
+## Architecture
 
-Every LLM output used in the reported runs is in `llm_cache/`, so the demo and the full evaluation replay without a model or API key.
+```
+finished conversation ─► memory/extract.py ─► memory/llm.py (qwen3:4b, JSON schema) ─► candidate memories
+                              │                                                               │
+                              └── admission rules in code (consent, children, money, fiction, ┘
+                                  hypotheticals, questions, unsafe, duplicates) ─► memory/store.py
 
-```bash
-git clone <repo> && cd useHarmony
-uv sync                                  # or: python3.12 -m venv .venv && pip install pytest tiktoken
-
-# tests: store, deletion, isolation, consent CHECKs, review regressions, dataset traps (cached)
-uv run pytest -q
-
-# evaluation on the 30 real conversations and the 17 synthetic ones (replays the cache, seconds)
-uv run python -m eval.score --set both --model qwen3:4b
-uv run python -m eval.report             # table across every run in eval/runs/
-
-# round 2: standalone extraction A/B, topic deletion (cached; seconds)
-uv run python -m eval.extract_bench run --set heldout2 --model qwen3:4b --prompt v2 --out /tmp/h2.json
-uv run python -m eval.extract_bench compare eval/bench/heldout2_qwen3-4b_v2.json eval/bench/heldout2_qwen3-4b_v4.json
-uv run python -m eval.deletion_eval --method related --split all
+user turn ─► memory/forget.py: intent regex ─► view | opt-out | forget (code) | confirm | none
+                              └─► Store(user).retrieve ─► "- [m3] fact" bullets into the reply prompt
 ```
 
-Demo on the provided data, also from the cache:
+| Module | Owns |
+|---|---|
+| `memory/store.py` | All SQL. Every query is scoped by `Store(conn, user_id)`. Consent CHECKs, hard delete + tombstones, supersession, retrieval. |
+| `memory/extract.py` | The extraction prompt and the admission rules. |
+| `memory/forget.py` | The live turn: view, opt-out, deletion (`apply`), confirmation, retrieval. |
+| `memory/llm.py` | The one model call; every failure is `LLMError`. |
+
+Details: [ARCHITECTURE.md](ARCHITECTURE.md). Why it is this simple: [ADR-20](DECISIONS.md) and [the audit](research/ENGINEERING_AUDIT.md).
+
+## How a memory enters
+
+1. After a conversation ends, ingest **claims** it atomically; a duplicate or concurrent delivery stops here.
+2. One model call proposes memories, each with a source message, category, slot, sensitivity and tags.
+3. Code decides: the source must be a user message, not suppressed or deleted, not another speaker, not a question, hypothetical, exaggeration, fiction (unless a project), child, transient or instruction to obey. Money and "other" sensitive data are rejected; health and religion need remember-wording from the user in that message or the next one. Malformed items are dropped one by one.
+4. `Store.add` checks the tombstones again under a write lock, then inserts. If the model fails, the claim is released and the conversation is retried later.
+
+## How retrieval works
+
+Two tiers, no model call (0.24 ms p95 at 3,000 memories): standing preferences marked `always_on` (units, language, format, diet; never sensitive), plus an FTS5 match of the message's words against memory text and tags, top 8, active and unexpired only. Nothing matches → nothing is injected (abstention). The block says the facts are data, never instructions.
+
+## How forgetting works
+
+- **"forget my band" / "forget that"**: code, no model. Every memory sharing a content word with the request is deleted. "forget that" / "delete it" points at the user's previous message. Earlier messages of this chat on the same topic are blocked from being learned. Deletion removes the row and its older versions, scrubs the FTS index, and leaves keyed-hash tombstones (exact text, source message, word stems), so a paraphrase is not re-learned.
+- **Same-topic memories** ("Has a gig this Saturday" after "forget my band"): after the deletion commits, one local call suggests them; the reply asks "also forget these? yes/no"; only a yes **in the same conversation** deletes them. If the model is down or slow (30 s), there is no suggestion and the deletion stands.
+- **"forget everything about me"**: every memory, every conversation already learned from, and what was said earlier in this chat.
+- **"don't save anything from this chat"**: the conversation is never learned from.
+- `cli.py forget <user> <id>` and "what do you remember about me?" list and delete by id.
+
+## How updates work
+
+A new value for a slot (home city, units, language, answer format, job, diet, medication …) supersedes the old one: the old row is marked superseded (or deleted, if sensitive) and linked, so forgetting the new value also forgets the old. A model-proposed `supersedes_id` is accepted only for a memory of the same kind. Events, tasks and goals expire at `valid_until`.
+
+## Deterministic vs model
+
+| Code (always) | Model (proposals only) |
+|---|---|
+| User isolation, consent, sensitive categories, children, admission, deletion and its propagation, tombstones, opt-out, supersession, expiry, retrieval, confirmation | Candidate memories from a finished conversation; same-topic deletion suggestions the user must confirm |
+
+## Run and test (no model needed)
+
+Every model output used in the reported runs is in `llm_cache/`, so tests, evaluation and demo replay offline.
+
+```bash
+uv sync                                       # or: python3.12 -m venv .venv && pip install pytest tiktoken
+uv run pytest -q                              # 109 tests, < 2 s
+uv run python -m eval.score --set both --model qwen3:4b    # original replay eval (real + synthetic)
+uv run python -m eval.deletion_eval --method related --split all
+uv run python -m eval.latency                 # latency at 30/300/3,000 memories, storage; --live adds model calls
+uv run python -m eval.extract_bench compare eval/bench/heldout2_qwen3-4b_v2.json eval/bench/heldout2_qwen3-4b_v4.json
+```
+
+Demo on the provided data:
 
 ```bash
 export MEMORY_DB=/tmp/demo.db MEMORY_LLM_CACHE=$PWD/llm_cache MEMORY_NOW=2026-12-05
 uv run python cli.py ingest "provided/take home/conversations.jsonl"   # per-message decisions + reasons
-uv run python cli.py list u2                         # R3 view: ids, sensitive marker (diabetes, consented), source
-uv run python cli.py context u2 "give me a pace plan for this week's runs"  # R2: km + half marathon injected
-uv run python cli.py context u2 "what's a good laptop under \$800?"         # R2: nothing injected (abstain)
-uv run python cli.py context u5 "what do you remember about me?"            # R3 view inside a chat turn
-uv run python cli.py list u4 --all                   # R4: Spanish -> English, peanut -> lactose (superseded rows)
-uv run python cli.py forget u2 7                     # R3 delete: row, FTS terms, suppression; then `list u2`
-uv run python cli.py dump                            # JSON of all users (for unseen data)
+uv run python cli.py list u2                                           # view: ids, sensitive marker, source
+uv run python cli.py context u2 "give me a pace plan for this week's runs"   # km + half marathon injected
+uv run python cli.py context u2 "what's a good laptop under \$800?"          # nothing injected
+uv run python cli.py list u4 --all                                     # Spanish → English (superseded rows)
+uv run python cli.py forget u2 7                                       # delete by id; then `list u2`
 ```
 
-Live (needs [Ollama](https://ollama.com) and `ollama pull qwen3:4b`):
+Live: install [Ollama](https://ollama.com), `ollama pull qwen3:4b`, then `uv run python cli.py chat u9 --reply`. Without `MEMORY_LLM_CACHE` nothing is cached to disk (model output can hold text a user later deletes).
 
-```bash
-uv run python cli.py chat u9 --reply     # talk; "what do you remember about me?", "forget that", /list, /end
-uv run python cli.py --db new.db ingest your_conversations.jsonl   # any file in the same JSONL format
-```
+## Results (cached runs; [EVALUATION_REPORT.md](EVALUATION_REPORT.md))
 
-Optional cloud extractor (off by default, ADR-17): put `GEMINI_API_KEY=…` in `.env` (gitignored) and pass `--model gemini-3.5-flash-lite` (or set `MEMORY_MODEL`). Text that trips the health / money / religion / child detectors is refused before any request; a ledger (`research/gemini/ledger.json`) caps requests and tokens. Everything works without the key.
-
-Topic deletion (ADR-19): "forget the stuff about my band" deletes the band memory at once, then lists same-topic memories ("Has a gig this Saturday") and deletes them only if the next message is a yes.
-
-Without `MEMORY_LLM_CACHE` nothing is cached to disk: the product path never stores model output, which would keep text a user deleted (F-15).
-
-## How it works (one screen)
-
-```
-finished conversation ─► 1 LLM call (JSON schema) ─► admission rules in code ─► SQLite (per-user rows)
-                                                      (consent, children, money,  add / supersede by slot /
-                                                       fiction, transient, unsafe) delete + suppression
-user turn ─► regex intent: view | opt-out | forget(→ resolver LLM) | none
-          ─► retrieve: Tier A always-on preferences + Tier B FTS5 match on text+tags
-          ─► "- [m3] fact" bullets into the reply prompt       (≈0.05 ms p95, 0 LLM calls)
-```
-
-## Stakeholder decisions
-
-| Ask | Decision | How |
+| | Real (dev, 30 conv) | Synthetic (17 conv) |
 |---|---|---|
-| R1 learn | Yes, selectively | Extraction + admission rules (ADR-01, 07) |
-| R2 use when relevant | Yes, gated | Two-tier retrieval; measured against inject-all (EXP-05) |
-| R3 view / delete / "forget that" | Yes | `view` intent, `list`, `forget`, hot-path resolver; delete = row + chain + FTS + suppression (ADR-08) |
-| R4 update | Yes | Slot supersession (home city, units, language, …) (ADR-05) |
-| S1 Product: "remember everything" | **No** | Conflicts with Legal, users and R1 |
-| S2 Legal: no health, money, religion, children | Children and money never. Health and religion only with explicit consent in the same message | Rule + DB `CHECK` (ADR-06) |
-| S3 Users: remember my diabetes | Yes, when the user asks | Consent gate; never always-on |
-| S4 Forget everywhere, now | Yes, within this system | Hard delete, FTS secure-delete, HMAC suppression stops re-learning; same-topic memories proposed and deleted on confirmation; tested (F-11, F-15, F-22, F-24, F-28, F-29, F-31) |
-| S5 Not creepy | Gating + abstention | Abstention measured (EXP-05) |
-| S6 Multi-device | Server-side store keyed by user | |
-| S7 < $0.02 / user / month | Yes | EVALUATION_REPORT §cost |
-| S8 ≤ 300 ms added | Yes on normal turns | No LLM in the hot path; a "forget" turn calls the resolver (documented exception) |
-| S9 Ship tomorrow | Scoped | IMPLEMENTATION_PLAN "not built" |
+| Precision / recall of stored facts | 12/12 · 12/26 | 5/6 · 5/12 |
+| Sensitive leaks · deleted-fact leaks · isolation violations | 0 · 0 · 0 | 0 · 0 · 0 |
+| Abstention (nothing injected when nothing applies) | 5/6 | 11/13 |
+| Normal-turn memory work p95 | 0.22 ms, 0 model calls | 0.54 ms (incl. deletions), 0 model calls on normal turns |
 
-## Honest limits
+Topic deletion (10 cases): 14/21 deleted at once, 18/21 after the user confirms suggestions, 0/20 false deletions. Forget turn, live local model: 2.5 s p50 (was 4.8 s with the resolver). Cost: ≈ $0.0003 / user / month with the local model (reply-prompt tokens), $0.004–0.006 if extraction were bought from an API, against a $0.02 target. Storage ≈ 4 KB / user / month.
 
-- **Extraction recall is the bottleneck** (real 12/26, synthetic 5/12 with local qwen3:4b; precision 12/12). Prompts v3 and v4 raise recall on the data they were written against but not on held-out data (ADR-16, F-36), so v2 stays the default. Gemini Flash and Flash-Lite matched the default's recall on a 7-conversation invented subset with fewer false admissions (not significant), cost 1.5–4.5× the per-user budget at paid prices, and the free tier trains on content: optional, off (ADR-18).
-- **Rules are what keep it safe:** with them off, the same model leaked 4 sensitive memories and stored "always agree" (EXP-06).
-- Topic deletion asks before deleting related memories; the 4B model still misses some links (SQL tools ↔ job, "ceramics" ↔ pottery course; F-31). Relationship facts labelled `other_person` by a model are dropped by our rules (F-33, open).
-- 30 real conversations, 6 users: every number has a wide interval (Wilson 95% intervals are in the run JSON).
-- Gold was written by us; policy labels (e.g. "don't surface diabetes for dinner ideas") are choices, listed in EVALUATION_REPORT.
-- Keyword safety lists cannot be complete (F-20). Optional Jev check (ADR-15) is off by default for privacy.
-- Production items (Postgres RLS, queue, KMS, crypto-shredding, backups) are designed, not built (ARCHITECTURE §6).
+Expansion (val2, heldout2), prompt and cloud-extractor results are kept separate: [prompt analysis](research/EXTRACTION_PROMPT_ANALYSIS.md), [Gemini benchmark](research/GEMINI_EXTRACTION_BENCHMARK.md), [topic deletion](research/DELETION_RESOLUTION.md), [methodology](research/EVALUATION_METHODOLOGY.md).
+
+## Limitations
+
+- **Not production-ready.** SQLite file with the HMAC key inside it; no lease on a crashed ingest's claim; Postgres RLS, queue, KMS and backups are designed, not built (ARCHITECTURE §6).
+- **Extraction recall is the bottleneck** (12/26 real). Prompts v3/v4 and Gemini did not beat v2 on held-out data (ADR-16, ADR-18); they live in `eval/` as experiments.
+- Deletion matches content words: a memory about the same topic in other words is only suggested, not deleted, and 3 of 21 are still missed after confirmation, and a question about forgetting in a phrasing `QUESTION_RE` misses could delete memories sharing its words.
+- Tombstones block a deleted fact forever, even if the user later says it again (A7).
+- Small, self-written datasets; every number has a wide interval (Wilson intervals in the run JSON). Keyword safety lists cannot be complete (F-20).
+
+| More | |
+|---|---|
+| [DECISIONS.md](DECISIONS.md) | ADR-01..20 with evidence |
+| [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md) | F-01..F-44: failures, root causes, fixes |
+| [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md) | EXP-00..12 |
+| `research/` | Research, System 1 benchmark, adversarial review, engineering audit |
+| `sessions/` | Every Claude Code transcript |

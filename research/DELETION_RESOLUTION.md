@@ -84,6 +84,10 @@ Required test cases: band→gig ✓ (proposed), company→review ✓ (proposed; 
 - The extra call's latency was not measured separately; it is the same kind of local call as the resolver (≈ 10–30 s on this laptop, EVALUATION_REPORT §9), made only on forget turns that deleted something.
 - **PROPOSED:** a reply-model tool call (`forget(ids)`) with an explicit UI confirmation instead of the regex.
 
+## 6b. Update (ADR-20): the resolver call was removed
+
+Direct targets are now chosen by code (`forget.apply`: content-word match with the request, or the previous user message for "forget that"); the per-memory same-topic call is unchanged and still needs a yes. Re-run on all 10 cases: deleted now 14/21 (unchanged), false deletes 0/20 (unchanged), proposals 4/4, recall if yes **18/21** (was 19/21: h1's *episode recording* was proposed only because the resolver had named it). Forget turn live p50 4.8 s → 2.5 s. The tables above are the pre-ADR-20 results.
+
 ## 7. Reproduce
 
 ```bash

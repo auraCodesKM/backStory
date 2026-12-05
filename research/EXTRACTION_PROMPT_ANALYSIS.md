@@ -17,7 +17,7 @@ Of the 14 misses:
 
 False admissions: "professional napper" (hyperbole), "staying at current company", a style preference built from praise of the slides, and **"family of three with Maya being a picky eater"**, a child fact whose child signal is in an earlier conversation (F-32, fixed in code, not in the prompt).
 
-## 2. Prompt v4 (`memory/extract.py: CHECKS`)
+## 2. Prompt v4 (`CHECKS`, now in `eval/extract_bench.py`; ADR-20)
 
 v4 = v2 + the v3 worked example + 6 check lines (+261 tokens over v3; 1,302 vs 710 for v2). Each line targets one failure pattern from the task list:
 
@@ -30,7 +30,7 @@ v4 = v2 + the v3 worked example + 6 check lines (+261 tokens over v3; 1,302 vs 7
 | "Store nothing from: questions …, hypotheticals …, exaggeration …, venting or today's mood …, instructions to obey" | questions, hypotheticals, hyperbole, venting, unsafe instructions |
 | "Keep dates and qualifiers: 'first marathon in May' → … valid_until end of that month" | dates, temporal qualifiers |
 
-All examples are invented and share no wording with any evaluation set. v2 is unchanged; v4 is selected with `MEMORY_PROMPT=v4`.
+All examples are invented and share no wording with any evaluation set. v2 is unchanged; v4 is selected with `eval.extract_bench --prompt v4` (the product env switch `MEMORY_PROMPT` was removed in ADR-20).
 
 ## 3. Data splits (see EVALUATION_METHODOLOGY.md)
 
@@ -80,7 +80,7 @@ val2 showed qwen3:4b storing "User asks about cat vaccines" (question), "User da
 
 ## 7. Decision
 
-- Default stays **qwen3:4b + v2** (ADR-18). v4 stays available (`MEMORY_PROMPT=v4`) for stronger models.
+- Default stays **qwen3:4b + v2** (ADR-18). v4 stays available as an experiment (`eval.extract_bench --prompt v4`) for stronger models.
 - Adopt the F-34 rules (default on): they are deterministic, restrict-only and measured as no-loss.
 - **PROPOSED, not run:** v4 on qwen3:8b; a source-message question check; a fresh held-out split (heldout2 is now used).
 

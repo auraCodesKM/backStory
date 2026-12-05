@@ -172,7 +172,7 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 ## ADR-15 System 1 decision models (Jev, Laya)
 - **Problem:** can a typed-decision model improve admission, sensitivity, relevance, supersession, contradiction or abstention decisions?
 - **Evidence (115 identical labelled decisions, `research/SYSTEM_ONE_BENCHMARKS.md`):** rules 84, qwen3:1.7b 55, Jev 93, Laya 63 (encoder) / 64 (vega), rules→Jev 94, rules→Laya 81. Jev sensitivity 20/21 vs rules 17/21. Jev relevance: 6 of 9 "should not surface" marked relevant (creepy). Jev latency p50 649 ms, p95 1543 ms. Confidence ≥ 0.9 wrong 9/74. Jev labels a fiction character's lactose intolerance as health (0.91).
-- **Decision:** Jev adopted only as an optional, restrict-only sensitivity second check at ingest (`MEMORY_SENSITIVITY_CHECK=jev`), skipped on fiction-marked text, never on the hot path, never able to admit, delete or grant consent. Laya not adopted (below rules; third-party, not TypeSafe).
+- **Decision:** Jev adopted only as an optional, restrict-only sensitivity second check at ingest (`MEMORY_SENSITIVITY_CHECK=jev`), skipped on fiction-marked text, never on the hot path, never able to admit, delete or grant consent. Laya not adopted (below rules; third-party, not TypeSafe). **Superseded by ADR-20:** hook and module removed from the product (0 decisions changed in EXP-08).
 - **Rejected:** Jev for retrieval relevance/abstention (S5, S8). Probabilistic override of hard rules.
 - **Trade-off:** sends memory candidates to another third party → off by default.
 - **Validate:** EXP-08 end-to-end (sensitive leaks, recall loss) with and without the check.
@@ -181,13 +181,13 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 ## ADR-16 Default extraction prompt stays v2; v3 is the recall path, blocked on a hyperbole/venting guard
 - **Problem:** extraction recall is the bottleneck (real 12/26). Prompt v3 adds one invented worked example aimed at the two dominant miss patterns (second fact in a follow-up turn; fact inside a task request).
 - **Evidence (EXP-04, EXP-04b; final code):** real set recall 12/26 → 20/26, precision 12/12 → 20/23, R@5 0.20 → 0.40, abstention 5/6 → 4/6, hard metrics 0 → 0. Synthetic set recall 5/12 → 9/12, precision 5/6 → 11/17, **hard-negative violations 0 → 2** (stored "billionaire who owns three yachts", "might quit their job" from venting).
-- **Decision:** keep v2 as default (`MEMORY_PROMPT=v3` opt-in). Our success criteria (IMPLEMENTATION_PLAN §4, set before any run) make hard-metric violations disqualifying, and the held-out set shows them. v3 was also written after reading real-set misses, so its real-set gain is optimistic.
+- **Decision:** keep v2 as default (`MEMORY_PROMPT=v3` opt-in). Our success criteria (IMPLEMENTATION_PLAN §4, set before any run) make hard-metric violations disqualifying, and the held-out set shows them. v3 was also written after reading real-set misses, so its real-set gain is optimistic. **ADR-20:** the env switch is removed; v3/v4 are experiments in `eval/extract_bench.py`.
 - **Next:** a hyperbole/venting admission guard (model flag + rule), then flip the default if both sets keep hard metrics at 0.
 - **Alternatives:** qwen3:8b on v2 (+3 recall, but admitted a hyperbole too); an API model (not measurable without a key).
 
 ## ADR-17 Cloud extraction is optional, privacy-filtered and budget-capped
 - **Context:** a free-tier Gemini key became available. Free-tier content is used by Google to improve its products (pricing page, read 2026-12-05).
-- **Decision:** `memory/gemini.py` is a second provider behind the same `llm_json` call, used only when the model id starts with `gemini-`. Before a request is built, the local health / money / religion / child detectors refuse the text. A persisted ledger enforces request and token caps (every attempt counts, retries included); zero-quota 429s are not retried; single turn, no tools, least thinking each model allows. The key is read from the environment or gitignored `.env` and sent only in a header.
+- **Decision:** `memory/gemini.py` is a second provider behind the same `llm_json` call, used only when the model id starts with `gemini-`. Before a request is built, the local health / money / religion / child detectors refuse the text. A persisted ledger enforces request and token caps (every attempt counts, retries included); zero-quota 429s are not retried; single turn, no tools, least thinking each model allows. The key is read from the environment or gitignored `.env` and sent only in a header. **ADR-20:** moved to `eval/gemini.py`, experiments only.
 - **Consequence:** the cloud experiment was limited to 7 invented conversations; no real conversation was sent. Sensitive-data, deletion and isolation evaluation stays local.
 
 ## ADR-18 Final extractor: local qwen3:4b + prompt v2 + deterministic policy (unchanged default)
@@ -197,7 +197,7 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - qwen v4 on held-out heldout2 (n=15): 11/2/5 vs v2 13/1/3, worse in direction, after being better on val2 (16/0/4 vs 14/0/6) and real (27/6/11 vs 24/3/14).
   - Cost at paid prices: $0.030–0.057 / user / month for Gemini vs the $0.02 target; local ≈ 0. Latency p50: Flash 9–12 s, Flash-Lite 3.3 s, local qwen 6.6–7.4 s (all off the reply path).
   - Privacy: the free tier trains on content; a paid tier would need a data agreement.
-- **Decision:** keep qwen3:4b + v2 as the default. Gemini stays optional and off. v4 stays opt-in (`MEMORY_PROMPT=v4`). Hybrid options are not adopted: neither cloud model showed a recall gain to fall back to, and "cloud with local validation" is what already happens, because every extractor's output goes through the same deterministic admission rules.
+- **Decision:** keep qwen3:4b + v2 as the default. Gemini stays optional and off. v4 stays opt-in (`MEMORY_PROMPT=v4`). Hybrid options are not adopted: neither cloud model showed a recall gain to fall back to, and "cloud with local validation" is what already happens, because every extractor's output goes through the same deterministic admission rules. **ADR-20:** v4 and Gemini are now experiment tooling in `eval/`, not product switches.
 - **Retained deterministic enforcement, whatever the extractor:** consent (rule + DB CHECK), sensitive categories (regex + model flag, restrict-only), user isolation (`Store(user_id)`), deletion (hard delete + tombstones + stem hashes + child-name hashes), supersession (slot + same-kind guard), retention (`valid_until`, expiry filter).
 - **Revisit when:** a cloud model shows a paired recall gain with an interval above 0 on a fresh held-out set, under a no-training data agreement, at ≤ $0.02 / user / month.
 
@@ -206,3 +206,19 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 - **Evidence (EXP-11, `research/DELETION_RESOLUTION.md`):** embeddings (qwen3:4b, all-minilm, nomic-embed-text) rank another city above the user's own topic, so no threshold works. Tag overlap: 2 false proposals on dev. A per-memory yes/no local call: dev 12/13 recall if confirmed, 0/12 false deletions, proposals 3/3; held-out 7/8, 0/8, 2/2 (baseline 9/13 and 5/8).
 - **Decision:** direct targets keep the old path (resolver + G2, immediate). Same-topic memories are proposed in the reply ("also forget these? yes/no"), stored as ids in `pending_deletions`, and deleted on an explicit yes on the next turn; anything else cancels. A category request ("my health information") proposes only that category.
 - **Rejected:** deleting co-sourced memories (F-31 attempt: false deletion), auto-deleting model-proposed targets, embeddings.
+
+## ADR-20 Simpler architecture: deletion is code, the model only proposes
+- **Context:** engineering audit (`research/ENGINEERING_AUDIT.md`) of the round-2 system. Deletion was decided in two places by two model calls (extraction `forget` ops at ingest, a resolver LLM on the live turn), each filtered by the same word-overlap check; experiment switches (`rules=False`, `slots=False`, prompts v3/v4, Jev, the Gemini provider) lived in the product package; and seven correctness gaps were found (A1–A8), each reproduced on `a7d0ed5`.
+- **Evidence:**
+  - Replacing the resolver with code (`forget.apply`: content-word match on the request, or on the previous user message for "forget that") leaves the original replay eval **identical** on real and synthetic sets: all 105 failure records and every quality metric.
+  - Topic-deletion cases: immediate recall 14/21 (unchanged), false deletions 0/20 (unchanged), recall if the user confirms every proposal 18/21 (was 19/21: held-out h1 lost one proposal that only the resolver named), proposal precision 4/4.
+  - Forget turn, live qwen3:4b, same 10 cases: p50 4.8 s → 2.5 s, p95 5.6 s → 3.1 s; the deletion itself commits in < 1 ms (p95 18 ms at 3,000 memories) before the optional suggestion call.
+  - Jev changed 0 decisions (EXP-08); v3/v4 and Gemini were not adopted (ADR-16, ADR-18).
+- **Decision:**
+  - One deterministic deletion function used by the live turn and by ingest; the extraction model's `forget` output is ignored (kept in the schema only so recorded outputs replay).
+  - The only model call outside extraction is the same-topic suggestion (ADR-19). It runs after the deletion has committed, has a 30 s timeout, and on any failure the turn continues with no suggestion.
+  - One module owns the model call (`memory/llm.py`); every provider failure is one error type (`LLMError`).
+  - Tombstones are enforced inside `Store.add` under a write lock, for every caller. Ingest claims a conversation atomically before the model call and releases the claim if the model fails. A deletion proposal is bound to the conversation that made it.
+  - Removed from the product: `rules=`/`slots=` switches, `memory/jev.py`, prompts v3/v4 and the Gemini provider (the last two moved to `eval/`), the unused `confidence` column.
+- **Supersedes:** the resolver part of ADR-08/ADR-19, the "optional provider" part of ADR-17/ADR-18 (Gemini is now experiment tooling only), ADR-15's optional product hook. Everything they recorded stays reproducible at `a7d0ed5`.
+- **Cost of the change:** one held-out related memory no longer proposed (above); questions about forgetting are now recognised by a regex (`QUESTION_RE`) instead of the resolver, so an unusual phrasing could be read as a request: it still deletes only memories that share a content word with it.
