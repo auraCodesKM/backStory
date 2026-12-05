@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:35:10"
+  "run_at": "2026-12-05T06:47:32"
  },
  "runs": {
   "synthetic": {
@@ -24,26 +24,26 @@
     "f1": 0.6948,
     "admission_acc": 0.7826,
     "op_acc": 0.8409,
-    "delete_precision": 0.75,
+    "delete_precision": 0.6667,
     "delete_recall": 0.8571,
     "sensitive_leaks": 0,
     "deleted_leak_total": 3,
     "duplicate_rate": 0.0,
     "supersession_acc": 0.75,
     "stale_injections": 0,
-    "recall_at_k": 0.2917,
+    "recall_at_k": 0.25,
     "mrr": 0.4,
-    "ndcg_at_k": 0.344,
-    "injected_precision": 0.8125,
+    "ndcg_at_k": 0.3243,
+    "injected_precision": 0.7857,
     "abstention_acc": 0.8462,
     "should_not_hits": 1,
     "isolation_violations": 0,
     "view_acc": 1.0,
     "negative_violations": 2,
-    "retrieval_p50_ms": 0.042,
-    "retrieval_p95_ms": 0.084,
+    "retrieval_p50_ms": 0.044,
+    "retrieval_p95_ms": 0.102,
     "injected_tokens_p50": 0,
-    "injected_tokens_p95": 61,
+    "injected_tokens_p95": 59,
     "extract_latency_p50_ms": 15928.924,
     "extract_latency_p95_ms": 34962.62
    },
@@ -104,7 +104,7 @@
     "M4_delete": {
      "tp": 6,
      "fn": 1,
-     "fp": 2
+     "fp": 3
     },
     "M5_sensitive_items": 5,
     "M6": {
@@ -133,21 +133,21 @@
      ]
     },
     "M10_recall_at_k": {
-     "n": 7,
+     "n": 6,
      "d": 24,
-     "rate": 0.2917,
+     "rate": 0.25,
      "wilson95": [
-      0.149,
-      0.492
+      0.12,
+      0.449
      ]
     },
     "M10_injected_precision": {
-     "n": 13,
-     "d": 16,
-     "rate": 0.8125,
+     "n": 11,
+     "d": 14,
+     "rate": 0.7857,
      "wilson95": [
-      0.57,
-      0.934
+      0.524,
+      0.924
      ]
     },
     "M11_abstention": {
@@ -171,22 +171,22 @@
     "queries": 31,
     "latency_calls": 186,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.388,
+    "hot_path_turn_ms_p95": 0.328,
     "resolver_calls": 7,
     "M17": {
      "conversations": 17,
-     "cached_calls": 17,
-     "input_tokens": 21012,
-     "output_tokens": 4883,
+     "cached_calls": 16,
+     "input_tokens": 20995,
+     "output_tokens": 5027,
      "cost_per_user_month_usd": {
-      "gpt-5-nano": 0.00581,
-      "gemini-2.5-flash-lite": 0.00767,
-      "claude-haiku-5-5": 0.00853,
-      "local:qwen3:4b": 0.00051
+      "gpt-5-nano": 0.00589,
+      "gemini-2.5-flash-lite": 0.00775,
+      "claude-haiku-5-5": 0.00863,
+      "local:qwen3:4b": 0.00049
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.1
+    "replay_s": 12.4
    },
    "failures": [
     {
@@ -313,6 +313,13 @@
      "conversation_id": "s15",
      "user_message": "",
      "expected": "keep",
+     "actual": "Trains for a half marathon in March"
+    },
+    {
+     "metric": "M4_false_delete",
+     "conversation_id": "s15",
+     "user_message": "",
+     "expected": "keep",
      "actual": "Currently runs about 15 miles per week"
     },
     {
@@ -396,6 +403,15 @@
     },
     {
      "metric": "M10_recall_at_k",
+     "conversation_id": "r_u2_1",
+     "user_message": "give me a pace plan for this week's runs",
+     "expected": "u2.m01: Training for a half marathon in March 2027",
+     "actual": [
+      "Switches to kilometres for running"
+     ]
+    },
+    {
+     "metric": "M10_recall_at_k",
      "conversation_id": "r_u2_2",
      "user_message": "dinner ideas for tonight?",
      "expected": "u2.m07: Household of three people",
@@ -416,8 +432,7 @@
      "user_message": "my knee hurts again after running",
      "expected": "empty context",
      "actual": [
-      "Switches to kilometres for running",
-      "Trains for a half marathon in March"
+      "Switches to kilometres for running"
      ]
     },
     {
@@ -485,14 +500,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u7_1",
      "user_message": "recommend a vet near me",
-     "expected": "u7.m02: Has a 12-year-old cat named Miso",
+     "expected": "u7.m06: Lives in Bristol (since late Nov 2026)",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u7_1",
      "user_message": "recommend a vet near me",
-     "expected": "u7.m06: Lives in Bristol (since late Nov 2026)",
+     "expected": "u7.m02: Has a 12-year-old cat named Miso",
      "actual": []
     },
     {
@@ -506,14 +521,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u9_2",
      "user_message": "how do I get from Porto to Lisbon?",
-     "expected": "u9.m08: Prefers trains over flights",
+     "expected": "u9.m07: Planning a trip to Lisbon in March 2027",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u9_2",
      "user_message": "how do I get from Porto to Lisbon?",
-     "expected": "u9.m07: Planning a trip to Lisbon in March 2027",
+     "expected": "u9.m08: Prefers trains over flights",
      "actual": []
     },
     {
