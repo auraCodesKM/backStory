@@ -78,7 +78,11 @@ SYNTH_V3_RESULT
 - Expiry-off ablation not run (time). G7 is covered by `test_g7_only_time_bound_kinds_expire` and G4 by `test_m7_roll`.
 - Caveat: one run; the no-rules hot path still applies G2 (the eval agent flagged that `handle_user_turn` ignores `rules`), so deletion in this ablation is still partly guarded.
 
-## EXP-07 System 1 models (Jev, Laya) on decision set (RUNNING, separate agents)
+## EXP-07 System 1 models (Jev, Laya) on a shared decision set (DONE; jev and laya agents, orchestrator review)
+- **Setup:** 115 labelled decisions built from gold (`research/system_one/decisions.jsonl`): admission 28, sensitivity 21, relevance 18, supersession 18, contradiction 16, abstention 14. Same inputs for every predictor. One run.
+- **Result (correct of 115):** rules 84, qwen3:1.7b 55, **Jev 93**, Laya encoder 63, Laya vega 64, rules→Jev 94, rules→qwen 70, rules→Laya 81. Jev p50 649 ms, p95 1543 ms; $0.0020 for the whole set. Jev confidence ≥ 0.9 was wrong 9/74. Jev marked 6 of 9 "should not surface" memories relevant.
+- **Caveats:** rules were written after reading gold (flatters rules); the negative pairs were built by the agent.
+- **Decision:** ADR-15. Laya rejected; Jev only as an optional restrict-only sensitivity check, measured end-to-end in EXP-08. Details: `research/SYSTEM_ONE_BENCHMARKS.md`, `research/SYSTEM_ONE_MODELS.md`.
 
 ## EXP-08 Jev sensitivity check, end-to-end (DONE)
 - **Hypothesis:** the restrict-only Jev check (ADR-15) lowers sensitive leakage without losing recall.
