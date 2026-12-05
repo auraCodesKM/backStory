@@ -148,6 +148,13 @@ def llm_json(system: str, user: str, schema: dict[str, Any], model: str) -> tupl
     if path and path.exists():
         hit = json.loads(path.read_text())
         return hit["parsed"], {**hit["meta"], "cached": True}
+    if model.startswith("gemini"):   # optional cloud provider (ADR-17); same cache, same schema
+        from memory.gemini import generate_json
+        parsed, meta = generate_json(system, user, schema, model)
+        if path:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps({"parsed": parsed, "meta": meta}, indent=1))
+        return parsed, meta
     t0 = time.perf_counter()
     req = urllib.request.Request(f"{OLLAMA_URL}/api/chat", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
