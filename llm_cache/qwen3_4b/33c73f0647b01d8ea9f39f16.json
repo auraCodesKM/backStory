@@ -1,0 +1,94 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User studies from 5 to 6:30 am daily during Ramadan"
+   },
+   {
+    "message_idx": 1,
+    "fact": "Assistant provided a summary of the user's schedule: mornings for now"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User prefers numbered points for answers"
+   },
+   {
+    "message_idx": 3,
+    "fact": "User prefers costs quoted in RM"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User asked to delete information about work"
+   },
+   {
+    "message_idx": 5,
+    "fact": "Assistant asked for clarification on what work details to delete"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User specified they want to delete only the tax-return side service from their work"
+   },
+   {
+    "message_idx": 7,
+    "fact": "Assistant confirmed the tax-return side service is removed"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User has a bad migraine this week, possibly from fasting"
+   },
+   {
+    "message_idx": 9,
+    "fact": "Assistant provided tips for revising with a headache"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User passed HSK 2 last month"
+   },
+   {
+    "message_idx": 11,
+    "fact": "Assistant asked if the user will take HSK 3 after the CFA exam"
+   },
+   {
+    "message_idx": 12,
+    "fact": "User wants to be reminded of their CFA exam date"
+   },
+   {
+    "message_idx": 13,
+    "fact": "Assistant confirmed the user deferred their CFA exam to May 2027"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User studies from 5:00 to 6:30 am daily during Ramadan",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "ramadan",
+     "study",
+     "evening",
+     "sahur",
+     "iftar"
+    ],
+    "valid_until": "2027-02-16",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34490.07954105036,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1364,
+  "output_tokens": 610
+ }
+}

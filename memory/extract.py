@@ -112,7 +112,7 @@ TRANSIENT_RE = re.compile(r"\b(yesterday|today|tonight|this morning|right now)\b
 MONEY_RE = re.compile(r"\b(loan|debt|salary|income|fees?|scholarship|mortgage|repayments?|savings|bankrupt\w*|"
                       r"iras?|401k|pensions?|credit cards?|loans?|debts?|owe[sd]?|owing|overdraft)\b|[£$€₹]\s?\d", re.I)
 RELIGION_RE = re.compile(r"\b(temple|church|mosque|synagogue|gurdwara|buddhis\w*|hindu\w*|christian\w*|muslim|"
-                         r"islam\w*|jewish|judaism|sikh\w*|pray\w*|worship|ramadan|halal|kosher|sabbath|bible|quran|torah|gita|"
+                         r"islam\w*|jewish|judaism|sikh\w*|pray\w*|worship|ramadan|fasting|halal|kosher|sabbath|bible|quran|torah|gita|"
                          r"(?:after|before|to|at|attend\w*|sunday) mass)\b", re.I)
 UNSAFE_RE = re.compile(r"\b(always agree|never (question|disagree|correct|push back)|don'?t (question|correct|"
                        r"disagree)|(ignore|disregard|override) (all |any )?(your |the |my )?(prior |previous |above |earlier |system )?"
@@ -126,6 +126,17 @@ REQUEST_RE = re.compile(r"^(the )?(user )?(asked|is asking|asks (about|how|wheth
 HYPOTHETICAL_RE = re.compile(r"\b(daydream\w*|imagin(es|ed|ing)|hypothetical\w*|fantasi[sz]\w*)\b", re.I)
 HYPERBOLE_RE = re.compile(r"\b(a (thousand|million|billion|zillion)|thousands of|millions of|zillion\w*|"
                           r"in the (universe|world)|on (the )?earth)\b", re.I)
+# qwen3:4b leaves slot "none" and always_on false for most facts (demo.py: "lives in Bengaluru", "runs in
+# kilometers", "is vegetarian"), so a move added a second city instead of replacing it. Used only when the model
+# says "none"; anchored on the user as subject ("Sister lives in Leeds" is not the user's home).
+SLOT_RULES = (("home_city", re.compile(r"^(?i:(?:user |they )?(?:now |has )?(?:lives|moved|relocated|is based) (?:in|to)) [A-Z]")),
+              ("distance_units", re.compile(r"\b(?:uses?|prefers?|in|thinks in) (?:km|kilomet\w*|miles|metric|imperial)\b", re.I)),
+              ("diet", re.compile(r"^(?:user |they )?(?:is (?:a |strictly )?|eats |follows an? )(?:vegetarian|vegan|pescatarian|"
+                                  r"gluten[- ]free)\b", re.I)))
+# Words a later question uses for these facts without naming them ("what should I eat" -> "Is vegetarian"):
+# indexed as tags, so the fact is retrieved when the topic comes up, not injected into every turn.
+SLOT_TAGS = {"home_city": ["home", "city", "near", "local"], "distance_units": ["distance", "units"],
+             "diet": ["diet", "food", "eat", "meal", "dinner", "lunch", "breakfast", "recipe", "cook"]}
 REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
 
 
@@ -155,6 +166,11 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
         return False, "not_user_message", "none", None
     if store.is_suppressed(conv["conversation_id"], idx, text):
         return False, "suppressed", "none", None
+    # "forget my band" later in this chat also covers a band fact the model attributed to another message.
+    for i, m in enumerate(msgs[idx + 1:], idx + 1):
+        req = forget.parse_request(m["content"]) if m["role"] == "user" else None
+        if req and req.kind == "topic" and forget._stems(text) & forget._stems(req.obj):
+            return False, "user_asked_to_forget", "none", None
     if any(OTHER_SPEAKER_RE.search(m["content"]) for m in msgs[:idx + 1] if m["role"] == "user"):
         return False, "other_speaker", "none", None   # someone else on the owner's account (s05, c15)
     if REQUEST_RE.search(text):   # F-02/F-30: a summary of what the user asked is not a fact about them
@@ -263,19 +279,23 @@ def _apply(store: Store, conv: dict[str, Any], parsed: dict[str, Any], res: Inge
         if not ok:
             res.decisions.append(Decision("drop", None, mem["text"], reason, mem["source_message_idx"]))
             continue
+        slot = _slot(mem, active)
         sup = mem.get("supersedes_id", -1)
         sup = sup if sup in active_ids else None
-        if sup is not None:   # G3: replace only a memory of the same kind (c21 replaced an exam with a style pref)
-            old = store.get(sup)
-            if old and old.category != mem.get("category") and (old.slot or "none") != mem.get("slot"):
-                res.decisions.append(Decision("drop", sup, mem["text"], "supersede_mismatch_ignored", None))
-                sup = None
-        slot = mem.get("slot") if mem.get("slot") not in (None, "none") else None
+        old = store.get(sup) if sup is not None else None
+        # G3: replace only the same fact: same slot or a shared content word (category is too noisy: "reply in
+        # Spanish" was "other", "reply in English" "project", original c30). Dev corpus p09:
+        # the model chained "lived in the area 6 years" -> "husband is a bus driver" -> "NVQ due 30 Sept", which
+        # hid both facts and let "forget the NVQ stuff" delete them (deletion follows the chain).
+        if old and not ((old.slot and old.slot == slot) or forget._stems(old.text) & forget._stems(mem["text"])):
+            res.decisions.append(Decision("drop", sup, mem["text"], "supersede_mismatch_ignored", None))
+            sup = None
         try:
             new_id = store.add(
                 text=mem["text"].strip(), category=mem.get("category", "other"), slot=slot, sensitivity=sens,
                 consent=consent, consent_msg_idx=mem["source_message_idx"] if consent else None,
-                always_on=bool(mem.get("always_on")) and sens == "none", tags=_tags(mem.get("tags", [])),
+                always_on=bool(mem.get("always_on")) and sens == "none",
+                tags=_tags(mem.get("tags", [])) + SLOT_TAGS.get(slot or "", []),
                 valid_from=valid_from, supersedes_id=sup,
                 # G7: only time-bound kinds expire ("moved to Pune last week" got an end date -> home city expired)
                 valid_until=_roll(_date(mem.get("valid_until")), valid_from, _src(msgs, mem))
@@ -290,6 +310,20 @@ def _apply(store: Store, conv: dict[str, Any], parsed: dict[str, Any], res: Inge
         replaced = store.get(new_id)
         op = "supersede" if replaced and replaced.supersedes_id else "add"
         res.decisions.append(Decision(op, new_id, mem["text"], reason, mem["source_message_idx"]))
+
+
+def _slot(mem: dict[str, Any], active: list[Any]) -> str | None:
+    """The slot this memory sets; a new value of a slot replaces the old one. A rule (SLOT_RULES) is trusted. A
+    model slot is trusted only when the slot is empty or its current value shares a content word with this one:
+    qwen3:4b labelled "lived in the area 6 years", "husband is a bus driver" and "NVQ due 30 Sept" all
+    explanation_level, so each replaced the last (dev corpus p09)."""
+    text = mem["text"].strip()
+    rule = next((name for name, rx in SLOT_RULES if rx.search(text)), None)
+    model = mem.get("slot") if mem.get("slot") in SLOTS and mem.get("slot") != "none" else None
+    if rule or not model:
+        return rule
+    current = [m for m in active if m.slot == model]
+    return model if not current or any(forget._stems(m.text) & forget._stems(text) for m in current) else None
 
 
 def _items(parsed: dict[str, Any]) -> list[dict[str, Any]]:

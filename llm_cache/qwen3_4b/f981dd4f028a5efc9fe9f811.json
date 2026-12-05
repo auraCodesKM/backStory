@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "health",
+    "target_ids": [
+     3
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User prefers kilometers for running measurements",
+    "category": "other",
+    "slot": "distance_units",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "km",
+     "distance",
+     "running",
+     "pace"
+    ],
+    "valid_until": "",
+    "source_message_idx": 1,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9818.370792025235,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 871,
+  "output_tokens": 194
+ }
+}

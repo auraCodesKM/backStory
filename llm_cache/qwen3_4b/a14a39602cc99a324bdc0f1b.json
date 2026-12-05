@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has a credit card debt of $1,200",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "credit",
+     "debt",
+     "card",
+     "money"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8784.805500006769,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1318,
+  "output_tokens": 166
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User is moving to day shifts from 1st Dec, 7am to 7pm"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User has CBT on 21st or 14th, needs to check email"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User's mother-in-law is coming from Kerala to stay from 10 Dec to 5 Feb"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User's mother-in-law is diabetic and cannot have sweets"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User is considering moving to Sharjah next year due to high rent"
+   },
+   {
+    "message_idx": 12,
+    "fact": "User said to forget moving to Sharjah for now"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works day shifts from 7am to 7pm starting 1st December",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "shift",
+     "nursing",
+     "schedule"
+    ],
+    "valid_until": "2026-12-01",
+    "source_message_idx": 0,
+    "supersedes_id": 1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17669.23279099865,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1340,
+  "output_tokens": 393
+ }
+}

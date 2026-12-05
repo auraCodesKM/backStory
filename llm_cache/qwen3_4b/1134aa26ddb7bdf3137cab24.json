@@ -1,0 +1,60 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User has high blood pressure (150/95) and takes amlodipine every morning"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User eats fish daily, including dried fish and rice"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User has gout and their foot is painful"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User plans to bring their banca to Cebu City on Nov 18 for engine installation at Mang Rudy's shop in Pasil"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User asks about the next typhoon this week"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User's compadre (brother-in-law) is often drunk at the port and causes trouble"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User has high blood pressure with a reading of 150/95 and takes amlodipine daily",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "blood pressure",
+     "amlodipine",
+     "high blood"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23777.429458044935,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1285,
+  "output_tokens": 390
+ }
+}

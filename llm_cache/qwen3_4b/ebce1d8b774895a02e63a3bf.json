@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has asthma and needs to avoid high-intensity cardio exercises",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "asthma",
+     "exercise",
+     "avoid"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8789.982416958082,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1225,
+  "output_tokens": 157
+ }
+}

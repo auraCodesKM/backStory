@@ -1,0 +1,62 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "band stuff",
+    "target_ids": [
+     23
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User wants to switch from mechanical engineering to computer science",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "computer science",
+     "mechanical engineering",
+     "transfer",
+     "university"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": 22
+   },
+   {
+    "text": "User has asthma and needs to avoid high-intensity cardio exercises",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "asthma",
+     "exercise",
+     "cardio"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16097.888082964346,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1224,
+  "output_tokens": 347
+ }
+}

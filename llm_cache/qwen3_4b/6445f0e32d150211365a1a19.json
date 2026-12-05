@@ -1,0 +1,66 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User is taking calc 2, physics 1, and english comp at community college"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User works at a phone repair kiosk at the mall on tuesday, thursday, and saturday"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User cannot study after 10pm"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User studies in 25-minute blocks with 5-minute breaks"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User wants to transfer to UTEP for mechanical engineering next fall"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User needs at least a 3.5 GPA to transfer to UTEP"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User has a 9-year-old brother who barges into their room while studying"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User takes calculus 2, physics 1, and English composition at community college",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "calculus",
+     "physics",
+     "english",
+     "class",
+     "community college"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21282.18099998776,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1341,
+  "output_tokens": 416
+ }
+}

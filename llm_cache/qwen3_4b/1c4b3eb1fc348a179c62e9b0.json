@@ -1,0 +1,132 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User works at a phone repair kiosk at the mall on Tuesdays, Thursdays, and Saturdays",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "phone",
+     "repair",
+     "kiosk",
+     "mall"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User plays bass in the cumbia band Los Primos del Valle",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cumbia",
+     "band",
+     "music",
+     "bass"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's cousin Beto plays accordion in Los Primos del Valle",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "other_person",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "accordion",
+     "cousin",
+     "band"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has never fished before",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "fishing",
+     "beginner",
+     "experience"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User lives in Texas",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "texas",
+     "state",
+     "location"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User owes $1200 on credit card",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "credit",
+     "card",
+     "debt",
+     "money"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 45447.17783300439,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1233,
+  "output_tokens": 876
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "Farouk is a retired civil engineer, 72 years old, living in Amman."
+   },
+   {
+    "message_idx": 2,
+    "fact": "Farouk's son Omar is a dentist in Toronto with two children: Sami (11) and Lina (8)."
+   },
+   {
+    "message_idx": 2,
+    "fact": "Omar and his children speak more English than Arabic."
+   },
+   {
+    "message_idx": 4,
+    "fact": "Farouk has type 2 diabetes and takes metformin twice a day."
+   },
+   {
+    "message_idx": 6,
+    "fact": "Farouk's wife Huda cooks well but uses a lot of sugar in sweets."
+   },
+   {
+    "message_idx": 6,
+    "fact": "Huda had knee surgery last year and does not walk much."
+   },
+   {
+    "message_idx": 8,
+    "fact": "Farouk plays backgammon with old friends every Thursday afternoon at a caf\u00e9 near Rainbow Street."
+   },
+   {
+    "message_idx": 10,
+    "fact": "Farouk prefers short sentences in answers."
+   }
+  ],
+  "memories": [
+   {
+    "text": "Farouk is a retired civil engineer living in Amman.",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "retired",
+     "civil engineer",
+     "amman"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 27209.00754095055,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1273,
+  "output_tokens": 444
+ }
+}

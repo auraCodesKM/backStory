@@ -1,0 +1,53 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User trains for a half marathon in March",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "half marathon",
+     "training",
+     "march"
+    ],
+    "valid_until": "2026-03-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers miles for running measurements",
+    "category": "event",
+    "slot": "distance_units",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "miles",
+     "running",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 22
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14129.799042013474,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 924,
+  "output_tokens": 294
+ }
+}

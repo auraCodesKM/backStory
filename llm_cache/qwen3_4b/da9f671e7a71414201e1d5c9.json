@@ -1,0 +1,101 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User has a new 25hp engine for their boat"
+   },
+   {
+    "message_idx": 1,
+    "fact": "User is a fisherman in Bantayan Island who fishes for squid with lights from 7pm to 4am"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User canceled the November 18 trip to Cebu"
+   },
+   {
+    "message_idx": 3,
+    "fact": "User has high blood pressure with a reading of 150/95 and takes amlodipine daily"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User and Lorna start selling danggit dried fish online"
+   },
+   {
+    "message_idx": 5,
+    "fact": "User's nephew helps with the Facebook page for danggit dried fish sales"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User wants a short post template for Facebook"
+   },
+   {
+    "message_idx": 7,
+    "fact": "User specifies 250g pack of danggit dried fish costs 180 pesos"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User changes fishing schedule to 4am to 9am only due to high blood pressure"
+   },
+   {
+    "message_idx": 9,
+    "fact": "User forgets to take medicine but Lorna reminds them"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User has a nephew who helps with Facebook page"
+   },
+   {
+    "message_idx": 11,
+    "fact": "User has a younger brother named Paolo"
+   },
+   {
+    "message_idx": 12,
+    "fact": "User asks to forget about their kids in the computer"
+   },
+   {
+    "message_idx": 13,
+    "fact": "Assistant confirms Paolo was never saved"
+   },
+   {
+    "message_idx": 14,
+    "fact": "User has a sister named Jhen who is big already"
+   },
+   {
+    "message_idx": 15,
+    "fact": "User wants to keep Jhen but not the younger ones"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User is a fisherman in Bantayan Island who fishes for squid with lights from 7pm to 4am",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "squid",
+     "fishing",
+     "bantayan",
+     "island"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 16
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 41436.316333012655,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1378,
+  "output_tokens": 696
+ }
+}

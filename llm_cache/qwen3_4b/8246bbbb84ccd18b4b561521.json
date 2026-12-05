@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User is taking physics 1, calculus 3, and intro to programming in the new semester"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User's work schedule is Monday, Wednesday, Friday"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User plans to live in the library"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User needs to submit the UTEP transfer application by March 15"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User wants a checklist for the UTEP transfer application"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User corrected the UTEP transfer application deadline to March 1"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User is first-generation and has family members who did not attend college"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User translates for their mother at doctor appointments because her English is not strong"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User wants to remove the translation for their mother from the personal statement"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User takes physics 1, calculus 3, and intro to programming in the new semester",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "physics",
+     "calculus",
+     "programming",
+     "class"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 26883.771875000093,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1376,
+  "output_tokens": 454
+ }
+}

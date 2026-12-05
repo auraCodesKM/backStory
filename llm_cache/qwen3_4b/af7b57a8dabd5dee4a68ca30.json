@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User studies from 5:00 to 6:30 am daily during Ramadan",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "ramadan",
+     "study",
+     "time",
+     "schedule"
+    ],
+    "valid_until": "2027-02-16",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10432.864667032845,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1281,
+  "output_tokens": 183
+ }
+}

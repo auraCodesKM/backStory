@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User works at a phone repair kiosk at the mall on Tuesdays, Thursdays, and Saturdays",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "phone repair",
+     "mall",
+     "kiosk",
+     "work schedule"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8086.804791004397,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1290,
+  "output_tokens": 176
+ }
+}

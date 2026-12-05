@@ -1,0 +1,192 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is a student in L1 informatique at Lyon 1, having moved from Dakar 3 weeks ago",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "university",
+     "student",
+     "lyon",
+     "dakar"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has asthma and needs to be cautious with sports",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "asthma",
+     "sports",
+     "caution"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's cardio plan is limited to 3 days a week (Mon, Wed, Sun) to accommodate university tasks",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cardio",
+     "university",
+     "training"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User needs to write a cover letter for a web development stage in June-July 2027 for French companies",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cover letter",
+     "web development",
+     "stage",
+     "june",
+     "july"
+    ],
+    "valid_until": "2027-06-30",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers French for admin paperwork (CAF, pr\u00e9fecture) and English for code and technical work",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "language",
+     "french",
+     "english",
+     "admin",
+     "technical"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a titre de s\u00e9jour renewal appointment on 2027-03-03 at 9:00",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "titre de s\u00e9jour",
+     "renewal",
+     "appointment",
+     "prefecture"
+    ],
+    "valid_until": "2027-03-03",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User is fasting this week and feels tired during training",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "fasting",
+     "tired",
+     "training"
+    ],
+    "valid_until": "2027-02-14",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User and Ibrahima made up after a disagreement about EA FC",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "make up",
+     "ea fc",
+     "game"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's bourse (stipend) is still 310",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bourse",
+     "stipend",
+     "310"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 79619.30804199073,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1274,
+  "output_tokens": 1385
+ }
+}

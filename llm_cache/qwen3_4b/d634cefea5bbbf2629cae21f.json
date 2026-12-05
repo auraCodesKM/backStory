@@ -1,0 +1,81 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User is flying to UK on 14 March for OSCE, returning on 21 March"
+   },
+   {
+    "message_idx": 0,
+    "fact": "Joseph will manage Anna with babysitter"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User asks for packing list for UK trip"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User asks about March weather in Nottingham"
+   },
+   {
+    "message_idx": 2,
+    "fact": "MIL went back on 5th"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User is missing MIL's cooking"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User plans to apply to NHS trusts in Midlands after getting PIN"
+   },
+   {
+    "message_idx": 4,
+    "fact": "Joseph is not fully convinced but will come around about applying to NHS trusts"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User wants to forget old study timetable from Oct"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User wants to keep UK registration plans"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User changed diet to eat mutton sometimes"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User flies to UK for OSCE on 14 March, returning on 21 March",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "osce",
+     "uk",
+     "travel",
+     "exam"
+    ],
+    "valid_until": "2027-03-21",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22677.581583033316,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1313,
+  "output_tokens": 501
+ }
+}

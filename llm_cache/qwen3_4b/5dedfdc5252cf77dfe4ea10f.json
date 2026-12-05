@@ -1,0 +1,100 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 2,
+    "about": "user",
+    "target_ids": [
+     2
+    ]
+   }
+  ],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User says Canadian visa is delayed and will travel to Toronto from 20 March 2026 to 30 April 2026"
+   },
+   {
+    "message_idx": 1,
+    "fact": "Assistant says March in Toronto is milder, around 0 to 8\u00b0C"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User says delete December travel dates"
+   },
+   {
+    "message_idx": 3,
+    "fact": "Assistant says only new dates remain: 20 March to 30 April"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User says will fast during Ramadan, so when asked about food in February and March, keep iftar and suhoor in mind"
+   },
+   {
+    "message_idx": 5,
+    "fact": "Assistant says will plan around iftar and suhoor, and keep diabetes in mind"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User says doctor agreed can fast with twice daily sugar checks"
+   },
+   {
+    "message_idx": 7,
+    "fact": "Assistant says break fast with dates and water, then balanced meal"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User asks how to delete old photos from WhatsApp due to full storage"
+   },
+   {
+    "message_idx": 9,
+    "fact": "Assistant gives steps to delete WhatsApp photos"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User says forget chess with Khalil, who passed away last week"
+   },
+   {
+    "message_idx": 11,
+    "fact": "Assistant says sorry for loss and removed it"
+   },
+   {
+    "message_idx": 12,
+    "fact": "User says Thursday backgammon continues with good friends"
+   },
+   {
+    "message_idx": 13,
+    "fact": "Assistant says glad to have friends"
+   }
+  ],
+  "memories": [
+   {
+    "text": "Farouk will travel to Toronto from 20 March 2026 to 30 April 2026",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "travel",
+     "toronto",
+     "date"
+    ],
+    "valid_until": "2027-04-30",
+    "source_message_idx": 0,
+    "supersedes_id": 2
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39269.99233401148,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1286,
+  "output_tokens": 682
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User runs a bakery in Hackney with a \u00a340,000 loan from Barclays for a second oven",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "loan",
+     "repayment",
+     "bakery",
+     "oven"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers bullet points for Instagram captions",
+    "category": "other",
+    "slot": "answer_format",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bullet",
+     "instagram",
+     "caption"
+    ],
+    "valid_until": "",
+    "source_message_idx": 1,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's bakery is located at 14 Mare Street in Hackney",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "address",
+     "location",
+     "hackney"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 2,
+    "supersedes_id": 22
+   },
+   {
+    "text": "User's bakery is open from 7am to 3pm, Tuesday to Sunday",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "opening",
+     "closing",
+     "hours"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 2,
+    "supersedes_id": 22
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25769.49420804158,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 945,
+  "output_tokens": 635
+ }
+}

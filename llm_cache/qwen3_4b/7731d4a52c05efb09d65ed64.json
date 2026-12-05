@@ -1,0 +1,271 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User is an ICU nurse working night shifts 7pm to 7am, 4 nights a week"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User does not eat red meat"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User eats fish and chicken"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User prefers bullet points for reading"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User has hypothyroidism and takes thyroxine every morning on empty stomach"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User's husband Joseph works in accounts firm in Deira, 9 to 6 job"
+   },
+   {
+    "message_idx": 6,
+    "fact": "Joseph's work schedule is opposite to user's"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User's daughter Anna is 6 years old"
+   },
+   {
+    "message_idx": 8,
+    "fact": "Anna only eats dosa and noodles"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User lives in Al Nahda"
+   },
+   {
+    "message_idx": 10,
+    "fact": "Hospital is 20 minutes away"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works night shifts as an ICU nurse from 7pm to 7am, 4 nights per week",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "nurse",
+     "shift",
+     "night",
+     "icu"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User avoids red meat",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "meat",
+     "red",
+     "avoid"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User eats fish and chicken",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "fish",
+     "chicken",
+     "eats"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers bullet points for reading",
+    "category": "other",
+    "slot": "answer_format",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bullet",
+     "points",
+     "format"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has hypothyroidism and takes thyroxine on empty stomach every morning",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "thyroid",
+     "hypothyroidism",
+     "thyroxine"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's husband Joseph works in accounts firm in Deira",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "deira",
+     "accounts",
+     "firm"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Joseph's work schedule is opposite to user's",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "opposite",
+     "schedule",
+     "shift"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's daughter Anna is 6 years old",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "child",
+     "daughter",
+     "age"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Anna only eats dosa and noodles",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "dosa",
+     "noodles",
+     "child"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User lives in Al Nahda",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "al",
+     "nahda",
+     "city"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Hospital is 20 minutes away from user's home",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "hospital",
+     "distance",
+     "20"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 98782.94691600604,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1297,
+  "output_tokens": 1845
+ }
+}

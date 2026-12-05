@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User moved into a coloc in la guilloti\u00e8re with 2 girls from their promo"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User deleted EA FC game after falling out with Ibrahima"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User is in the regional student league for futsal, with matches on saturday afternoons"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User has asthma"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User's 12-year-old sister Fatou is coming from Dakar in April for holidays"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User wants to get from Guilloti\u00e8re to La Doua by tram fastest"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User moved into a shared apartment in la guilloti\u00e8re with two friends from their university promotion",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "apartment",
+     "shared",
+     "housing",
+     "coloc"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23295.579833968077,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1295,
+  "output_tokens": 382
+ }
+}

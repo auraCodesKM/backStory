@@ -1,0 +1,76 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User moved to Pune last week",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "coworking",
+     "space",
+     "baner",
+     "pune"
+    ],
+    "valid_until": "2026-11-02",
+    "source_message_idx": 0,
+    "supersedes_id": 10
+   },
+   {
+    "text": "User dislikes cilantro",
+    "category": "preference",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cilantro",
+     "dislike",
+     "food",
+     "avoid"
+    ],
+    "valid_until": "",
+    "source_message_idx": 18,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User is seeking senior product design roles",
+    "category": "goal",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "product",
+     "design",
+     "senior",
+     "role",
+     "job"
+    ],
+    "valid_until": "",
+    "source_message_idx": 23,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21531.4761250047,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 893,
+  "output_tokens": 427
+ }
+}

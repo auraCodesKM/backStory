@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User caught 4 bass on their fishing trip with their t\u00edo"
+   },
+   {
+    "message_idx": 1,
+    "fact": "User's t\u00edo says they are a natural bass fisher"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User wants to leave the cumbia band Los Primos del Valle"
+   },
+   {
+    "message_idx": 3,
+    "fact": "User's cousin plays accordion in a band"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User wants to write a text to their cousin about leaving the band"
+   },
+   {
+    "message_idx": 5,
+    "fact": "User wants the text to be less formal and not mention yelling"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User wants to forget all band-related stuff"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User has been doing free Python tutorials on YouTube"
+   },
+   {
+    "message_idx": 9,
+    "fact": "User is rethinking their major choice from mechanical engineering to computer science"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User is switching to computer science at UTEP"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User caught four bass during their fishing trip with their t\u00edo",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bass",
+     "fishing",
+     "trip",
+     "catch"
+    ],
+    "valid_until": "2026-11-16",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 27920.630374981556,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1353,
+  "output_tokens": 482
+ }
+}

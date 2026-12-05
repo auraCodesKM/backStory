@@ -160,4 +160,28 @@ def test_keyword_check_takes_the_strictest_label():
     s = lambda text, label="none": extract._sensitivity({"text": text, "sensitivity": label, "subject": "user"})
     assert s("Has asthma and spends £40 a month on inhalers", "health") == "money"
     assert s("Goes to the gym after Sunday mass") == "religion"
+    assert s("Is fasting this week and tired at training") == "religion"   # needs consent (tune corpus p07)
     assert s("Has asthma", "health") == "health" and s("Studies physics: mass and energy") == "none"
+
+
+def test_slot_fallback_is_anchored_on_the_user():
+    """demo.py: the model left every slot "none"; a move must replace the city, a relative's city must not."""
+    slot = lambda t: next((n for n, rx in extract.SLOT_RULES if rx.search(t)), None)
+    assert slot("User lives in Bengaluru") == slot("User moved to Pune") == slot("Lives in Al Nahda, Dubai") == "home_city"
+    assert slot("Sister lives in Leeds") is None and slot("User moved to a new team") is None
+    assert slot("User runs in kilometers") == "distance_units" and slot("User is vegetarian") == "diet"
+    assert slot("Runs about 30 km per week") is None and slot("Likes vegetarian curries") is None
+
+
+def test_topic_request_later_in_the_chat_blocks_facts_from_other_messages(tmp_path):
+    """Dev corpus p19: "forget all the band stuff" suppressed only messages saying "band"; a band fact the model
+    attributed to another message was still learned at the end of the chat."""
+    from memory.store import Store, connect
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    conv = {"conversation_id": "c1", "user_id": "u", "started_at": "2026-12-01", "messages": [
+        {"role": "user", "content": "I play bass for Los Primos, we gig most Saturdays"},
+        {"role": "assistant", "content": "Fun!"},
+        {"role": "user", "content": "can u forget all the band stuff now"}]}
+    mem = lambda text: {"text": text, "source_message_idx": 0, "subject": "user", "category": "hobby"}
+    assert extract.admit(mem("Plays bass in a band"), conv, st, set(), {})[1] == "user_asked_to_forget"
+    assert extract.admit(mem("Plays bass for Los Primos"), conv, st, set(), {})[0]   # limitation: no shared word

@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User is back in Leeds and it's freezing"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User needs to complete an apprenticeship application with a 500-word personal statement"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User wants to use their background for the application"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User came to the UK in 2012"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User did cleaning first before moving to care work"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User has worked at a care home for six years"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User completed NVQ 3 at the care home"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User is currently working as an HCA on the stroke unit"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User always mixes up the year they came to the UK (2012 vs 2014)"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User's brother-in-law still owes money for flights"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User wants to forget about back problems"
+   },
+   {
+    "message_idx": 8,
+    "fact": "Apprenticeship closing date is 15 March"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User's ward manager will write their reference"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works at a care home in Headingley serving dementia residents for six years",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "care",
+     "dementia",
+     "residents"
+    ],
+    "valid_until": "2027-03-15",
+    "source_message_idx": 2,
+    "supersedes_id": 13
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 30929.053333995398,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1229,
+  "output_tokens": 570
+ }
+}

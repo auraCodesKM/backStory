@@ -1,0 +1,59 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User wants to switch from mechanical engineering to computer science",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "computer science",
+     "software",
+     "programming",
+     "coding",
+     "mechanical engineering",
+     "engineering"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": 4
+   },
+   {
+    "text": "User is currently studying computer science",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "computer science",
+     "software",
+     "programming",
+     "coding",
+     "mechanical engineering",
+     "engineering"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": 4
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16115.06816704059,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1469,
+  "output_tokens": 304
+ }
+}

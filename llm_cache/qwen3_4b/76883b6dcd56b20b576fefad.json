@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User joined the uni women's futsal team with training on Tuesdays and Thursdays at 19:00 at the gymnase"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User has asthma"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User's cousin Ibrahima (24 years old) lives in Paris and plays EA FC online on PS5 every Sunday night"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User is worried about training during Ramadan due to fasting and sports"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User wants the cardio plan to be 3 days a week max"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User trains with the university women's futsal team on Tuesdays and Thursdays at 19:00 at the gymnase",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "futsal",
+     "training",
+     "university",
+     "gymnase"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22076.94908301346,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1269,
+  "output_tokens": 365
+ }
+}

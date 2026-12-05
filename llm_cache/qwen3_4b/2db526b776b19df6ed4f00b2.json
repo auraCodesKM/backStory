@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "back problems",
+    "target_ids": [
+     9
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works at a care home in Headingley, primarily caring for dementia residents",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "care",
+     "home",
+     "dementia"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10243.377792008687,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1136,
+  "output_tokens": 203
+ }
+}

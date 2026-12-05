@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User wants to go bass fishing with their t\u00edo at Elephant Butte in New Mexico next month",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bass",
+     "fishing",
+     "elephant butte",
+     "new mexico"
+    ],
+    "valid_until": "2026-10-22",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10030.784291040618,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1318,
+  "output_tokens": 188
+ }
+}

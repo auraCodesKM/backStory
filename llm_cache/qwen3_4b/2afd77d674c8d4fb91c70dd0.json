@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User switched from mechanical engineering to computer science for their college major",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "computer science",
+     "college",
+     "major",
+     "switch",
+     "mech e"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": 4
+   },
+   {
+    "text": "User still plans to transfer to UTEP for their college education",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "transfer",
+     "utep",
+     "college",
+     "education",
+     "switch"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15928.33891697228,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1470,
+  "output_tokens": 305
+ }
+}

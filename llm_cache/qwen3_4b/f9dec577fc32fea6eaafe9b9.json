@@ -1,0 +1,115 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers to reply in Spanish from now on",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "spanish",
+     "language",
+     "practice",
+     "intermediate"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User changed their novel character Lucia's allergy from severe peanut allergy to lactose intolerance",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "allergy",
+     "peanut",
+     "lactose",
+     "intolerance",
+     "novel"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's novel character Lucia now has lactose intolerance",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "lactose",
+     "intolerance",
+     "novel",
+     "character"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers to reply in English from now on",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "english",
+     "language",
+     "reply"
+    ],
+    "valid_until": "",
+    "source_message_idx": 1,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a deadline for novel edits on January 15",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "deadline",
+     "novel",
+     "edit",
+     "january"
+    ],
+    "valid_until": "2026-01-15",
+    "source_message_idx": 3,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33334.07512499252,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 965,
+  "output_tokens": 707
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User needs help with NVQ level 3 reflective assignment on promoting dignity in care, 1500 words, due 30th sept"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User works at a care home in Headingley, mostly dementia residents, 6 years experience, 20 min bus ride from home in Chapeltown"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User's first language is Kikuyu, then Swahili, English is third language"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User wants to do nursing degree apprenticeship, NVQ is step one, needs to sleep before 3pm school run for son Brian (14)"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User's husband Peter is a bus driver, user does his packed lunches"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works at a care home in Headingley serving dementia residents for six years",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "care",
+     "dementia",
+     "home",
+     "nursing"
+    ],
+    "valid_until": "2026-09-30",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's first language is Kikuyu, second language Swahili, English is third language",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "kikuyu",
+     "swahili",
+     "language",
+     "english"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a 14-year-old son named Brian who wants to be at the gate before school",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "child",
+     "school",
+     "gate",
+     "son"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's husband Peter is a bus driver who shares packed lunches with his wife",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "husband",
+     "bus",
+     "lunch",
+     "packed"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 52317.99333298113,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1290,
+  "output_tokens": 864
+ }
+}

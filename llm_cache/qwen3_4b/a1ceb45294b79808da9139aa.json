@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User has pre-diabetes"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User's husband Peter dislikes spicy food"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User's daughter Wanjiku is 16 years old"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User's daughter Wanjiku went vegetarian in the summer"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User's back hurts after a hoist broke and they had to lift a resident"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User wants ugali twice a week in the meal plan"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User's church service ends at 1pm on Sundays"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User has pre-diabetes",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "food",
+     "meal",
+     "plan"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23575.29899996007,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1354,
+  "output_tokens": 370
+ }
+}

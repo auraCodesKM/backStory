@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "timetable",
+    "target_ids": [
+     5
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User studies 1.5 hours on working days and 4 hours on off days for UK nursing registration",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "nursing",
+     "study",
+     "registration",
+     "uk"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10041.927707963623,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1227,
+  "output_tokens": 213
+ }
+}

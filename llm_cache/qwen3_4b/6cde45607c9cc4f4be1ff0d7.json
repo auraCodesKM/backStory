@@ -1,0 +1,81 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User will travel to Toronto from 15 December to 20 January 2026"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User is visiting Canada for the first time"
+   },
+   {
+    "message_idx": 2,
+    "fact": "Huda prefers to stay in Amman with Rania"
+   },
+   {
+    "message_idx": 2,
+    "fact": "Rania is a pharmacist"
+   },
+   {
+    "message_idx": 2,
+    "fact": "Rania will take care of user's mother"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User takes metformin"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User wants to buy gifts for grandchildren"
+   },
+   {
+    "message_idx": 6,
+    "fact": "Sami likes football"
+   },
+   {
+    "message_idx": 6,
+    "fact": "Lina likes drawing"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User has a budget of 100 dinars for gifts"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User will send gifts with neighbor's son if visa is delayed"
+   }
+  ],
+  "memories": [
+   {
+    "text": "Farouk will travel to Toronto from 15 December 2026 to 20 January 2026",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "travel",
+     "toronto",
+     "canada",
+     "flight"
+    ],
+    "valid_until": "2026-01-20",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 27844.049540988635,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1217,
+  "output_tokens": 493
+ }
+}

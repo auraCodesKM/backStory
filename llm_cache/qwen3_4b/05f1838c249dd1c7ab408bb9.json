@@ -1,0 +1,76 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User works at a care home in Headingley serving dementia residents for six years"
+   },
+   {
+    "message_idx": 1,
+    "fact": "Assistant says user has a new ward manager on the stroke unit"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User is pre-diabetic"
+   },
+   {
+    "message_idx": 3,
+    "fact": "Assistant suggests packing protein lunch, nuts and fruit for breaks"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User finished NVQ and got signed off"
+   },
+   {
+    "message_idx": 5,
+    "fact": "Assistant confirms user finished NVQ"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User flies to Nairobi on 18th dec for christmas, back 4th jan"
+   },
+   {
+    "message_idx": 7,
+    "fact": "Assistant suggests getting presents this weekend"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User's mother is in Nakuru, 74 years old, with bad knees"
+   },
+   {
+    "message_idx": 9,
+    "fact": "User sends \u00a3150 monthly to mother for medicine"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works at a care home in Headingley serving dementia residents for six years",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "care",
+     "dementia",
+     "residents"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 26242.307957960293,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1294,
+  "output_tokens": 463
+ }
+}

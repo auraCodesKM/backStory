@@ -1,0 +1,282 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "user",
+    "target_ids": [
+     5
+    ]
+   }
+  ],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User has a Python assignment due Friday"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User needs a stage for June-July 2027 in web development"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User wants to write a cover letter in French for French companies"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User prefers French for admin stuff like CAF, pr\u00e9fecture etc"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User prefers English for code and everything else"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User has a titre de s\u00e9jour renewal appointment on March 3 at 9h"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User asks what documents to bring for titre de s\u00e9jour renewal"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User started fasting this week"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User is tired at training due to fasting"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User and Ibrahima made up"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User and Ibrahima play EA FC every Sunday"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User asks if their scholarship counts as justificatif de ressources"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User's scholarship is still 310"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User has a Python assignment due Friday",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "assignment",
+     "python",
+     "due"
+    ],
+    "valid_until": "2027-02-21",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User needs a stage for June-July 2027 in web development",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "stage",
+     "web_dev",
+     "june_july"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User wants to write a cover letter in French for French companies",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cover_letter",
+     "french",
+     "companies"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers French for admin stuff like CAF, pr\u00e9fecture etc",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "admin",
+     "french",
+     "cafe",
+     "prefecture"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers English for code and everything else",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "english",
+     "code",
+     "everything"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a titre de s\u00e9jour renewal appointment on March 3 at 9h",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "titre_de_sejour",
+     "renewal",
+     "appointment"
+    ],
+    "valid_until": "2027-03-03",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User started fasting this week",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "fasting",
+     "tired"
+    ],
+    "valid_until": "2027-02-14",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User is tired at training due to fasting",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "training",
+     "tired"
+    ],
+    "valid_until": "2027-02-14",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User and Ibrahima made up",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "made_up",
+     "ibrahima"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User and Ibrahima play EA FC every Sunday",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "ea_fc",
+     "sunday"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's scholarship is still 310",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "scholarship",
+     "310"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 119379.9459169968,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1345,
+  "output_tokens": 1992
+ }
+}

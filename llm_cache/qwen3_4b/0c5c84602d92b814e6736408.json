@@ -1,0 +1,119 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 4,
+    "about": "user",
+    "target_ids": [
+     17,
+     18
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User now lives in Penang, Tanjung Tokong",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "penang",
+     "tanjung tokong",
+     "kuala lumpur"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's new team starts at 8 am, freeing evenings from 8 pm",
+    "category": "relationship",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "team",
+     "start time",
+     "8 am"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 17
+   },
+   {
+    "text": "User has deferred their CFA exam to May 2027",
+    "category": "goal",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cfa",
+     "exam",
+     "deferred"
+    ],
+    "valid_until": "2027-05-31",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User no longer runs on Saturdays",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "saturday",
+     "stopped"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has removed their mother from memory",
+    "category": "relationship",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "mother",
+     "removed",
+     "memory"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39597.89383300813,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1163,
+  "output_tokens": 786
+ }
+}

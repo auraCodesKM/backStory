@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Jhen is a nursing student preparing for the board exam in November",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "nursing",
+     "board exam",
+     "reviewing"
+    ],
+    "valid_until": "2026-11-30",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13590.260124998167,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1224,
+  "output_tokens": 171
+ }
+}

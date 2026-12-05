@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "band stuff",
+    "target_ids": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User lives in Texas",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "texas",
+     "state",
+     "location"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10097.394083044492,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1216,
+  "output_tokens": 204
+ }
+}

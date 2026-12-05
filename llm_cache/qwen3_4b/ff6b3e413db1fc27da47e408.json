@@ -1,0 +1,168 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has pre-diabetes and needs a weekly meal plan for four people on a \u00a360 budget",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "pre-diabetes",
+     "meal_plan",
+     "budget",
+     "food"
+    ],
+    "valid_until": "2026-10-05",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's daughter Wanjiku is 16 and follows a vegetarian diet",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "daughter",
+     "vegetarian",
+     "age",
+     "school"
+    ],
+    "valid_until": "2026-10-05",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's partner Peter dislikes spicy food",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "spicy",
+     "dislike",
+     "partner"
+    ],
+    "valid_until": "2026-10-05",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User wants ugali twice a week in their meal plan",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "ugali",
+     "meal_plan",
+     "food"
+    ],
+    "valid_until": "2026-10-05",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's weekly budget for food is \u00a360",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "budget",
+     "food",
+     "money"
+    ],
+    "valid_until": "2026-10-05",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's NVQ Level 3 assignment on promoting dignity in care is due 30 September",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "assignment",
+     "dignity",
+     "care"
+    ],
+    "valid_until": "2026-09-30",
+    "source_message_idx": 11,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User works at a care home in Headingley, primarily caring for dementia residents",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "care_home",
+     "dementia"
+    ],
+    "valid_until": "2026-10-05",
+    "source_message_idx": 7,
+    "supersedes_id": 7
+   },
+   {
+    "text": "User's first language is Kikuyu, second is Swahili, English is their third language",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "language",
+     "kikuyu",
+     "swahili"
+    ],
+    "valid_until": "2026-10-05",
+    "source_message_idx": 9,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 54811.552083992865,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1286,
+  "output_tokens": 1261
+ }
+}

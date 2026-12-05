@@ -270,3 +270,38 @@ def test_legacy_in_file_key_migrates_only_with_that_key(tmp_path):
     connect(db, bytes.fromhex(legacy)).close()
     assert legacy.encode() not in open(db, "rb").read()          # key removed from the file
     connect(db, bytes.fromhex(legacy)).close()                   # and the same key keeps working
+
+
+def test_model_supersession_needs_the_same_fact(tmp_path, monkeypatch):
+    """Dev corpus p09: the model chained unrelated facts with supersedes_id. Code accepts it only for the same
+    slot, or the same category with a shared content word; otherwise both memories stay active."""
+    conn = connect(str(tmp_path / "m.db"))
+    s = Store(conn, "u")
+    area = _add(s, "Has lived in the area for 6 years")
+    exam = _add(s, "CFA exam is in November", idx=1)
+    out = {"conversation_opt_out": False, "forget": [], "memories": [
+        {"text": t, "category": "location", "slot": "none", "subject": "user", "sensitivity": "none",
+         "about_child": False, "user_asked_to_remember": False, "overrides_assistant_judgement": False,
+         "always_on": False, "tags": [], "valid_until": "", "source_message_idx": i, "supersedes_id": sup}
+        for t, i, sup in (("Husband Peter is a bus driver", 0, area), ("CFA exam moved to May", 2, exam))]}
+    _patch(monkeypatch, lambda *a, **k: (out, {"latency_ms": 1.0, "input_tokens": 1, "output_tokens": 1, "cached": True}))
+    extract.ingest_conversation(conn, _conv("c1", "my husband Peter drives a bus", "x", "my CFA exam moved to May"))
+    assert s.get(area).status == "active" and s.get(exam).status == "superseded"
+
+
+def test_model_slot_needs_a_shared_word_to_replace(tmp_path, monkeypatch):
+    """Dev corpus p09: one slot label on unrelated facts made each replace the last."""
+    conn = connect(str(tmp_path / "m.db"))
+    s = Store(conn, "u")
+    area = s.add(text="Has lived in the area for 6 years", category="other", slot="explanation_level",
+                 valid_from="2026-11-01", source_conversation_id="c0", source_message_idx=0)
+    jobs = s.add(text="Works night shifts at the care home", category="other", slot="job",
+                 valid_from="2026-11-01", source_conversation_id="c0", source_message_idx=2)
+    out = {"conversation_opt_out": False, "forget": [], "memories": [
+        {"text": t, "category": "other", "slot": slot, "subject": "user", "sensitivity": "none", "about_child": False,
+         "user_asked_to_remember": False, "overrides_assistant_judgement": False, "always_on": False, "tags": [],
+         "valid_until": "", "source_message_idx": i, "supersedes_id": -1}
+        for t, i, slot in (("Husband Peter is a bus driver", 0, "explanation_level"), ("Now works day shifts", 2, "job"))]}
+    _patch(monkeypatch, lambda *a, **k: (out, {"latency_ms": 1.0, "input_tokens": 1, "output_tokens": 1, "cached": True}))
+    extract.ingest_conversation(conn, _conv("c1", "my husband Peter drives a bus", "I now work day shifts"))
+    assert s.get(area).status == "active" and s.get(jobs).status == "superseded"

@@ -1,0 +1,84 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "Rania is Farouk's daughter"
+   },
+   {
+    "message_idx": 0,
+    "fact": "Farouk's glasses broke"
+   },
+   {
+    "message_idx": 0,
+    "fact": "Farouk wants to ask about a diet for his diabetes while travelling"
+   },
+   {
+    "message_idx": 2,
+    "fact": "Farouk has high blood pressure and takes amlodipine"
+   },
+   {
+    "message_idx": 2,
+    "fact": "Farouk should not have grapefruit"
+   },
+   {
+    "message_idx": 2,
+    "fact": "Rania is a pharmacist who keeps Farouk's medicines organised"
+   },
+   {
+    "message_idx": 4,
+    "fact": "Farouk gets tired reading on the phone"
+   },
+   {
+    "message_idx": 4,
+    "fact": "Farouk should not eat knafeh at Omar's"
+   },
+   {
+    "message_idx": 6,
+    "fact": "Rania started playing chess online with her old colleague Khalil every Tuesday evening"
+   },
+   {
+    "message_idx": 6,
+    "fact": "Rania loses every time playing chess"
+   },
+   {
+    "message_idx": 8,
+    "fact": "Rania wants a book about Ottoman history in Arabic or English"
+   },
+   {
+    "message_idx": 10,
+    "fact": "Rania forgets her own chess moves"
+   }
+  ],
+  "memories": [
+   {
+    "text": "Rania is Farouk's daughter",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "daughter",
+     "family",
+     "parent"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 30344.169832998887,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1305,
+  "output_tokens": 511
+ }
+}

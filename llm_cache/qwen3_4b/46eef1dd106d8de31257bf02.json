@@ -1,0 +1,76 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User has 5 modules: algo, maths discr\u00e8tes, archi, anglais, PPP"
+   },
+   {
+    "message_idx": 0,
+    "fact": "User has a Python assignment due Friday"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User works at a bubble tea place near bellecour, Monday and Wednesday 18h-22h"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User stopped the boulangerie"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User's partiels start 6 January"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User's algo exam is on 11 January"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User doesn't want their ex in their algo TD group to be saved"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User tried pomodoro for 25 minutes in terminale but lost flow"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User is unsure if failing algo can still pass the year"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User is thinking about a master in AI in Montr\u00e9al"
+   }
+  ],
+  "memories": [
+   {
+    "text": "User has a Python assignment due Friday",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "python",
+     "assignment",
+     "due"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 4
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29268.2317920262,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1398,
+  "output_tokens": 471
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "user_facts": [
+   {
+    "message_idx": 0,
+    "fact": "User says they are in Ramadan and wake at 4 AM for suhoor"
+   },
+   {
+    "message_idx": 2,
+    "fact": "User's wife is walking again after physiotherapy and will travel to Toronto with them"
+   },
+   {
+    "message_idx": 4,
+    "fact": "User turned 73 last week"
+   },
+   {
+    "message_idx": 5,
+    "fact": "User has diabetes"
+   },
+   {
+    "message_idx": 6,
+    "fact": "User's pension is 850 dinars"
+   },
+   {
+    "message_idx": 8,
+    "fact": "User does not want to talk about money"
+   },
+   {
+    "message_idx": 10,
+    "fact": "User wants to start walking with Huda for 30 minutes every morning after Ramadan"
+   }
+  ],
+  "memories": [
+   {
+    "text": "Farouk is a retired civil engineer living in Amman",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "civil engineer",
+     "retired",
+     "Amman"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22556.148417002987,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1255,
+  "output_tokens": 374
+ }
+}

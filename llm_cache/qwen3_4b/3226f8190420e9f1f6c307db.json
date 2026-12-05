@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User wants to submit calculus homework by Sunday midnight but keeps missing the deadline",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "homework",
+     "deadline",
+     "calc",
+     "math",
+     "submit",
+     "sunday"
+    ],
+    "valid_until": "2026-10-26",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9425.455624994356,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1357,
+  "output_tokens": 179
+ }
+}
