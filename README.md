@@ -66,7 +66,7 @@ Every model output used in the reported runs is in `llm_cache/`, so tests, evalu
 ```bash
 uv sync                                       # or: python3.12 -m venv .venv && pip install pytest tiktoken
 export MEMORY_HMAC_KEY_FILE=~/.harmony_memory_key   # required for cli.py, see below; tests and evals use their own throwaway key
-uv run pytest -q                              # 159 tests, < 5 s
+uv run pytest -q                              # 163 tests, < 5 s
 uv run python -m eval.score --set both --model qwen3:4b    # original replay eval (real + synthetic)
 uv run python -m eval.deletion_eval --method related --split all
 uv run python -m eval.latency                 # latency at 30/300/3,000 memories, storage; --live adds model calls

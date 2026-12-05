@@ -28,17 +28,19 @@ _LEAD = r"(?:(?:ok(?:ay)?|so|and|also|oh|hey|hi|actually|now|then|but|just|pleas
         r"sorry|thanks|thank you|um+|hmm+)\b[,\s]*)*"
 _ASK = r"(?:(?:can|could|would|will) you (?:please |kindly |just )?|(?:i(?:'d| would) like|i want|i need) you to |" \
        r"you (?:can|may|should|could) (?:now |just )?|go ahead and )?"
-_VERB = r"(?:forget|erase|wipe|unsave|stop remembering|no need to remember|(?:delete|remove)(?= +(?:that|it|this|" \
+_VERB = r"(?:forget|erase|wipe|unsave|stop remembering|no need to remember|(?:delete|remove)(?= +(?:that|it|this|them|those|these|" \
         r"what i|everything|all|my|the (?:fact|memory|memories|note|info))\b)|olvida|borra)"
 REQUEST_RE = re.compile(rf"^{_LEAD}{_ASK}(?:please )?{_VERB}\b[\s,:]*(.*)$", re.I | re.S)
 # The object ends where a new clause starts: "forget my job search, I'm staying at my company".
 _OBJ_END = re.compile(r"[,;]\s*(?:i|i'm|i'd|i've|i'll|we|let's|lets|can you|could you|also|but|so|thanks|it's|"
                       r"that's|because|since|anyway)\b.*$", re.I | re.S)
-EVERYTHING_RE = re.compile(r"^(?:about )?(?:everything|it all|all of it|all (?:my |your |of my |of your )?(?:data|memories)|"
+EVERYTHING_RE = re.compile(r"^(?:about )?(?:everything|all (?:my |your |of my |of your )?(?:data|memories)|"
                            r"all (?:that )?you know)(?: (?:about me|you know(?: about me)?|you have(?: (?:on|about) me)?|"
                            r"you remember(?: about me)?|you(?:'ve| have) (?:saved|stored)(?: about me)?))?(?: please)?\W*$", re.I)
-# "forget that" / "forget it": the user's previous message. "forget that I live in Leeds" names a topic instead.
-THAT_RE = re.compile(r"^(?:that|it|this|what i (?:just )?(?:said|told you|wrote|mentioned))\b"
+# "forget that" / "forget it" / "all of it": points back, so it is never "everything" (ADR-21). "forget that I live
+# in Leeds" names a topic instead.
+THAT_RE = re.compile(r"^(?:it all|all of (?:it|that|this|them|those)|that|it|this|them|those|these|both|"
+                     r"what i (?:just )?(?:said|told you|wrote|mentioned))\b"
                      r"(?!\s+(?:i|i'm|i've|my|me|we|the|a|an|about|you|he|she|they|our|is|was)\b)", re.I)
 
 # Answer to a proposal ("also forget these?"). Anything else cancels it.
@@ -216,16 +218,17 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
     text = messages[-1]["content"]
     res = TurnResult()
     pending, asked = store.pending_for(conversation_id)
+    note = ""
     if pending and asked:   # the reply before this message asked about these; this message answers
         store.clear_pending()
         if CONFIRM_RE.search(text):
             res.deleted_ids = store.delete(pending)
-            res.context = f"Tell the user these memories are now deleted: {', '.join(f'm{i}' for i in res.deleted_ids)}."
-            res.memory_ms = (time.perf_counter() - t0) * 1000
-            return res
-        if DENY_RE.search(text):
-            res.context = "Tell the user those memories were kept."
-            res.memory_ms = (time.perf_counter() - t0) * 1000
+            note = f"Tell the user these memories are now deleted: {', '.join(f'm{i}' for i in res.deleted_ids)}."
+        elif DENY_RE.search(text):
+            note = "Tell the user those memories were kept."
+        follow = parse_request(text)   # "no, forget my podcast instead": the answer and a new, named request
+        if note and (follow is None or follow.kind == "that"):
+            res.context, res.memory_ms = note, (time.perf_counter() - t0) * 1000
             return res
         pending = []   # anything else cancels the question
     intent = detect_intent(text)
@@ -236,7 +239,8 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
     ask_intro = ""
     if req:
         d = apply(store, conversation_id, messages, req)
-        res.deleted_ids, res.suppressed_idxs, res.deleted, res.outcome = d.deleted_ids, d.suppressed_idxs, d.gone, d.outcome
+        res.deleted_ids += d.deleted_ids
+        res.suppressed_idxs, res.deleted, res.outcome = d.suppressed_idxs, d.gone, d.outcome
         if d.ask:
             store.propose_deletion([m.id for m in d.ask], conversation_id, asked=True)
             res.proposed_ids = [m.id for m in d.ask]
@@ -263,5 +267,7 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
                 "Ask which memory they mean (they can ask what you remember).")
     if res.proposed_ids:
         res.context = _ask(res.context, ask_intro, [m for m in store.list() if m.id in res.proposed_ids])
+    if note:
+        res.context = note + ("\n" + res.context if res.context else "")
     res.memory_ms = (time.perf_counter() - t0) * 1000
     return res

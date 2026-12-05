@@ -30,6 +30,7 @@ REQUESTS = [
     ("forget everything I told you yesterday", "topic"),     # scoped: never "everything"
     ("Forget everything you know about me. Clean slate please.", "everything"), ("delete all my data", "everything"),
     ("ok forget that", "that"), ("forget it, let's talk about something else", "that"),
+    ("forget all of it", "that"), ("just forget it all", "that"), ("delete those", "that"),   # point back: never everything
 ]
 
 
@@ -143,3 +144,13 @@ def test_repeated_and_concurrent_forget_are_idempotent(tmp_path, monkeypatch):
     [t.join() for t in ts]
     assert not errors and sorted(out, key=len) == [[], [], [], [band]]
     assert handle_user_turn(s.conn, "u", "c9", msgs, now=NOW).deleted_ids == []   # repeat: no-op
+
+
+def test_answer_plus_new_request_does_both_and_pronoun_answer_never_wipes(st):
+    band, gig, pod = _add(st, "Plays bass in a band"), _add(st, "Has a gig on Saturday", 1), _add(st, "Hosts a podcast", 2)
+    st.propose_deletion([gig], "c9", asked=True)
+    r = _turn(st, "forget my band", "no, forget my podcast instead")
+    assert r.deleted_ids == [pod] and st.get(gig) and st.get(band) and "kept" in r.context
+    st.propose_deletion([gig], "c9", asked=True)
+    r = _turn(st, "forget my band", "yes, delete all of it")
+    assert r.deleted_ids == [gig] and st.get(band)                   # the proposal only, not the whole store

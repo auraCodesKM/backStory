@@ -229,7 +229,7 @@ Model calls, reported separately (live, local qwen3:4b, cache off, same 10 delet
 
 Baseline `7cb6d70` (110 tests). Apple silicon laptop, Python 3.12, file-backed SQLite (`journal_mode=DELETE`, default `synchronous`), local qwen3:4b through Ollama for live numbers. Nothing was tuned on held-out data: the deletion grammar was written against invented phrasings (`tests/test_forget_requests.py`), never against h1–h4 or the replay sets.
 
-**Tests: 159 pass** (110 before; +3 key, +5 crash, +40 deletion requests, +1 topic-delete. No assertion removed or weakened: the six `test_topic_delete` tests were rewritten for the new flow (forget → reply → suggestion asked next turn → yes on the turn after), one `test_review` assertion now calls `parse_request` instead of the removed regex, and `test_processed_flag` uses claim tokens).
+**Tests: 163 pass** (110 before; +3 key, +5 crash, +44 deletion requests, +1 topic-delete. No assertion removed or weakened: the six `test_topic_delete` tests were rewritten for the new flow (forget → reply → suggestion asked next turn → yes on the turn after), one `test_review` assertion now calls `parse_request` instead of the removed regex, and `test_processed_flag` uses claim tokens).
 
 **Regression: original replay eval identical.** All per-example failure records and every quality metric equal the baseline on both sets. Extraction (unchanged): real P 12/12, R 12/26 (F1 0.63); synthetic P 5/6, R 5/12. Sensitive leaks 0, deleted-fact leaks 0, isolation violations 0. Topic-deletion eval unchanged: 14/21 deleted at once, 18/21 if the user confirms every suggestion, false deletions 0/20, proposals 4/4, re-ingest leaks 0.
 
@@ -242,7 +242,7 @@ Baseline `7cb6d70` (110 tests). Apple silicon laptop, Python 3.12, file-backed S
 | Clear requests recognised | 14/15 | 15/15 |
 | User messages in the real + synthetic conversations (96) recognised as requests | 7 (all genuine) | the same 7 |
 
-Reproduced before the change on a 3-memory store: "never forget that I'm vegetarian" deleted *Is vegetarian*; "my grandma is starting to forget everything" deleted all three; "forget it, let's talk about something else" after "I moved to Leeds" deleted *Lives in Leeds*. After: nothing deleted in each case; the last one blocks the Leeds message from being learned and asks about the saved memory. Known misses (not recognised; nothing deleted): "I'd rather you didn't keep my address", "my address — please don't keep it".
+Reproduced before the change on a 3-memory store: "never forget that I'm vegetarian" deleted *Is vegetarian*; "my grandma is starting to forget everything" deleted all three; "forget it, let's talk about something else" after "I moved to Leeds" deleted *Lives in Leeds*. After: nothing deleted in each case; the last one blocks the Leeds message from being learned and asks about the saved memory. Found while reviewing the final diff and fixed: "forget all of it" / "yes, delete all of it" (said to a proposal) were forget-everything; they now point back like "forget that" (nothing wiped, the reply asks). "no, forget my podcast instead" in answer to a proposal kept the proposal and dropped the new request; both are now handled. Known misses (not recognised; nothing deleted): "I'd rather you didn't keep my address", "my address — please don't keep it".
 
 **Latency, memory work on the reply path** (`python -m eval.latency`; `memory_ms` = the whole of `handle_user_turn`: pending-proposal check, intent, deletion SQL and its commit, retrieval, formatting; 200 turns each):
 
