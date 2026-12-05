@@ -290,8 +290,7 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
         if rules:   # G2: target must share a content word with the request or the user message before it
             prev_user = [m["content"] for m in msgs[:idx] if m["role"] == "user"][-1:]
             evidence = " ".join(prev_user + [msgs[idx]["content"]])
-            for t in [t for t in targets if not _overlap(store.get(t), evidence)
-                      and not _co_sourced(store, t, [x for x in targets if _overlap(store.get(x), evidence)])]:
+            for t in [t for t in targets if not _overlap(store.get(t), evidence)]:
                 targets.remove(t)
                 res.decisions.append(Decision("drop", t, f.get("about", ""), "delete_target_mismatch", idx))
         for mid in store.delete(targets):
@@ -380,15 +379,6 @@ used thing things stuff told said remember forget delete remove please also real
 # A topic word in the request covers memories of that sensitivity ("forget my health stuff" -> diabetes; s15).
 TOPIC_RE = {"health": re.compile(r"\b(health\w*|medical|medic\w*|condition|illness)\b", re.I),
             "religion": re.compile(r"\b(relig\w*|faith|spiritual)\b", re.I)}
-
-
-def _co_sourced(store: Store, mid: int, anchors: list[int]) -> bool:
-    """F-31: "forget the stuff about my band" matched the band memory but not "Has a gig this Saturday". A target
-    from the same user message as an accepted target is part of the same disclosure."""
-    m = store.get(mid)
-    return m is not None and any((a := store.get(x)) is not None and
-                                 (a.source_conversation_id, a.source_message_idx) ==
-                                 (m.source_conversation_id, m.source_message_idx) for x in anchors)
 
 
 def _overlap(m: Any, evidence: str) -> bool:
