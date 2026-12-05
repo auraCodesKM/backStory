@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+os.environ.setdefault("MEMORY_HMAC_KEY", "e7" * 32)   # eval-only key for throwaway databases
 os.environ.setdefault("MEMORY_LLM_CACHE", str(ROOT / "llm_cache"))
 
 from memory import forget  # noqa: E402

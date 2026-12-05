@@ -8,10 +8,11 @@ from __future__ import annotations
 
 import hashlib
 import hmac
+import os
 import re
-import secrets
 import sqlite3
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Iterable, Literal
 
 CATEGORIES = ("preference", "profile", "location", "relationship", "goal",
@@ -134,8 +135,44 @@ _COLS = ("id, user_id, text, category, slot, sensitivity, consent, always_on, ta
          "valid_from, valid_until, supersedes_id, source_conversation_id, source_message_idx")
 
 
-def connect(path: str = "memory.db") -> sqlite3.Connection:
-    conn = sqlite3.connect(path)
+class KeyConfigError(RuntimeError):
+    """Missing, malformed or wrong HMAC key. The store refuses to open: a new key is never made silently,
+    because tombstones and child-name hashes made with the old key would stop matching (deleted facts relearnable)."""
+
+
+def load_key() -> bytes:
+    """The HMAC key lives outside the database: MEMORY_HMAC_KEY_FILE (a file holding 64+ hex chars, mode 0600)
+    or MEMORY_HMAC_KEY (the hex value). Not a KMS; see ARCHITECTURE §key management."""
+    raw, path = os.environ.get("MEMORY_HMAC_KEY", ""), os.environ.get("MEMORY_HMAC_KEY_FILE")
+    if not raw and path:
+        try:
+            raw = Path(path).read_text()
+        except OSError as e:
+            raise KeyConfigError(f"cannot read MEMORY_HMAC_KEY_FILE: {e.strerror}") from None
+    if not raw.strip():
+        raise KeyConfigError("no HMAC key: set MEMORY_HMAC_KEY_FILE (or MEMORY_HMAC_KEY) to 64 hex characters")
+    try:
+        key = bytes.fromhex(raw.strip())
+    except ValueError:
+        raise KeyConfigError("HMAC key is not hex") from None
+    if len(key) < 32:
+        raise KeyConfigError("HMAC key must be at least 32 bytes (64 hex characters)")
+    return key
+
+
+def _key_check(key: bytes) -> str:
+    return hmac.new(key, b"harmony-memory key check v1", hashlib.sha256).hexdigest()
+
+
+class _Conn(sqlite3.Connection):
+    hmac_key: bytes = b""
+
+
+def connect(path: str = "memory.db", key: bytes | None = None) -> sqlite3.Connection:
+    """Open the store. Fails (KeyConfigError) before touching data if the key is missing, malformed or not the
+    key this database was created with. The database keeps only a one-way check value of the key."""
+    key = key if key is not None else load_key()
+    conn = sqlite3.connect(path, factory=_Conn)
     conn.execute("PRAGMA foreign_keys = ON")
     conn.execute("PRAGMA secure_delete = ON")    # zero freed pages
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
@@ -147,11 +184,31 @@ def connect(path: str = "memory.db") -> sqlite3.Connection:
             pass
     # FTS5 secure-delete scrubs deleted terms from the index (SQLite >= 3.42).
     conn.execute("INSERT INTO memories_fts(memories_fts, rank) VALUES ('secure-delete', 1)")
-    if conn.execute("SELECT 1 FROM meta WHERE k='hmac_key'").fetchone() is None:
-        # ponytail: key lives in the same DB file; production keeps it in a KMS.
-        conn.execute("INSERT INTO meta VALUES ('hmac_key', ?)", (secrets.token_hex(32),))
+    meta = dict(conn.execute("SELECT k, v FROM meta").fetchall())
+    problem = None
+    if "hmac_key" in meta and bytes.fromhex(meta["hmac_key"]) != key:
+        problem = "database has a legacy in-file key that differs from the configured key; run `cli.py migrate-key`"
+    elif meta.get("key_check", _key_check(key)) != _key_check(key):
+        problem = "configured HMAC key is not the key this database was created with"
+    if problem:
+        conn.close()
+        raise KeyConfigError(problem)
+    conn.execute("DELETE FROM meta WHERE k='hmac_key'")   # legacy layout: key leaves the file (secure_delete)
+    conn.execute("INSERT OR IGNORE INTO meta VALUES ('key_check', ?)", (_key_check(key),))
     conn.commit()
+    conn.hmac_key = key
     return conn
+
+
+def export_legacy_key(db_path: str, key_file: str) -> None:
+    """Migration for databases made before external keys: write the in-file key to `key_file` (0600, never
+    overwritten). The next connect() with that key removes it from the database."""
+    old = sqlite3.connect(db_path).execute("SELECT v FROM meta WHERE k='hmac_key'").fetchone()
+    if old is None:
+        raise KeyConfigError("no legacy key in this database")
+    fd = os.open(key_file, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    with os.fdopen(fd, "w") as f:
+        f.write(old[0] + "\n")
 
 
 def normalise(text: str) -> str:
@@ -391,7 +448,7 @@ class Store:
         return out
 
     def _hmac_key(self) -> bytes:
-        return bytes.fromhex(self.conn.execute("SELECT v FROM meta WHERE k='hmac_key'").fetchone()[0])
+        return self.conn.hmac_key
 
 
 def _hmac(key: bytes, text: str) -> str:

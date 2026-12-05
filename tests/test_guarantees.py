@@ -222,3 +222,51 @@ def test_retrieval_relevance_and_abstention(tmp_path):
     assert [m.id for m in s.retrieve("what's a good laptop under 800?", NOW)] == [km]   # only the standing preference
     assert diab not in {m.id for m in s.retrieve("recommend a novel", NOW)}
     assert format_context([]) == ""
+
+
+# HMAC key: outside the database, never regenerated, wrong or missing key refuses to open
+def test_key_lives_outside_the_database_and_survives_restart(tmp_path):
+    import memory.store as store_mod
+    db, key = str(tmp_path / "m.db"), bytes.fromhex("ab" * 32)
+    s = Store(connect(db, key), "u")
+    s.delete([_add(s, "Lives in Leeds")])
+    s.conn.close()
+    raw = open(db, "rb").read()
+    assert key.hex().encode() not in raw and key not in raw
+    assert Store(connect(db, key), "u").is_suppressed("c9", 0, "User lives in Leeds")   # restart: tombstone holds
+    with pytest.raises(store_mod.KeyConfigError):
+        connect(db, bytes.fromhex("cd" * 32))                                              # wrong key: refuse
+
+
+def test_missing_or_malformed_key_fails_closed(tmp_path, monkeypatch):
+    import memory.store as store_mod
+    monkeypatch.delenv("MEMORY_HMAC_KEY", raising=False)
+    monkeypatch.delenv("MEMORY_HMAC_KEY_FILE", raising=False)
+    with pytest.raises(store_mod.KeyConfigError):
+        connect(str(tmp_path / "m.db"))
+    for bad in ("not-hex", "ab" * 8):
+        monkeypatch.setenv("MEMORY_HMAC_KEY", bad)
+        with pytest.raises(store_mod.KeyConfigError):
+            connect(str(tmp_path / "m.db"))
+    monkeypatch.delenv("MEMORY_HMAC_KEY")
+    kf = tmp_path / "key"
+    kf.write_text("cd" * 32 + "\n")
+    monkeypatch.setenv("MEMORY_HMAC_KEY_FILE", str(kf))
+    assert connect(str(tmp_path / "m2.db")).hmac_key == bytes.fromhex("cd" * 32)
+
+
+def test_legacy_in_file_key_migrates_only_with_that_key(tmp_path):
+    import sqlite3 as sq
+    import memory.store as store_mod
+    db, legacy = str(tmp_path / "old.db"), "ef" * 32
+    c = sq.connect(db)
+    c.executescript(store_mod.SCHEMA)
+    c.execute("INSERT INTO meta VALUES ('hmac_key', ?)", (legacy,))
+    c.commit(); c.close()
+    with pytest.raises(store_mod.KeyConfigError):
+        connect(db, bytes.fromhex("ab" * 32))                     # other key: refuse, legacy key untouched
+    store_mod.export_legacy_key(db, str(tmp_path / "k"))
+    assert (tmp_path / "k").read_text().strip() == legacy and oct((tmp_path / "k").stat().st_mode)[-3:] == "600"
+    connect(db, bytes.fromhex(legacy)).close()
+    assert legacy.encode() not in open(db, "rb").read()          # key removed from the file
+    connect(db, bytes.fromhex(legacy)).close()                   # and the same key keeps working

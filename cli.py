@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 from memory.extract import ingest_conversation, ingest_file
 from memory.llm import DEFAULT_MODEL, OLLAMA_URL
 from memory.forget import handle_user_turn
-from memory.store import Store, connect
+from memory.store import KeyConfigError, Store, connect, export_legacy_key
 
 
 def _now() -> str:
@@ -125,8 +125,17 @@ def main() -> None:
     s.add_argument("--mode", default="two_tier", choices=["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"])
     s = sub.add_parser("chat"); s.add_argument("user"); s.add_argument("--reply", action="store_true")
     s = sub.add_parser("dump"); s.add_argument("--all", action="store_true")
+    s = sub.add_parser("migrate-key", help="move a pre-2026-12 in-database key to a file (0600)")
+    s.add_argument("key_file")
     a = p.parse_args()
-    conn = connect(a.db)
+    if a.cmd == "migrate-key":
+        export_legacy_key(a.db, a.key_file)
+        print(f"key written to {a.key_file}; set MEMORY_HMAC_KEY_FILE={a.key_file} (next open removes it from the db)")
+        return
+    try:
+        conn = connect(a.db)
+    except KeyConfigError as e:
+        sys.exit(f"memory store not opened: {e}")
     {"ingest": cmd_ingest, "list": cmd_list, "forget": cmd_forget, "context": cmd_context,
      "chat": cmd_chat, "dump": cmd_dump}[a.cmd](conn, a)
 
