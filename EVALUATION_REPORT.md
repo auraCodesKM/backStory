@@ -273,4 +273,4 @@ What the 300 ms claim covers: the memory layer's synchronous work above, on one 
 
 **Cost and storage:** unchanged from §13 (assumptions: 30 conversations and 150 replies per user per month; local qwen3:4b ≈ $0.0003/user/month in reply-prompt tokens, $0.004–0.006 if extraction were bought from an API; ≈ 4 KB/user/month). Moving the suggestion off the reply path changes when it runs, not how often. New per-conversation storage: one `processed_conversations` row gains a lease timestamp and a 32-char token (~60 bytes).
 
-**Product code:** 1,140 → 1,352 lines (`memory/*.py`, `cli.py`).
+**Product code:** 1,140 → 1,358 lines (`memory/*.py`, `cli.py`).
