@@ -62,7 +62,7 @@ Every model output used in the reported runs is in `llm_cache/`, so tests, evalu
 
 ```bash
 uv sync                                       # or: python3.12 -m venv .venv && pip install pytest tiktoken
-uv run pytest -q                              # 109 tests, < 2 s
+uv run pytest -q                              # 110 tests, < 2 s
 uv run python -m eval.score --set both --model qwen3:4b    # original replay eval (real + synthetic)
 uv run python -m eval.deletion_eval --method related --split all
 uv run python -m eval.latency                 # latency at 30/300/3,000 memories, storage; --live adds model calls

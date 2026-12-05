@@ -8,7 +8,7 @@ import pytest
 import memory.extract as extract
 import memory.llm as llm
 from memory.forget import handle_user_turn
-from memory.store import Store, Suppressed, connect
+from memory.store import Store, Suppressed, connect, format_context
 
 NOW = "2026-12-05"
 
@@ -208,3 +208,17 @@ def test_isolation_across_every_entry_point(tmp_path, monkeypatch):
     assert all(m.user_id == "A" for m in a.retrieve("band", NOW))
     with pytest.raises(ValueError):
         Store(conn, "")
+
+
+# Retrieval: relevant memories only; nothing when nothing applies (abstention); sensitive never always-on
+def test_retrieval_relevance_and_abstention(tmp_path):
+    s = Store(connect(str(tmp_path / "m.db")), "u")
+    km = _add(s, "Uses kilometres for distances", category="preference", always_on=True)
+    half = _add(s, "Training for a half marathon in March", category="goal", cid="c1", tags=["run", "race"])
+    diab = _add(s, "Has type 2 diabetes", category="profile", cid="c2", sensitivity="health", consent="explicit",
+                tags=["sugar", "diet"])
+    _add(s, "Lives in Leeds", cid="c3")
+    assert {m.id for m in s.retrieve("plan my run this week", NOW)} == {km, half}
+    assert [m.id for m in s.retrieve("what's a good laptop under 800?", NOW)] == [km]   # only the standing preference
+    assert diab not in {m.id for m in s.retrieve("recommend a novel", NOW)}
+    assert format_context([]) == ""
