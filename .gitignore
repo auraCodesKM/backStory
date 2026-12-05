@@ -13,3 +13,7 @@ provided/JD/
 research/bench/local_models/pull_*.log
 research/bench/local_models/serve.log
 .venv/
+
+# HMAC key for the memory store (never commit)
+.memory_key
+*.key

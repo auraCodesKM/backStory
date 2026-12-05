@@ -13,30 +13,33 @@ Status: **as built** (updated after implementation). Decisions and evidence: `DE
 
 ```
                     ┌──────────────── HOT PATH (per user turn, budget ≤ 300 ms) ────────────────┐
- user message ──►   │ 0. pending proposal from THIS conversation? yes → delete, else drop        │
-                    │ 1. intent regex (view / opt-out / forget, ~µs)                             │
-                    │    forget ─► forget.apply (code, < 1 ms): content-word match               │
-                    │              ─► Store.delete(ids) + suppress(msg idx)          (ADR-20)    │
-                    │           ─► optional same-topic suggestion: 1 local call, 30 s timeout,   │
-                    │              failure = no suggestion; user confirms with yes (ADR-19)      │
+ user message ──►   │ 0. proposal asked last turn in THIS chat? yes → delete, no → keep,         │
+                    │    else cancel; another chat's proposal is dropped; an unasked             │
+                    │    suggestion is asked now                                                 │
+                    │ 1. intent: view / opt-out regex; deletion = request grammar (ADR-21)       │
+                    │    clear, 1–3 matches ─► forget.apply: delete + suppress (code)            │
+                    │    0 or > 3 matches, "forget that" ─► nothing deleted, reply asks          │
+                    │    NO model call on this path; deleted rows returned to the caller         │
                     │ 2. view (list all) | opt-out (suppress this chat)                          │
                     │ 3. Store(user).retrieve(message):                                          │
                     │      Tier A: always_on preferences (units, language, format, diet)        │
                     │      Tier B: FTS5 match(message words) on text+tags, not expired           │
                     │ 4. format "- [m3] text" bullets (≤ 250 tokens) ─► reply model prompt       │
                     └────────────────────────────────────────────────────────────────────────────┘
+ after the reply ─► suggest_related (off path, 1 local call, 30 s): proposal stored
+                    "not asked"; it can only add a proposal, never delete or replace one (ADR-21)
 
                     ┌──────────────── INGEST PATH (async, once per finished conversation) ──────┐
- finished chat ──►  │ claim conversation atomically (duplicate / concurrent run stops)           │
+ finished chat ──►  │ claim: lease + token; expired claims taken over; done is final             │
                     │ extract: 1 LLM call, JSON schema                                           │
                     │   input : messages with idx, started_at, active memories (id, slot, text)  │
                     │   output: ops[] {op, text, category, slot, subject, sensitivity,           │
                     │                  about_child, consent_explicit, is_instruction,            │
                     │                  always_on, tags, valid_until, source_idx, target_id}      │
-                    │ model failure ─► release claim, raise (retried later)                      │
-                    │ deletion requests in the chat ─► forget.apply (same code as hot path)      │
-                    │ malformed items dropped; admission rules in code (ADR-07)                  │
-                    │ Store.add: tombstone check under write lock; supersede (id or slot)        │
+                    │ any failure ─► release claim, raise (retried later)                        │
+                    │ ONE transaction: deletion requests (forget.apply, clear ones),             │
+                    │   admission rules (ADR-07), Store.add (tombstone check), complete          │
+                    │   lost lease ─► LostClaim, everything rolls back (ADR-22)                  │
                     └────────────────────────────────────────────────────────────────────────────┘
 
                     ┌──────────────── VIEW / DELETE PATH (R3) ──────────────────────────────────┐
@@ -107,11 +110,11 @@ CREATE TABLE pending_deletions (user_id TEXT, memory_id INTEGER, conversation_id
 
 | File | Lines | Responsibility |
 |---|---|---|
-| `memory/store.py` | ~410 | DDL, `Store(user_id)`: add (tombstone check under write lock, slot/id supersession), list, get, retrieve (5 modes; `two_tier` in product), delete (chain + HMAC tombstones), suppress, claim/release, conversation-bound proposals. Only module with SQL. |
+| `memory/store.py` | ~540 | DDL, key loading/check (ADR-23), `Store(user_id)`: transaction, add (tombstone check, slot/id supersession), list, get, retrieve (5 modes; `two_tier` in product), delete (chain + HMAC tombstones), suppress, leased claim/complete/release (ADR-22), conversation-bound proposals. Only module with SQL. |
 | `memory/llm.py` | ~65 | The one model call: Ollama, JSON schema, timeout, eval-only disk cache keyed by request hash. Every failure is `LLMError`. |
-| `memory/extract.py` | ~310 | Extraction prompt (v2) + JSON schema, `admit()` rules, guards G3/G4/G7, item validation, ingest (claim → call → deletions → opt-out → admission → write). |
-| `memory/forget.py` | ~210 | Hot path: intents (regex), `apply` (deterministic deletion, also used by ingest), same-topic suggestion (the only model call; proposals need a yes), confirmation, retrieval, `format_context`. |
-| `cli.py` | ~130 | `ingest`, `list`, `forget`, `context`, `chat [--reply]`, `dump`. |
+| `memory/extract.py` | ~330 | Extraction prompt (v2) + JSON schema, `admit()` rules, guards G3/G4/G7, item validation, ingest (claim → call → one transaction: deletions → opt-out → admission → write → done). |
+| `memory/forget.py` | ~270 | Hot path, no model: request grammar, `apply` (deterministic deletion or clarification, also used by ingest), confirmation, retrieval. `suggest_related`: off-path same-topic suggestion (proposals need a yes). |
+| `cli.py` | ~150 | `ingest`, `list`, `forget`, `context`, `chat [--reply]` (suggestion in a background thread), `dump`, `migrate-key`. |
 | `eval/score.py` | ~660 | Replay + deterministic scoring (M1–M17), per-example failures, `--baseline` regression deltas. |
 | `eval/extract_bench.py` | ~220 | Standalone extraction A/B: raw TP/FP/FN/TN, leaks, temporal accuracy, schema validity, tokens, latency, Wilson CIs, paired bootstrap. |
 | `eval/gemini.py` | ~170 | Experiment-only Gemini provider (EXP-10, ADR-17): privacy refusal, request/token ledger. Plugged in by `extract_bench --model gemini-*`. |
@@ -125,7 +128,7 @@ CREATE TABLE pending_deletions (user_id TEXT, memory_id INTEGER, conversation_id
 
 | Rule | Drops / changes | Origin |
 |---|---|---|
-| forget op needs forget wording in the cited user message (delete/remove only with a memory-ish object) | `forget_without_evidence` | F-01, F-17 |
+| deletion only for a request in imperative form (not negated, a question, conditional or statement); 1–3 matches, else nothing deleted | — | F-01, F-17, F-45, ADR-21 |
 | delete target must share a non-generic content word with the request or the user message before it | `delete_target_mismatch` | F-04, F-12, F-18 |
 | forget-everything needs "everything / all my…" in the user's words, not scoped ("everything about X") | partial delete | F-16, F-25 |
 | conversation opt-out needs opt-out wording | whole conversation suppressed | F-05 |
@@ -163,16 +166,49 @@ CREATE TABLE pending_deletions (user_id TEXT, memory_id INTEGER, conversation_id
 | S5 not creepy | Tier B gating, sensitive never always-on, prompt framing "use only if it directly helps" |
 | S6 multi-device | server-side store keyed by `user_id` |
 | S7 cost | 1 cheap call per conversation: ≈ $0.005–0.008/user/month at 30 conv/month (LOCAL_MODELS §6) |
-| S8 latency | no LLM on normal turns; measured < 1 ms memory work |
+| S8 latency | no model call anywhere on the reply path (normal or forget turn); memory work 0.26 ms p95 normal, 20 ms p95 forget at 3,000 memories (`eval/latency.py`, file-backed DB) |
 | S1 "remember everything forever" | **Rejected** (conflicts with S2, S5, R1 "what to remember") |
 | S9 ship tomorrow | scope cut list in IMPLEMENTATION_PLAN.md |
 
 ## 6. Production evolution
 
 1. Postgres + RLS (`FORCE ROW LEVEL SECURITY`), app role without bypass. Same schema.
-2. Extraction as a queue job on "conversation closed / idle 30 min". Idempotent by `(user_id, conversation_id)`.
+2. Extraction as a queue job on "conversation closed / idle 30 min". Idempotent by `(user_id, conversation_id)`; the SQLite lease (ADR-22) becomes the queue's visibility timeout plus the same token check at commit.
 3. Deletion via reply-model tool `forget(memory_ids, message_idxs)`; removes the S8 exception.
-4. Per-user data keys; crypto-shredding for backups; deletion log replayed after restore; deletion SLA published.
+4. HMAC key from a KMS/secret manager with access audit; keyed-hash versioning so a rotation checks old + new keys until old tombstones retire (ADR-23). Per-user data keys; crypto-shredding for backups; deletion log replayed after restore; deletion SLA published.
 5. Embeddings for Tier B only if eval shows lexical recall misses; pgvector in the same row so deletion stays one statement.
 6. Consent records, DPIA, age gating (DPDP < 18, GDPR Art. 8). Encrypted column for sensitive rows.
 7. Eval suite in CI; per-provider fallback list in `memory/llm.py`; cost and latency dashboards; logs with field allow-list.
+
+## 7. Ingest claims and key management (ADR-22, ADR-23)
+
+**Claim lifecycle** (`processed_conversations`, one row per user + conversation):
+
+| From | Event | To |
+|---|---|---|
+| none | `claim` | `claimed`, token T, `lease_until = now + MEMORY_INGEST_LEASE_S` (600 s) |
+| `claimed`, lease live | another `claim` | refused (`skipped = "processed"`) |
+| `claimed`, lease expired | another `claim` | `claimed`, new token, new lease (takeover) |
+| `claimed` by T | writes + `complete(T)` in one transaction | `done` (final) |
+| `claimed` by someone else | `complete(T)` | `LostClaim`; the transaction rolls back: no rows |
+| `claimed` by T | model or write error | row deleted (`release(T)`): retried at once |
+
+A crash anywhere leaves either nothing (before commit) or everything plus `done` (after commit).
+
+**Key:** `MEMORY_HMAC_KEY_FILE` (path to a 0600 file, 64+ hex chars) or `MEMORY_HMAC_KEY`. Setup:
+
+```bash
+(umask 077; python3 -c "import secrets; print(secrets.token_hex(32))" > ~/.harmony_memory_key)
+export MEMORY_HMAC_KEY_FILE=~/.harmony_memory_key
+```
+
+| Situation | Behaviour |
+|---|---|
+| no key / unreadable / not hex / < 32 bytes | `KeyConfigError`; the store does not open; nothing is generated |
+| key differs from the one the database was written with | `KeyConfigError` (checked against `meta.key_check`) |
+| restart with the same key | opens; tombstones and child-name hashes keep working |
+| database from before ADR-23 (key in `meta.hmac_key`) | `cli.py migrate-key FILE` exports it (0600, no overwrite); opening with it deletes it from the database |
+| rotation | not supported: tombstones are one-way; a new key would stop blocking every deleted fact |
+| key lost | the database will not open with a new key; back the key up apart from the data |
+
+An env var or a file on the same host keeps the key out of the database and its backups. It is not a secret manager: no access control beyond file permissions, no audit, no rotation, no HSM.

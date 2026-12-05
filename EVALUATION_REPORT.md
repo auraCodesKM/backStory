@@ -223,4 +223,54 @@ Model calls, reported separately (live, local qwen3:4b, cache off, same 10 delet
 
 **Storage growth** (`eval/latency.py`): 240–330 bytes per memory including the FTS index; a deleted memory leaves a tombstone of keyed hashes only. The real set stored 12 memories from 30 conversations (0.4 per conversation), so at 30 conversations a month a user adds ≈ 12 memories ≈ 4 KB a month; 10,000 users ≈ 40 MB a month before deletions. Tombstones are never pruned (A7, open).
 
-**Not production-ready.** Unchanged limits: n is small everywhere; gold was written by us; one model run per configuration; SQLite file with the HMAC key in the same file; no lease on a crashed ingest's claim; production items in ARCHITECTURE §6 are designed, not built.
+**Not production-ready.** Unchanged limits: n is small everywhere; gold was written by us; one model run per configuration; production items in ARCHITECTURE §6 are designed, not built. (The in-file HMAC key and the lease-less claim listed here before are fixed in §14.)
+
+## 14. Hardening (ADR-21, ADR-22, ADR-23): crash-safe ingest, external key, deletion off the model
+
+Baseline `7cb6d70` (110 tests). Apple silicon laptop, Python 3.12, file-backed SQLite (`journal_mode=DELETE`, default `synchronous`), local qwen3:4b through Ollama for live numbers. Nothing was tuned on held-out data: the deletion grammar was written against invented phrasings (`tests/test_forget_requests.py`), never against h1–h4 or the replay sets.
+
+**Tests: 159 pass** (110 before; +3 key, +5 crash, +40 deletion requests, +1 topic-delete. No assertion removed or weakened: the six `test_topic_delete` tests were rewritten for the new flow (forget → reply → suggestion asked next turn → yes on the turn after), one `test_review` assertion now calls `parse_request` instead of the removed regex, and `test_processed_flag` uses claim tokens).
+
+**Regression: original replay eval identical.** All per-example failure records and every quality metric equal the baseline on both sets. Extraction (unchanged): real P 12/12, R 12/26 (F1 0.63); synthetic P 5/6, R 5/12. Sensitive leaks 0, deleted-fact leaks 0, isolation violations 0. Topic-deletion eval unchanged: 14/21 deleted at once, 18/21 if the user confirms every suggestion, false deletions 0/20, proposals 4/4, re-ingest leaks 0.
+
+**Deletion recognition (probe of 17 non-requests and 15 requests written for this round; dev data, not independent):**
+
+| | Before (`f71fbad`) | After |
+|---|---|---|
+| Non-requests treated as deletion requests | 14/17 | 0/17 |
+| … of which forget-everything (whole store deleted) | 2 | 0 |
+| Clear requests recognised | 14/15 | 15/15 |
+| User messages in the real + synthetic conversations (96) recognised as requests | 7 (all genuine) | the same 7 |
+
+Reproduced before the change on a 3-memory store: "never forget that I'm vegetarian" deleted *Is vegetarian*; "my grandma is starting to forget everything" deleted all three; "forget it, let's talk about something else" after "I moved to Leeds" deleted *Lives in Leeds*. After: nothing deleted in each case; the last one blocks the Leeds message from being learned and asks about the saved memory. Known misses (not recognised; nothing deleted): "I'd rather you didn't keep my address", "my address — please don't keep it".
+
+**Latency, memory work on the reply path** (`python -m eval.latency`; `memory_ms` = the whole of `handle_user_turn`: pending-proposal check, intent, deletion SQL and its commit, retrieval, formatting; 200 turns each):
+
+| Memories | Normal turn p50 / p95 | Forget turn p50 / p95 (deletes, commits) |
+|---|---|---|
+| 30 | 0.05 / 0.06 ms | 0.77 / 1.1 ms |
+| 300 | 0.08 / 0.09 ms | 2.1 / 2.7 ms |
+| 3,000 | 0.24 / 0.26 ms | 18 / 20 ms (linear scan) |
+| 10 topic-deletion cases, wall clock | — | 0.89 / 4.0 ms |
+
+No model call on any reply-path turn (asserted by `test_deletion_with_model_offline_is_within_budget`, which also runs with Ollama unreachable). **Same-topic suggestion, off the reply path**, live qwen3:4b, cache off, same 10 cases: 2.66 / 3.25 s p50/p95 (before this round the forget turn waited for it: 2.5 / 3.1 s total).
+
+**Under concurrent ingest writes** (`python -m eval.contention GAP`; another connection commits 6-row transactions with the done mark; 100 normal + 100 forget turns):
+
+| Writer | Normal p95 / max | Forget p95 / max | Forget turns failed |
+|---|---|---|---|
+| 1 commit/s (gap 1 s) | 1.0 / 2.1 ms | 8.3 / 18 ms | 0 |
+| ~17 commits/s (gap 50 ms), 2 runs | 1.1–1.6 / 1.9–2.2 ms | 8.6–13 / 14–18 ms | 0 |
+| back-to-back, ~1,240 commits/s | 42 / 464 ms | 5.28 / 5.30 s | **84 / 100** (`database is locked`) |
+
+SQLite has one writer and its busy wait is not fair: a writer that commits back-to-back starves a forget turn until the 5 s busy timeout, and the turn raises. It fails closed (nothing deleted, nothing reported as deleted; retrying works), but it is outside the latency budget. Real ingest commits once per conversation after a multi-second model call, so one host would need hundreds of concurrent workers to approach this. The fix is the production store (ARCHITECTURE §6: Postgres, row locks), not tuning SQLite.
+
+What the 300 ms claim covers: the memory layer's synchronous work above, on one host, with contention as measured. It does not include the reply model's generation, network, or process start, and fsync on macOS is not a full-device flush, so a durable-flush disk would add its commit latency to forget turns.
+
+**Crash recovery** (`tests/test_crash.py`, worker process killed with `os._exit(9)`, lease 0.3 s in the test, 600 s default): killed after claiming, during the model call, and after the first memory row was written (before commit). In all three: zero rows survive; a second worker is refused while the lease lives; after expiry it takes over, makes exactly one model call and stores each memory once; a third run is skipped. A worker whose lease was taken over gets `LostClaim` and commits nothing (one copy total). A write error rolls back all rows and releases the claim; the immediate retry succeeds.
+
+**Key handling** (`tests/test_guarantees.py`, demo run of `cli.py`): the database holds only `key_check`; restart with the same key keeps tombstones blocking re-learning; no key, unreadable file, non-hex, short key, or a different key → the store refuses to open (`memory store not opened: …`), nothing is generated. A legacy database with the key inside opens only with that key, which is then removed from the file. Rotation is not supported (ADR-23).
+
+**Cost and storage:** unchanged from §13 (assumptions: 30 conversations and 150 replies per user per month; local qwen3:4b ≈ $0.0003/user/month in reply-prompt tokens, $0.004–0.006 if extraction were bought from an API; ≈ 4 KB/user/month). Moving the suggestion off the reply path changes when it runs, not how often. New per-conversation storage: one `processed_conversations` row gains a lease timestamp and a 32-char token (~60 bytes).
+
+**Product code:** 1,140 → 1,352 lines (`memory/*.py`, `cli.py`).
