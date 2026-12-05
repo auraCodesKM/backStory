@@ -22,3 +22,5 @@ Copied unedited from `~/.claude/projects/-Users-kavinthakur-Desktop-useHarmony/`
 Round 2 (2026-12-05): the orchestrator file was re-copied and now includes the Gemini, prompt v4, topic-deletion and GitHub-delivery work. It ends at the moment of this copy; the final summary message is not in it. Key scan of all 14 files: 0 hits.
 
 Round 3 (2026-12-05, engineering audit and simplification): the orchestrator file was re-copied unedited; no new subagents or teammates were used. It ends at the moment of this copy. Key scan of all 14 files (the two credential values in `.env` plus common key patterns): 0 hits.
+
+Round 4 (2026-12-05, crash-safe ingest, external HMAC key, deletion off the model): the orchestrator file was re-copied unedited (byte-identical to the source at copy time); no subagents or teammates were used. It ends at the moment of this copy. Key scan of all 14 files and of the outgoing diff (the two credential values in `.env` plus common key patterns): 0 hits. The 64-hex strings `7e…`/`e7…` in tests and eval scripts are throwaway test keys, not credentials.
