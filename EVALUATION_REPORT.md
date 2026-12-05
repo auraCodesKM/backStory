@@ -137,7 +137,8 @@ All options are under the $0.02 target with margin. The memory block adds ≈ 61
 
 ## 11. Next, in order of expected gain
 
-1. Measure one cheap API extractor (`llm_json` swap) on both sets. The largest expected recall gain is here.
-2. A second extraction pass over "also …" follow-up turns, or per-turn extraction, aimed at the dominant loss pattern in §4.
-3. A location intent rule ("near me" → home_city) before considering embeddings.
-4. Production hardening per ARCHITECTURE §6.
+1. A hyperbole/venting admission guard, then re-test prompt v3 as default (ADR-16): the measured +8 recall items are available now.
+2. Measure one cheap API extractor (`llm_json` swap) on both sets.
+3. Topic deletion via a reply-model `forget` tool with confirmation (F-31 open).
+4. A location intent rule ("near me" → home_city) before considering embeddings.
+5. Production hardening per ARCHITECTURE §6.

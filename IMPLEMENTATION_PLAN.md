@@ -14,8 +14,10 @@ Budget rule from the brief: ≤ 6 h total. Research phase used ≈ 1.5 h (sessio
 | P6 model comparison | local only (1.7b / 4b / 8b); API models not run (no key) |
 | P7 retrieval A/B | DONE: EXP-05 |
 | System 1 (Jev, Laya) | DONE: ADR-15 |
-| Ablations | rules / slots runs scheduled last (P2 priority) |
-| README / EVALUATION_REPORT | final step |
+| Ablations | DONE: no-rules, no-slots, no-tags (EXP-06) |
+| Model / prompt comparison | DONE: 1.7b / 4b / 8b / 4b+v3 (EXP-04, ADR-16) |
+| Adversarial review | DONE: research/REVIEW.md → F-15..F-23 |
+| README / EVALUATION_REPORT | DONE |
 
 ## 0. Before code (10 min)
 

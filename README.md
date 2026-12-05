@@ -84,7 +84,9 @@ user turn ─► regex intent: view | opt-out | forget(→ resolver LLM) | none
 
 ## Honest limits
 
-- **Extraction recall is the bottleneck** (real set ≈ 0.46 with local qwen3:4b; precision 1.0). No API key was available, so cheap API models were not measured. Swapping the provider is one function (`llm_json`); then rerun `eval.score`.
+- **Extraction recall is the bottleneck** (real 12/26, synthetic 5/12 with local qwen3:4b; precision 12/12). Prompt v3 (`MEMORY_PROMPT=v3`) lifts recall to 20/26 and 9/12, but on unseen data it stored a hyperbole and a venting remark, so it is not the default (ADR-16). No API key was available, so cheap API models were not measured. Swapping the provider is one function (`llm_json`); then rerun `eval.score`.
+- **Rules are what keep it safe:** with them off, the same model leaked 4 sensitive memories and stored "always agree" (EXP-06).
+- Open: topic deletion when the forgotten fact shares no word with the request ("forget my band" left "gig on Saturday" under prompt v3; F-31).
 - 30 real conversations, 6 users: every number has a wide interval (Wilson 95% intervals are in the run JSON).
 - Gold was written by us; policy labels (e.g. "don't surface diabetes for dinner ideas") are choices, listed in EVALUATION_REPORT.
 - Keyword safety lists cannot be complete (F-20). Optional Jev check (ADR-15) is off by default for privacy.
