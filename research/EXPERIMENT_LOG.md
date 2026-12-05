@@ -121,3 +121,19 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 ## EXP-12 Deterministic text rules and child-name tombstones (COMPLETED)
 - **F-34 rules:** val2 FP 2 → 0 (v2) and 3 → 0 (v4), TP unchanged. **F-32:** blocks a child named in an earlier rejected memory.
 - **Regression:** original replay eval (`eval.score --set both`) metrics byte-identical before and after both changes; 91 tests pass.
+
+## EXP-13 Corpus v1: unseen-user evaluation set (COMPLETED)
+- 14 fictional users, 70 conversations, 708 labelled candidates (337 remember / 306 not / 65 ambiguous), 215 retrieval queries, 133 update and 76 deletion scenarios. User-level split fixed by a salted hash before any file was written: dev 4, tune 3, held-out 7 users (`eval/corpus/splits.json`, hashes in `eval/corpus/MANIFEST.json`).
+- Written by four LLM author agents from `eval/corpus/GUIDELINES.md`; not human-annotated; the planned blind second annotation was not run (usage limits). 10 planned users were never written. The implementing session never opened a held-out file; held-out output was read as aggregates only.
+- Evaluator: `eval/corpus/evaluate.py` (`e2e` = real pipeline, `oracle` = gold memories inserted, other users' memories in the same DB); user-level bootstrap CIs.
+
+## EXP-14 Deletion grammar and clearest-match rule (COMPLETED, ADOPTED: ADR-24)
+- Oracle (gold memories, no model). Dev: recall if confirmed 0.29 → 0.64, false deletions before confirmation 0 → 0. Tune: false deletions before confirmation 3 → 0. Old topic-deletion eval: immediate 14/21 → 9/21, after yes 14/21, false 0/20.
+
+## EXP-15 Enumerate-every-fact-first extraction (COMPLETED, REJECTED)
+- Same single call; schema gains `user_facts` before `memories` (`eval/corpus/variants.py`). Pilot on one dev user: recall 0.17 → 0.33.
+- Dev (4 users): recall 0.25 → 0.34 (95% CI of difference −0.02…+0.17), precision 0.91 → 0.83, re-learned after delete 0 → 3. Tune (3 users): recall 0.29 → 0.22, precision 0.81 → 0.71, R@5 0.12 → 0.07. Output tokens +60%.
+- **Decision:** rejected: the dev gain did not transfer to tune. Per-message extraction (one call per user message) was piloted on one dev user (recall 0.53, false admissions 0 → 18%, 7× input tokens) and not pursued.
+
+## EXP-16 Evidence for model labels; slot rules and tags; same-chat forget backstop (COMPLETED, ADOPTED: ADR-25)
+- Dev e2e, base (0dfcf38) → final: false deletions 2 → 0, re-learned after delete 1 → 0, sensitive rejection 0.94 → 1.00, R@5 0.15 → 0.22 (CI +0.02…+0.10), irrelevant injected share 0.46 → 0.51 (CI +0.01…+0.11), stale retrieval 0 → 0.10, update replace 2/10 → 1/10. Held-out: `research/RESULTS.md`.

@@ -522,13 +522,14 @@ def system(run: dict) -> dict[str, Any]:
     fturn = [x for r in us for x in r["forget_turn_ms"]]
     convs = [c for r in us for c in r["convs"]]
     model = [c["model_ms"] for c in convs if not c["cached"] and c["model_ms"]]
-    persist = [c["wall_ms"] - c["model_ms"] for c in convs]
+    # wall time minus model time, uncached calls only: a cached call's model_ms is the recorded latency, not this run's
+    persist = [c["wall_ms"] - c["model_ms"] for c in convs if not c["cached"]]
     tok = [c["tokens"] for c in convs]
     n_users = len(run["users"])
     return {"normal_turn_ms_p50_p95_p99": [pct(turn, .5), pct(turn, .95), pct(turn, .99)],
             "forget_turn_ms_p50_p95_p99": [pct(fturn, .5), pct(fturn, .95), pct(fturn, .99)],
             "ingest_model_ms_p50_p95 (uncached calls only)": [pct(model, .5), pct(model, .95), len(model)],
-            "ingest_persist_ms_p50_p95": [pct(persist, .5), pct(persist, .95)],
+            "ingest_persist_ms_p50_p95 (uncached calls only)": [pct(persist, .5), pct(persist, .95)],
             "model_calls_per_conversation": 1.0, "conversations": len(convs),
             "tokens_in_out_mean": [round(sum(t[0] for t in tok) / max(1, len(tok))),
                                    round(sum(t[1] for t in tok) / max(1, len(tok)))],
