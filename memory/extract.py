@@ -373,9 +373,16 @@ GENERIC = set("""prefer prefers preferred like likes liked want wants wanted lov
 used thing things stuff told said remember forget delete remove please also really always never""".split())
 
 
+# A topic word in the request covers memories of that sensitivity ("forget my health stuff" -> diabetes; s15).
+TOPIC_RE = {"health": re.compile(r"\b(health\w*|medical|medic\w*|condition|illness)\b", re.I),
+            "religion": re.compile(r"\b(relig\w*|faith|spiritual)\b", re.I)}
+
+
 def _overlap(m: Any, evidence: str) -> bool:
     if m is None:
         return False
+    if m.sensitivity in TOPIC_RE and TOPIC_RE[m.sensitivity].search(evidence):
+        return True
     stems = lambda t: {w[:5] for w in re.findall(r"[a-z0-9]+", t.lower())
                        if len(w) > 2 and w not in STOPWORDS and w not in GENERIC}
     return bool(stems(m.text + " " + m.tags) & stems(evidence))

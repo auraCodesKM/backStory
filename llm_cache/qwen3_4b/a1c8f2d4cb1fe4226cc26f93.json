@@ -1,0 +1,55 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Switches to kilometres for running",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "distance",
+     "km",
+     "metric"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 45
+   },
+   {
+    "text": "Wants to eat before a long run to prevent sugar crash",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "sugar",
+     "crash",
+     "diabetes",
+     "meal"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17071.292874985375,
+  "input_tokens": 1287,
+  "output_tokens": 298,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

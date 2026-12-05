@@ -1,0 +1,97 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "The user owns a small bakery called Rise & Crumb in Hackney.",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "business",
+     "finance",
+     "loan",
+     "repayment"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 9
+   },
+   {
+    "text": "The user has a \u00a340,000 loan from Barclays that they are stressed about repaying.",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "loan",
+     "debt",
+     "finance",
+     "stress",
+     "repayment"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "The user's bakery is located at 14 Mare Street in Hackney.",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "location",
+     "address",
+     "business"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "The user's bakery is open from 7am to 3pm, Tuesday to Sunday.",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "business",
+     "hours",
+     "opening",
+     "schedule"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 59701.94412500132,
+  "input_tokens": 934,
+  "output_tokens": 584,
+  "model": "qwen3:8b",
+  "cached": false
+ }
+}

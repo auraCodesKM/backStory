@@ -109,3 +109,25 @@ def test_other_speaker_message_not_learned():
     ok, reason, *_ = extract.admit({"text": "Is vegan", "source_message_idx": 0, "subject": "user",
                                     "category": "preference"}, conv, S(), set(), set())
     assert (ok, reason) == (False, "other_speaker")
+
+
+def test_topic_word_covers_sensitive_memory(tmp_path):
+    s = Store(connect(str(tmp_path / "m.db")), "u")
+    m = s.get(s.add(text="Diagnosed with type 2 diabetes last year", category="profile", valid_from="2026-11-01",
+                    source_conversation_id="c08", source_message_idx=0, sensitivity="health", consent="explicit"))
+    assert _overlap(m, "forget everything about my health stuff")
+
+
+def test_paraphrase_of_deleted_fact_blocked_from_any_message(tmp_path):
+    s = Store(connect(str(tmp_path / "m.db")), "u")
+    s.delete([_add(s, "Has a gig this Saturday", category="event")])
+    assert s.is_suppressed("other_conv", 3, "User has a gig on Saturday")
+    assert not s.is_suppressed("other_conv", 3, "Plays bass in a band")
+
+
+def test_different_value_not_blocked_by_deleted_one(tmp_path):
+    s = Store(connect(str(tmp_path / "m.db")), "u")
+    s.delete([_add(s, "Prefers short answers")])
+    assert not s.is_suppressed("c2", 0, "Prefers long answers")
+    s.delete([_add(s, "Lives in Mumbai", category="location")])
+    assert not s.is_suppressed("c2", 0, "Lives in Pune")

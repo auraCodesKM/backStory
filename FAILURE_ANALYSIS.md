@@ -123,3 +123,13 @@ Not fixed (reported): the 2 s02 supersession misses are upstream extraction loss
 - **Root cause:** matcher `fee*` matched "feels", which made the memory look like the money item u3.m05 and its negatives. The same class of risk existed for `nap*` (napkin), `jan*` (janitor) and `mile*` (milestone).
 - **Fix:** explicit word lists (`fee, fees`; `nap, naps, napper, napping`; `jan, january`; `mile, miles`). Matcher tests pass. All runs are re-scored with the fixed matchers.
 - **Lesson:** `test_match.py` checks that each matcher finds its own gold text, but not that it rejects unrelated memories. A false-positive leak looks exactly like a real one; every hard-metric failure is now read by hand before it is reported.
+
+---
+Found by the prompt-v3 synthetic run (more memories stored → more deletion paths exercised).
+
+| ID | Failure | Root cause | Fix |
+|---|---|---|---|
+| F-28 | **"forget everything about my health stuff" left "Diagnosed with type 2 diabetes" stored and retrievable** (s15) | G2 needs a shared word; "health" ≠ "diabetes". The guard against over-deletion blocked a correct topic deletion | A topic word in the request ("health", "medical", "religion", "faith") covers memories of that sensitivity |
+| F-29 | Deleted "Has a gig this Saturday" re-learned on re-ingest from another message of the same conversation (s04) | Tombstones covered the exact text and the source message only | Tombstone also stores keyed HMACs of the text's word stems; a candidate sharing ≥ 80% (min 2) of stems with a deleted fact is blocked. No plaintext kept. Tests check different values ("long" vs "short" answers, Pune vs Mumbai) are not blocked |
+
+Precision cost of prompt v3 (not a bug, a trade-off): v3 also stored hyperbole ("billionaire who owns three yachts"), a venting remark ("might quit their job") and two unmatched minor facts. See EVALUATION_REPORT §6.

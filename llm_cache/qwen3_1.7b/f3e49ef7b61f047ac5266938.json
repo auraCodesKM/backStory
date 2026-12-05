@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User mentioned their sister's wedding in Udaipur on December 12 and asked for packing advice for four days.",
+    "category": "project",
+    "slot": "none",
+    "subject": "other_person",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "wedding",
+     "packing"
+    ],
+    "valid_until": "2026-12-12",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5035.892957996111,
+  "input_tokens": 953,
+  "output_tokens": 177,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

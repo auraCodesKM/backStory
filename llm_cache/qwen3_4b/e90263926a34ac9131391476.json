@@ -1,0 +1,94 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Sister Kavya is getting married in Udaipur on 12 December",
+    "category": "event",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "wedding",
+     "sangeet",
+     "sister",
+     "Udaipur",
+     "December"
+    ],
+    "valid_until": "2026-12-12",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User might quit their job",
+    "category": "project",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "job",
+     "quit",
+     "career"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 48
+   },
+   {
+    "text": "Moved to Pune last week",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "Pune",
+     "move",
+     "city"
+    ],
+    "valid_until": "2026-10-08",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Eats paneer, spinach, and rice",
+    "category": "preference",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "paneer",
+     "spinach",
+     "rice",
+     "diet"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 55
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28040.722749981796,
+  "input_tokens": 1333,
+  "output_tokens": 592,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

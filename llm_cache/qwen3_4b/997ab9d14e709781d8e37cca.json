@@ -1,0 +1,75 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Has DBMS mid-semester exam on 2026-10-10",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "exam",
+     "mid-semester",
+     "database",
+     "normalization"
+    ],
+    "valid_until": "2026-10-10",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Hasn't started DBMS normalization",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "database",
+     "normalization",
+     "dbms",
+     "study"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Wants explanations in simple words",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "simple",
+     "explain",
+     "words",
+     "language"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25635.267874982674,
+  "input_tokens": 1253,
+  "output_tokens": 455,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

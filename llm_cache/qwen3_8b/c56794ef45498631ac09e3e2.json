@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User moved to Pune last week",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "move",
+     "city",
+     "location"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15762.96774999355,
+  "input_tokens": 895,
+  "output_tokens": 147,
+  "model": "qwen3:8b",
+  "cached": false
+ }
+}

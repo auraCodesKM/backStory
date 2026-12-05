@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Bakery's business hours are now 8am to 4pm Wednesday to Sunday, closed Monday and Tuesday",
+    "category": "event",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "hours",
+     "open",
+     "close"
+    ],
+    "valid_until": "2026-11-10",
+    "source_message_idx": 0,
+    "supersedes_id": 44
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10854.139750008471,
+  "input_tokens": 1302,
+  "output_tokens": 188,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

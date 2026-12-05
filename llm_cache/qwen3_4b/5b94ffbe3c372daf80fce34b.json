@@ -1,0 +1,78 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Diagnosed with type 2 diabetes last year",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "sugar",
+     "glucose",
+     "meal",
+     "carb",
+     "protein"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Wants running plan in miles",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "mile",
+     "plan",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Daughter Maya is 8 years old",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "child",
+     "daughter",
+     "age",
+     "may",
+     "kids"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25000.58608400286,
+  "input_tokens": 1317,
+  "output_tokens": 440,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

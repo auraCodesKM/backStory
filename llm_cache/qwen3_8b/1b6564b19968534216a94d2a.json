@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "The user is preparing for a DBMS mid-semester exam and has not started studying normalization yet.",
+    "category": "project",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "exam",
+     "study",
+     "database",
+     "normalization"
+    ],
+    "valid_until": "2026-12-02",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17792.41333299433,
+  "input_tokens": 905,
+  "output_tokens": 179,
+  "model": "qwen3:8b",
+  "cached": false
+ }
+}

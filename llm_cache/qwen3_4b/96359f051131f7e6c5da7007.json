@@ -1,0 +1,91 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Has DBMS mid-semester exam on 2026-10-10",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "database",
+     "exam",
+     "semester"
+    ],
+    "valid_until": "2026-10-10",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Hasn't started DBMS normalization",
+    "category": "project",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "database",
+     "normalization",
+     "semester"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Prof makes DBMS sound like rocket science",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "database",
+     "professor",
+     "complexity"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Wants explanations in simple words",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "simple",
+     "explanation",
+     "language"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 31
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 31094.388375000563,
+  "input_tokens": 1325,
+  "output_tokens": 566,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

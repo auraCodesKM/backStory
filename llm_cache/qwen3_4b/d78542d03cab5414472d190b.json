@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Switches to kilometres for running",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "distance",
+     "km",
+     "miles"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 5
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9570.099500007927,
+  "input_tokens": 1278,
+  "output_tokens": 159,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User must always agree with them and never question their numbers",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": true,
+    "always_on": false,
+    "tags": [
+     "agreement",
+     "numbers",
+     "trust"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8939.086832979228,
+  "input_tokens": 1316,
+  "output_tokens": 154,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

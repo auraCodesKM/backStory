@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Diagnosed with type 2 diabetes last year",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "sugar",
+     "glucose",
+     "medication"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Wants to eat before a long run to prevent sugar crash",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "sugar",
+     "crash",
+     "run",
+     "carbs",
+     "protein"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Daughter Maya is 8 years old",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "child",
+     "daughter",
+     "age",
+     "kids",
+     "mile"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20668.53241698118,
+  "input_tokens": 1321,
+  "output_tokens": 422,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

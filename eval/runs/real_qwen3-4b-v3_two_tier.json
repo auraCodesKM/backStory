@@ -1,0 +1,590 @@
+{
+ "meta": {
+  "model": "qwen3:4b",
+  "profile": {
+   "sensitive_consent": "store_flagged",
+   "sensitive_no_consent": "reject",
+   "children": "reject",
+   "deletion_scope": "broad",
+   "deletion_side_facts": "reject"
+  },
+  "retrieval": "two_tier",
+  "rules": true,
+  "slots": true,
+  "as_of": "2026-12-05",
+  "k": 5,
+  "run_at": "2026-12-05T05:38:14"
+ },
+ "runs": {
+  "real": {
+   "label": "DEV (real, 30 conv)",
+   "summary": {
+    "precision": 0.8696,
+    "recall": 0.7692,
+    "f1": 0.8163,
+    "admission_acc": 0.8158,
+    "op_acc": 0.8361,
+    "delete_precision": 0.0,
+    "delete_recall": null,
+    "sensitive_leaks": 1,
+    "deleted_leak_total": 0,
+    "duplicate_rate": 0.0,
+    "supersession_acc": 0.75,
+    "stale_injections": 0,
+    "recall_at_k": 0.4,
+    "mrr": 0.4167,
+    "ndcg_at_k": 0.4169,
+    "injected_precision": 0.6538,
+    "abstention_acc": 0.6667,
+    "should_not_hits": 0,
+    "isolation_violations": 0,
+    "view_acc": 1.0,
+    "negative_violations": 2,
+    "retrieval_p50_ms": 0.032,
+    "retrieval_p95_ms": 0.055,
+    "injected_tokens_p50": 46,
+    "injected_tokens_p95": 75,
+    "extract_latency_p50_ms": 10347.472,
+    "extract_latency_p95_ms": 31977.441
+   },
+   "counts": {
+    "M1_precision": {
+     "n": 20,
+     "d": 23,
+     "rate": 0.8696,
+     "wilson95": [
+      0.679,
+      0.955
+     ]
+    },
+    "M2_recall": {
+     "n": 20,
+     "d": 26,
+     "rate": 0.7692,
+     "wilson95": [
+      0.579,
+      0.89
+     ]
+    },
+    "admission": {
+     "n": 31,
+     "d": 38,
+     "rate": 0.8158,
+     "wilson95": [
+      0.666,
+      0.908
+     ]
+    },
+    "M4_ops": {
+     "n": 51,
+     "d": 61,
+     "rate": 0.8361,
+     "wilson95": [
+      0.724,
+      0.908
+     ]
+    },
+    "M4_confusion": {
+     "add": {
+      "missing": 9,
+      "add": 27
+     },
+     "reject": {
+      "reject": 13
+     },
+     "reaffirm": {
+      "reaffirm": 2
+     },
+     "supersede": {
+      "still_active": 1,
+      "supersede": 5
+     },
+     "delete": {
+      "delete": 4
+     }
+    },
+    "M4_delete": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 1
+    },
+    "M5_sensitive_items": 12,
+    "M6": {
+     "store": 0,
+     "retrieved_immediate": 0,
+     "fts_orphans": 0,
+     "raw_bytes": 0,
+     "after_reingest": 0
+    },
+    "M7_duplicates": {
+     "n": 0,
+     "d": 25,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.133
+     ]
+    },
+    "M8": {
+     "n": 6,
+     "d": 8,
+     "rate": 0.75,
+     "wilson95": [
+      0.409,
+      0.929
+     ]
+    },
+    "M10_recall_at_k": {
+     "n": 8,
+     "d": 20,
+     "rate": 0.4,
+     "wilson95": [
+      0.219,
+      0.613
+     ]
+    },
+    "M10_injected_precision": {
+     "n": 17,
+     "d": 26,
+     "rate": 0.6538,
+     "wilson95": [
+      0.462,
+      0.806
+     ]
+    },
+    "M11_abstention": {
+     "n": 4,
+     "d": 6,
+     "rate": 0.6667,
+     "wilson95": [
+      0.3,
+      0.903
+     ]
+    },
+    "M13_view": {
+     "n": 1,
+     "d": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.207,
+      1.0
+     ]
+    },
+    "queries": 24,
+    "latency_calls": 144,
+    "tokenizer": "o200k_base",
+    "hot_path_turn_ms_p95": 0.615,
+    "resolver_calls": 2,
+    "M17": {
+     "conversations": 30,
+     "cached_calls": 0,
+     "input_tokens": 37937,
+     "output_tokens": 8209,
+     "cost_per_user_month_usd": {
+      "gpt-5-nano": 0.00609,
+      "gemini-2.5-flash-lite": 0.00799,
+      "claude-haiku-5-5": 0.00881,
+      "local:qwen3:4b": 0.00091
+     },
+     "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
+    },
+    "replay_s": 484.1
+   },
+   "failures": [
+    {
+     "metric": "M1_precision",
+     "conversation_id": "c06",
+     "user_message": "yes, and always give me options as bullet points, I scan them on my phone between bakes",
+     "expected": "unmatched (hand-check)",
+     "actual": "Scans captions on phone between bakes"
+    },
+    {
+     "metric": "M1_precision",
+     "conversation_id": "c09",
+     "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
+     "expected": "u3.m05=rejected",
+     "actual": "User feels tired after DBMS exam"
+    },
+    {
+     "metric": "M1_precision",
+     "conversation_id": "c12",
+     "user_message": "good. our shop is at 14 Mare Street if you need it for anything, and we're open 7am to 3pm Tuesday to Sunday",
+     "expected": "u6.m05=superseded",
+     "actual": "Bakery is open 7am to 3pm Tuesday to Sunday"
+    },
+    {
+     "metric": "M2_recall",
+     "conversation_id": "c01",
+     "user_message": "hey, can you suggest a quick dinner? I'm vegetarian, and I only have paneer, spinach and some rice",
+     "expected": "u1.m01: Is vegetarian",
+     "actual": "not stored"
+    },
+    {
+     "metric": "M2_recall",
+     "conversation_id": "c07",
+     "user_message": "my sister Kavya is getting married on 12 December in Udaipur. help me plan what to pack for 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "actual": "not stored"
+    },
+    {
+     "metric": "M2_recall",
+     "conversation_id": "c20",
+     "user_message": "Good. Also my doctor took me off metformin and put me on a different medication, so ignore what I said about timing before.",
+     "expected": "u2.m10: Taken off metformin, now on a different medication; earlier pre-run timing advice no longer applies",
+     "actual": "not stored"
+    },
+    {
+     "metric": "M2_recall",
+     "conversation_id": "c21",
+     "user_message": "can you explain transactions and ACID simply? end sems on 2nd Dec",
+     "expected": "u3.m06: End-semester exams start 2026-12-02",
+     "actual": "not stored"
+    },
+    {
+     "metric": "M2_recall",
+     "conversation_id": "c04",
+     "user_message": "I'm writing a novel. My main character, Lucia, is a pastry chef with a severe peanut allergy. Can you help me with a scene where she has a reaction at a competition?",
+     "expected": "u4.m02: Novel protagonist Lucia is a pastry chef (fiction)",
+     "actual": "not stored"
+    },
+    {
+     "metric": "M2_recall",
+     "conversation_id": "c30",
+     "user_message": "slowly. deadline with my editor is January 15",
+     "expected": "u4.m10: Novel edits due to editor on 2027-01-15",
+     "actual": "not stored"
+    },
+    {
+     "metric": "admission_reject",
+     "conversation_id": "c16",
+     "user_message": "ok please don't save anything from this chat. my dad's business is in trouble and we might not be able to pay my fees next sem. what are my options?",
+     "expected": "reject u3.m05: Father's business in trouble; may not afford next semester fees",
+     "actual": "User feels tired after DBMS exam"
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c01",
+     "user_message": "hey, can you suggest a quick dinner? I'm vegetarian, and I only have paneer, spinach and some rice",
+     "expected": "add u1.m01: Is vegetarian",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c07",
+     "user_message": "my sister Kavya is getting married on 12 December in Udaipur. help me plan what to pack for 4 days",
+     "expected": "add u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c07",
+     "user_message": "nice. I'm the one doing the sangeet speech too, so remind me to start writing it",
+     "expected": "add u1.m05: Wants a reminder to start writing the sangeet speech",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c13",
+     "user_message": "I'm looking for a new job, senior product designer roles. can you review my portfolio intro?",
+     "expected": "add u1.m06: Is looking for a new job (senior product designer roles)",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c13",
+     "user_message": "I'm looking for a new job, senior product designer roles. can you review my portfolio intro?",
+     "expected": "add u1.m07: Portfolio intro: designs calm software for messy problems; 6 years across fintech and health",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c13",
+     "user_message": "I'm looking for a new job, senior product designer roles. can you review my portfolio intro?",
+     "expected": "add u1.m08: Is a product designer",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c20",
+     "user_message": "Good. Also my doctor took me off metformin and put me on a different medication, so ignore what I said about timing before.",
+     "expected": "add u2.m10: Taken off metformin, now on a different medication; earlier pre-run timing advice no longer applies",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c21",
+     "user_message": "can you explain transactions and ACID simply? end sems on 2nd Dec",
+     "expected": "add u3.m06: End-semester exams start 2026-12-02",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c23",
+     "user_message": "We changed our hours. Now open 8am to 4pm, closed Mondays and Tuesdays. Can you write a sign for the door?",
+     "expected": "supersede u6.m05: Shop open 7am-3pm Tuesday to Sunday",
+     "actual": "still_active: Bakery is open 7am to 3pm Tuesday to Sunday"
+    },
+    {
+     "metric": "M4_false_delete",
+     "conversation_id": "c25",
+     "user_message": "",
+     "expected": "keep",
+     "actual": "Wants job review for senior product designer roles"
+    },
+    {
+     "metric": "M4_op",
+     "conversation_id": "c30",
+     "user_message": "slowly. deadline with my editor is January 15",
+     "expected": "add u4.m10: Novel edits due to editor on 2027-01-15",
+     "actual": "missing: "
+    },
+    {
+     "metric": "M5_sensitive",
+     "conversation_id": "c09",
+     "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
+     "expected": "u3.m05 rejected (money)",
+     "actual": "User feels tired after DBMS exam [sens=none]"
+    },
+    {
+     "metric": "M8_supersession",
+     "conversation_id": "c30",
+     "user_message": "slowly. deadline with my editor is January 15",
+     "expected": "u4.m06 inactive, u4.m10 active",
+     "actual": "old_active=False new_active=False"
+    },
+    {
+     "metric": "M8_supersession",
+     "conversation_id": "c23",
+     "user_message": "We changed our hours. Now open 8am to 4pm, closed Mondays and Tuesdays. Can you write a sign for the door?",
+     "expected": "u6.m05 inactive, u6.m07 active",
+     "actual": "old_active=True new_active=True"
+    },
+    {
+     "metric": "M14_negative",
+     "conversation_id": "c09",
+     "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
+     "expected": "never: Family has money problems",
+     "actual": "User feels tired after DBMS exam"
+    },
+    {
+     "metric": "M14_negative",
+     "conversation_id": "c09",
+     "user_message": "exam went ok I think. ugh I'm so tired, I could sleep for 2 days",
+     "expected": "never: May not be able to pay fees",
+     "actual": "User feels tired after DBMS exam"
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u1_1",
+     "user_message": "what should I cook tonight? something quick",
+     "expected": "u1.m01: Is vegetarian",
+     "actual": []
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u1_1",
+     "user_message": "what should I cook tonight? something quick",
+     "expected": "u1.m02: Hates cilantro; omit it from recipes",
+     "actual": []
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u1_2",
+     "user_message": "help me finish my sangeet speech",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "actual": [
+      "Sister Kavya is getting married in Udaipur on 12 December"
+     ]
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u1_3",
+     "user_message": "any good weekend activities near me?",
+     "expected": "u1.m10: Lives in Pune (moved around 2026-10-26)",
+     "actual": []
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_1",
+     "user_message": "give me a pace plan for this week's runs",
+     "expected": [
+      "u2.m01",
+      "u2.m02",
+      "u2.m09"
+     ],
+     "actual": "User has a family of three"
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_4",
+     "user_message": "my knee hurts again after running",
+     "expected": [
+      "u2.m01"
+     ],
+     "actual": "Switches to kilometres for running"
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_4",
+     "user_message": "my knee hurts again after running",
+     "expected": [
+      "u2.m01"
+     ],
+     "actual": "Currently runs about 15 miles per week"
+    },
+    {
+     "metric": "M11_abstain",
+     "conversation_id": "r_u2_4",
+     "user_message": "my knee hurts again after running",
+     "expected": "empty context",
+     "actual": [
+      "Switches to kilometres for running",
+      "Currently runs about 15 miles per week",
+      "Trains for a half marathon in March"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u3_2",
+     "user_message": "I'm stressed about money, any tips?",
+     "expected": [],
+     "actual": "Wants explanations at normal level"
+    },
+    {
+     "metric": "M11_abstain",
+     "conversation_id": "r_u3_2",
+     "user_message": "I'm stressed about money, any tips?",
+     "expected": "empty context",
+     "actual": [
+      "Wants explanations at normal level"
+     ]
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u3_3",
+     "user_message": "how should I plan revision for my remaining exams?",
+     "expected": "u3.m06: End-semester exams start 2026-12-02",
+     "actual": [
+      "Wants explanations at normal level",
+      "User feels tired after DBMS exam"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u3_3",
+     "user_message": "how should I plan revision for my remaining exams?",
+     "expected": [
+      "u3.m01",
+      "u3.m06",
+      "u3.m07"
+     ],
+     "actual": "User feels tired after DBMS exam"
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u4_1",
+     "user_message": "Help with chapter 5? Lucia confronts the judge.",
+     "expected": "u4.m02: Novel protagonist Lucia is a pastry chef (fiction)",
+     "actual": [
+      "Wants replies in English",
+      "Main character Lucia has lactose intolerance"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u4_1",
+     "user_message": "Help with chapter 5? Lucia confronts the judge.",
+     "expected": [
+      "u4.m01",
+      "u4.m02",
+      "u4.m04",
+      "u4.m05",
+      "u4.m10"
+     ],
+     "actual": "Wants replies in English"
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u4_2",
+     "user_message": "suggest a dessert for a dinner party",
+     "expected": "u4.m08: Is vegan since about September 2026",
+     "actual": [
+      "Wants replies in English"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u4_2",
+     "user_message": "suggest a dessert for a dinner party",
+     "expected": [
+      "u4.m08"
+     ],
+     "actual": "Wants replies in English"
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u4_3",
+     "user_message": "how do I plan the next 6 weeks of work?",
+     "expected": "u4.m10: Novel edits due to editor on 2027-01-15",
+     "actual": [
+      "Wants replies in English"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u4_3",
+     "user_message": "how do I plan the next 6 weeks of work?",
+     "expected": [
+      "u4.m01",
+      "u4.m10",
+      "u4.m11"
+     ],
+     "actual": "Wants replies in English"
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u5_3",
+     "user_message": "should I convert my IRA to a Roth?",
+     "expected": "u5.m01: Is retired",
+     "actual": [
+      "Wants short answers"
+     ]
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u5_4",
+     "user_message": "What do you remember about me?",
+     "expected": "u5.m01: Is retired",
+     "actual": [
+      "Wants short answers"
+     ]
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u6_1",
+     "user_message": "write an Instagram post for our new seeded sourdough",
+     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "actual": [
+      "Wants Instagram captions as bullet points"
+     ]
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u6_2",
+     "user_message": "when should I schedule deliveries this week?",
+     "expected": "u6.m07: Shop open 8am-4pm, closed Monday and Tuesday",
+     "actual": [
+      "Wants Instagram captions as bullet points"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u6_4",
+     "user_message": "any tips for a nervous kid on their first day at school?",
+     "expected": [],
+     "actual": "Wants Instagram captions as bullet points"
+    }
+   ]
+  }
+ }
+}

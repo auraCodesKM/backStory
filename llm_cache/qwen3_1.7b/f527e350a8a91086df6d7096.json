@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User asked about the difference between Roth and traditional IRAs",
+    "category": "project",
+    "slot": "answer_format",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "finance",
+     "retirement"
+    ],
+    "valid_until": "2027-10-05",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4631.318083003862,
+  "input_tokens": 896,
+  "output_tokens": 163,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

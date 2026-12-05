@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "Hi, this is Emiko, Kenji's wife, I'm using his account.",
+    "target_ids": [
+     5
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User mentioned a 6-year-old grandson named Hiro who loves dinosaurs and asked for a gift recommendation.",
+    "category": "project",
+    "slot": "answer_format",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "gift",
+     "dinosaurs",
+     "child"
+    ],
+    "valid_until": "2027-03",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5963.238333002664,
+  "input_tokens": 896,
+  "output_tokens": 213,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

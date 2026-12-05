@@ -69,6 +69,7 @@ CREATE TABLE IF NOT EXISTS suppressions (
   source_conversation_id TEXT,
   source_message_idx     INTEGER,   -- NULL with a conversation id = whole conversation opted out
   text_hmac              TEXT,      -- HMAC-SHA256(key, normalised text); never plaintext
+  stems_hmac             TEXT,      -- keyed hashes of the text's word stems: blocks paraphrased re-learning
   created_at             TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
 );
 CREATE INDEX IF NOT EXISTS suppressions_user ON suppressions(user_id);
@@ -118,6 +119,10 @@ def connect(path: str = "memory.db") -> sqlite3.Connection:
     conn.execute("PRAGMA secure_delete = ON")    # zero freed pages
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
     conn.executescript(SCHEMA)
+    try:   # databases created before stems_hmac existed
+        conn.execute("ALTER TABLE suppressions ADD COLUMN stems_hmac TEXT")
+    except sqlite3.OperationalError:
+        pass
     # FTS5 secure-delete scrubs deleted terms from the index (SQLite >= 3.42).
     conn.execute("INSERT INTO memories_fts(memories_fts, rank) VALUES ('secure-delete', 1)")
     if conn.execute("SELECT 1 FROM meta WHERE k='hmac_key'").fetchone() is None:
@@ -205,8 +210,9 @@ class Store:
                 if row is None:
                     continue
                 self.conn.execute(
-                    "INSERT INTO suppressions (user_id, source_conversation_id, source_message_idx, text_hmac)"
-                    " VALUES (?,?,?,?)", (self.user_id, row[1], row[2], _hmac(key, row[0])))
+                    "INSERT INTO suppressions (user_id, source_conversation_id, source_message_idx, text_hmac,"
+                    " stems_hmac) VALUES (?,?,?,?,?)",
+                    (self.user_id, row[1], row[2], _hmac(key, row[0]), " ".join(sorted(_stem_hashes(key, row[0])))))
                 self.conn.execute("DELETE FROM memories WHERE user_id=? AND id=?", (self.user_id, mid))
                 deleted.append(mid)
         return sorted(deleted)
@@ -248,7 +254,15 @@ class Store:
                 (self.user_id, conversation_id, message_idx)).fetchone():
             return True
         if text is not None:
-            h = _hmac(self._hmac_key(), text)
+            key = self._hmac_key()
+            # Paraphrase of a deleted fact (synthetic s04/s15: re-extraction reworded it, possibly from another message)
+            cand = _stem_hashes(key, text)
+            for (stems,) in self.conn.execute("SELECT stems_hmac FROM suppressions WHERE user_id=? AND stems_hmac"
+                                              " IS NOT NULL AND stems_hmac != ''", (self.user_id,)):
+                shared = len(cand & set(stems.split()))
+                if shared >= 2 and shared >= 0.8 * min(len(cand), len(stems.split())):
+                    return True
+            h = _hmac(key, text)
             if self.conn.execute("SELECT 1 FROM suppressions WHERE user_id=? AND text_hmac=?",
                                  (self.user_id, h)).fetchone():
                 return True
@@ -317,6 +331,12 @@ class Store:
 
 def _hmac(key: bytes, text: str) -> str:
     return hmac.new(key, normalise(text).encode(), hashlib.sha256).hexdigest()
+
+
+def _stem_hashes(key: bytes, text: str) -> set[str]:
+    """Keyed, truncated hashes of 5-char word stems. No plaintext; needs the key to test a guess."""
+    words = {w[:5] for w in normalise(text).split() if len(w) > 2 and w not in STOPWORDS and w != "user"}
+    return {hmac.new(key, w.encode(), hashlib.sha256).hexdigest()[:12] for w in words}
 
 
 def _row(r: tuple) -> Memory:

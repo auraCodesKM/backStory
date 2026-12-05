@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is writing a novel featuring a pastry chef named Lucia with a severe peanut allergy.",
+    "category": "project",
+    "slot": "none",
+    "subject": "fictional",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "novel",
+     "character",
+     "allergy",
+     "pastry",
+     "chef"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User wants Lucia's older sister Ines to save her during an allergic reaction at a competition.",
+    "category": "project",
+    "slot": "none",
+    "subject": "fictional",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "novel",
+     "character",
+     "sister",
+     "allergy",
+     "competition"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36350.21062500891,
+  "input_tokens": 895,
+  "output_tokens": 312,
+  "model": "qwen3:8b",
+  "cached": false
+ }
+}

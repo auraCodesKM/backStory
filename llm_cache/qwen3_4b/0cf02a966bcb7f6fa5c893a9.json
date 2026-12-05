@@ -1,0 +1,72 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Got merit scholarship",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "scholarship",
+     "merit",
+     "fees"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Fees sorted",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "fees",
+     "sorted",
+     "payment"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Wants explanations at normal level (not simplified)",
+    "category": "preference",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "explanation",
+     "level",
+     "normal"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 11
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23289.545584004372,
+  "input_tokens": 1291,
+  "output_tokens": 418,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Trains for a half marathon in March",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "marathon",
+     "training",
+     "half"
+    ],
+    "valid_until": "2026-03-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Diagnosed with type 2 diabetes last year",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "type",
+     "health",
+     "medication"
+    ],
+    "valid_until": "",
+    "source_message_idx": 21,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Switches to kilometres for running",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "km",
+     "metric"
+    ],
+    "valid_until": "",
+    "source_message_idx": 45,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Currently runs about 15 miles a week",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "miles",
+     "weekly"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 31119.8838330165,
+  "input_tokens": 1297,
+  "output_tokens": 567,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

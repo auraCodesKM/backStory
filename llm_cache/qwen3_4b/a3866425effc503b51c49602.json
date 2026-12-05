@@ -1,0 +1,134 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Trains for a half marathon in March",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "half marathon",
+     "training",
+     "run",
+     "plan"
+    ],
+    "valid_until": "2026-03-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Currently runs about 15 miles per week",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "miles",
+     "weekly",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Diagnosed with type 2 diabetes last year",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "type 2",
+     "health",
+     "management"
+    ],
+    "valid_until": "",
+    "source_message_idx": 18,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Has a family of three",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "family",
+     "children",
+     "household"
+    ],
+    "valid_until": "",
+    "source_message_idx": 26,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Switches to kilometres for running",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "kilometres",
+     "metric",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 30,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Wants running plan in miles",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "miles",
+     "plan",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 46544.55020799651,
+  "input_tokens": 1331,
+  "output_tokens": 797,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

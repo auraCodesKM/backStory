@@ -1,0 +1,55 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User switches to kilometres for running",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "distance",
+     "km",
+     "metric"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 30
+   },
+   {
+    "text": "User wants running plan in miles",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "plan",
+     "miles",
+     "imperial"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 34
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16742.732749989955,
+  "input_tokens": 1315,
+  "output_tokens": 296,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

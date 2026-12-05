@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "user",
+    "target_ids": [
+     8
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User mentioned they were diagnosed with type 2 diabetes last year and are seeking dietary advice for long runs.",
+    "category": "project",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "diet",
+     "exercise"
+    ],
+    "valid_until": "2027-03",
+    "source_message_idx": 1,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5456.287416018313,
+  "input_tokens": 889,
+  "output_tokens": 211,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

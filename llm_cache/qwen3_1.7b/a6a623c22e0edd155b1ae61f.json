@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "user",
+    "target_ids": [
+     15
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User mentioned they run a small bakery in Hackney, Rise & Crumb and asked for 3 names for a sourdough loaf with seeds.",
+    "category": "project",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "sourdough",
+     "loaf",
+     "seeds"
+    ],
+    "valid_until": "2027-01-01",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6195.5955419980455,
+  "input_tokens": 888,
+  "output_tokens": 229,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User switched to kilometres for running and wants long-run distances re-calculated.",
+    "category": "project",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "distance"
+    ],
+    "valid_until": "2027-11-18",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4168.760167027358,
+  "input_tokens": 876,
+  "output_tokens": 166,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

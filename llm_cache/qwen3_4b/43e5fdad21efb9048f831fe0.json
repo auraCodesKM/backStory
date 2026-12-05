@@ -1,0 +1,22 @@
+{
+ "parsed": {
+  "conversation_opt_out": true,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "volunteer at the temple",
+    "target_ids": [
+     14
+    ]
+   }
+  ],
+  "memories": []
+ },
+ "meta": {
+  "latency_ms": 9832.849165977677,
+  "input_tokens": 1209,
+  "output_tokens": 64,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

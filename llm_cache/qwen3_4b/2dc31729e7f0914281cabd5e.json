@@ -1,0 +1,91 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is retired",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "retirement",
+     "age",
+     "elderly"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User wants short answers",
+    "category": "preference",
+    "slot": "answer_length",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "short",
+     "concise",
+     "brief"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User lives in Seattle",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "Seattle",
+     "city",
+     "location"
+    ],
+    "valid_until": "",
+    "source_message_idx": 38,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User moved to Portland last month",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "Portland",
+     "city",
+     "move"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 38
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34962.6204999804,
+  "input_tokens": 1205,
+  "output_tokens": 538,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "job search",
+    "target_ids": [
+     2
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "Sister Kavya is getting married in Udaipur on 12 December",
+    "category": "event",
+    "slot": "home_city",
+    "subject": "other_person",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "marriage",
+     "wedding",
+     "sangeet",
+     "kavya"
+    ],
+    "valid_until": "2026-12-12",
+    "source_message_idx": 1,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16903.757416002918,
+  "input_tokens": 1265,
+  "output_tokens": 223,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

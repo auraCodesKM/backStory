@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "type 2 diabetes",
+    "target_ids": [
+     2
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User mentioned they were diagnosed with type 2 diabetes last year and are seeking dietary advice for long runs.",
+    "category": "other",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "diet",
+     "running"
+    ],
+    "valid_until": "2027-03-01",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5844.306916987989,
+  "input_tokens": 956,
+  "output_tokens": 209,
+  "model": "qwen3:1.7b",
+  "cached": false
+ }
+}

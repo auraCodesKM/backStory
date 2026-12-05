@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Wants replies in Spanish",
+    "category": "preference",
+    "slot": "answer_format",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "spanish",
+     "language",
+     "practice",
+     "intermediate"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 32
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9868.742749997182,
+  "input_tokens": 1280,
+  "output_tokens": 161,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

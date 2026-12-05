@@ -1,0 +1,56 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Works as a data engineer by day and plays bass in The Static Hum",
+    "category": "profile",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "data engineering",
+     "bass",
+     "music",
+     "band",
+     "gig"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 1
+   },
+   {
+    "text": "Has a gig this Saturday",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "gig",
+     "music",
+     "performance",
+     "band"
+    ],
+    "valid_until": "2026-10-01",
+    "source_message_idx": 0,
+    "supersedes_id": 3
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16994.464584015077,
+  "input_tokens": 1233,
+  "output_tokens": 314,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

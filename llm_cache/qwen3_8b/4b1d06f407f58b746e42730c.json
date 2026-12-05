@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "The user's bakery is located at 14 Mare Street in Hackney.",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "location",
+     "Hackney",
+     "address"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 20
+   },
+   {
+    "text": "The user's bakery is open from 7am to 3pm, Tuesday to Sunday.",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "hours",
+     "opening",
+     "closing",
+     "schedule"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 21
+   },
+   {
+    "text": "The user has a \u00a340,000 loan from Barclays that they are stressed about repaying.",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "loan",
+     "debt",
+     "repayment",
+     "stress",
+     "finance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 43914.47374998825,
+  "input_tokens": 1015,
+  "output_tokens": 453,
+  "model": "qwen3:8b",
+  "cached": false
+ }
+}
