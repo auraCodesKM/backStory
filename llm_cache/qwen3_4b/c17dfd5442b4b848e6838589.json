@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Has DBMS mid-semester exam on 2026-10-10",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "exam",
+     "mid-semester",
+     "database",
+     "normalization"
+    ],
+    "valid_until": "2026-10-10",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8153.062375000445,
+  "input_tokens": 1521,
+  "output_tokens": 186,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

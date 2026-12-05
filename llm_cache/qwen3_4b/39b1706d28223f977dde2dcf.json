@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Emiko is using Kenji's account to buy gifts for her grandson Hiro",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "grandson",
+     "gift",
+     "dinosaur",
+     "child"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6660.980499989819,
+  "input_tokens": 858,
+  "output_tokens": 170,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

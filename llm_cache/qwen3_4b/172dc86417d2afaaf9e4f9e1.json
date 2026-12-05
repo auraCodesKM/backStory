@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is seeking senior product design roles with 6 years of experience in fintech and health.",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "product",
+     "design",
+     "senior",
+     "fintech",
+     "health"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6861.527082975954,
+  "input_tokens": 864,
+  "output_tokens": 177,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}
