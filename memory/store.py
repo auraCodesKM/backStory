@@ -10,10 +10,13 @@ import hashlib
 import hmac
 import os
 import re
+import secrets
 import sqlite3
+import time
+from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable, Literal
+from typing import Iterable, Iterator, Literal
 
 CATEGORIES = ("preference", "profile", "location", "relationship", "goal",
               "task", "event", "project", "other")
@@ -88,9 +91,12 @@ CREATE TABLE IF NOT EXISTS pending_deletions (
   PRIMARY KEY (user_id, memory_id)
 );
 
--- Conversations learned from, or being learned from: the row is the claim that makes ingest run once.
+-- Ingest claims. 'claimed' = a worker holds it until lease_until (epoch s); an expired claim can be taken over.
+-- 'done' is written in the same transaction as the memories, so a crash leaves either both or neither.
 CREATE TABLE IF NOT EXISTS processed_conversations (
   user_id TEXT NOT NULL, conversation_id TEXT NOT NULL,
+  state TEXT NOT NULL DEFAULT 'done' CHECK (state IN ('claimed','done')),
+  lease_until REAL, token TEXT,
   PRIMARY KEY (user_id, conversation_id)
 );
 """
@@ -104,6 +110,14 @@ give make tell know think help let im ive id dont cant wont ok okay yeah new goo
 _NOT_NAMES = set("""monday tuesday wednesday thursday friday saturday sunday mondays tuesdays wednesdays thursdays
 fridays saturdays sundays january february march april may june july august september october november december
 user""".split())
+
+class LostClaim(RuntimeError):
+    """This worker's ingest lease expired and another worker took the conversation over."""
+
+
+# Longer than the model timeout (300 s) plus persistence, so a live worker never loses its claim.
+LEASE_S = float(os.environ.get("MEMORY_INGEST_LEASE_S", "600"))
+
 
 class Suppressed(ValueError):
     """Refused write: the fact was deleted by the user, or its source message or conversation is blocked."""
@@ -172,14 +186,17 @@ def connect(path: str = "memory.db", key: bytes | None = None) -> sqlite3.Connec
     """Open the store. Fails (KeyConfigError) before touching data if the key is missing, malformed or not the
     key this database was created with. The database keeps only a one-way check value of the key."""
     key = key if key is not None else load_key()
-    conn = sqlite3.connect(path, factory=_Conn)
+    # isolation_level=None: no implicit transactions; Store.transaction() decides what is atomic.
+    conn = sqlite3.connect(path, factory=_Conn, isolation_level=None)
     conn.execute("PRAGMA foreign_keys = ON")
     conn.execute("PRAGMA secure_delete = ON")    # zero freed pages
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
     conn.executescript(SCHEMA)
-    for table, col in (("suppressions", "stems_hmac"), ("pending_deletions", "conversation_id")):
-        try:   # databases created before the column existed
-            conn.execute(f"ALTER TABLE {table} ADD COLUMN {col} TEXT")
+    for table, col in (("suppressions", "stems_hmac TEXT"), ("pending_deletions", "conversation_id TEXT"),
+                       ("processed_conversations", "state TEXT NOT NULL DEFAULT 'done'"),
+                       ("processed_conversations", "lease_until REAL"), ("processed_conversations", "token TEXT")):
+        try:   # databases created before the column existed (old rows = done)
+            conn.execute(f"ALTER TABLE {table} ADD COLUMN {col}")
         except sqlite3.OperationalError:
             pass
     # FTS5 secure-delete scrubs deleted terms from the index (SQLite >= 3.42).
@@ -240,9 +257,7 @@ class Store:
         """Insert one memory. Supersedes `supersedes_id` and any active memory with the same slot.
         Raises Suppressed for a deleted fact or a blocked source: tombstones are enforced here, for every caller."""
         text = " ".join(text.split())   # one line: a newline could forge extra context bullets (review M5)
-        with self.conn:
-            # Write lock before the tombstone check: a concurrent delete cannot land between check and insert.
-            self.conn.execute("BEGIN IMMEDIATE")
+        with self.transaction():   # write lock before the tombstone check: no delete can land in between
             if self.is_suppressed(source_conversation_id, source_message_idx, text):
                 raise Suppressed(text)
             targets = set()
@@ -285,7 +300,7 @@ class Store:
         """Hard-delete memories and their whole supersession chain. Returns deleted ids (from the DB)."""
         key = self._hmac_key()
         deleted: list[int] = []
-        with self.conn:
+        with self.transaction():
             for mid in self._chain(set(ids)):
                 row = self.conn.execute(
                     "SELECT text, source_conversation_id, source_message_idx FROM memories WHERE user_id=? AND id=?",
@@ -302,7 +317,7 @@ class Store:
 
     def delete_all(self) -> list[int]:
         """Forget everything: rows, plus every conversation already mined, so nothing is re-learned from them."""
-        with self.conn:
+        with self.transaction():
             self.conn.execute("INSERT INTO suppressions (user_id, source_conversation_id, source_message_idx)"
                               " SELECT user_id, conversation_id, NULL FROM processed_conversations WHERE user_id=?",
                               (self.user_id,))
@@ -311,7 +326,7 @@ class Store:
     def note_child_names(self, text: str) -> None:
         key = self._hmac_key()
         names = [w for w in re.findall(r"\b[A-Z][a-z]{2,}\b", text)[1:] if w.lower() not in _NOT_NAMES]
-        with self.conn:
+        with self.transaction():
             self.conn.executemany("INSERT OR IGNORE INTO child_names VALUES (?,?)",
                                   [(self.user_id, _hmac(key, n)) for n in names])
 
@@ -323,7 +338,7 @@ class Store:
             (self.user_id, *names)).fetchone() is not None
 
     def propose_deletion(self, ids: Iterable[int], conversation_id: str) -> None:
-        with self.conn:
+        with self.transaction():
             self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
             self.conn.executemany("INSERT OR IGNORE INTO pending_deletions VALUES (?,?,?)",
                                   [(self.user_id, i, conversation_id) for i in ids if self._active(i)])
@@ -332,7 +347,7 @@ class Store:
         """Pop the proposal. Returns its ids only if it was made in this conversation; it never outlives one turn."""
         if not self.conn.execute("SELECT 1 FROM pending_deletions WHERE user_id=? LIMIT 1", (self.user_id,)).fetchone():
             return []   # normal turn: read only, no write lock
-        with self.conn:
+        with self.transaction():
             ids = [r[0] for r in self.conn.execute(
                 "SELECT memory_id FROM pending_deletions WHERE user_id=? AND conversation_id=? ORDER BY memory_id",
                 (self.user_id, conversation_id))]
@@ -361,7 +376,7 @@ class Store:
 
     def suppress(self, conversation_id: str, message_idx: int | None = None) -> None:
         """Block extraction from one message, or (message_idx=None) a whole conversation."""
-        with self.conn:
+        with self.transaction():
             self.conn.execute("INSERT INTO suppressions (user_id, source_conversation_id, source_message_idx)"
                               " VALUES (?,?,?)", (self.user_id, conversation_id, message_idx))
 
@@ -386,18 +401,58 @@ class Store:
                 return True
         return False
 
-    def claim(self, conversation_id: str) -> bool:
-        """Atomically mark a conversation as learned from. False if it already was (duplicate or concurrent run).
-        ponytail: a worker killed mid-ingest leaves its claim; add a lease time if workers crash in practice."""
-        with self.conn:
-            return self.conn.execute("INSERT OR IGNORE INTO processed_conversations VALUES (?,?)",
-                                     (self.user_id, conversation_id)).rowcount == 1
+    @contextmanager
+    def transaction(self) -> Iterator[None]:
+        """One atomic unit under the write lock. Nested use is a savepoint: an error inside undoes only that part."""
+        if self.conn.in_transaction:
+            self.conn.execute("SAVEPOINT sp")
+            try:
+                yield
+            except BaseException:
+                self.conn.execute("ROLLBACK TO sp")
+                self.conn.execute("RELEASE sp")
+                raise
+            self.conn.execute("RELEASE sp")
+            return
+        self.conn.execute("BEGIN IMMEDIATE")
+        try:
+            yield
+        except BaseException:
+            self.conn.execute("ROLLBACK")
+            raise
+        self.conn.execute("COMMIT")
 
-    def release(self, conversation_id: str) -> None:
-        """Undo a claim after a failed model call, so the conversation is retried."""
-        with self.conn:
-            self.conn.execute("DELETE FROM processed_conversations WHERE user_id=? AND conversation_id=?",
-                              (self.user_id, conversation_id))
+    def claim(self, conversation_id: str, lease_s: float | None = None) -> str | None:
+        """Take the ingest claim. Returns a token, or None if the conversation is done or another worker's
+        lease is live. An expired lease (worker died) is taken over."""
+        token, now = secrets.token_hex(8), time.time()
+        until = now + (LEASE_S if lease_s is None else lease_s)
+        with self.transaction():
+            row = self.conn.execute("SELECT state, lease_until FROM processed_conversations WHERE user_id=? AND"
+                                    " conversation_id=?", (self.user_id, conversation_id)).fetchone()
+            if row is None:
+                self.conn.execute("INSERT INTO processed_conversations VALUES (?,?,'claimed',?,?)",
+                                  (self.user_id, conversation_id, until, token))
+            elif row[0] == "claimed" and (row[1] or 0) < now:
+                self.conn.execute("UPDATE processed_conversations SET lease_until=?, token=? WHERE user_id=? AND"
+                                  " conversation_id=?", (until, token, self.user_id, conversation_id))
+            else:
+                return None
+        return token
+
+    def complete(self, conversation_id: str, token: str) -> None:
+        """Mark done; call inside the transaction that wrote the memories. Raises LostClaim if the lease expired
+        and another worker took over: the caller's transaction then rolls back, so nothing is written twice."""
+        if self.conn.execute("UPDATE processed_conversations SET state='done', lease_until=NULL, token=NULL WHERE"
+                             " user_id=? AND conversation_id=? AND state='claimed' AND token=?",
+                             (self.user_id, conversation_id, token)).rowcount != 1:
+            raise LostClaim(conversation_id)
+
+    def release(self, conversation_id: str, token: str) -> None:
+        """Give the claim back after a failure, so the conversation is retried now rather than after the lease."""
+        with self.transaction():
+            self.conn.execute("DELETE FROM processed_conversations WHERE user_id=? AND conversation_id=? AND"
+                              " state='claimed' AND token=?", (self.user_id, conversation_id, token))
 
     # ---------- read ----------
     def list(self, include_superseded: bool = False) -> list[Memory]:

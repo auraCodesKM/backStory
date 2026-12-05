@@ -204,22 +204,34 @@ def build_prompt(conv: dict[str, Any], store: Store) -> str:
 
 
 def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None = None) -> IngestResult:
-    """Learn from one finished conversation, at most once. If the model fails, raises llm.LLMError and leaves
-    the conversation unclaimed, so a later run retries it. Malformed items are dropped one by one."""
+    """Learn from one finished conversation, at most once.
+
+    Claim (leased) -> model call -> one transaction: deletions, admission, writes, mark done. A failure releases
+    the claim (retried now); a crash leaves only the claim, which expires (retried after the lease). Either way
+    no memory from a half-finished run is ever committed. Malformed items are dropped one by one."""
     model = model or llm.DEFAULT_MODEL
     store = Store(conn, conv["user_id"])
-    cid, msgs = conv["conversation_id"], conv["messages"]
+    cid = conv["conversation_id"]
     res = IngestResult(cid, conv["user_id"], None, model=model)
-    if not store.claim(cid):   # atomic: a duplicate or concurrent delivery stops here, before any model call
+    token = store.claim(cid)
+    if token is None:   # done, or another worker holds a live lease: stop before any model call
         res.skipped = "processed"
         return res
     try:
         parsed, meta = llm.llm_json(SYSTEM, build_prompt(conv, store), SCHEMA, model)
+        res.raw, res.latency_ms = parsed, meta["latency_ms"]
+        res.input_tokens, res.output_tokens, res.cached = meta["input_tokens"], meta["output_tokens"], meta["cached"]
+        with store.transaction():
+            _apply(store, conv, parsed, res)
+            store.complete(cid, token)
     except BaseException:
-        store.release(cid)
+        store.release(cid, token)
         raise
-    res.raw, res.latency_ms = parsed, meta["latency_ms"]
-    res.input_tokens, res.output_tokens, res.cached = meta["input_tokens"], meta["output_tokens"], meta["cached"]
+    return res
+
+
+def _apply(store: Store, conv: dict[str, Any], parsed: dict[str, Any], res: IngestResult) -> None:
+    cid, msgs = conv["conversation_id"], conv["messages"]
     valid_from = conv["started_at"][:10]
 
     # 1. Deletion requests, by the same code as the live turn (idempotent if that already ran).
@@ -238,7 +250,7 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
         for mem in _items(parsed):
             res.decisions.append(Decision("drop", None, str(mem.get("text", "")), "conversation_opt_out",
                                           mem.get("source_message_idx")))
-        return res
+        return
 
     # 3. Admission + write.
     for mem in _items(parsed):
@@ -279,7 +291,6 @@ def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model
         replaced = store.get(new_id)
         op = "supersede" if replaced and replaced.supersedes_id else "add"
         res.decisions.append(Decision(op, new_id, mem["text"], reason, mem["source_message_idx"]))
-    return res
 
 
 def _items(parsed: dict[str, Any]) -> list[dict[str, Any]]:

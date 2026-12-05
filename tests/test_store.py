@@ -80,10 +80,14 @@ def test_conversation_opt_out(db):
 
 def test_processed_flag(db):
     s = Store(db[0], "A")
-    assert s.claim("c1") and not s.claim("c1")          # second claim refused: processed once
+    t = s.claim("c1")
+    assert t and not s.claim("c1")                       # live lease: second claim refused
     assert Store(db[0], "B").claim("c1")                  # per user
-    s.release("c1")
-    assert s.claim("c1")
+    s.release("c1", t)
+    t = s.claim("c1")
+    with s.transaction():
+        s.complete("c1", t)
+    assert not s.claim("c1", lease_s=0)                   # done is final, whatever the lease
 
 
 def test_supersession_via_slot(db):
