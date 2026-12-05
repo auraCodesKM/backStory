@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:24:54"
+  "run_at": "2026-12-05T06:45:37"
  },
  "runs": {
   "real": {
@@ -40,7 +40,7 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.022,
+    "retrieval_p50_ms": 0.021,
     "retrieval_p95_ms": 0.038,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 47,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.173,
+    "hot_path_turn_ms_p95": 0.171,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -502,14 +502,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": []
     },
     {

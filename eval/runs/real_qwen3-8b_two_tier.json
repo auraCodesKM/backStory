@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:24:56"
+  "run_at": "2026-12-05T06:45:38"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 1,
-    "retrieval_p50_ms": 0.052,
-    "retrieval_p95_ms": 0.195,
+    "retrieval_p50_ms": 0.039,
+    "retrieval_p95_ms": 0.074,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 61,
     "extract_latency_p50_ms": 18798.447,
@@ -175,7 +175,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.307,
+    "hot_path_turn_ms_p95": 0.233,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -469,14 +469,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m01: Is vegetarian",
+     "expected": "u1.m02: Hates cilantro; omit it from recipes",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m02: Hates cilantro; omit it from recipes",
+     "expected": "u1.m01: Is vegetarian",
      "actual": []
     },
     {

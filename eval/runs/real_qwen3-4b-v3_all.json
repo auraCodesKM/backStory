@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:29:41"
+  "run_at": "2026-12-05T06:45:39"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 1.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.023,
-    "retrieval_p95_ms": 0.029,
+    "retrieval_p50_ms": 0.021,
+    "retrieval_p95_ms": 0.028,
     "injected_tokens_p50": 79,
     "injected_tokens_p95": 106,
     "extract_latency_p50_ms": 10347.472,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.055,
+    "hot_path_turn_ms_p95": 0.049,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -188,7 +188,7 @@
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.1
+    "replay_s": 0.0
    },
    "failures": [
     {

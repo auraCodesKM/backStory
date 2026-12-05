@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:24:55"
+  "run_at": "2026-12-05T06:45:38"
  },
  "runs": {
   "synthetic": {
@@ -41,7 +41,7 @@
     "view_acc": 1.0,
     "negative_violations": 0,
     "retrieval_p50_ms": 0.014,
-    "retrieval_p95_ms": 0.019,
+    "retrieval_p95_ms": 0.018,
     "injected_tokens_p50": 64,
     "injected_tokens_p95": 89,
     "extract_latency_p50_ms": 10410.396,
@@ -169,7 +169,7 @@
     "queries": 31,
     "latency_calls": 186,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.317,
+    "hot_path_turn_ms_p95": 0.287,
     "resolver_calls": 7,
     "M17": {
      "conversations": 17,
@@ -344,7 +344,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": [
       "User prefers vegetarian meals with paneer, spinach, and rice",
       "User moved to Pune last week"
@@ -354,7 +354,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": [
       "User prefers vegetarian meals with paneer, spinach, and rice",
       "User moved to Pune last week"

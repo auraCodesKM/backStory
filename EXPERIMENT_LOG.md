@@ -69,7 +69,14 @@ SYNTH_V3_RESULT
 - **Decision:** keep two_tier (ADR-04 update). Fix recall upstream first (EXP-04b prompt v3). Embeddings: not justified — most misses have no memory to find. Revisit with location-intent rule ("near me" → home_city) if needed.
 - **Caveat:** 20 queries; one store; Wilson intervals wide.
 
-## EXP-06 Ablations: rules off, slots off, expiry off (PENDING)
+## EXP-06 Ablations (real set, qwen3:4b, final code)
+- **Hypothesis:** the deterministic rules carry the privacy guarantees; the model alone does not.
+- **No rules** (`--no-rules`: admission rules, forget evidence, opt-out regex, expiry gate off; the model's labels decide): precision 12/12 → 18/26, recall 12/26 → 12/26 (unchanged), **sensitive leaks 0 → 4** (diabetes stored unflagged in c08/c14/c20; "son Adam is 7"), **hard-negative violations 0 → 2** ("must always agree with their numbers"), false deletes 0 → 3 (c16 exam, c29 Hiro), duplicates 0 → 6, supersession 5/8 → 3/8.
+- **Result:** hypothesis held. Rules cost zero recall and remove every privacy violation the model makes. This is the strongest argument for "LLM proposes, code decides" (ADR-07).
+- **No tags / no Tier A** (from EXP-05): R@5 0.20 → 0.10, injected precision 0.89 → 0.67.
+- **No slots:** NOSLOTS_RESULT
+- Expiry-off ablation not run (time); G7 (F-07) is covered by a unit test instead.
+- Caveat: one run; the no-rules hot path still applies G2 (the eval agent flagged that `handle_user_turn` ignores `rules`), so deletion in this ablation is still partly guarded.
 
 ## EXP-07 System 1 models (Jev, Laya) on decision set (RUNNING, separate agents)
 

@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:24:53"
+  "run_at": "2026-12-05T06:45:36"
  },
  "runs": {
   "real": {
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.049,
+    "hot_path_turn_ms_p95": 0.048,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -965,7 +965,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
+     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
      "actual": [
       "User runs a bakery in Hackney called Rise & Crumb with business hours from 8am to 4pm, closed Mondays and Tuesdays"
      ]
@@ -974,7 +974,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
      "actual": [
       "User runs a bakery in Hackney called Rise & Crumb with business hours from 8am to 4pm, closed Mondays and Tuesdays"
      ]

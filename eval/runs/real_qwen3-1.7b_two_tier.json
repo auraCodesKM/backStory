@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:29:40"
+  "run_at": "2026-12-05T06:45:38"
  },
  "runs": {
   "real": {
@@ -40,7 +40,7 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.035,
+    "retrieval_p50_ms": 0.034,
     "retrieval_p95_ms": 0.068,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 69,
@@ -173,11 +173,11 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.181,
+    "hot_path_turn_ms_p95": 0.143,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
-     "cached_calls": 6,
+     "cached_calls": 30,
      "input_tokens": 26791,
      "output_tokens": 6463,
      "cost_per_user_month_usd": {
@@ -188,7 +188,7 @@
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 157.9
+    "replay_s": 0.0
    },
    "failures": [
     {
@@ -591,14 +591,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": []
     },
     {
@@ -704,14 +704,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m01: Is retired",
+     "expected": "u5.m02: Prefers short answers",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m02: Prefers short answers",
+     "expected": "u5.m01: Is retired",
      "actual": []
     },
     {
