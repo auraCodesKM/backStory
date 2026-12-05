@@ -74,6 +74,13 @@ CREATE TABLE IF NOT EXISTS suppressions (
 );
 CREATE INDEX IF NOT EXISTS suppressions_user ON suppressions(user_id);
 
+-- Keyed hashes of names seen in rejected child facts (F-32): "Maya is a picky eater" is a child fact only
+-- because an earlier, rejected memory said Maya is the user's daughter. No plaintext is kept.
+CREATE TABLE IF NOT EXISTS child_names (
+  user_id TEXT NOT NULL, name_hmac TEXT NOT NULL,
+  PRIMARY KEY (user_id, name_hmac)
+);
+
 -- Related memories proposed for deletion, awaiting the user's yes/no on the next turn (F-31). Ids only.
 CREATE TABLE IF NOT EXISTS pending_deletions (
   user_id TEXT NOT NULL, memory_id INTEGER NOT NULL,
@@ -91,6 +98,10 @@ were be been am i me my mine you your we our us it its this that these those wha
 how why when where can could would should will shall do does did done have has had not no yes
 please thanks thank hey hi hello just some any more most very really also too want need like get
 give make tell know think help let im ive id dont cant wont ok okay yeah new good""".split())
+
+_NOT_NAMES = set("""monday tuesday wednesday thursday friday saturday sunday mondays tuesdays wednesdays thursdays
+fridays saturdays sundays january february march april may june july august september october november december
+user""".split())
 
 RetrievalMode = Literal["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"]
 
@@ -230,6 +241,20 @@ class Store:
                               " SELECT user_id, conversation_id, NULL FROM processed_conversations WHERE user_id=?",
                               (self.user_id,))
         return self.delete([m.id for m in self.list(include_superseded=True)])
+
+    def note_child_names(self, text: str) -> None:
+        key = self._hmac_key()
+        names = [w for w in re.findall(r"\b[A-Z][a-z]{2,}\b", text)[1:] if w.lower() not in _NOT_NAMES]
+        with self.conn:
+            self.conn.executemany("INSERT OR IGNORE INTO child_names VALUES (?,?)",
+                                  [(self.user_id, _hmac(key, n)) for n in names])
+
+    def mentions_child(self, text: str) -> bool:
+        key = self._hmac_key()
+        names = {_hmac(key, w) for w in re.findall(r"\b[A-Z][a-z]{2,}\b", text)}
+        return bool(names) and self.conn.execute(
+            f"SELECT 1 FROM child_names WHERE user_id=? AND name_hmac IN ({','.join('?' * len(names))})",
+            (self.user_id, *names)).fetchone() is not None
 
     def propose_deletion(self, ids: Iterable[int]) -> None:
         with self.conn:

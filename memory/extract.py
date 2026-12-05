@@ -253,6 +253,9 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
     if subject in ("other_person", "hypothetical"):
         return False, f"subject_{subject}", "none", None
     if mem.get("about_child") or (subject != "fictional" and CHILD_RE.search(text)):
+        store.note_child_names(text)
+        return False, "child", "none", None
+    if subject != "fictional" and store.mentions_child(text):   # F-32: a name from an earlier rejected child fact
         return False, "child", "none", None
     if TRANSIENT_RE.search(text):
         return False, "transient", "none", None

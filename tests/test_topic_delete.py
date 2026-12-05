@@ -94,3 +94,15 @@ def test_text_rules_reject_questions_daydreams_hyperbole():
         assert not ok and reason in ("request_not_fact", "hypothetical", "hyperbole"), (t, reason)
     assert _admit("Asks for metric units always", "preference")[0]
     assert _admit("Lives in Leeds", "location")[0]
+
+
+def test_child_name_from_earlier_rejection_blocks_later_fact():
+    st = Store(connect(":memory:"), "u")
+    conv = {"conversation_id": "c", "messages": [{"role": "user", "content": "hi"}]}
+    m = lambda t, child=False: {"text": t, "subject": "user", "category": "relationship", "sensitivity": "none",
+                                "about_child": child, "source_message_idx": 0}
+    assert extract.admit(m("Daughter Maya, 8, wants to run the kids' race", True), conv, st, set(), {})[1] == "child"
+    assert extract.admit(m("Family of three; Maya is a picky eater"), conv, st, set(), {})[1] == "child"
+    assert extract.admit(m("Has a brother named Tom"), conv, st, set(), {})[0]
+    assert extract.admit(m("Swims on Thursdays"), conv, st, set(), {})[0]
+    assert Store(st.conn, "other").mentions_child("Maya likes chess") is False   # per user
