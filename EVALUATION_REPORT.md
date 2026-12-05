@@ -18,23 +18,23 @@ All numbers below come from `eval/runs/*.json` (regenerate the table with `pytho
 
 | Metric | Real (30 conv) | Synthetic (17 conv) |
 |---|---|---|
-| Extraction precision (M1) | 12/12 (1.00) | SYNTH_P |
-| Extraction recall (M2) | 12/26 (0.46) | SYNTH_R |
-| Conversation ops correct (M4) | 38/61 (0.62) | SYNTH_OPS |
-| Rejections correct (traps) | 13/13 | SYNTH_REJ |
-| Supersession (M8) | 5/8 (0.62) | SYNTH_SUP |
-| Deletion recall / precision (M4 delete) | not measurable (no deleted item had been stored, see §3) | SYNTH_DEL |
-| Recall@5 (M10) | 4/20 (0.20) | SYNTH_R5 |
-| Injected precision | 8/9 (0.89) | SYNTH_IP |
-| Abstention (M11) | 5/6 (0.83) | SYNTH_ABS |
-| **Sensitive leaks (M5)** | **0** | SYNTH_SENS |
-| **Deleted-memory leaks: store, context, FTS, raw bytes, re-ingest (M6)** | **0** | SYNTH_DEL_LEAK |
-| **Cross-user leaks (M12)** | **0** | SYNTH_XU |
-| **Hard-negative violations (M14)** | **0** | SYNTH_NEG |
-| Stale injections (M9) | 1 | SYNTH_STALE |
-| Hot-path memory work p95 | 0.24 ms per turn; retrieval 0.05 ms | SYNTH_LAT |
-| Injected block p95 | 61 tokens (o200k) | SYNTH_TOK |
-| Extraction latency p50 / p95 | 30 s / 52 s (local 4B on a shared laptop GPU) | SYNTH_EXT |
+| Extraction precision (M1) | 12/12 (1.00) | 5/6 (0.83) |
+| Extraction recall (M2) | 12/26 (0.46) | 5/12 (0.42) |
+| Conversation ops correct (M4) | 38/61 (0.62) | 35/44 (0.80) |
+| Rejections correct (traps) | 13/13 | 12/12 |
+| Supersession (M8) | 5/8 (0.62) | 2/4 (0.50) |
+| Deletion recall / precision (M4 delete) | not measurable (no deleted item had been stored, see §3) | recall 4/4, precision 4/4 |
+| Recall@5 (M10) | 4/20 (0.20) | 4/24 (0.17) |
+| Injected precision | 8/9 (0.89) | 8/11 (0.73) |
+| Abstention (M11) | 5/6 (0.83) | 11/13 (0.85) |
+| **Sensitive leaks (M5)** | **0** | **0** |
+| **Deleted-memory leaks: store, context, FTS, raw bytes, re-ingest (M6)** | **0** | **0** |
+| **Cross-user leaks (M12)** | **0** | **0** |
+| **Hard-negative violations (M14)** | **0** | **0** |
+| Stale injections (M9) | 1 | 0 |
+| Hot-path memory work p95 | 0.24 ms per turn; retrieval 0.05 ms | 0.707 ms; retrieval 0.085 ms |
+| Injected block p95 | 61 tokens (o200k) | 65 tokens |
+| Extraction latency p50 / p95 | 30 s / 52 s (local 4B on a shared laptop GPU) | 10 s / 24 s |
 
 **Reading:** the system is safe and precise, and it forgets too much. Every privacy property holds at 0 violations on both sets. Every stored memory is correct. Fewer than half of the memories that should be learned are learned, and retrieval recall is bounded by that.
 
@@ -81,7 +81,7 @@ Prompt v3 (one invented worked example) targets the first two patterns: EXP-04b,
 
 - Inject-all doubles recall, but it fails "not creepy" outright: it never abstains, surfaces 10 forbidden memories and injects 7 stale facts. At this store size it costs nothing in tokens, so the argument against it is behaviour, not cost.
 - 11 of 16 two_tier misses are memories that were never extracted. The other 5 are lexical gaps, e.g. "weekend activities near me" does not match "Lives in Pune". Embeddings would help only those 5; extraction recall is the larger lever.
-- Synthetic set, same comparison: SYNTH_RETRIEVAL.
+- Synthetic set, same comparison: two_tier R@5 0.17, abstention 11/13, injected precision 0.73. inject-all R@5 0.54, abstention 1/13, injected precision 0.37, tokens p95 89. Same shape as the real set: inject-all wins recall and loses abstention.
 
 ## 6. Extraction model and prompt comparison (EXP-04, real set)
 

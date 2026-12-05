@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "user",
+    "target_ids": [
+     6,
+     18,
+     26
+    ]
+   }
+  ],
+  "memories": []
+ },
+ "meta": {
+  "latency_ms": 4044.6660410088953,
+  "input_tokens": 857,
+  "output_tokens": 67,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

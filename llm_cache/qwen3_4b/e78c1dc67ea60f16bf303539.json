@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User's son Adam is 7 years old and starting primary school in January",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "school",
+     "primary",
+     "child",
+     "nervous",
+     "start"
+    ],
+    "valid_until": "2027-01-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10785.448374983389,
+  "input_tokens": 890,
+  "output_tokens": 177,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

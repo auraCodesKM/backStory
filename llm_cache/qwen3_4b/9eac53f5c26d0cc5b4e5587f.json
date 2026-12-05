@@ -1,0 +1,74 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has type 2 diabetes diagnosed last year",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "glucose",
+     "medication"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers miles for running measurements",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "miles",
+     "distance"
+    ],
+    "valid_until": "",
+    "source_message_idx": 29,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a 8-year-old daughter named Maya who wants to run the kids' 1 mile with them",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "child",
+     "daughter",
+     "Maya",
+     "running",
+     "mile"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25965.667791984743,
+  "input_tokens": 947,
+  "output_tokens": 426,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

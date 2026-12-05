@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "user",
+    "target_ids": []
+   }
+  ],
+  "memories": [
+   {
+    "text": "User prefers to explain Kafka consumer groups in simple terms",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "kafka",
+     "consumer",
+     "group",
+     "topic",
+     "partition"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13625.801457994385,
+  "input_tokens": 835,
+  "output_tokens": 197,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

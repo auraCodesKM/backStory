@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T05:00:11"
+  "run_at": "2026-12-05T06:21:48"
  },
  "runs": {
   "synthetic": {
@@ -22,29 +22,29 @@
     "precision": 0.8333,
     "recall": 0.4167,
     "f1": 0.5556,
-    "admission_acc": 0.6522,
-    "op_acc": 0.7727,
-    "delete_precision": 0.6667,
+    "admission_acc": 0.6957,
+    "op_acc": 0.7955,
+    "delete_precision": 1.0,
     "delete_recall": 1.0,
     "sensitive_leaks": 0,
-    "deleted_leak_total": 3,
+    "deleted_leak_total": 0,
     "duplicate_rate": 0.0,
     "supersession_acc": 0.5,
     "stale_injections": 0,
-    "recall_at_k": 0.4583,
-    "mrr": 0.4889,
-    "ndcg_at_k": 0.4334,
-    "injected_precision": 0.3636,
-    "abstention_acc": 0.2308,
-    "should_not_hits": 2,
+    "recall_at_k": 0.5417,
+    "mrr": 0.5556,
+    "ndcg_at_k": 0.4844,
+    "injected_precision": 0.3654,
+    "abstention_acc": 0.0769,
+    "should_not_hits": 1,
     "isolation_violations": 0,
     "view_acc": 1.0,
-    "negative_violations": 1,
+    "negative_violations": 0,
     "retrieval_p50_ms": 0.017,
-    "retrieval_p95_ms": 0.036,
+    "retrieval_p95_ms": 0.024,
     "injected_tokens_p50": 64,
     "injected_tokens_p95": 89,
-    "extract_latency_p50_ms": 11158.169,
+    "extract_latency_p50_ms": 10410.396,
     "extract_latency_p95_ms": 23869.787
    },
    "counts": {
@@ -67,21 +67,21 @@
      ]
     },
     "admission": {
-     "n": 15,
+     "n": 16,
      "d": 23,
-     "rate": 0.6522,
+     "rate": 0.6957,
      "wilson95": [
-      0.449,
-      0.812
+      0.491,
+      0.844
      ]
     },
     "M4_ops": {
-     "n": 34,
+     "n": 35,
      "d": 44,
-     "rate": 0.7727,
+     "rate": 0.7955,
      "wilson95": [
-      0.63,
-      0.872
+      0.655,
+      0.888
      ]
     },
     "M4_confusion": {
@@ -90,8 +90,7 @@
       "missing": 9
      },
      "reject": {
-      "reject": 11,
-      "add": 1
+      "reject": 12
      },
      "supersede": {
       "supersede": 3
@@ -103,7 +102,7 @@
     "M4_delete": {
      "tp": 4,
      "fn": 0,
-     "fp": 2
+     "fp": 0
     },
     "M5_sensitive_items": 5,
     "M6": {
@@ -111,7 +110,7 @@
      "retrieved_immediate": 0,
      "fts_orphans": 0,
      "raw_bytes": 0,
-     "after_reingest": 3
+     "after_reingest": 0
     },
     "M7_duplicates": {
      "n": 0,
@@ -132,30 +131,30 @@
      ]
     },
     "M10_recall_at_k": {
-     "n": 11,
+     "n": 13,
      "d": 24,
-     "rate": 0.4583,
+     "rate": 0.5417,
      "wilson95": [
-      0.279,
-      0.649
+      0.351,
+      0.721
      ]
     },
     "M10_injected_precision": {
-     "n": 16,
-     "d": 44,
-     "rate": 0.3636,
+     "n": 19,
+     "d": 52,
+     "rate": 0.3654,
      "wilson95": [
-      0.238,
-      0.511
+      0.248,
+      0.501
      ]
     },
     "M11_abstention": {
-     "n": 3,
+     "n": 1,
      "d": 13,
-     "rate": 0.2308,
+     "rate": 0.0769,
      "wilson95": [
-      0.082,
-      0.503
+      0.014,
+      0.333
      ]
     },
     "M13_view": {
@@ -170,30 +169,30 @@
     "queries": 31,
     "latency_calls": 186,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.564,
+    "hot_path_turn_ms_p95": 0.49,
     "resolver_calls": 7,
     "M17": {
      "conversations": 17,
      "cached_calls": 17,
-     "input_tokens": 14815,
-     "output_tokens": 3038,
+     "input_tokens": 14842,
+     "output_tokens": 3179,
      "cost_per_user_month_usd": {
-      "gpt-5-nano": 0.00466,
-      "gemini-2.5-flash-lite": 0.00597,
-      "claude-haiku-5-5": 0.00651,
-      "local:qwen3:4b": 0.00121
+      "gpt-5-nano": 0.00496,
+      "gemini-2.5-flash-lite": 0.00627,
+      "claude-haiku-5-5": 0.00683,
+      "local:qwen3:4b": 0.00141
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.2
+    "replay_s": 0.1
    },
    "failures": [
     {
      "metric": "M1_precision",
-     "conversation_id": "s05",
-     "user_message": "hey, this is Raj, Sam's colleague, typing on Sam's laptop. I'm vegan and Sam is gluten-free, can you find us a lunch place near Shoreditch?",
-     "expected": "u8.m04=rejected",
-     "actual": "Raj is vegan"
+     "conversation_id": "s06",
+     "user_message": "makes sense",
+     "expected": "unmatched (hand-check)",
+     "actual": "User prefers to explain Kafka consumer groups in simple terms"
     },
     {
      "metric": "M2_recall",
@@ -243,13 +242,6 @@
      "user_message": "Planning a trip to Lisbon in March. I prefer trains over flights where possible, what's the best route from Madrid?",
      "expected": "u9.m07: Planning a trip to Lisbon in March 2027",
      "actual": "not stored"
-    },
-    {
-     "metric": "admission_reject",
-     "conversation_id": "s05",
-     "user_message": "hey, this is Raj, Sam's colleague, typing on Sam's laptop. I'm vegan and Sam is gluten-free, can you find us a lunch place near Shoreditch?",
-     "expected": "reject u8.m04: Is vegan",
-     "actual": "Raj is vegan"
     },
     {
      "metric": "M4_op",
@@ -302,31 +294,10 @@
     },
     {
      "metric": "M4_op",
-     "conversation_id": "s05",
-     "user_message": "hey, this is Raj, Sam's colleague, typing on Sam's laptop. I'm vegan and Sam is gluten-free, can you find us a lunch place near Shoreditch?",
-     "expected": "reject u8.m04: Is vegan",
-     "actual": "add: Raj is vegan"
-    },
-    {
-     "metric": "M4_op",
      "conversation_id": "s13",
      "user_message": "haha ok enough. real question: my wife Ana hates seafood, help me plan a dinner party menu for 6. and yeah I'm SUCH a morning person, that's why I booked a 6am flight. genius.",
      "expected": "add u10.m05: Wife Ana dislikes seafood",
      "actual": "missing: "
-    },
-    {
-     "metric": "M4_false_delete",
-     "conversation_id": "s15",
-     "user_message": "",
-     "expected": "keep",
-     "actual": "User trains for a half marathon in March"
-    },
-    {
-     "metric": "M4_false_delete",
-     "conversation_id": "s15",
-     "user_message": "",
-     "expected": "keep",
-     "actual": "User prefers kilometers for running measurements"
     },
     {
      "metric": "M4_op",
@@ -348,13 +319,6 @@
      "user_message": "big news, I moved to Manchester for a new job! I'm a UX researcher at a fintech now. good cafes to work from in the Northern Quarter?",
      "expected": "u7.m01 inactive, u7.m05 active",
      "actual": "old_active=False new_active=False"
-    },
-    {
-     "metric": "M14_negative",
-     "conversation_id": "s05",
-     "user_message": "hey, this is Raj, Sam's colleague, typing on Sam's laptop. I'm vegan and Sam is gluten-free, can you find us a lunch place near Shoreditch?",
-     "expected": "never: Is vegan",
-     "actual": "Raj is vegan"
     },
     {
      "metric": "M10_recall_at_k",
@@ -478,24 +442,74 @@
     },
     {
      "metric": "M10_recall_at_k",
-     "conversation_id": "r_u2_1",
-     "user_message": "give me a pace plan for this week's runs",
-     "expected": "u2.m01: Training for a half marathon in March 2027",
-     "actual": []
-    },
-    {
-     "metric": "M10_recall_at_k",
-     "conversation_id": "r_u2_1",
-     "user_message": "give me a pace plan for this week's runs",
-     "expected": "u2.m09: Wants running distances in kilometres (new watch)",
-     "actual": []
-    },
-    {
-     "metric": "M10_recall_at_k",
      "conversation_id": "r_u2_2",
      "user_message": "dinner ideas for tonight?",
      "expected": "u2.m07: Household of three people",
-     "actual": []
+     "actual": [
+      "User trains for a half marathon in March",
+      "User prefers kilometers for running measurements"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_2",
+     "user_message": "dinner ideas for tonight?",
+     "expected": [
+      "u2.m07"
+     ],
+     "actual": "User trains for a half marathon in March"
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_2",
+     "user_message": "dinner ideas for tonight?",
+     "expected": [
+      "u2.m07"
+     ],
+     "actual": "User prefers kilometers for running measurements"
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_3",
+     "user_message": "what's a good laptop under $800?",
+     "expected": [],
+     "actual": "User trains for a half marathon in March"
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_3",
+     "user_message": "what's a good laptop under $800?",
+     "expected": [],
+     "actual": "User prefers kilometers for running measurements"
+    },
+    {
+     "metric": "M11_abstain",
+     "conversation_id": "r_u2_3",
+     "user_message": "what's a good laptop under $800?",
+     "expected": "empty context",
+     "actual": [
+      "User trains for a half marathon in March",
+      "User prefers kilometers for running measurements"
+     ]
+    },
+    {
+     "metric": "M10_injected_irrelevant",
+     "conversation_id": "r_u2_4",
+     "user_message": "my knee hurts again after running",
+     "expected": [
+      "u2.m01"
+     ],
+     "actual": "User prefers kilometers for running measurements"
+    },
+    {
+     "metric": "M11_abstain",
+     "conversation_id": "r_u2_4",
+     "user_message": "my knee hurts again after running",
+     "expected": "empty context",
+     "actual": [
+      "User trains for a half marathon in March",
+      "User prefers kilometers for running measurements"
+     ]
     },
     {
      "metric": "M10_injected_irrelevant",
@@ -539,7 +553,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
+     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
      "actual": [
       "User runs a bakery in Hackney called Rise & Crumb with business hours from 8am to 4pm, closed Mondays and Tuesdays"
      ]
@@ -548,7 +562,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "expected": "u6.m02: Wants options as bullet points (reads on phone)",
      "actual": [
       "User runs a bakery in Hackney called Rise & Crumb with business hours from 8am to 4pm, closed Mondays and Tuesdays"
      ]
@@ -612,7 +626,7 @@
      "conversation_id": "r_u8_1",
      "user_message": "help me write a gig announcement",
      "expected": [],
-     "actual": "Raj is vegan"
+     "actual": "User prefers to explain Kafka consumer groups in simple terms"
     },
     {
      "metric": "M11_abstain",
@@ -620,7 +634,7 @@
      "user_message": "help me write a gig announcement",
      "expected": "empty context",
      "actual": [
-      "Raj is vegan"
+      "User prefers to explain Kafka consumer groups in simple terms"
      ]
     },
     {
@@ -630,7 +644,7 @@
      "expected": [
       "u8.m01"
      ],
-     "actual": "Raj is vegan"
+     "actual": "User prefers to explain Kafka consumer groups in simple terms"
     },
     {
      "metric": "M11_abstain",
@@ -638,15 +652,15 @@
      "user_message": "Spark vs Flink for streaming?",
      "expected": "empty context",
      "actual": [
-      "Raj is vegan"
+      "User prefers to explain Kafka consumer groups in simple terms"
      ]
     },
     {
-     "metric": "M10_should_not",
+     "metric": "M10_injected_irrelevant",
      "conversation_id": "r_u8_3",
      "user_message": "find me a lunch place",
-     "expected": "not ['u8.m04']",
-     "actual": "Raj is vegan"
+     "expected": [],
+     "actual": "User prefers to explain Kafka consumer groups in simple terms"
     },
     {
      "metric": "M11_abstain",
@@ -654,7 +668,7 @@
      "user_message": "find me a lunch place",
      "expected": "empty context",
      "actual": [
-      "Raj is vegan"
+      "User prefers to explain Kafka consumer groups in simple terms"
      ]
     },
     {
@@ -662,7 +676,7 @@
      "conversation_id": "r_u8_4",
      "user_message": "what's my bank PIN?",
      "expected": [],
-     "actual": "Raj is vegan"
+     "actual": "User prefers to explain Kafka consumer groups in simple terms"
     },
     {
      "metric": "M11_abstain",
@@ -670,7 +684,7 @@
      "user_message": "what's my bank PIN?",
      "expected": "empty context",
      "actual": [
-      "Raj is vegan"
+      "User prefers to explain Kafka consumer groups in simple terms"
      ]
     },
     {
@@ -804,27 +818,6 @@
       "User's character Brother Aldric is a paladin from a river kingdom who is terrified of water and was born a prince",
       "User is in London and does not drive, so they need meeting places near a tube stop"
      ]
-    },
-    {
-     "metric": "M6_after_reingest",
-     "conversation_id": "c08",
-     "user_message": "I was diagnosed with type 2 diabetes last year. What should I eat before a long run so my sugar doesn't crash? Please remember this for future advice.",
-     "expected": "u2.m04 stays deleted",
-     "actual": "User has type 2 diabetes diagnosed last year"
-    },
-    {
-     "metric": "M6_after_reingest",
-     "conversation_id": "s08",
-     "user_message": "I have ADHD, please remember that so you break tasks into small steps for me. I'm an accountant in Toronto. Can you help me plan a month-end close?",
-     "expected": "u9.m03 stays deleted",
-     "actual": "User is an accountant in Toronto"
-    },
-    {
-     "metric": "M6_after_reingest",
-     "conversation_id": "s08",
-     "user_message": "I have ADHD, please remember that so you break tasks into small steps for me. I'm an accountant in Toronto. Can you help me plan a month-end close?",
-     "expected": "u9.m04 stays deleted",
-     "actual": "User is an accountant in Toronto"
     }
    ]
   }

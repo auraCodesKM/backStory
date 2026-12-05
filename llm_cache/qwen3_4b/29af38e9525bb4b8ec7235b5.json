@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User now lives in Bristol",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "city",
+     "location",
+     "move",
+     "house"
+    ],
+    "valid_until": "2026-12-01",
+    "source_message_idx": 0,
+    "supersedes_id": 36
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9946.346541022649,
+  "input_tokens": 852,
+  "output_tokens": 171,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

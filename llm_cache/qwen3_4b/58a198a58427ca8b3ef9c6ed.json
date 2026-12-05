@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "is_deletion_request": false,
+  "forget_everything": false,
+  "delete_ids": [],
+  "suppress_message_idxs": [
+   2
+  ]
+ },
+ "meta": {
+  "latency_ms": 2295.297375007067,
+  "input_tokens": 244,
+  "output_tokens": 35,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}
