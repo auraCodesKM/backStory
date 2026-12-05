@@ -75,7 +75,7 @@ SYNTH_V3_RESULT
 - **Result:** hypothesis held. Rules cost zero recall and remove every privacy violation the model makes. This is the strongest argument for "LLM proposes, code decides" (ADR-07).
 - **No tags / no Tier A** (from EXP-05): R@5 0.20 → 0.10, injected precision 0.89 → 0.67.
 - **No slots:** NOSLOTS_RESULT
-- Expiry-off ablation not run (time); G7 (F-07) is covered by a unit test instead.
+- Expiry-off ablation not run (time). G7 is covered by `test_g7_only_time_bound_kinds_expire` and G4 by `test_m7_roll`.
 - Caveat: one run; the no-rules hot path still applies G2 (the eval agent flagged that `handle_user_turn` ignores `rules`), so deletion in this ablation is still partly guarded.
 
 ## EXP-07 System 1 models (Jev, Laya) on decision set (RUNNING, separate agents)

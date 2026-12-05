@@ -152,3 +152,18 @@ def test_co_sourced_target_deleted_with_anchor(tmp_path, monkeypatch):
     r = handle_user_turn(conn, "u", "s06", [{"role": "user", "content": "please forget the stuff about my band"}],
                          now="2026-12-05")
     assert r.deleted_ids == sorted([band, gig])     # job: no overlap, different source -> kept
+
+
+def test_g7_only_time_bound_kinds_expire(tmp_path, monkeypatch):
+    """F-07/G7: "moved to Pune last week" got a valid_until and the home city expired."""
+    conn = connect(str(tmp_path / "m.db"))
+    mem = lambda text, cat: {"text": text, "category": cat, "slot": "none", "subject": "user", "sensitivity": "none",
+                             "about_child": False, "user_asked_to_remember": False, "overrides_assistant_judgement": False,
+                             "always_on": False, "tags": [], "valid_until": "2026-11-08", "source_message_idx": 0,
+                             "supersedes_id": None}
+    monkeypatch.setattr(extract, "llm_json", _stub({"conversation_opt_out": False, "forget": [], "memories": [
+        mem("Lives in Pune", "location"), mem("Dentist appointment on 8 November", "event")]}))
+    extract.ingest_conversation(conn, {"conversation_id": "c19", "user_id": "u", "started_at": "2026-11-01T10:00:00+00:00",
+                                       "messages": [{"role": "user", "content": "moved to Pune last week; dentist on 8 Nov"}]})
+    got = {m.text: m.valid_until for m in Store(conn, "u").list()}
+    assert got == {"Lives in Pune": None, "Dentist appointment on 8 November": "2026-11-08"}
