@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "id": 2,
+    "same_topic": false
+   },
+   {
+    "id": 3,
+    "same_topic": false
+   },
+   {
+    "id": 4,
+    "same_topic": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2803.9217500190716,
+  "input_tokens": 179,
+  "output_tokens": 66,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

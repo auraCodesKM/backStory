@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User moved to Austin",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "climbing",
+     "gym",
+     "austin"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7388.285332999658,
+  "input_tokens": 809,
+  "output_tokens": 150,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Works on product in their business",
+    "category": "profile",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "business",
+     "product",
+     "work",
+     "role"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Business partner is Raj, who handles accounting",
+    "category": "relationship",
+    "slot": "none",
+    "subject": "other_person",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "partner",
+     "business",
+     "raj",
+     "accounting"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9942.270083003677,
+  "input_tokens": 1488,
+  "output_tokens": 318,
+  "model": "gemini-3.8-flash",
+  "cached": false
+ }
+}

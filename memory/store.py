@@ -74,6 +74,12 @@ CREATE TABLE IF NOT EXISTS suppressions (
 );
 CREATE INDEX IF NOT EXISTS suppressions_user ON suppressions(user_id);
 
+-- Related memories proposed for deletion, awaiting the user's yes/no on the next turn (F-31). Ids only.
+CREATE TABLE IF NOT EXISTS pending_deletions (
+  user_id TEXT NOT NULL, memory_id INTEGER NOT NULL,
+  PRIMARY KEY (user_id, memory_id)
+);
+
 CREATE TABLE IF NOT EXISTS processed_conversations (
   user_id TEXT NOT NULL, conversation_id TEXT NOT NULL,
   PRIMARY KEY (user_id, conversation_id)
@@ -224,6 +230,20 @@ class Store:
                               " SELECT user_id, conversation_id, NULL FROM processed_conversations WHERE user_id=?",
                               (self.user_id,))
         return self.delete([m.id for m in self.list(include_superseded=True)])
+
+    def propose_deletion(self, ids: Iterable[int]) -> None:
+        with self.conn:
+            self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
+            self.conn.executemany("INSERT OR IGNORE INTO pending_deletions VALUES (?,?)",
+                                  [(self.user_id, i) for i in ids if self._active(i)])
+
+    def pending_deletion(self) -> list[int]:
+        return [r[0] for r in self.conn.execute("SELECT memory_id FROM pending_deletions WHERE user_id=?"
+                                                " ORDER BY memory_id", (self.user_id,))]
+
+    def clear_pending(self) -> None:
+        with self.conn:
+            self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
 
     def _chain(self, seeds: set[int]) -> set[int]:
         """Seeds plus the older versions they replaced. Not newer versions: forgetting an old city must not

@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers metric units for measurements",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "metric",
+     "units",
+     "measurement",
+     "grams"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17740.65616700682,
+  "input_tokens": 1436,
+  "output_tokens": 151,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

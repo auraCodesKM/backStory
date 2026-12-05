@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Father is a pilot and recently got his licence at age 60",
+    "category": "relationship",
+    "slot": "none",
+    "subject": "other_person",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "father",
+     "dad",
+     "pilot",
+     "licence",
+     "flying",
+     "aviation"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3178.8155419926625,
+  "input_tokens": 1491,
+  "output_tokens": 189,
+  "model": "gemini-3.5-flash-lite",
+  "cached": false
+ }
+}

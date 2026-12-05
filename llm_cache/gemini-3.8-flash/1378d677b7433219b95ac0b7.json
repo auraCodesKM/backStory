@@ -1,0 +1,14 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": []
+ },
+ "meta": {
+  "latency_ms": 10057.027291011764,
+  "input_tokens": 1490,
+  "output_tokens": 27,
+  "model": "gemini-3.8-flash",
+  "cached": false
+ }
+}

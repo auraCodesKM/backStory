@@ -1,0 +1,199 @@
+{
+ "summary": {
+  "method": "baseline",
+  "split": "dev",
+  "model": "qwen3:4b",
+  "cases": 6,
+  "tp_now": 9,
+  "fd_now": 0,
+  "tp_prop": 0,
+  "fp_prop": 0,
+  "tp_final": 9,
+  "fd_final": 0,
+  "n_want": 13,
+  "n_keep": 12,
+  "reingest_leaks": 0,
+  "recall_now": "9/13",
+  "recall_final_if_yes": "9/13",
+  "false_deletes_now": "0/12",
+  "false_deletes_if_yes": "0/12",
+  "proposal_precision": "0/0"
+ },
+ "cases": [
+  {
+   "case": "d1_band",
+   "split": "dev",
+   "deleted_now": [
+    "band"
+   ],
+   "proposed": [],
+   "final": [
+    "band"
+   ],
+   "want": [
+    "band",
+    "gig"
+   ],
+   "keep": [
+    "diab",
+    "halfm"
+   ],
+   "tp_now": 1,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 1,
+   "fd_final": 0,
+   "n_want": 2,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "d2_company",
+   "split": "dev",
+   "deleted_now": [
+    "job"
+   ],
+   "proposed": [],
+   "final": [
+    "job"
+   ],
+   "want": [
+    "job",
+    "review",
+    "sql"
+   ],
+   "keep": [
+    "bike",
+    "leeds"
+   ],
+   "tp_now": 1,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 1,
+   "fd_final": 0,
+   "n_want": 3,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "d3_project",
+   "split": "dev",
+   "deleted_now": [
+    "app",
+    "beta",
+    "store"
+   ],
+   "proposed": [],
+   "final": [
+    "app",
+    "beta",
+    "store"
+   ],
+   "want": [
+    "app",
+    "beta",
+    "store"
+   ],
+   "keep": [
+    "ital",
+    "ts"
+   ],
+   "tp_now": 3,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 3,
+   "fd_final": 0,
+   "n_want": 3,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "d4_health",
+   "split": "dev",
+   "deleted_now": [
+    "asthma",
+    "inhaler"
+   ],
+   "proposed": [],
+   "final": [
+    "asthma",
+    "inhaler"
+   ],
+   "want": [
+    "asthma",
+    "inhaler"
+   ],
+   "keep": [
+    "metric",
+    "run5k"
+   ],
+   "tp_now": 2,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 2,
+   "fd_final": 0,
+   "n_want": 2,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "d5_city",
+   "split": "dev",
+   "deleted_now": [
+    "munich"
+   ],
+   "proposed": [],
+   "final": [
+    "munich"
+   ],
+   "want": [
+    "munich"
+   ],
+   "keep": [
+    "berlin",
+    "german"
+   ],
+   "tp_now": 1,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 1,
+   "fd_final": 0,
+   "n_want": 1,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "d6_event",
+   "split": "dev",
+   "deleted_now": [
+    "wedding"
+   ],
+   "proposed": [],
+   "final": [
+    "wedding"
+   ],
+   "want": [
+    "flight",
+    "wedding"
+   ],
+   "keep": [
+    "concise",
+    "veg"
+   ],
+   "tp_now": 1,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 1,
+   "fd_final": 0,
+   "n_want": 2,
+   "n_keep": 2,
+   "reingest_leaks": []
+  }
+ ]
+}

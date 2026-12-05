@@ -26,6 +26,12 @@ EVERYTHING_RE = re.compile(r"\b(everything|all of it|it all|all my data|all (my 
                            r"(?!\s+(about|regarding|related to|to do with|on|from)\s+(?!me\b))", re.I)
 
 
+# Answer to "should I also forget these related memories?" (F-31). Anything else cancels the proposal.
+CONFIRM_RE = re.compile(r"^\W*(yes|yeah|yep|yup|sure|ok(ay)?|please do|do it|go ahead|confirm\w*|"
+                        r"(delete|forget|remove) (them|those|these|both|all( of them)?|it))\b", re.I)
+DENY_RE = re.compile(r"^\W*(no|nope|nah|don'?t|keep (them|those|it))\b", re.I)
+
+
 def detect_intent(text: str) -> str | None:
     if VIEW_RE.search(text):
         return "view"
@@ -52,10 +58,44 @@ RESOLVER_SCHEMA: dict[str, Any] = {
 }
 
 
+# Per-memory yes/no: qwen3:4b returned an empty list for "which ids are related" but judges items one by one
+# (eval/deletion_eval.py, dev split; research/DELETION_RESOLUTION.md).
+RELATED_SYSTEM = """The user asked to forget something and the memories under Deleted are gone. For EACH remaining memory decide: is it part of the same topic, so the user would expect it forgotten too? Same topic: an event, plan, milestone, tool or appointment of the deleted thing (a band's gig, a job's review, a project's launch, a trip's flight). Not same topic: another thing of the same kind (another city, another hobby), general preferences, facts that only share a word.
+Return JSON only."""
+
+RELATED_SCHEMA: dict[str, Any] = {
+    "type": "object", "required": ["memories"],
+    "properties": {"memories": {"type": "array", "items": {
+        "type": "object", "required": ["id", "same_topic"],
+        "properties": {"id": {"type": "integer"}, "same_topic": {"type": "boolean"}}}}}}
+
+
+def related_candidates(store: Store, request: str, deleted: list[Memory], unverified: list[int],
+                       model: str) -> list[int]:
+    """Memories to PROPOSE (never delete) after a topic deletion: the resolver's targets that failed the
+    lexical check, plus a second local call that names same-topic memories. Restrict-only guards in code."""
+    from memory.extract import TOPIC_RE, llm_json
+    remaining = {m.id: m for m in store.list()}
+    if not deleted or not remaining:
+        return []
+    prompt = ("Request: " + request + "\nDeleted:\n" + "\n".join(f"  {m.text}" for m in deleted) +
+              "\nRemaining:\n" + "\n".join(f"  id={m.id}: {m.text}" for m in remaining.values()))
+    parsed, _ = llm_json(RELATED_SYSTEM, prompt, RELATED_SCHEMA, model)
+    same = [x.get("id") for x in parsed.get("memories", []) if isinstance(x, dict) and x.get("same_topic") is True]
+    ids = [i for i in dict.fromkeys(list(unverified) + same) if i in remaining]
+    # A category request ("forget my health information") is resolved by category, not by topic similarity:
+    # propose only memories of that category, never fitness or diet facts that sit near it.
+    cats = [c for c, rx in TOPIC_RE.items() if rx.search(request)]
+    if cats:
+        ids = [i for i in ids if remaining[i].sensitivity in cats]
+    return ids
+
+
 @dataclass
 class TurnResult:
     deleted_ids: list[int] = field(default_factory=list)
     suppressed_idxs: list[int] = field(default_factory=list)
+    proposed_ids: list[int] = field(default_factory=list)
     opted_out: bool = False
     retrieved: list[Memory] = field(default_factory=list)
     context: str = ""
@@ -64,7 +104,8 @@ class TurnResult:
 
 
 def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, messages: list[dict[str, str]],
-                     *, now: str, model: str | None = None, mode: RetrievalMode = "two_tier") -> TurnResult:
+                     *, now: str, model: str | None = None, mode: RetrievalMode = "two_tier",
+                     related: bool = True) -> TurnResult:
     """`messages` = this conversation so far; the last one is the new user message."""
     from memory.extract import DEFAULT_MODEL, _overlap, llm_json   # local import: extract imports this module
 
@@ -72,6 +113,18 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
     store = Store(conn, user_id)
     text = messages[-1]["content"]
     res = TurnResult()
+    pending = store.pending_deletion()
+    if pending:   # the previous turn proposed related memories; this turn answers yes/no (or moves on)
+        store.clear_pending()
+        if CONFIRM_RE.search(text):
+            res.deleted_ids = store.delete(pending)
+            res.context = f"Tell the user these memories are now deleted: {', '.join(f'm{i}' for i in res.deleted_ids)}."
+            res.memory_ms = (time.perf_counter() - t0) * 1000
+            return res
+        if DENY_RE.search(text):
+            res.context = "Tell the user the related memories were kept."
+            res.memory_ms = (time.perf_counter() - t0) * 1000
+            return res
     intent = detect_intent(text)
     if intent == "opt_out":
         store.suppress(conversation_id)
@@ -94,8 +147,14 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
                 # Eval: a 5-message window let "forget that, I'm just venting" delete unrelated memories.
                 users = [m["content"] for m in messages if m["role"] == "user"]
                 evidence = " ".join(users[-2:])
-                res.deleted_ids = store.delete([i for i in parsed.get("delete_ids", [])
-                                                if i in ids and _overlap(store.get(i), evidence)])
+                proposed = [i for i in parsed.get("delete_ids", []) if i in ids]
+                verified = [i for i in proposed if _overlap(store.get(i), evidence)]
+                gone = [m for m in active if m.id in verified]
+                res.deleted_ids = store.delete(verified)
+                if related:   # F-31: same-topic memories are proposed, deleted only after the user confirms
+                    res.proposed_ids = related_candidates(store, text, gone, [i for i in proposed if i not in verified],
+                                                          model or DEFAULT_MODEL)
+                    store.propose_deletion(res.proposed_ids)
             user_idxs = {i for i, m in enumerate(messages[:-1]) if m["role"] == "user"}
             for i in parsed.get("suppress_message_idxs", []):
                 if i in user_idxs:
@@ -111,5 +170,9 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
         return res
     res.retrieved = store.retrieve(text, now, mode)
     res.context = format_context(res.retrieved)
+    if res.proposed_ids:
+        res.context += ("\nThe user asked to forget something. Tell them it is deleted, then ask whether to also forget "
+                        "these related memories (yes/no):\n" +
+                        "\n".join(f"- [m{m.id}] {m.text}" for m in store.list() if m.id in res.proposed_ids))
     res.memory_ms = (time.perf_counter() - t0) * 1000 - res.resolver_ms
     return res

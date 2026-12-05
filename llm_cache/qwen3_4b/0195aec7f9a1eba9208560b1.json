@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Has coeliac disease and needs gluten-free recipes",
+    "category": "preference",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "coeliac",
+     "gluten-free",
+     "disease",
+     "recipes"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9024.309833999723,
+  "input_tokens": 1432,
+  "output_tokens": 159,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

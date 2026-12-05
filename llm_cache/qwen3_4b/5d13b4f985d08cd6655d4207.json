@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User daydreams about moving to Tokyo for a one-bedroom apartment",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "daydream",
+     "tokyo",
+     "apartment",
+     "rent"
+    ],
+    "valid_until": "2027-11-20",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8560.802666994277,
+  "input_tokens": 813,
+  "output_tokens": 172,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

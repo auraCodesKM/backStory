@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Ran 10 miles yesterday",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "exercise",
+     "soreness",
+     "knee"
+    ],
+    "valid_until": "2026-10-21",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8595.719916978851,
+  "input_tokens": 1478,
+  "output_tokens": 163,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

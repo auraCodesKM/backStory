@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Traveling to Lisbon for a design conference on 2026-12-03",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "lisbon",
+     "travel",
+     "conference",
+     "design",
+     "trip"
+    ],
+    "valid_until": "2026-12-10",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4708.37541599758,
+  "input_tokens": 1489,
+  "output_tokens": 214,
+  "model": "gemini-3.5-flash-lite",
+  "cached": false
+ }
+}

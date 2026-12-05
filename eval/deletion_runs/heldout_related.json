@@ -1,0 +1,144 @@
+{
+ "summary": {
+  "method": "related",
+  "split": "heldout",
+  "model": "qwen3:4b",
+  "cases": 4,
+  "tp_now": 5,
+  "fd_now": 0,
+  "tp_prop": 2,
+  "fp_prop": 0,
+  "tp_final": 7,
+  "fd_final": 0,
+  "n_want": 8,
+  "n_keep": 8,
+  "reingest_leaks": 0,
+  "recall_now": "5/8",
+  "recall_final_if_yes": "7/8",
+  "false_deletes_now": "0/8",
+  "false_deletes_if_yes": "0/8",
+  "proposal_precision": "2/2"
+ },
+ "cases": [
+  {
+   "case": "h1_podcast",
+   "split": "heldout",
+   "deleted_now": [
+    "pod"
+   ],
+   "proposed": [
+    "ep"
+   ],
+   "final": [
+    "ep",
+    "pod"
+   ],
+   "want": [
+    "ep",
+    "pod"
+   ],
+   "keep": [
+    "bullets",
+    "lisbon"
+   ],
+   "tp_now": 1,
+   "fd_now": 0,
+   "tp_prop": 1,
+   "fp_prop": 0,
+   "tp_final": 2,
+   "fd_final": 0,
+   "n_want": 2,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "h2_course",
+   "split": "heldout",
+   "deleted_now": [
+    "course"
+   ],
+   "proposed": [],
+   "final": [
+    "course"
+   ],
+   "want": [
+    "course",
+    "show"
+   ],
+   "keep": [
+    "bread",
+    "nurse"
+   ],
+   "tp_now": 1,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 1,
+   "fd_final": 0,
+   "n_want": 2,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "h3_dog",
+   "split": "heldout",
+   "deleted_now": [
+    "dog",
+    "vet"
+   ],
+   "proposed": [],
+   "final": [
+    "dog",
+    "vet"
+   ],
+   "want": [
+    "dog",
+    "vet"
+   ],
+   "keep": [
+    "cats",
+    "steps"
+   ],
+   "tp_now": 2,
+   "fd_now": 0,
+   "tp_prop": 0,
+   "fp_prop": 0,
+   "tp_final": 2,
+   "fd_final": 0,
+   "n_want": 2,
+   "n_keep": 2,
+   "reingest_leaks": []
+  },
+  {
+   "case": "h4_reno",
+   "split": "heldout",
+   "deleted_now": [
+    "kitchen"
+   ],
+   "proposed": [
+    "builder"
+   ],
+   "final": [
+    "builder",
+    "kitchen"
+   ],
+   "want": [
+    "builder",
+    "kitchen"
+   ],
+   "keep": [
+    "bristol",
+    "metric"
+   ],
+   "tp_now": 1,
+   "fd_now": 0,
+   "tp_prop": 1,
+   "fp_prop": 0,
+   "tp_final": 2,
+   "fd_final": 0,
+   "n_want": 2,
+   "n_keep": 2,
+   "reingest_leaks": []
+  }
+ ]
+}

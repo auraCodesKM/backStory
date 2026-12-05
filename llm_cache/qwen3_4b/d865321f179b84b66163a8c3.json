@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Has thesis defence on 14 January 2027",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "thesis",
+     "defence",
+     "deadline"
+    ],
+    "valid_until": "2027-01-14",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10394.238874985604,
+  "input_tokens": 1439,
+  "output_tokens": 166,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "parsed": {
+  "related_ids": []
+ },
+ "meta": {
+  "latency_ms": 514.617625012761,
+  "input_tokens": 160,
+  "output_tokens": 9,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}
