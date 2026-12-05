@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T04:42:16"
+  "run_at": "2026-12-05T06:08:04"
  },
  "runs": {
   "real": {
@@ -41,7 +41,7 @@
     "view_acc": 0.0,
     "negative_violations": 0,
     "retrieval_p50_ms": 0.028,
-    "retrieval_p95_ms": 0.048,
+    "retrieval_p95_ms": 0.05,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 61,
     "extract_latency_p50_ms": 30336.593,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.239,
+    "hot_path_turn_ms_p95": 0.233,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -181,15 +181,14 @@
      "input_tokens": 26541,
      "output_tokens": 6119,
      "cost_per_user_month_usd": {
-      "gpt-4o-mini": 0.00799,
-      "gpt-4.1-mini": 0.02074,
-      "claude-haiku-4-5": 0.05747,
-      "gemini-2.0-flash": 0.00544,
+      "gpt-5-nano": 0.00411,
+      "gemini-2.5-flash-lite": 0.00544,
+      "claude-haiku-5-5": 0.00605,
       "local:qwen3:4b": 0.00034
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.1
+    "replay_s": 0.2
    },
    "failures": [
     {
@@ -489,14 +488,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m02: Hates cilantro; omit it from recipes",
+     "expected": "u1.m01: Is vegetarian",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m01: Is vegetarian",
+     "expected": "u1.m02: Hates cilantro; omit it from recipes",
      "actual": []
     },
     {

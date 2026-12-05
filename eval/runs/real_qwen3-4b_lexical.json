@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T04:42:18"
+  "run_at": "2026-12-05T06:08:06"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.021,
-    "retrieval_p95_ms": 0.042,
+    "retrieval_p50_ms": 0.023,
+    "retrieval_p95_ms": 0.044,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 61,
     "extract_latency_p50_ms": 30336.593,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.218,
+    "hot_path_turn_ms_p95": 0.262,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -181,15 +181,14 @@
      "input_tokens": 26541,
      "output_tokens": 6119,
      "cost_per_user_month_usd": {
-      "gpt-4o-mini": 0.00782,
-      "gpt-4.1-mini": 0.02057,
-      "claude-haiku-4-5": 0.0573,
-      "gemini-2.0-flash": 0.00527,
+      "gpt-5-nano": 0.00394,
+      "gemini-2.5-flash-lite": 0.00527,
+      "claude-haiku-5-5": 0.00588,
       "local:qwen3:4b": 0.00017
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.0
+    "replay_s": 0.1
    },
    "failures": [
     {
@@ -503,14 +502,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": []
     },
     {
@@ -608,21 +607,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m02: Prefers short answers",
+     "expected": "u5.m01: Is retired",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m01: Is retired",
-     "actual": []
-    },
-    {
-     "metric": "M10_recall_at_k",
-     "conversation_id": "r_u6_1",
-     "user_message": "write an Instagram post for our new seeded sourdough",
-     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
+     "expected": "u5.m02: Prefers short answers",
      "actual": []
     },
     {
@@ -630,6 +622,13 @@
      "conversation_id": "r_u6_1",
      "user_message": "write an Instagram post for our new seeded sourdough",
      "expected": "u6.m02: Wants options as bullet points (reads on phone)",
+     "actual": []
+    },
+    {
+     "metric": "M10_recall_at_k",
+     "conversation_id": "r_u6_1",
+     "user_message": "write an Instagram post for our new seeded sourdough",
+     "expected": "u6.m01: Runs a small bakery, Rise & Crumb, in Hackney, London",
      "actual": []
     },
     {

@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T04:42:17"
+  "run_at": "2026-12-05T06:08:05"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 0.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.031,
-    "retrieval_p95_ms": 0.048,
+    "retrieval_p50_ms": 0.037,
+    "retrieval_p95_ms": 0.058,
     "injected_tokens_p50": 45,
     "injected_tokens_p95": 61,
     "extract_latency_p50_ms": 30336.593,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.224,
+    "hot_path_turn_ms_p95": 0.26,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -181,15 +181,14 @@
      "input_tokens": 26541,
      "output_tokens": 6119,
      "cost_per_user_month_usd": {
-      "gpt-4o-mini": 0.00821,
-      "gpt-4.1-mini": 0.02096,
-      "claude-haiku-4-5": 0.05769,
-      "gemini-2.0-flash": 0.00566,
+      "gpt-5-nano": 0.00433,
+      "gemini-2.5-flash-lite": 0.00566,
+      "claude-haiku-5-5": 0.00627,
       "local:qwen3:4b": 0.00056
      },
      "note": "C=30, Q=150 assumed; local model extraction cost = 0 (hardware not counted); token counts from the model's own tokenizer"
     },
-    "replay_s": 0.0
+    "replay_s": 0.1
    },
    "failures": [
     {
@@ -489,7 +488,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m01: Is vegetarian",
+     "expected": "u1.m02: Hates cilantro; omit it from recipes",
      "actual": [
       "User moved to Pune last week"
      ]
@@ -498,7 +497,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_1",
      "user_message": "what should I cook tonight? something quick",
-     "expected": "u1.m02: Hates cilantro; omit it from recipes",
+     "expected": "u1.m01: Is vegetarian",
      "actual": [
       "User moved to Pune last week"
      ]
@@ -517,7 +516,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
+     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
      "actual": [
       "User moved to Pune last week"
      ]
@@ -526,7 +525,7 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u1_2",
      "user_message": "help me finish my sangeet speech",
-     "expected": "u1.m04: Gives the sangeet speech at Kavya's wedding",
+     "expected": "u1.m03: Sister Kavya marries on 2026-12-12 in Udaipur; user attends for about 4 days",
      "actual": [
       "User moved to Pune last week"
      ]

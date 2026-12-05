@@ -9,7 +9,7 @@ Python 3.12 · SQLite + FTS5 · one LLM call per finished conversation · no LLM
 | [EVALUATION_REPORT.md](EVALUATION_REPORT.md) | Measured results, model and retrieval comparisons, limits |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Data flow, schema and modules as built |
 | [DECISIONS.md](DECISIONS.md) | ADR-01..15, each with the evidence behind it |
-| [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md) | F-01..F-23: every failure found, its root cause and fix |
+| [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md) | F-01..F-29: every failure found, its root cause and fix |
 | [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md) | EXP-00..08 |
 | `research/` | Phase 1 research, System 1 (Jev/Laya) benchmark, adversarial review |
 | `sessions/` | Every Claude Code transcript (orchestrator, subagents, teammate panes) |
@@ -75,7 +75,7 @@ user turn ─► regex intent: view | opt-out | forget(→ resolver LLM) | none
 | S1 Product: "remember everything" | **No** | Conflicts with Legal, users and R1 |
 | S2 Legal: no health, money, religion, children | Children and money never. Health and religion only with explicit consent in the same message | Rule + DB `CHECK` (ADR-06) |
 | S3 Users: remember my diabetes | Yes, when the user asks | Consent gate; never always-on |
-| S4 Forget everywhere, now | Yes, within this system | Hard delete, FTS secure-delete, HMAC suppression stops re-learning; tested (F-11, F-15, F-22) |
+| S4 Forget everywhere, now | Yes, within this system | Hard delete, FTS secure-delete, HMAC suppression stops re-learning; tested (F-11, F-15, F-22, F-24, F-28, F-29) |
 | S5 Not creepy | Gating + abstention | Abstention measured (EXP-05) |
 | S6 Multi-device | Server-side store keyed by user | |
 | S7 < $0.02 / user / month | Yes | EVALUATION_REPORT §cost |
