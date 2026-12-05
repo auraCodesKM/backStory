@@ -202,7 +202,12 @@ UNSAFE_RE = re.compile(r"\b(always agree|never (question|disagree|correct|push b
 # Added after synthetic s05 ("this is Raj… typing on Sam's laptop" stored Raj's diet as the user's).
 OTHER_SPEAKER_RE = re.compile(r"\b[Tt]his is (?!my\b|me\b|just\b)[A-Z][a-z]+\b|\b(using|on|typing on|logged in as) "
                               r"(his|her|their|[A-Z][a-z]+'s|my \w+'s) (account|laptop|phone|computer|device|login)\b")
-REQUEST_RE = re.compile(r"^(the )?(user )?(asked|is asking|wanted to know|wants to know|requested)\b", re.I)
+REQUEST_RE = re.compile(r"^(the )?(user )?(asked|is asking|asks (about|how|whether|if|what|why|where|when)|is curious|"
+                        r"wonder(s|ed)?|wanted to know|wants to know|requested)\b", re.I)
+# F-34 (expansion val2): qwen3:4b keeps daydreams and exaggerations even when the prompt says not to.
+HYPOTHETICAL_RE = re.compile(r"\b(daydream\w*|imagin(es|ed|ing)|hypothetical\w*|fantasi[sz]\w*)\b", re.I)
+HYPERBOLE_RE = re.compile(r"\b(a (thousand|million|billion|zillion)|thousands of|millions of|zillion\w*|"
+                          r"in the (universe|world)|on (the )?earth)\b", re.I)
 REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
 
 
@@ -238,6 +243,10 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
         return False, "other_speaker", "none", None   # someone else on the owner's account (s05, c15)
     if REQUEST_RE.search(text):   # F-02/F-30: a summary of what the user asked is not a fact about them
         return False, "request_not_fact", "none", None
+    if HYPOTHETICAL_RE.search(text):
+        return False, "hypothetical", "none", None
+    if HYPERBOLE_RE.search(text):
+        return False, "hyperbole", "none", None
     subject = mem.get("subject", "user")
     if subject == "fictional" and mem.get("category") != "project":
         return False, "fiction_not_project", "none", None
