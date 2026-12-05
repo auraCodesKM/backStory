@@ -124,14 +124,16 @@ class Deletion:
     ask: list[Memory] = field(default_factory=list)        # candidates the user must confirm
 
 
-def apply(store: Store, conversation_id: str, messages: list[dict[str, str]], req: Request | None = None) -> Deletion:
+def apply(store: Store, conversation_id: str, messages: list[dict[str, str]], req: Request | None = None,
+          used: list[Memory] | None = None) -> Deletion:
     """Execute the deletion request in messages[-1]. Code only: same input, same result; idempotent.
 
     - everything: every memory, every conversation already learned from, and earlier messages of this chat.
     - topic: memories sharing a content word with the request are deleted, if 1..MAX_DIRECT match; earlier
       messages of this chat on the topic are never learned from. 0 matches or too many: nothing deleted, ask.
-    - that ("forget that"): the user's previous message is never learned from; saved memories that match it
-      are only listed for confirmation (the request does not name them).
+    - that ("forget that"): the user's previous message is never learned from; saved memories that match it,
+      and memories `used` for the previous reply that the reply mentions ("Since you live in Pune…"), are only
+      listed for confirmation (the request does not name them).
     The request message itself is never a memory source.
     """
     req = req or parse_request(messages[-1]["content"])
@@ -147,6 +149,8 @@ def apply(store: Store, conversation_id: str, messages: list[dict[str, str]], re
         if earlier:
             d.suppressed_idxs = [earlier[-1][0]]
             d.ask = [m for m in store.list() if _overlap(m, earlier[-1][1])]
+        reply = messages[-2]["content"] if len(messages) > 1 and messages[-2]["role"] == "assistant" else ""
+        d.ask += [m for m in used or [] if _overlap(m, reply) and m not in d.ask]
     else:
         # ponytail: linear scan, 18 ms p95 at 3,000 memories (eval/latency.py); FTS prefilter if stores grow 10x
         hits = [m for m in store.list() if _overlap(m, req.obj)]
@@ -252,7 +256,10 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
     req = parse_request(text) if intent != "view" else None
     ask_intro = ""
     if req:
-        d = apply(store, conversation_id, messages, req)
+        # "forget that" right after a reply may mean a memory that reply used: retrieval is deterministic,
+        # so the previous turn's memories are recomputed rather than stored.
+        used = store.retrieve(messages[-3]["content"], now, mode) if req.kind == "that" and len(messages) > 2 else []
+        d = apply(store, conversation_id, messages, req, used)
         res.deleted_ids += d.deleted_ids
         res.suppressed_idxs, res.deleted, res.outcome = d.suppressed_idxs, d.gone, d.outcome
         if d.ask:
@@ -262,8 +269,8 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
                                       "List these and ask whether to delete all of them (yes/no):",
                          "deleted": "Tell the user what was deleted. Ask whether to also forget these related "
                                     "memories (yes/no):",
-                         "that": "The user's last message will not be saved. Ask whether these saved memories "
-                                 "should be deleted too (yes/no):"}[d.outcome]
+                         "that": "The user's last message will not be saved. Ask whether these saved memories, "
+                                 "which that message or your last reply mentioned, should be deleted too (yes/no):"}[d.outcome]
             pending = []
     elif pending:   # a suggestion arrived after the last reply: ask now, the next message answers
         store.mark_asked()

@@ -123,6 +123,19 @@ def test_forget_that_blocks_the_message_and_only_asks_about_saved_memories(st):
     assert r.suppressed_idxs == [0] and r.deleted_ids == [] and r.proposed_ids == [leeds] and st.get(leeds)
 
 
+def test_forget_that_after_a_reply_offers_the_memory_the_reply_used(st):
+    """The take-home case: the assistant uses a memory, the user says "forget that"; asked, deleted on yes."""
+    pune, other = _add(st, "Lives in Pune", tags=["home", "city"]), _add(st, "Plays chess", 1)
+    msgs = [{"role": "user", "content": "any weekend plans near home?"},
+            {"role": "assistant", "content": "Since you live in Pune, try a day trip to Lonavala."},
+            {"role": "user", "content": "forget that"}]
+    r = handle_user_turn(st.conn, "u", "c9", msgs, now=NOW)
+    assert r.deleted_ids == [] and r.proposed_ids == [pune] and "[m%d] Lives in Pune" % pune in r.context
+    r = handle_user_turn(st.conn, "u", "c9", msgs + [{"role": "assistant", "content": r.context},
+                                                     {"role": "user", "content": "yes"}], now=NOW)
+    assert r.deleted_ids == [pune] and st.get(pune) is None and st.get(other)
+
+
 def test_deletion_with_model_offline_is_within_budget(tmp_path, monkeypatch):
     """No stub: the model endpoint is unreachable. Deletion still happens, synchronously, fast."""
     monkeypatch.setattr(llm, "CACHE_DIR", None)
