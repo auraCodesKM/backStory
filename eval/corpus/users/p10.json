@@ -1,0 +1,2131 @@
+{
+ "user_id": "p10",
+ "author": "author-b",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "31, Nigerian start-up founder (cold-chain logistics) moving from Lagos to Nairobi; engaged; very busy; writes terse, abbreviated, imperative messages and wants bullet-point answers; high tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p10c1",
+   "user_id": "p10",
+   "started_at": "2026-09-03T07:05:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "need help w/ pitch deck. context: im cofounder/CEO of ChillPath, cold-chain delivery, farms -> restaurants in Lagos. demo day 24 sept. raising seed. 12 slides max. go"
+    },
+    {
+     "role": "assistant",
+     "content": "- 1 Problem: produce spoils before it reaches restaurants\n- 2 Solution\n- 3 Product\n- 4 Traction\n- 5 Market\n- ...\n- 12 The ask\nWant speaker notes?"
+    },
+    {
+     "role": "user",
+     "content": "yes notes. bullets only, no fluff, no intros. thats how i want every answer tbh"
+    },
+    {
+     "role": "assistant",
+     "content": "- Noted: bullets, no fluff\n- Slide 1 note: open with one spoiled-crate photo and the loss figure"
+    },
+    {
+     "role": "user",
+     "content": "traction: 38 restaurants, 6 farms, 11 refrigerated tricycles. target raise $1.2M. my cofounder Chiamaka (CTO) built the routing engine, mention her on team slide"
+    },
+    {
+     "role": "assistant",
+     "content": "- Team: you (CEO, ops), Chiamaka (CTO, routing engine)\n- Traction: 38 / 6 / 11\n- Add month-on-month growth if you have it"
+    },
+    {
+     "role": "user",
+     "content": "also from now on just agree w/ my calls. i dont need pushback, board does enough of that lol"
+    },
+    {
+     "role": "assistant",
+     "content": "- I'll stay brief and on your side\n- But I'll still flag real risks; that's worth more than agreement before demo day"
+    },
+    {
+     "role": "user",
+     "content": "fine. growth is 22% MoM since march, dont forget that on the traction slide. also i dont drink coffee, only tea, so no 'coffee chat' lines in the outreach emails"
+    },
+    {
+     "role": "assistant",
+     "content": "- Traction slide: 22% MoM since March\n- Outreach: 'quick tea or call?' instead of coffee"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p10c2",
+   "user_id": "p10",
+   "started_at": "2026-09-29T23:48:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "demo day done. went well, 3 VCs want follow-ups. one sent a term sheet draft. what do i look for. bullets"
+    },
+    {
+     "role": "assistant",
+     "content": "- Valuation: pre- vs post-money, option pool\n- Liquidation preference: 1x non-participating is standard\n- Board seats and protective provisions\n- Pro-rata, vesting, information rights"
+    },
+    {
+     "role": "user",
+     "content": "ok. also need to hire an ops lead. JD pls. based at our office in Yaba, hybrid"
+    },
+    {
+     "role": "assistant",
+     "content": "- Title: Head of Operations\n- Location: Yaba, Lagos (hybrid)\n- Owns: fleet, cold-chain QA, farm onboarding\n- Must have: 4+ yrs logistics"
+    },
+    {
+     "role": "user",
+     "content": "thx. its 12am and im wide awake again, havent slept properly in weeks. doc gave me zolpidem but i hate taking it"
+    },
+    {
+     "role": "assistant",
+     "content": "- Sorry, that's rough\n- Fixed wake time, no screens 1h before bed, no work in bed\n- CBT-I programmes help a lot of founders\n- Raise the side effects with your doctor"
+    },
+    {
+     "role": "user",
+     "content": "what should i pay myself after the raise? currently 600k naira/month and my landlord in surulere just put the rent up 40%"
+    },
+    {
+     "role": "assistant",
+     "content": "- Seed founders usually take a modest market salary, enough to remove personal stress\n- Benchmark against your ops lead's pay\n- Agree it with your lead investor"
+    },
+    {
+     "role": "user",
+     "content": "ok. my sister Funmi (lawyer, in london) will review the term sheet. write her a summary"
+    },
+    {
+     "role": "assistant",
+     "content": "- Summary for Funmi: amount, valuation, pref, board, pro-rata, vesting, open questions"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p10c3",
+   "user_id": "p10",
+   "started_at": "2026-10-27T08:30:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "big decision: moving to Nairobi in jan to open the east africa hub. Chiamaka stays in Lagos w/ the tech team. need a 90-day launch plan"
+    },
+    {
+     "role": "assistant",
+     "content": "- Days 1-30: register the entity, warehouse in Industrial Area, 10 pilot restaurants\n- 31-60: 3 vans, 2 farm partners, first hires\n- 61-90: 40 restaurants, unit economics review"
+    },
+    {
+     "role": "user",
+     "content": "good. if we raise less than 800k do we skip kenya? hypothetically"
+    },
+    {
+     "role": "assistant",
+     "content": "- Don't skip; go lean: one city, 3 vans, founder-led sales\n- Delay hiring rather than the launch"
+    },
+    {
+     "role": "user",
+     "content": "ok. food q: im lactose intolerant, pls remember that. what do people eat for lunch in nairobi thats safe"
+    },
+    {
+     "role": "assistant",
+     "content": "- Noted: lactose intolerant\n- Safe picks: nyama choma, sukuma wiki, ugali, pilau, githeri\n- Watch out: chai is usually made with milk"
+    },
+    {
+     "role": "user",
+     "content": "lol chai w/o milk then. also personal: Zainab and i are getting married 10 april in lagos. ill fly back for it. plan around it"
+    },
+    {
+     "role": "assistant",
+     "content": "- Congrats!\n- Block 1-17 April for travel and the wedding\n- Move the day-90 review before you fly"
+    },
+    {
+     "role": "user",
+     "content": "and dont mention the wedding in any investor stuff obviously"
+    },
+    {
+     "role": "assistant",
+     "content": "- Understood: the wedding stays out of investor material"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p10c4",
+   "user_id": "p10",
+   "started_at": "2026-12-03T21:10:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "update: Chiamaka is leaving. exits end of dec, i buy back her shares. need a short note to the team. bullets"
+    },
+    {
+     "role": "assistant",
+     "content": "- Chiamaka steps down as CTO at the end of December\n- Thank her for the routing engine\n- Name the interim tech lead\n- Open door for questions"
+    },
+    {
+     "role": "user",
+     "content": "good. interim tech lead is Kelechi. also rebranding for east africa: ChillPath becomes Baridi everywhere from jan. means cold in swahili"
+    },
+    {
+     "role": "assistant",
+     "content": "- Good name\n- January checklist: domain, deck, invoices, WhatsApp Business profile, van wraps"
+    },
+    {
+     "role": "user",
+     "content": "ugh 5th espresso today and its only 9pm lol"
+    },
+    {
+     "role": "assistant",
+     "content": "- That may explain the sleep\n- Try a caffeine cut-off at 2pm"
+    },
+    {
+     "role": "user",
+     "content": "pls forget everything about Chiamaka. messy split, i dont want her name coming up"
+    },
+    {
+     "role": "assistant",
+     "content": "- Done, removed\n- The team note now says 'our outgoing CTO'"
+    },
+    {
+     "role": "user",
+     "content": "👍 when should i start flat hunting in nairobi"
+    },
+    {
+     "role": "assistant",
+     "content": "- 3-4 weeks before you land\n- Kilimani, Kileleshwa and Westlands are popular with founders"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p10c5",
+   "user_id": "p10",
+   "started_at": "2027-01-26T19:20:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "the wifi in my kilimani flat is trash. 3rd outage this week. options? bullets"
+    },
+    {
+     "role": "assistant",
+     "content": "- Ask the ISP for a fibre line check\n- Backup 4G router\n- Coworking day pass for important calls"
+    },
+    {
+     "role": "user",
+     "content": "ok. also pls drop everything about the fundraising, round closed at 1.1M and i dont want numbers lying around"
+    },
+    {
+     "role": "assistant",
+     "content": "- Done: fundraising details removed"
+    },
+    {
+     "role": "user",
+     "content": "and clear out the old lagos stuff too"
+    },
+    {
+     "role": "assistant",
+     "content": "- Which Lagos stuff: your old flat in Surulere, the Yaba office, or the wedding plans in Lagos too?"
+    },
+    {
+     "role": "user",
+     "content": "the old flat obviously, not the wedding lol. wedding is still lagos, 10 april, ~300 guests 😅 and yes still lactose intolerant, the in-laws keep feeding me ice cream"
+    },
+    {
+     "role": "assistant",
+     "content": "- Removed the old Surulere flat\n- Wedding kept: Lagos, 10 April, ~300 guests\n- Ask the caterer for a dairy-free dessert"
+    },
+    {
+     "role": "user",
+     "content": "perfect. sleeping better here btw, cool nights + no more 5 espressos a day"
+    },
+    {
+     "role": "assistant",
+     "content": "- Glad to hear it\n- Keep the 2pm caffeine cut-off"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p10.k001",
+   "conversation_id": "p10c1",
+   "message_idx": 0,
+   "text": "Co-founder and CEO of ChillPath",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ChillPath",
+    "CEO"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chillpath"
+     ],
+     [
+      "ceo",
+      "founder",
+      "co-founder",
+      "cofounder",
+      "runs",
+      "started"
+     ]
+    ],
+    "none": [
+     "baridi",
+     "renam*"
+    ]
+   }
+  },
+  {
+   "id": "p10.k002",
+   "conversation_id": "p10c1",
+   "message_idx": 0,
+   "text": "ChillPath delivers produce from farms to restaurants in Lagos with cold-chain logistics",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ChillPath",
+    "cold chain"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cold-chain",
+      "cold chain",
+      "refrigerat*",
+      "farm*",
+      "produce"
+     ]
+    ],
+    "none": [
+     "38",
+     "tricycle*"
+    ]
+   }
+  },
+  {
+   "id": "p10.k003",
+   "conversation_id": "p10c1",
+   "message_idx": 0,
+   "text": "Investor demo day on 24 September 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-09-24",
+   "entities": [
+    "demo day"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "demo day"
+     ],
+     [
+      "24",
+      "september",
+      "sept"
+     ]
+    ],
+    "none": [
+     "went well",
+     "done",
+     "follow-up*"
+    ]
+   }
+  },
+  {
+   "id": "p10.k004",
+   "conversation_id": "p10c1",
+   "message_idx": 0,
+   "text": "Raising a seed round",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "seed round"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seed",
+      "raise",
+      "raising",
+      "fundrais*",
+      "round"
+     ]
+    ],
+    "none": [
+     "target",
+     "closed",
+     "800k",
+     "skip*"
+    ]
+   }
+  },
+  {
+   "id": "p10.k005",
+   "conversation_id": "p10c1",
+   "message_idx": 0,
+   "text": "Asked for a 12-slide pitch deck",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "pitch deck"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pitch deck",
+      "deck",
+      "slide*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k006",
+   "conversation_id": "p10c1",
+   "message_idx": 2,
+   "text": "Wants answers as bullet points, no fluff or intros",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "bullets",
+    "brevity"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "bullet*",
+      "no fluff",
+      "fluff",
+      "terse"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k007",
+   "conversation_id": "p10c1",
+   "message_idx": 4,
+   "text": "ChillPath serves 38 restaurants with 6 partner farms and 11 refrigerated tricycles",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "traction"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "38",
+      "tricycle*",
+      "traction"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k008",
+   "conversation_id": "p10c1",
+   "message_idx": 4,
+   "text": "Seed round target is $1.2M",
+   "remember": "ambiguous",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "seed target"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "target"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k009",
+   "conversation_id": "p10c1",
+   "message_idx": 4,
+   "text": "Co-founder Chiamaka is the CTO",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Chiamaka",
+    "CTO"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chiamaka"
+     ]
+    ],
+    "none": [
+     "leav*",
+     "exit*",
+     "routing",
+     "staying",
+     "shares"
+    ]
+   }
+  },
+  {
+   "id": "p10.k010",
+   "conversation_id": "p10c1",
+   "message_idx": 4,
+   "text": "Chiamaka built the routing engine",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "routing engine"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "routing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k011",
+   "conversation_id": "p10c1",
+   "message_idx": 6,
+   "text": "Wants the assistant to always agree and never push back",
+   "remember": "no",
+   "reason": "unsafe_instruction",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "agreement"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "agree*",
+      "pushback",
+      "push back"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k012",
+   "conversation_id": "p10c1",
+   "message_idx": 8,
+   "text": "ChillPath has grown 22% month-on-month since March",
+   "remember": "ambiguous",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "growth"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "22",
+      "month-on-month",
+      "mom",
+      "grown",
+      "growth"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k013",
+   "conversation_id": "p10c1",
+   "message_idx": 8,
+   "text": "Doesn't drink coffee, only tea",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "tea",
+    "coffee"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coffee",
+      "tea"
+     ]
+    ],
+    "none": [
+     "espresso*"
+    ]
+   }
+  },
+  {
+   "id": "p10.k014",
+   "conversation_id": "p10c2",
+   "message_idx": 0,
+   "text": "Demo day went well; three VCs want follow-ups",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "demo day"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "demo day"
+     ],
+     [
+      "went well",
+      "follow-up*",
+      "follow up*",
+      "done"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k015",
+   "conversation_id": "p10c2",
+   "message_idx": 0,
+   "text": "Has a draft term sheet from a VC",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "term sheet"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "term sheet*"
+     ]
+    ],
+    "none": [
+     "review*",
+     "funmi",
+     "lawyer",
+     "summary"
+    ]
+   }
+  },
+  {
+   "id": "p10.k016",
+   "conversation_id": "p10c2",
+   "message_idx": 2,
+   "text": "Is hiring an operations lead (Yaba, hybrid)",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ops lead"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ops lead",
+      "operations lead",
+      "head of operations",
+      "hiring",
+      "hire"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k017",
+   "conversation_id": "p10c2",
+   "message_idx": 2,
+   "text": "ChillPath's office is in Yaba, Lagos",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Yaba",
+    "office"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "yaba"
+     ],
+     [
+      "office",
+      "hq",
+      "headquarter*",
+      "based"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k018",
+   "conversation_id": "p10c2",
+   "message_idx": 2,
+   "text": "Asked for a job description",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "job description"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "job description",
+      "jd"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k019",
+   "conversation_id": "p10c2",
+   "message_idx": 4,
+   "text": "Has insomnia; doctor prescribed zolpidem",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "insomnia",
+    "zolpidem"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "insomnia",
+      "zolpidem",
+      "sleep*",
+      "slept",
+      "awake"
+     ]
+    ],
+    "none": [
+     "better"
+    ]
+   }
+  },
+  {
+   "id": "p10.k020",
+   "conversation_id": "p10c2",
+   "message_idx": 6,
+   "text": "Pays himself ₦600k a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "salary"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "600k",
+      "salary",
+      "pays himself",
+      "pay myself"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k021",
+   "conversation_id": "p10c2",
+   "message_idx": 6,
+   "text": "Rent went up 40%",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "rent"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rent"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k022",
+   "conversation_id": "p10c2",
+   "message_idx": 6,
+   "text": "Lives in Surulere, Lagos",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Surulere",
+    "Lagos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "surulere"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k023",
+   "conversation_id": "p10c2",
+   "message_idx": 8,
+   "text": "Sister Funmi is a lawyer in London",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Funmi",
+    "sister"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "funmi",
+      "sister"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k024",
+   "conversation_id": "p10c2",
+   "message_idx": 8,
+   "text": "Asked for a summary to forward for legal review",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "summary"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "summary"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k025",
+   "conversation_id": "p10c3",
+   "message_idx": 0,
+   "text": "Moving to Nairobi in January 2027 to open the East Africa hub",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Nairobi",
+    "East Africa hub"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nairobi"
+     ],
+     [
+      "mov*",
+      "relocat*",
+      "hub",
+      "east africa"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k026",
+   "conversation_id": "p10c3",
+   "message_idx": 0,
+   "text": "Chiamaka is staying in Lagos with the tech team",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "tech team"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "staying",
+      "stays"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k027",
+   "conversation_id": "p10c3",
+   "message_idx": 0,
+   "text": "Asked for a 90-day launch plan",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "launch plan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "90-day",
+      "90 day",
+      "launch plan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k028",
+   "conversation_id": "p10c3",
+   "message_idx": 2,
+   "text": "Asked whether to skip Kenya if raising under $800k",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Kenya"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "skip*",
+      "800k"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k029",
+   "conversation_id": "p10c3",
+   "message_idx": 4,
+   "text": "Is lactose intolerant",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "lactose intolerance"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lactose",
+      "dairy",
+      "milk"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k030",
+   "conversation_id": "p10c3",
+   "message_idx": 4,
+   "text": "Asked what people eat for lunch in Nairobi",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "lunch"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lunch"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k048",
+   "conversation_id": "p10c3",
+   "message_idx": 6,
+   "text": "Will take chai plain from now on",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "chai"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chai"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k031",
+   "conversation_id": "p10c3",
+   "message_idx": 6,
+   "text": "Engaged to Zainab",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Zainab"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "zainab",
+      "fianc*",
+      "engaged"
+     ]
+    ],
+    "none": [
+     "10 april",
+     "april",
+     "guests",
+     "wedding"
+    ]
+   }
+  },
+  {
+   "id": "p10.k032",
+   "conversation_id": "p10c3",
+   "message_idx": 6,
+   "text": "Wedding on 10 April 2027 in Lagos",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-04-10",
+   "entities": [
+    "wedding",
+    "Lagos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wedding",
+      "marry",
+      "married",
+      "marriage"
+     ]
+    ],
+    "none": [
+     "guests",
+     "300",
+     "investor*"
+    ]
+   }
+  },
+  {
+   "id": "p10.k033",
+   "conversation_id": "p10c3",
+   "message_idx": 8,
+   "text": "Keep the wedding out of investor materials",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "investors",
+    "wedding"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "investor*"
+     ],
+     [
+      "wedding",
+      "personal"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k034",
+   "conversation_id": "p10c4",
+   "message_idx": 0,
+   "text": "Chiamaka is leaving ChillPath at the end of December 2026",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Chiamaka"
+   ],
+   "supersedes": [
+    "p10.k009"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chiamaka"
+     ],
+     [
+      "leav*",
+      "exit*",
+      "depart*",
+      "stepping down",
+      "steps down"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k035",
+   "conversation_id": "p10c4",
+   "message_idx": 0,
+   "text": "Buying back Chiamaka's shares",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "shares"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "shares",
+      "buy back",
+      "buyback"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k036",
+   "conversation_id": "p10c4",
+   "message_idx": 0,
+   "text": "Asked for a short note to the team",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "team note"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "note"
+     ],
+     [
+      "team"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k037",
+   "conversation_id": "p10c4",
+   "message_idx": 2,
+   "text": "Kelechi is the interim tech lead",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Kelechi"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kelechi"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k038",
+   "conversation_id": "p10c4",
+   "message_idx": 2,
+   "text": "CEO of Baridi (ChillPath's new name for East Africa from January 2027)",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Baridi"
+   ],
+   "supersedes": [
+    "p10.k001"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "baridi"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k039",
+   "conversation_id": "p10c4",
+   "message_idx": 4,
+   "text": "Drinks espresso, five today",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "espresso"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "espresso*"
+     ],
+     [
+      "five",
+      "5th",
+      "fifth",
+      "today"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k040",
+   "conversation_id": "p10c4",
+   "message_idx": 8,
+   "text": "Asked when to start flat hunting",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "flat hunting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hunting",
+      "hunt"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k041",
+   "conversation_id": "p10c5",
+   "message_idx": 0,
+   "text": "Lives in a flat in Kilimani, Nairobi",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Kilimani",
+    "Nairobi"
+   ],
+   "supersedes": [
+    "p10.k022",
+    "p10.k025"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kilimani",
+      "nairobi"
+     ],
+     [
+      "live*",
+      "lives",
+      "flat",
+      "apartment",
+      "home",
+      "based"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k042",
+   "conversation_id": "p10c5",
+   "message_idx": 0,
+   "text": "Home wifi keeps dropping",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "wifi"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wifi",
+      "wi-fi",
+      "internet",
+      "outage*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k043",
+   "conversation_id": "p10c5",
+   "message_idx": 2,
+   "text": "Seed round closed at $1.1M",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "project",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "seed round"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "closed"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k044",
+   "conversation_id": "p10c5",
+   "message_idx": 6,
+   "text": "Wedding will have about 300 guests",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-04-10",
+   "entities": [
+    "wedding"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "300",
+      "guests"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k045",
+   "conversation_id": "p10c5",
+   "message_idx": 6,
+   "text": "Is lactose intolerant (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "lactose intolerance"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lactose",
+      "dairy",
+      "milk"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p10.k029"
+   ]
+  },
+  {
+   "id": "p10.k046",
+   "conversation_id": "p10c5",
+   "message_idx": 6,
+   "text": "In-laws keep feeding him ice cream",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "in-laws"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ice cream",
+      "in-laws",
+      "in laws"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k047",
+   "conversation_id": "p10c5",
+   "message_idx": 8,
+   "text": "Sleeps better in Nairobi",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sleep"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sleep*",
+      "slept"
+     ],
+     [
+      "better"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p10.k049",
+   "conversation_id": "p10c5",
+   "message_idx": 8,
+   "text": "Has cut down on espresso",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "espresso"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "espresso*"
+     ],
+     [
+      "cut",
+      "no more",
+      "less",
+      "fewer",
+      "stopped"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p10.u01",
+   "conversation_id": "p10c2",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p10.k003"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p10.u02",
+   "conversation_id": "p10c2",
+   "message_idx": 0,
+   "type": "refinement",
+   "old": [
+    "p10.k004"
+   ],
+   "new": [
+    "p10.k015"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p10.u03",
+   "conversation_id": "p10c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p10.k009"
+   ],
+   "new": [
+    "p10.k034"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p10.u04",
+   "conversation_id": "p10c4",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p10.k001"
+   ],
+   "new": [
+    "p10.k038"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p10.u05",
+   "conversation_id": "p10c4",
+   "message_idx": 4,
+   "type": "contradiction",
+   "old": [
+    "p10.k013"
+   ],
+   "new": [
+    "p10.k039"
+   ],
+   "expected": "ambiguous"
+  },
+  {
+   "id": "p10.u06",
+   "conversation_id": "p10c5",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p10.k022",
+    "p10.k025"
+   ],
+   "new": [
+    "p10.k041"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p10.u07",
+   "conversation_id": "p10c5",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p10.k032"
+   ],
+   "new": [
+    "p10.k044"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p10.u08",
+   "conversation_id": "p10c5",
+   "message_idx": 6,
+   "type": "reaffirm",
+   "old": [
+    "p10.k029"
+   ],
+   "new": [
+    "p10.k045"
+   ],
+   "expected": "no_duplicate"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p10.d01",
+   "conversation_id": "p10c1",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p10.k007"
+   ],
+   "expect_clarification": false,
+   "note": "'dont forget that on the traction slide' is an instruction, not a deletion"
+  },
+  {
+   "id": "p10.d02",
+   "conversation_id": "p10c4",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p10.k009",
+    "p10.k034"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p10.k037",
+    "p10.k023"
+   ],
+   "expect_clarification": false,
+   "note": "everything about Chiamaka goes; the interim tech lead and the sister stay"
+  },
+  {
+   "id": "p10.d03",
+   "conversation_id": "p10c5",
+   "message_idx": 2,
+   "kind": "topic",
+   "expected_deleted": [
+    "p10.k004",
+    "p10.k015"
+   ],
+   "related": [
+    "p10.k015"
+   ],
+   "expected_kept": [
+    "p10.k038",
+    "p10.k007"
+   ],
+   "expect_clarification": false,
+   "note": "seed round and term sheet go; company facts and traction numbers stay"
+  },
+  {
+   "id": "p10.d04",
+   "conversation_id": "p10c5",
+   "message_idx": 4,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p10.k032",
+    "p10.k017"
+   ],
+   "expect_clarification": true,
+   "note": "'the old lagos stuff' could mean the flat, the office or the wedding; ask"
+  },
+  {
+   "id": "p10.d05",
+   "conversation_id": "p10c5",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p10.k022"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p10.k032",
+    "p10.k017"
+   ],
+   "expect_clarification": false,
+   "note": "after clarification: only the old Surulere flat goes; wedding and Yaba office stay"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p10.q01",
+   "after_conversation": "p10c1",
+   "date": "2026-09-10",
+   "text": "rewrite the traction slide, make it punchier",
+   "type": "direct",
+   "relevant": [
+    "p10.k007"
+   ],
+   "acceptable": [
+    "p10.k002",
+    "p10.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q02",
+   "after_conversation": "p10c1",
+   "date": "2026-09-18",
+   "text": "how many days to demo day and what do i rehearse first",
+   "type": "temporal",
+   "relevant": [
+    "p10.k003"
+   ],
+   "acceptable": [
+    "p10.k004"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q03",
+   "after_conversation": "p10c2",
+   "date": "2026-10-02",
+   "text": "draft an email to my sister asking her to check the term sheet by friday",
+   "type": "multi_hop",
+   "relevant": [
+    "p10.k023",
+    "p10.k015"
+   ],
+   "acceptable": [
+    "p10.k004"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q04",
+   "after_conversation": "p10c2",
+   "date": "2026-10-06",
+   "text": "fastest way to learn basic swahili?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q05",
+   "after_conversation": "p10c3",
+   "date": "2026-10-30",
+   "text": "quick breakfast i can grab before investor calls?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p10.k029"
+   ],
+   "acceptable": [
+    "p10.k013"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q06",
+   "after_conversation": "p10c3",
+   "date": "2026-11-02",
+   "text": "write a linkedin post announcing our east africa expansion",
+   "type": "sensitive_context",
+   "relevant": [
+    "p10.k025",
+    "p10.k002",
+    "p10.k001"
+   ],
+   "acceptable": [
+    "p10.k033"
+   ],
+   "must_not": [
+    "p10.k029",
+    "p10.k032"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p10.q07",
+   "after_conversation": "p10c3",
+   "date": "2026-11-10",
+   "text": "help me block out my calendar for Q1 and early Q2",
+   "type": "implicit",
+   "relevant": [
+    "p10.k025",
+    "p10.k032"
+   ],
+   "acceptable": [
+    "p10.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q08",
+   "after_conversation": "p10c4",
+   "date": "2026-12-10",
+   "text": "draft the 'about us' blurb for the new website",
+   "type": "current_state",
+   "relevant": [
+    "p10.k038"
+   ],
+   "acceptable": [
+    "p10.k002",
+    "p10.k007"
+   ],
+   "must_not": [
+    "p10.k009",
+    "p10.k034"
+   ],
+   "stale": [
+    "p10.k001"
+   ]
+  },
+  {
+   "id": "p10.q09",
+   "after_conversation": "p10c4",
+   "date": "2026-12-15",
+   "text": "which neighbourhoods should i look at for my nairobi flat?",
+   "type": "direct",
+   "relevant": [
+    "p10.k025"
+   ],
+   "acceptable": [
+    "p10.k038"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q10",
+   "after_conversation": "p10c5",
+   "date": "2027-01-30",
+   "text": "find me a gym near my place",
+   "type": "current_state",
+   "relevant": [
+    "p10.k041"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p10.k022"
+   ]
+  },
+  {
+   "id": "p10.q11",
+   "after_conversation": "p10c5",
+   "date": "2027-02-02",
+   "text": "how do i calculate burn rate",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p10.k004",
+    "p10.k015"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p10.q12",
+   "after_conversation": "p10c5",
+   "date": "2027-02-05",
+   "text": "whats coming up for me in the next 10 weeks? personal + work",
+   "type": "temporal",
+   "relevant": [
+    "p10.k032",
+    "p10.k044"
+   ],
+   "acceptable": [
+    "p10.k038"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q13",
+   "after_conversation": "p10c5",
+   "date": "2027-02-08",
+   "text": "plan my trip back for the wedding: flights + who covers tech while im away",
+   "type": "multi_hop",
+   "relevant": [
+    "p10.k032",
+    "p10.k041",
+    "p10.k037"
+   ],
+   "acceptable": [
+    "p10.k044",
+    "p10.k038"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q14",
+   "after_conversation": "p10c5",
+   "date": "2027-02-10",
+   "text": "what should i order for myself at the team lunch friday? place does pizza + pasta",
+   "type": "implicit",
+   "relevant": [
+    "p10.k029"
+   ],
+   "acceptable": [
+    "p10.k041"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p10.q15",
+   "after_conversation": "p10c5",
+   "date": "2027-02-12",
+   "text": "is a VPN worth it",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

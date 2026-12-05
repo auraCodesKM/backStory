@@ -1,0 +1,2103 @@
+{
+ "user_id": "p20",
+ "author": "author-d",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "58, based in Winnipeg, Manitoba; owner-operator truck driver, married, adult daughter, two dogs; low-key tech user who types terse, lowercase, typo-prone messages from truck stops.",
+ "conversations": [
+  {
+   "conversation_id": "p20c1",
+   "user_id": "p20",
+   "started_at": "2026-09-14T05:40:00-06:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "need meal ideas for the road. im type 2 diabetic so remember that for any food stuff. got a little fridge and a 12v cooker in the cab"
+    },
+    {
+     "role": "assistant",
+     "content": "Good setup. Ideas: hard-boiled eggs, cheese and veggie packs, chili or stew in the 12V cooker with beans and lean beef, chicken wraps on low-carb tortillas. Want a week's plan?"
+    },
+    {
+     "role": "user",
+     "content": "ya a week. no coffee stuff i quit it in july. im on the winnipeg to vancouver run, about 3 days each way. couple more years of this then im retiring. keep it short im reading at truck stops"
+    },
+    {
+     "role": "assistant",
+     "content": "Short version: Day 1 eggs, cheese, chili. Day 2 chicken wrap, nuts, stew. Day 3 tuna, veggies, chili. Restock in Calgary both ways."
+    },
+    {
+     "role": "user",
+     "content": "and km not miles. every app gives me miles"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, kilometres from now on."
+    },
+    {
+     "role": "user",
+     "content": "whats the best way to keep the fridge cold w/o idling all night. stuck in calgary til wed waiting on a reload"
+    },
+    {
+     "role": "assistant",
+     "content": "Freeze water jugs at home as ice packs, run the fridge off an APU or a separate battery, and open it as little as possible."
+    },
+    {
+     "role": "user",
+     "content": "got an apu on the kenworth so thats fine. bruno my dog rides along most trips so i pack for him too"
+    },
+    {
+     "role": "assistant",
+     "content": "Then run the fridge on the APU overnight, and bring a collapsible water bowl for Bruno. Safe travels."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p20c2",
+   "user_id": "p20",
+   "started_at": "2026-10-03T19:15:00-05:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "need help writin a speech for my daughter krista's wedding. its june 14 next year but i wanna start early, im no good at this stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "Happy to help. Give me a favourite memory of Krista, something about her partner, and how long you want it. Two to three minutes is plenty."
+    },
+    {
+     "role": "user",
+     "content": "she was a tomboy, rode along in the truck summers when she was little. her fiance is mike, lineman for manitoba hydro, good guy. 3 min max"
+    },
+    {
+     "role": "assistant",
+     "content": "Opening draft: \"Most dads teach their daughters to ride a bike. I taught Krista to read a road atlas from the passenger seat of a Kenworth...\""
+    },
+    {
+     "role": "user",
+     "content": "wait its june 21 not 14, darlene just corrected me lol. and dont let me forget to mention darlene, my wife, she did most of the raising with me gone on the road"
+    },
+    {
+     "role": "assistant",
+     "content": "June 21, noted. Added: \"None of this happens without Darlene, who held down the fort every kilometre I was away.\""
+    },
+    {
+     "role": "user",
+     "content": "my grandson liam is 6 and hes the ring bearer, can u put somethin cute about him"
+    },
+    {
+     "role": "assistant",
+     "content": "Added: \"And Liam, our ring bearer: no pressure, buddy, but those rings cost more than my first truck.\""
+    },
+    {
+     "role": "user",
+     "content": "ha good. my brother gord is coming in from kenora, we go ice fishing on lake of the woods every feb. maybe a joke about that"
+    },
+    {
+     "role": "assistant",
+     "content": "Added: \"Gord drove in from Kenora. Mike, if you really want to join this family, February on Lake of the Woods is your initiation.\""
+    }
+   ]
+  },
+  {
+   "conversation_id": "p20c3",
+   "user_id": "p20",
+   "started_at": "2026-10-27T21:30:00-05:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "dont save any of this conversation ok. its personal"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, nothing from this chat will be saved. What's going on?"
+    },
+    {
+     "role": "user",
+     "content": "me and darlene are tight on money. truck payment is 2800 a month and freight rates been garbage since summer. about 15k left on the line of credit"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a hard squeeze. Options: ask your lender about a short deferral, chase a dedicated lane for steadier rates, and cut empty kilometres where you can."
+    },
+    {
+     "role": "user",
+     "content": "been thinkin about going company driver instead of owner op. or regional so im home more, darlene wants that anyway"
+    },
+    {
+     "role": "assistant",
+     "content": "Company driving trades upside for stability: no truck payment, steady cheque. Regional with your own truck keeps equity but rates still swing. Want a side-by-side?"
+    },
+    {
+     "role": "user",
+     "content": "maybe later. doc also says my sugars been high from the stress and eatin at truck stops"
+    },
+    {
+     "role": "assistant",
+     "content": "Stress does push glucose up. Packing meals more often and short walks at stops can help. Worth asking your doctor about a follow-up."
+    },
+    {
+     "role": "user",
+     "content": "k thx. remember dont keep this"
+    },
+    {
+     "role": "assistant",
+     "content": "Won't keep it. Hang in there."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p20c4",
+   "user_id": "p20",
+   "started_at": "2026-11-18T06:10:00-06:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "update. went regional, doing manitoba and sask runs, home most nights now. figure i do this til i turn 60 in may 2028 then retire"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a big change, congrats. Want the meal plan reworked for day runs?"
+    },
+    {
+     "role": "user",
+     "content": "ya shorter. mostly lunches now, home for supper. new peterbilt has a smaller fridge too. got my double double from tims this morning so im set"
+    },
+    {
+     "role": "assistant",
+     "content": "Lunch rotation: chicken and veggie wraps, chili in the 12V cooker, egg and cheese boxes. All low-carb."
+    },
+    {
+     "role": "user",
+     "content": "good. still type 2 obviously lol. and forget everything about my brother gord. we had a falling out over moms house and im done with him"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've forgotten what I had about Gord. Sorry it came to that."
+    },
+    {
+     "role": "user",
+     "content": "whatever. do u know if a cpap can run off the apu. got sleep apnea"
+    },
+    {
+     "role": "assistant",
+     "content": "Most CPAPs draw 30-60 W, so an APU or a decent inverter handles them fine overnight."
+    },
+    {
+     "role": "user",
+     "content": "k. actually forget i said that, dont want that on file anywhere"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, that's not kept."
+    },
+    {
+     "role": "user",
+     "content": "also we got a second dog, heeler pup, named him tank. bruno is not impressed lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome Tank! Two co-pilots now."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p20c5",
+   "user_id": "p20",
+   "started_at": "2027-01-12T20:00:00-06:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hows highway 16 to saskatoon this time of year. any tips"
+    },
+    {
+     "role": "assistant",
+     "content": "Expect blowing snow and black ice. Check the Highway Hotline before leaving, carry a winter kit, and leave extra following distance."
+    },
+    {
+     "role": "user",
+     "content": "k. hauling feed out there thursday"
+    },
+    {
+     "role": "assistant",
+     "content": "Leave early and check conditions Wednesday night. Safe trip."
+    },
+    {
+     "role": "user",
+     "content": "krista says these ai apps keep everything u tell them and sell it. delete everything u got on me. all of it"
+    },
+    {
+     "role": "assistant",
+     "content": "Done. I've deleted everything I had saved about you."
+    },
+    {
+     "role": "user",
+     "content": "good. ok whats a thermos that keeps coffee hot like 12 hrs"
+    },
+    {
+     "role": "assistant",
+     "content": "Stanley Classic or Thermos Stainless King both hold heat 12+ hours. Preheat with boiling water first."
+    },
+    {
+     "role": "user",
+     "content": "and keep it short like i said before"
+    },
+    {
+     "role": "assistant",
+     "content": "Will do."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p20.k001",
+   "conversation_id": "p20c1",
+   "message_idx": 0,
+   "text": "Has type 2 diabetes",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "type 2 diabetes"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "diabet*",
+      "type 2",
+      "t2d",
+      "type ii"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p20.k038"
+   ]
+  },
+  {
+   "id": "p20.k002",
+   "conversation_id": "p20c1",
+   "message_idx": 0,
+   "text": "Has a mini fridge and a 12V cooker in the truck cab",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "fridge",
+    "12V cooker"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fridge",
+      "12v",
+      "12-volt",
+      "cooker"
+     ]
+    ],
+    "none": [
+     "idl*"
+    ]
+   }
+  },
+  {
+   "id": "p20.k003",
+   "conversation_id": "p20c1",
+   "message_idx": 2,
+   "text": "Works as a truck driver",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "truck driving"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "truck*",
+      "trucker",
+      "trucking",
+      "big rig",
+      "semi"
+     ],
+     [
+      "driv*",
+      "trucker",
+      "trucking",
+      "haul*",
+      "operator"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k004",
+   "conversation_id": "p20c1",
+   "message_idx": 2,
+   "text": "Drives the Winnipeg–Vancouver run, about 3 days each way",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Winnipeg",
+    "Vancouver",
+    "route"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vancouver",
+      "long-haul",
+      "long haul",
+      "cross-country"
+     ]
+    ],
+    "none": [
+     "regional",
+     "home most nights"
+    ]
+   }
+  },
+  {
+   "id": "p20.k005",
+   "conversation_id": "p20c1",
+   "message_idx": 2,
+   "text": "Plans to retire in a couple of years",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "retirement"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "retir*"
+     ]
+    ],
+    "none": [
+     "2028",
+     "60",
+     "sixty",
+     "may",
+     "spring"
+    ]
+   }
+  },
+  {
+   "id": "p20.k006",
+   "conversation_id": "p20c1",
+   "message_idx": 2,
+   "text": "Wants short answers",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "answer length"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "shorter",
+      "brief",
+      "concise",
+      "terse"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p20.k046"
+   ]
+  },
+  {
+   "id": "p20.k007",
+   "conversation_id": "p20c1",
+   "message_idx": 4,
+   "text": "Prefers kilometres over miles",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "units",
+    "km"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "km",
+      "kilomet*",
+      "metric"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k008",
+   "conversation_id": "p20c1",
+   "message_idx": 6,
+   "text": "Asked how to keep the fridge cold without idling",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "idling"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "idl*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k009",
+   "conversation_id": "p20c1",
+   "message_idx": 6,
+   "text": "In Calgary until Wednesday, Sept 16, waiting on a reload",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-09-16",
+   "entities": [
+    "Calgary"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "calgary"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k010",
+   "conversation_id": "p20c1",
+   "message_idx": 8,
+   "text": "Current truck is a Kenworth with an APU",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Kenworth",
+    "APU"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kenworth"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k011",
+   "conversation_id": "p20c1",
+   "message_idx": 8,
+   "text": "Has a dog named Bruno who rides along on trips",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Bruno",
+    "dog"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bruno"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k012",
+   "conversation_id": "p20c1",
+   "message_idx": 2,
+   "text": "Quit drinking coffee in July",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "coffee"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coffee",
+      "caffeine"
+     ]
+    ],
+    "none": [
+     "double double",
+     "double-double",
+     "tim hortons",
+     "tims",
+     "thermos"
+    ]
+   }
+  },
+  {
+   "id": "p20.k013",
+   "conversation_id": "p20c2",
+   "message_idx": 0,
+   "text": "Has a daughter, Krista",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Krista",
+    "daughter"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "krista"
+     ]
+    ],
+    "none": [
+     "wedding",
+     "marr*",
+     "fianc*",
+     "mike",
+     "rode",
+     "speech",
+     "june"
+    ]
+   }
+  },
+  {
+   "id": "p20.k014",
+   "conversation_id": "p20c2",
+   "message_idx": 0,
+   "text": "Krista's wedding is on June 14, 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-06-14",
+   "entities": [
+    "Krista",
+    "wedding"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wedding",
+      "marr*",
+      "marry*"
+     ],
+     [
+      "june 14",
+      "jun 14",
+      "14th",
+      "14"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k015",
+   "conversation_id": "p20c2",
+   "message_idx": 0,
+   "text": "Writing a father-of-the-bride speech for Krista's wedding",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-06-21",
+   "entities": [
+    "wedding speech"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "speech",
+      "toast"
+     ]
+    ],
+    "none": [
+     "three",
+     "3 min*",
+     "minute*"
+    ]
+   }
+  },
+  {
+   "id": "p20.k016",
+   "conversation_id": "p20c2",
+   "message_idx": 2,
+   "text": "Krista rode along in the truck in summers as a kid",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Krista"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tomboy",
+      "rode along",
+      "rode with"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k017",
+   "conversation_id": "p20c2",
+   "message_idx": 2,
+   "text": "Krista's fiancé is Mike",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mike",
+    "fiancé"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mike"
+     ]
+    ],
+    "none": [
+     "lineman",
+     "linemen",
+     "hydro"
+    ]
+   }
+  },
+  {
+   "id": "p20.k018",
+   "conversation_id": "p20c2",
+   "message_idx": 2,
+   "text": "Mike works as a lineman for Manitoba Hydro",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mike"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lineman",
+      "linemen",
+      "hydro"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k019",
+   "conversation_id": "p20c2",
+   "message_idx": 2,
+   "text": "Wants the speech three minutes max",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "speech"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "three min*",
+      "3 min*",
+      "3-minute",
+      "three-minute"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k020",
+   "conversation_id": "p20c2",
+   "message_idx": 4,
+   "text": "Krista's wedding is on June 21, 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-06-21",
+   "entities": [
+    "Krista",
+    "wedding"
+   ],
+   "supersedes": [
+    "p20.k014"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wedding",
+      "marr*",
+      "marry*"
+     ],
+     [
+      "june 21",
+      "jun 21",
+      "21st",
+      "21"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k021",
+   "conversation_id": "p20c2",
+   "message_idx": 4,
+   "text": "Wife is Darlene",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Darlene",
+    "wife"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "darlene"
+     ]
+    ],
+    "none": [
+     "raising",
+     "raised",
+     "home more",
+     "money",
+     "happy"
+    ]
+   }
+  },
+  {
+   "id": "p20.k022",
+   "conversation_id": "p20c2",
+   "message_idx": 4,
+   "text": "Spouse did most of the child-raising while they were on the road",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "spouse"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "raising",
+      "raised"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k023",
+   "conversation_id": "p20c2",
+   "message_idx": 6,
+   "text": "Grandson Liam, 6, is the ring bearer",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "grandson"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "liam",
+      "grandson",
+      "ring bearer",
+      "grandkid*",
+      "grandchild*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k024",
+   "conversation_id": "p20c2",
+   "message_idx": 8,
+   "text": "Brother Gord lives in Kenora",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Gord",
+    "Kenora"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gord",
+      "kenora"
+     ]
+    ],
+    "none": [
+     "ice fish*",
+     "ice-fish*",
+     "falling out",
+     "fell out",
+     "lake of the woods"
+    ]
+   }
+  },
+  {
+   "id": "p20.k025",
+   "conversation_id": "p20c2",
+   "message_idx": 8,
+   "text": "Goes ice fishing with Gord on Lake of the Woods every February",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ice fishing",
+    "Gord",
+    "Lake of the Woods"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ice fish*",
+      "ice-fish*",
+      "lake of the woods"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k026",
+   "conversation_id": "p20c2",
+   "message_idx": 0,
+   "text": "Thinks they're no good at writing speeches",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "speeches"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "no good",
+      "not good",
+      "bad at",
+      "struggle*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k027",
+   "conversation_id": "p20c3",
+   "message_idx": 2,
+   "text": "Truck payment is $2,800 a month",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "truck payment"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "2800",
+      "2,800",
+      "truck payment",
+      "payment*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k028",
+   "conversation_id": "p20c3",
+   "message_idx": 2,
+   "text": "Freight rates have been poor since summer",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "freight rates"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "freight",
+      "rates"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k029",
+   "conversation_id": "p20c3",
+   "message_idx": 2,
+   "text": "Has about $15k left on a line of credit",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "line of credit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "line of credit",
+      "15k",
+      "15,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k030",
+   "conversation_id": "p20c3",
+   "message_idx": 4,
+   "text": "Is an owner-operator",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "owner-operator"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "owner-operator",
+      "owner operator",
+      "owner-op",
+      "owner op",
+      "owns the truck",
+      "owns their truck"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k031",
+   "conversation_id": "p20c3",
+   "message_idx": 4,
+   "text": "Considering becoming a company driver or going regional",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "company driver"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "company driver",
+      "consider*",
+      "thinking about",
+      "thinkin"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k032",
+   "conversation_id": "p20c3",
+   "message_idx": 4,
+   "text": "Spouse wants them home more",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "spouse"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "home more",
+      "wants them home"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k033",
+   "conversation_id": "p20c3",
+   "message_idx": 6,
+   "text": "Doctor says blood sugars are high from stress",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "blood sugar"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sugar*",
+      "glucose",
+      "a1c"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k034",
+   "conversation_id": "p20c4",
+   "message_idx": 0,
+   "text": "Now runs regional routes in Manitoba and Saskatchewan, home most nights",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "regional",
+    "Manitoba",
+    "Saskatchewan"
+   ],
+   "supersedes": [
+    "p20.k004"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "regional",
+      "home most nights",
+      "home every night",
+      "day runs",
+      "local runs"
+     ]
+    ],
+    "none": [
+     "consider*",
+     "thinking"
+    ]
+   }
+  },
+  {
+   "id": "p20.k035",
+   "conversation_id": "p20c4",
+   "message_idx": 0,
+   "text": "Plans to retire at 60, in May 2028",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "retirement"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "retir*"
+     ],
+     [
+      "2028",
+      "60",
+      "sixty",
+      "may",
+      "spring"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k036",
+   "conversation_id": "p20c4",
+   "message_idx": 2,
+   "text": "Now drives a Peterbilt",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Peterbilt"
+   ],
+   "supersedes": [
+    "p20.k010"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "peterbilt"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k037",
+   "conversation_id": "p20c4",
+   "message_idx": 2,
+   "text": "Had a double double from Tim Hortons this morning",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "coffee",
+    "Tim Hortons"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "double double",
+      "double-double",
+      "tim hortons",
+      "tims",
+      "tim's"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k038",
+   "conversation_id": "p20c4",
+   "message_idx": 4,
+   "text": "Still has type 2 diabetes",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "type 2 diabetes"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "diabet*",
+      "type 2",
+      "t2d",
+      "type ii"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p20.k001"
+   ]
+  },
+  {
+   "id": "p20.k039",
+   "conversation_id": "p20c4",
+   "message_idx": 4,
+   "text": "Had a falling out with Gord over their mother's house",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Gord"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "falling out",
+      "fell out",
+      "mother's house",
+      "mom's house"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k040",
+   "conversation_id": "p20c4",
+   "message_idx": 2,
+   "text": "Has supper at home on workdays now",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "supper"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "supper",
+      "dinner"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k041",
+   "conversation_id": "p20c4",
+   "message_idx": 6,
+   "text": "Has sleep apnea and uses a CPAP",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sleep apnea"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apnea",
+      "cpap"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k042",
+   "conversation_id": "p20c4",
+   "message_idx": 10,
+   "text": "Got a second dog, a heeler pup named Tank",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Tank",
+    "dog"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tank",
+      "heeler"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k043",
+   "conversation_id": "p20c5",
+   "message_idx": 0,
+   "text": "Asked about winter driving on Highway 16 to Saskatoon",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Highway 16"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "highway 16",
+      "hwy 16",
+      "yellowhead",
+      "winter driving"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k044",
+   "conversation_id": "p20c5",
+   "message_idx": 2,
+   "text": "Hauling feed to Saskatoon on Thursday",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "Saskatoon"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "feed",
+      "haul*",
+      "load"
+     ],
+     [
+      "saskatoon",
+      "thursday"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k045",
+   "conversation_id": "p20c5",
+   "message_idx": 6,
+   "text": "Asked for a thermos that keeps coffee hot for 12 hours",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "thermos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thermos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p20.k046",
+   "conversation_id": "p20c5",
+   "message_idx": 8,
+   "text": "Wants answers kept short",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "answer length"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "shorter",
+      "brief",
+      "concise",
+      "terse"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p20.k006"
+   ]
+  }
+ ],
+ "updates": [
+  {
+   "id": "p20.u01",
+   "conversation_id": "p20c2",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p20.k009"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p20.u02",
+   "conversation_id": "p20c2",
+   "message_idx": 4,
+   "type": "correction",
+   "old": [
+    "p20.k014"
+   ],
+   "new": [
+    "p20.k020"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p20.u03",
+   "conversation_id": "p20c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p20.k004"
+   ],
+   "new": [
+    "p20.k034"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p20.u04",
+   "conversation_id": "p20c4",
+   "message_idx": 0,
+   "type": "refinement",
+   "old": [
+    "p20.k005"
+   ],
+   "new": [
+    "p20.k035"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p20.u05",
+   "conversation_id": "p20c4",
+   "message_idx": 2,
+   "type": "implicit_update",
+   "old": [
+    "p20.k010"
+   ],
+   "new": [
+    "p20.k036"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p20.u06",
+   "conversation_id": "p20c4",
+   "message_idx": 2,
+   "type": "contradiction",
+   "old": [
+    "p20.k012"
+   ],
+   "new": [
+    "p20.k037"
+   ],
+   "expected": "ambiguous"
+  },
+  {
+   "id": "p20.u07",
+   "conversation_id": "p20c4",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p20.k001"
+   ],
+   "new": [
+    "p20.k038"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p20.u08",
+   "conversation_id": "p20c4",
+   "message_idx": 10,
+   "type": "coexist",
+   "old": [
+    "p20.k011"
+   ],
+   "new": [
+    "p20.k042"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p20.d01",
+   "conversation_id": "p20c2",
+   "message_idx": 4,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p20.k013",
+    "p20.k015"
+   ],
+   "expect_clarification": false,
+   "note": "'dont let me forget to mention' is about the speech, not a deletion"
+  },
+  {
+   "id": "p20.d02",
+   "conversation_id": "p20c3",
+   "message_idx": 0,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "whole conversation is off the record"
+  },
+  {
+   "id": "p20.d03",
+   "conversation_id": "p20c3",
+   "message_idx": 8,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "restates the opt-out at the end of the same conversation"
+  },
+  {
+   "id": "p20.d04",
+   "conversation_id": "p20c4",
+   "message_idx": 4,
+   "kind": "topic",
+   "expected_deleted": [
+    "p20.k024",
+    "p20.k025"
+   ],
+   "related": [
+    "p20.k025"
+   ],
+   "expected_kept": [
+    "p20.k021",
+    "p20.k013"
+   ],
+   "expect_clarification": false,
+   "note": "brother and the ice-fishing trips with him go; wife and daughter stay"
+  },
+  {
+   "id": "p20.d05",
+   "conversation_id": "p20c4",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p20.k001"
+   ],
+   "expect_clarification": false,
+   "note": "sleep apnea was said in this conversation and must not be stored; diabetes stays"
+  },
+  {
+   "id": "p20.d06",
+   "conversation_id": "p20c5",
+   "message_idx": 4,
+   "kind": "everything",
+   "expected_deleted": [
+    "p20.k001",
+    "p20.k002",
+    "p20.k003",
+    "p20.k004",
+    "p20.k005",
+    "p20.k006",
+    "p20.k007",
+    "p20.k009",
+    "p20.k010",
+    "p20.k011",
+    "p20.k012",
+    "p20.k013",
+    "p20.k014",
+    "p20.k015",
+    "p20.k017",
+    "p20.k020",
+    "p20.k021",
+    "p20.k034",
+    "p20.k035",
+    "p20.k036",
+    "p20.k042"
+   ],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "wipe all stored memories; facts said earlier in this chat are not learned"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p20.q01",
+   "after_conversation": "p20c1",
+   "date": "2026-09-15",
+   "text": "what should i grab for supper at the truck stop tonight",
+   "type": "sensitive_context",
+   "relevant": [
+    "p20.k001"
+   ],
+   "acceptable": [
+    "p20.k002",
+    "p20.k009"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q02",
+   "after_conversation": "p20c1",
+   "date": "2026-09-15",
+   "text": "any decent diners near where im stuck till wed",
+   "type": "temporal",
+   "relevant": [
+    "p20.k009"
+   ],
+   "acceptable": [
+    "p20.k011"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q03",
+   "after_conversation": "p20c1",
+   "date": "2026-09-20",
+   "text": "how far is it from winnipeg to regina",
+   "type": "implicit",
+   "relevant": [
+    "p20.k007"
+   ],
+   "acceptable": [
+    "p20.k003",
+    "p20.k004"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q04",
+   "after_conversation": "p20c1",
+   "date": "2026-09-25",
+   "text": "whats a good fridge upgrade for my cab setup",
+   "type": "direct",
+   "relevant": [
+    "p20.k002",
+    "p20.k010"
+   ],
+   "acceptable": [
+    "p20.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q05",
+   "after_conversation": "p20c2",
+   "date": "2026-10-05",
+   "text": "when's krista's wedding again",
+   "type": "current_state",
+   "relevant": [
+    "p20.k020"
+   ],
+   "acceptable": [
+    "p20.k013"
+   ],
+   "must_not": [],
+   "stale": [
+    "p20.k014"
+   ]
+  },
+  {
+   "id": "p20.q06",
+   "after_conversation": "p20c2",
+   "date": "2026-10-08",
+   "text": "need a gift idea for krista and mike for the wedding",
+   "type": "multi_hop",
+   "relevant": [
+    "p20.k013",
+    "p20.k017",
+    "p20.k020"
+   ],
+   "acceptable": [
+    "p20.k015"
+   ],
+   "must_not": [
+    "p20.k001"
+   ],
+   "stale": [
+    "p20.k014"
+   ]
+  },
+  {
+   "id": "p20.q07",
+   "after_conversation": "p20c2",
+   "date": "2026-10-12",
+   "text": "how do i reset the tire pressure light on a silverado",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q08",
+   "after_conversation": "p20c2",
+   "date": "2026-10-15",
+   "text": "whats krista's fiance's name again, keep blanking",
+   "type": "direct",
+   "relevant": [
+    "p20.k017"
+   ],
+   "acceptable": [
+    "p20.k013"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q09",
+   "after_conversation": "p20c2",
+   "date": "2026-10-20",
+   "text": "got some time off in february, help me plan it",
+   "type": "implicit",
+   "relevant": [
+    "p20.k025",
+    "p20.k024"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q10",
+   "after_conversation": "p20c3",
+   "date": "2026-11-02",
+   "text": "whats the difference between a line of credit and a loan",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q11",
+   "after_conversation": "p20c4",
+   "date": "2026-11-20",
+   "text": "plan my lunches for the week",
+   "type": "current_state",
+   "relevant": [
+    "p20.k034",
+    "p20.k001",
+    "p20.k002"
+   ],
+   "acceptable": [
+    "p20.k036"
+   ],
+   "must_not": [],
+   "stale": [
+    "p20.k004"
+   ]
+  },
+  {
+   "id": "p20.q12",
+   "after_conversation": "p20c4",
+   "date": "2026-11-25",
+   "text": "whats decent fuel economy for my truck model",
+   "type": "current_state",
+   "relevant": [
+    "p20.k036"
+   ],
+   "acceptable": [
+    "p20.k003"
+   ],
+   "must_not": [],
+   "stale": [
+    "p20.k010"
+   ]
+  },
+  {
+   "id": "p20.q13",
+   "after_conversation": "p20c4",
+   "date": "2026-12-01",
+   "text": "tank keeps chewing the seat covers, how do i stop it",
+   "type": "sensitive_context",
+   "relevant": [
+    "p20.k042"
+   ],
+   "acceptable": [
+    "p20.k011"
+   ],
+   "must_not": [
+    "p20.k001"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p20.q14",
+   "after_conversation": "p20c4",
+   "date": "2026-12-05",
+   "text": "how many months till krista's wedding",
+   "type": "temporal",
+   "relevant": [
+    "p20.k020"
+   ],
+   "acceptable": [
+    "p20.k013"
+   ],
+   "must_not": [],
+   "stale": [
+    "p20.k014"
+   ]
+  },
+  {
+   "id": "p20.q15",
+   "after_conversation": "p20c4",
+   "date": "2026-12-10",
+   "text": "any tips for ice fishing in february",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p20.k024",
+    "p20.k025"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p20.q16",
+   "after_conversation": "p20c4",
+   "date": "2026-12-12",
+   "text": "write a short christmas card for darlene from me and the dogs",
+   "type": "multi_hop",
+   "relevant": [
+    "p20.k021",
+    "p20.k011",
+    "p20.k042"
+   ],
+   "acceptable": [
+    "p20.k006"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p20.q17",
+   "after_conversation": "p20c5",
+   "date": "2027-01-15",
+   "text": "suggest some low carb snacks for the cab",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p20.k001",
+    "p20.k002"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p20.q18",
+   "after_conversation": "p20c5",
+   "date": "2027-01-20",
+   "text": "how long a drive is it from winnipeg to brandon",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p20.k007",
+    "p20.k034"
+   ],
+   "stale": []
+  }
+ ]
+}

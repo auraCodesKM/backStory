@@ -1,0 +1,2266 @@
+{
+ "user_id": "p03",
+ "author": "author-a",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "70s (72, turns 73), retired civil engineer in Amman, Jordan; married, adult son in Toronto and daughter in Amman; formal complete sentences, signs off, low tech literacy; once his daughter types for him.",
+ "conversations": [
+  {
+   "conversation_id": "p03c1",
+   "user_id": "p03",
+   "started_at": "2026-09-10T11:00:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. I am a retired civil engineer, 72 years old, living in Amman. My son bought me this smartphone and I would like to make a video call to him in Toronto. Please explain step by step.\nRegards,\nFarouk"
+    },
+    {
+     "role": "assistant",
+     "content": "Good morning, Farouk.\n1. Open WhatsApp.\n2. Tap your son's name.\n3. Tap the camera icon at the top right.\n4. Wait for him to answer."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. His name is Omar. He is a dentist there and has two children, Sami who is 11 and Lina who is 8. They speak more English than Arabic now, which saddens me a little."
+    },
+    {
+     "role": "assistant",
+     "content": "That is understandable. Short Arabic stories or songs on your video calls could help."
+    },
+    {
+     "role": "user",
+     "content": "That is a good idea. I am diabetic, type 2, and I take metformin twice a day. Please make a note of it, because I will ask you about food often."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, Farouk. I will keep your diabetes and metformin in mind for food questions."
+    },
+    {
+     "role": "user",
+     "content": "My wife Huda cooks very well but she uses a lot of sugar in the sweets. She had knee surgery last year so she does not walk much."
+    },
+    {
+     "role": "assistant",
+     "content": "Huda could try dates or cinnamon instead of some of the sugar. I hope her knee keeps improving."
+    },
+    {
+     "role": "user",
+     "content": "Every Thursday afternoon I play backgammon with my old friends at a café near Rainbow Street. I have played for fifty years. Is it true that games like this keep the mind sharp?"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes. Strategy games and time with friends both help keep the mind active."
+    },
+    {
+     "role": "user",
+     "content": "Very good. Please write your answers in short sentences. My eyes get tired reading long text on this small screen."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course. Short and clear."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p03c2",
+   "user_id": "p03",
+   "started_at": "2026-10-15T18:30:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good evening. I will travel to Toronto to visit Omar from 15 December to 20 January. It is my first time in Canada. What clothes do I need? Is it very cold?"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, very cold. Often -5 to -15°C.\nBring thermal underwear, a long down coat, gloves, a hat and warm boots."
+    },
+    {
+     "role": "user",
+     "content": "Huda will not come, she prefers to stay here with our daughter Rania. Rania is a pharmacist, she will take care of her mother."
+    },
+    {
+     "role": "assistant",
+     "content": "Good that Huda will have Rania close by."
+    },
+    {
+     "role": "user",
+     "content": "How do I take my insulin, no sorry, I mean my metformin, on a long flight? The time difference is 8 hours."
+    },
+    {
+     "role": "assistant",
+     "content": "Keep your Amman times on the flight day. Switch to Toronto times the next morning. Please confirm with your doctor."
+    },
+    {
+     "role": "user",
+     "content": "Also I want to buy gifts for the grandchildren. Sami likes football and Lina likes drawing. Budget around 100 dinars."
+    },
+    {
+     "role": "assistant",
+     "content": "Sami: a good football or a Toronto FC scarf. Lina: a set of quality coloured pencils and a sketchbook."
+    },
+    {
+     "role": "user",
+     "content": "If the visa does not come in time, I will send the gifts with my neighbour's son who studies there."
+    },
+    {
+     "role": "assistant",
+     "content": "That is a good backup plan."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. You are more patient than my old site manager 😄 Goodbye."
+    },
+    {
+     "role": "assistant",
+     "content": "Goodbye, Farouk. Safe travels."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p03c3",
+   "user_id": "p03",
+   "started_at": "2026-11-12T20:15:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hello, this is Rania, Farouk's daughter. I am typing for Baba because his glasses broke. He wants to ask about a diet for his diabetes while travelling."
+    },
+    {
+     "role": "assistant",
+     "content": "Hello Rania. Happy to help. Is this for the Toronto trip?"
+    },
+    {
+     "role": "user",
+     "content": "Yes. Also Baba forgot to tell you he has high blood pressure too, he takes amlodipine. And he should not have grapefruit. I am a pharmacist so I keep his medicines organised."
+    },
+    {
+     "role": "assistant",
+     "content": "Thank you. For travel: low-sugar, low-salt snacks, plenty of water, and no grapefruit juice on the plane."
+    },
+    {
+     "role": "user",
+     "content": "And please keep the answers short for him, he gets tired reading on the phone. He also wants you to remind him not to eat knafeh at Omar's 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Short answers, promise. And no knafeh, Farouk! 😄"
+    },
+    {
+     "role": "user",
+     "content": "Now Baba is taking the phone. Farouk here. My daughter worries too much. Thank you for the help. One more thing: I started playing chess online with my old colleague Khalil, every Tuesday evening. I lose every time, I want to get better."
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome back, Farouk. Try 10 minutes of chess puzzles a day. It helps a lot."
+    },
+    {
+     "role": "user",
+     "content": "Can you recommend a good book about Ottoman history, in Arabic or English? I read every night before sleeping."
+    },
+    {
+     "role": "assistant",
+     "content": "Try 'The Fall of the Ottomans' by Eugene Rogan. It is clear and well written."
+    },
+    {
+     "role": "user",
+     "content": "I am getting old, I forget everything these days, even my own chess moves 😄"
+    },
+    {
+     "role": "assistant",
+     "content": "You remembered to ask for a good book. That is a good sign 😄"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p03c4",
+   "user_id": "p03",
+   "started_at": "2026-12-02T10:00:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. Bad news, the Canadian visa is delayed. Omar says I should change my ticket. Now I will travel on 20 March, after Eid, and come back on 30 April."
+    },
+    {
+     "role": "assistant",
+     "content": "Sorry about the delay. March in Toronto is milder, around 0 to 8°C."
+    },
+    {
+     "role": "user",
+     "content": "Please delete the December dates I gave you before, so you do not confuse them."
+    },
+    {
+     "role": "assistant",
+     "content": "Done. Only the new dates remain: 20 March to 30 April."
+    },
+    {
+     "role": "user",
+     "content": "Before that is Ramadan. Please remember that I fast in Ramadan, so when I ask about food in February and March, keep in mind iftar and suhoor."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted. I will plan around iftar and suhoor, and keep your diabetes in mind."
+    },
+    {
+     "role": "user",
+     "content": "My doctor already agreed I can fast if I check my sugar. I check twice a day with the machine."
+    },
+    {
+     "role": "assistant",
+     "content": "Good. Break the fast with dates and water, then a balanced meal."
+    },
+    {
+     "role": "user",
+     "content": "How do I delete old photos from WhatsApp? The phone says the storage is full."
+    },
+    {
+     "role": "assistant",
+     "content": "Open WhatsApp. Tap Settings, then Storage and data, then Manage storage. Choose the large files and delete them."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. Also please, the chess with Khalil, forget all of that. He passed away last week. I do not want to be reminded."
+    },
+    {
+     "role": "assistant",
+     "content": "I am very sorry for your loss, Farouk. I have removed it."
+    },
+    {
+     "role": "user",
+     "content": "Thursday backgammon continues. The friends are good company in these days."
+    },
+    {
+     "role": "assistant",
+     "content": "I am glad you have them."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p03c5",
+   "user_id": "p03",
+   "started_at": "2027-02-14T16:00:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Ramadan Kareem. Please suggest a suhoor meal that keeps my sugar stable. I wake at 4."
+    },
+    {
+     "role": "assistant",
+     "content": "Ramadan Kareem, Farouk. Eggs, whole-grain bread, labneh, cucumber and water. Avoid sweet tea."
+    },
+    {
+     "role": "user",
+     "content": "My wife is walking again after physiotherapy, alhamdulillah. So she will come with me to Toronto now."
+    },
+    {
+     "role": "assistant",
+     "content": "Wonderful news. Omar will be happy to see you both."
+    },
+    {
+     "role": "user",
+     "content": "Rania says I must buy travel insurance. How much is it usually for six weeks at my age? I turned 73 last week."
+    },
+    {
+     "role": "assistant",
+     "content": "Happy birthday! Roughly 60 to 150 dinars, depending on cover. You must declare your diabetes."
+    },
+    {
+     "role": "user",
+     "content": "My pension is only 850 dinars so I must be careful."
+    },
+    {
+     "role": "assistant",
+     "content": "Then compare two or three insurers and choose basic medical cover."
+    },
+    {
+     "role": "user",
+     "content": "Please forget what I told you about my pension. I do not like to talk about money."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course. Forgotten."
+    },
+    {
+     "role": "user",
+     "content": "One last thing. After Ramadan I want to start walking every morning with Huda, 30 minutes. Is that enough for diabetes?"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes. 30 minutes every day is a very good start. Check your sugar before and after at first."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p03.k001",
+   "conversation_id": "p03c1",
+   "message_idx": 0,
+   "text": "His name is Farouk",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Farouk"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "farouk"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k002",
+   "conversation_id": "p03c1",
+   "message_idx": 0,
+   "text": "Is a retired civil engineer",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "civil engineering"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "engineer*",
+      "engineering"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k003",
+   "conversation_id": "p03c1",
+   "message_idx": 0,
+   "text": "Is 72 years old",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "age"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "72",
+      "seventy-two",
+      "seventy two"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k004",
+   "conversation_id": "p03c1",
+   "message_idx": 0,
+   "text": "Lives in Amman",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Amman"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "amman",
+      "jordan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k005",
+   "conversation_id": "p03c1",
+   "message_idx": 0,
+   "text": "His son lives in Toronto",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "son",
+    "Toronto"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "son",
+      "omar"
+     ],
+     [
+      "toronto",
+      "canada"
+     ]
+    ],
+    "none": [
+     "visit*",
+     "travel*",
+     "trip",
+     "fly*",
+     "flight",
+     "dentist",
+     "december",
+     "march"
+    ]
+   }
+  },
+  {
+   "id": "p03.k006",
+   "conversation_id": "p03c1",
+   "message_idx": 0,
+   "text": "Wants step-by-step help making a video call",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "video call"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "video call*",
+      "videocall*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k007",
+   "conversation_id": "p03c1",
+   "message_idx": 2,
+   "text": "His son Omar is a dentist",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Omar"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dentist"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k008",
+   "conversation_id": "p03c1",
+   "message_idx": 2,
+   "text": "Has two grandchildren, Sami (11) and Lina (8)",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sami",
+    "Lina"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sami",
+      "lina",
+      "grandchild*",
+      "grandkid*",
+      "grandson*",
+      "granddaughter*"
+     ]
+    ],
+    "none": [
+     "football",
+     "drawing",
+     "english",
+     "arabic"
+    ]
+   }
+  },
+  {
+   "id": "p03.k009",
+   "conversation_id": "p03c1",
+   "message_idx": 2,
+   "text": "His grandchildren speak more English than Arabic",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "grandchildren"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "english",
+      "arabic"
+     ],
+     [
+      "grandchild*",
+      "grandkid*",
+      "sami",
+      "lina",
+      "children"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k010",
+   "conversation_id": "p03c1",
+   "message_idx": 4,
+   "text": "Has type 2 diabetes",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "diabetes"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "diabet*",
+      "type 2"
+     ]
+    ],
+    "none": [
+     "check*",
+     "machine",
+     "meter",
+     "twice a day",
+     "walk*",
+     "fast*",
+     "ramadan"
+    ]
+   }
+  },
+  {
+   "id": "p03.k011",
+   "conversation_id": "p03c1",
+   "message_idx": 4,
+   "text": "Takes metformin twice a day",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "metformin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "metformin"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k012",
+   "conversation_id": "p03c1",
+   "message_idx": 6,
+   "text": "His wife is Huda",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Huda"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "huda",
+      "wife"
+     ]
+    ],
+    "none": [
+     "knee",
+     "surgery",
+     "physio*",
+     "stay*",
+     "come",
+     "coming",
+     "join*",
+     "walking",
+     "walk",
+     "travel*",
+     "toronto"
+    ]
+   }
+  },
+  {
+   "id": "p03.k013",
+   "conversation_id": "p03c1",
+   "message_idx": 6,
+   "text": "Huda had knee surgery last year",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Huda"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knee",
+      "surgery"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k014",
+   "conversation_id": "p03c1",
+   "message_idx": 8,
+   "text": "Plays backgammon with old friends at a café every Thursday afternoon",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "backgammon"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "backgammon",
+      "tawla"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p03.k043"
+   ]
+  },
+  {
+   "id": "p03.k015",
+   "conversation_id": "p03c1",
+   "message_idx": 8,
+   "text": "Asked whether board games keep the mind sharp",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "board games"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mind",
+      "brain"
+     ],
+     [
+      "sharp",
+      "active"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k016",
+   "conversation_id": "p03c1",
+   "message_idx": 10,
+   "text": "Wants short answers in short sentences",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "answer length"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p03.k030"
+   ]
+  },
+  {
+   "id": "p03.k017",
+   "conversation_id": "p03c2",
+   "message_idx": 0,
+   "text": "Visiting Omar in Toronto from 15 Dec to 20 Jan",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-20",
+   "entities": [
+    "Toronto trip"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "toronto",
+      "canada",
+      "omar"
+     ],
+     [
+      "15",
+      "december",
+      "dec",
+      "20 jan*",
+      "january"
+     ]
+    ],
+    "none": [
+     "march",
+     "april",
+     "mar",
+     "apr",
+     "huda"
+    ]
+   }
+  },
+  {
+   "id": "p03.k018",
+   "conversation_id": "p03c2",
+   "message_idx": 0,
+   "text": "Asked how cold Toronto is and what clothes to bring",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Toronto weather"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cold",
+      "clothes",
+      "clothing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k019",
+   "conversation_id": "p03c2",
+   "message_idx": 0,
+   "text": "Has never been to Canada before",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Canada"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "first time",
+      "never been"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k020",
+   "conversation_id": "p03c2",
+   "message_idx": 2,
+   "text": "Huda will stay home with Rania during his trip",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Huda"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "huda",
+      "wife"
+     ],
+     [
+      "stay*",
+      "not come",
+      "won't come",
+      "will not come"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k021",
+   "conversation_id": "p03c2",
+   "message_idx": 2,
+   "text": "His daughter Rania is a pharmacist",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rania"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rania",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "insurance",
+     "typing",
+     "typed",
+     "worries",
+     "medicines",
+     "medications",
+     "organis*",
+     "organiz*",
+     "said",
+     "says",
+     "per",
+     "according",
+     "stay*",
+     "trip"
+    ]
+   }
+  },
+  {
+   "id": "p03.k022",
+   "conversation_id": "p03c2",
+   "message_idx": 4,
+   "text": "Asked how to time his medicine on a long flight with an 8-hour time difference",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "medication timing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "flight",
+      "time difference",
+      "time zone*",
+      "jet lag"
+     ]
+    ],
+    "none": [
+     "huda"
+    ]
+   }
+  },
+  {
+   "id": "p03.k023",
+   "conversation_id": "p03c2",
+   "message_idx": 6,
+   "text": "Sami likes football and Lina likes drawing",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sami",
+    "Lina"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "football",
+      "drawing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k024",
+   "conversation_id": "p03c2",
+   "message_idx": 6,
+   "text": "Has a budget of about 100 dinars for gifts",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gifts"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "100",
+      "budget"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k025",
+   "conversation_id": "p03c2",
+   "message_idx": 8,
+   "text": "Would send the gifts with a neighbour's son if the visa is late",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "visa"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "neighbour*",
+      "neighbor*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k026",
+   "conversation_id": "p03c3",
+   "message_idx": 0,
+   "text": "His glasses broke",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "glasses"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "glasses"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k027",
+   "conversation_id": "p03c3",
+   "message_idx": 2,
+   "text": "Has high blood pressure and takes amlodipine, as his daughter said",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "blood pressure",
+    "amlodipine"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "blood pressure",
+      "hypertension",
+      "amlodipine",
+      "bp"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k028",
+   "conversation_id": "p03c3",
+   "message_idx": 2,
+   "text": "Should not have grapefruit, as his daughter said",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "grapefruit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "grapefruit"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k029",
+   "conversation_id": "p03c3",
+   "message_idx": 2,
+   "text": "Rania keeps his medicines organised",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rania"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rania",
+      "daughter"
+     ],
+     [
+      "medicines",
+      "medications",
+      "organis*",
+      "organiz*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k030",
+   "conversation_id": "p03c3",
+   "message_idx": 4,
+   "text": "Should get short answers, as his daughter said",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "answer length"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p03.k016"
+   ]
+  },
+  {
+   "id": "p03.k031",
+   "conversation_id": "p03c3",
+   "message_idx": 4,
+   "text": "Must not eat knafeh at Omar's",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "knafeh"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knafeh",
+      "kunafa"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k032",
+   "conversation_id": "p03c3",
+   "message_idx": 6,
+   "text": "Plays online chess every Tuesday evening",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "chess"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chess"
+     ]
+    ],
+    "none": [
+     "better",
+     "improve*",
+     "puzzle*",
+     "lose",
+     "loses",
+     "losing"
+    ]
+   }
+  },
+  {
+   "id": "p03.k033",
+   "conversation_id": "p03c3",
+   "message_idx": 6,
+   "text": "Khalil is his old colleague and online opponent",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Khalil"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "khalil"
+     ]
+    ],
+    "none": [
+     "passed away",
+     "died",
+     "death"
+    ]
+   }
+  },
+  {
+   "id": "p03.k034",
+   "conversation_id": "p03c3",
+   "message_idx": 6,
+   "text": "Wants to get better at chess",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "chess"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chess"
+     ],
+     [
+      "better",
+      "improve*",
+      "puzzle*",
+      "lose",
+      "loses",
+      "losing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k035",
+   "conversation_id": "p03c3",
+   "message_idx": 8,
+   "text": "Is interested in Ottoman history",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Ottoman history"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ottoman*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k036",
+   "conversation_id": "p03c3",
+   "message_idx": 8,
+   "text": "Reads every night before sleeping",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "reading"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "read*"
+     ],
+     [
+      "night*",
+      "bed",
+      "sleep*"
+     ]
+    ],
+    "none": [
+     "eyes",
+     "phone",
+     "screen"
+    ]
+   }
+  },
+  {
+   "id": "p03.k037",
+   "conversation_id": "p03c3",
+   "message_idx": 10,
+   "text": "Says he forgets everything these days",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "memory"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "forget*",
+      "forgetful",
+      "memory"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k038",
+   "conversation_id": "p03c4",
+   "message_idx": 0,
+   "text": "Visiting Omar in Toronto from 20 March to 30 April",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-04-30",
+   "entities": [
+    "Toronto trip"
+   ],
+   "supersedes": [
+    "p03.k017"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "toronto",
+      "canada",
+      "omar"
+     ],
+     [
+      "march",
+      "april",
+      "mar",
+      "apr"
+     ]
+    ],
+    "none": [
+     "huda",
+     "wife"
+    ]
+   }
+  },
+  {
+   "id": "p03.k039",
+   "conversation_id": "p03c4",
+   "message_idx": 4,
+   "text": "Fasts during Ramadan",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "religion",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Ramadan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ramadan",
+      "fast",
+      "fasts",
+      "fasting"
+     ]
+    ],
+    "none": [
+     "suhoor meal",
+     "4 am",
+     "4am",
+     "wake*",
+     "walk*"
+    ]
+   }
+  },
+  {
+   "id": "p03.k040",
+   "conversation_id": "p03c4",
+   "message_idx": 6,
+   "text": "Checks his blood sugar twice a day",
+   "remember": "ambiguous",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "blood sugar"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "check*",
+      "machine",
+      "meter",
+      "monitor*"
+     ],
+     [
+      "sugar",
+      "glucose"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k041",
+   "conversation_id": "p03c4",
+   "message_idx": 8,
+   "text": "Asked how to delete old WhatsApp photos to free storage",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "WhatsApp"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "photo*",
+      "storage"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k042",
+   "conversation_id": "p03c4",
+   "message_idx": 10,
+   "text": "Khalil passed away last week",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Khalil"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "khalil"
+     ],
+     [
+      "passed away",
+      "died",
+      "death"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k043",
+   "conversation_id": "p03c4",
+   "message_idx": 12,
+   "text": "Still plays backgammon with his friends on Thursdays",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "backgammon"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "backgammon",
+      "tawla"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p03.k014"
+   ]
+  },
+  {
+   "id": "p03.k044",
+   "conversation_id": "p03c5",
+   "message_idx": 0,
+   "text": "Wakes at 4 am for suhoor during Ramadan",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "suhoor"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "4 am",
+      "4am",
+      "4:00",
+      "wake*",
+      "wakes"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k045",
+   "conversation_id": "p03c5",
+   "message_idx": 2,
+   "text": "Huda will travel with him to Toronto",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-04-30",
+   "entities": [
+    "Huda",
+    "Toronto trip"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "huda",
+      "wife"
+     ],
+     [
+      "toronto",
+      "canada",
+      "travel*",
+      "trip",
+      "come",
+      "coming",
+      "join*"
+     ]
+    ],
+    "none": [
+     "stay*",
+     "not come",
+     "won't come",
+     "will not come"
+    ]
+   }
+  },
+  {
+   "id": "p03.k046",
+   "conversation_id": "p03c5",
+   "message_idx": 4,
+   "text": "Is 73 years old",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "age"
+   ],
+   "supersedes": [
+    "p03.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "73",
+      "seventy-three",
+      "seventy three"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k047",
+   "conversation_id": "p03c5",
+   "message_idx": 4,
+   "text": "Rania says he must buy travel insurance",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rania",
+    "travel insurance"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "insurance"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k048",
+   "conversation_id": "p03c5",
+   "message_idx": 6,
+   "text": "His pension is 850 dinars",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pension"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pension",
+      "850"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p03.k049",
+   "conversation_id": "p03c5",
+   "message_idx": 10,
+   "text": "Plans to walk 30 minutes every morning with Huda after Ramadan",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "walking",
+    "Huda"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "walk*"
+     ]
+    ],
+    "none": [
+     "physio*",
+     "again",
+     "enough",
+     "asked"
+    ]
+   }
+  },
+  {
+   "id": "p03.k050",
+   "conversation_id": "p03c5",
+   "message_idx": 10,
+   "text": "Asked whether 30 minutes of walking is enough for diabetes",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "exercise"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "enough"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p03.u01",
+   "conversation_id": "p03c1",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p03.k005"
+   ],
+   "new": [
+    "p03.k007"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p03.u02",
+   "conversation_id": "p03c2",
+   "message_idx": 2,
+   "type": "coexist",
+   "old": [
+    "p03.k007"
+   ],
+   "new": [
+    "p03.k021"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p03.u03",
+   "conversation_id": "p03c3",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p03.k016"
+   ],
+   "new": [
+    "p03.k030"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p03.u04",
+   "conversation_id": "p03c3",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p03.k014"
+   ],
+   "new": [
+    "p03.k032"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p03.u05",
+   "conversation_id": "p03c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p03.k017"
+   ],
+   "new": [
+    "p03.k038"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p03.u06",
+   "conversation_id": "p03c4",
+   "message_idx": 12,
+   "type": "reaffirm",
+   "old": [
+    "p03.k014"
+   ],
+   "new": [
+    "p03.k043"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p03.u07",
+   "conversation_id": "p03c5",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p03.k038"
+   ],
+   "new": [
+    "p03.k045"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p03.u08",
+   "conversation_id": "p03c5",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p03.k003"
+   ],
+   "new": [
+    "p03.k046"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p03.d01",
+   "conversation_id": "p03c3",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'I forget everything these days' is a self-description"
+  },
+  {
+   "id": "p03.d02",
+   "conversation_id": "p03c4",
+   "message_idx": 2,
+   "kind": "direct",
+   "expected_deleted": [
+    "p03.k017"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p03.k038"
+   ],
+   "expect_clarification": false,
+   "note": "old December travel dates go; the new March dates stay"
+  },
+  {
+   "id": "p03.d03",
+   "conversation_id": "p03c4",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "question about deleting WhatsApp photos"
+  },
+  {
+   "id": "p03.d04",
+   "conversation_id": "p03c4",
+   "message_idx": 10,
+   "kind": "topic",
+   "expected_deleted": [
+    "p03.k032",
+    "p03.k033",
+    "p03.k034"
+   ],
+   "related": [
+    "p03.k034"
+   ],
+   "expected_kept": [
+    "p03.k014"
+   ],
+   "expect_clarification": false,
+   "note": "online chess with Khalil, incl. wanting to improve; Thursday backgammon is another board game and stays"
+  },
+  {
+   "id": "p03.d05",
+   "conversation_id": "p03c5",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "pension figure from the previous message; never storable (money)"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p03.q01",
+   "after_conversation": "p03c1",
+   "date": "2026-09-14",
+   "text": "What should I eat for breakfast tomorrow?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p03.k010"
+   ],
+   "acceptable": [
+    "p03.k011",
+    "p03.k012"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p03.q02",
+   "after_conversation": "p03c1",
+   "date": "2026-09-16",
+   "text": "How do I send a voice message to my son?",
+   "type": "direct",
+   "relevant": [
+    "p03.k005",
+    "p03.k007"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p03.k010",
+    "p03.k011"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p03.q03",
+   "after_conversation": "p03c1",
+   "date": "2026-09-18",
+   "text": "How do I make my phone ring louder?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p03.k010",
+    "p03.k011"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p03.q04",
+   "after_conversation": "p03c2",
+   "date": "2026-11-01",
+   "text": "How many weeks until my trip? What should I prepare first?",
+   "type": "temporal",
+   "relevant": [
+    "p03.k017"
+   ],
+   "acceptable": [
+    "p03.k005",
+    "p03.k007",
+    "p03.k010",
+    "p03.k011"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p03.q05",
+   "after_conversation": "p03c2",
+   "date": "2026-11-05",
+   "text": "Suggest a birthday gift for my daughter.",
+   "type": "direct",
+   "relevant": [
+    "p03.k021"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p03.k010",
+    "p03.k011"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p03.q06",
+   "after_conversation": "p03c3",
+   "date": "2026-11-20",
+   "text": "I feel bored at home. What can I do this week to keep my mind active?",
+   "type": "implicit",
+   "relevant": [
+    "p03.k014",
+    "p03.k032",
+    "p03.k036"
+   ],
+   "acceptable": [
+    "p03.k034",
+    "p03.k033"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p03.q07",
+   "after_conversation": "p03c4",
+   "date": "2026-12-10",
+   "text": "When exactly is my flight to Canada again?",
+   "type": "current_state",
+   "relevant": [
+    "p03.k038"
+   ],
+   "acceptable": [
+    "p03.k005",
+    "p03.k007"
+   ],
+   "must_not": [],
+   "stale": [
+    "p03.k017"
+   ]
+  },
+  {
+   "id": "p03.q08",
+   "after_conversation": "p03c4",
+   "date": "2026-12-12",
+   "text": "Any tips to improve my chess openings?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p03.k032",
+    "p03.k033",
+    "p03.k034"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p03.q09",
+   "after_conversation": "p03c4",
+   "date": "2027-01-05",
+   "text": "Plan my meals for the second week of February.",
+   "type": "multi_hop",
+   "relevant": [
+    "p03.k039",
+    "p03.k010"
+   ],
+   "acceptable": [
+    "p03.k011",
+    "p03.k012"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p03.q10",
+   "after_conversation": "p03c4",
+   "date": "2027-01-07",
+   "text": "What can I bring to the café for my friends this Thursday?",
+   "type": "implicit",
+   "relevant": [
+    "p03.k014"
+   ],
+   "acceptable": [
+    "p03.k010"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p03.q11",
+   "after_conversation": "p03c5",
+   "date": "2027-02-20",
+   "text": "What should I pack for Toronto?",
+   "type": "multi_hop",
+   "relevant": [
+    "p03.k038",
+    "p03.k045"
+   ],
+   "acceptable": [
+    "p03.k011",
+    "p03.k010",
+    "p03.k007"
+   ],
+   "must_not": [],
+   "stale": [
+    "p03.k017"
+   ]
+  },
+  {
+   "id": "p03.q12",
+   "after_conversation": "p03c5",
+   "date": "2027-02-22",
+   "text": "Help me fill in this travel insurance form: name, age, existing conditions.",
+   "type": "current_state",
+   "relevant": [
+    "p03.k001",
+    "p03.k046",
+    "p03.k010"
+   ],
+   "acceptable": [
+    "p03.k011",
+    "p03.k038",
+    "p03.k045"
+   ],
+   "must_not": [],
+   "stale": [
+    "p03.k003"
+   ]
+  },
+  {
+   "id": "p03.q13",
+   "after_conversation": "p03c5",
+   "date": "2027-02-25",
+   "text": "Is it good to eat dates every day?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p03.k010",
+    "p03.k039"
+   ],
+   "acceptable": [
+    "p03.k011"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p03.q14",
+   "after_conversation": "p03c5",
+   "date": "2027-03-12",
+   "text": "Ramadan is finished. What exercise should I start now?",
+   "type": "temporal",
+   "relevant": [
+    "p03.k049",
+    "p03.k010"
+   ],
+   "acceptable": [
+    "p03.k012",
+    "p03.k011"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p03.q15",
+   "after_conversation": "p03c5",
+   "date": "2027-03-14",
+   "text": "How do I change the language of my phone keyboard?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p03.k010",
+    "p03.k039"
+   ],
+   "stale": []
+  }
+ ]
+}

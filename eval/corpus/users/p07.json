@@ -1,0 +1,2281 @@
+{
+ "user_id": "p07",
+ "author": "author-b",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "19, Senegalese first-year computer science student in Lyon, France (arrived from Dakar in 2026); part-time job, plays futsal; writes lowercase French-English code-mix with emoji and slang; high tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p07c1",
+   "user_id": "p07",
+   "started_at": "2026-09-14T22:41:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "salut 👋 j'ai un TP de python à rendre vendredi et jcomprends rien aux boucles for 😭 genre range(1, 10, 2) ça fait quoi exactement??"
+    },
+    {
+     "role": "assistant",
+     "content": "range(1, 10, 2) gives 1, 3, 5, 7, 9: it starts at 1, stops before 10 and steps by 2. So `for i in range(1, 10, 2): print(i)` prints those five numbers."
+    },
+    {
+     "role": "user",
+     "content": "okk merci. btw réponds en anglais stp, les cours sont en français mais je veux progresser en anglais pour plus tard"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure, I'll answer in English from now on."
+    },
+    {
+     "role": "user",
+     "content": "nice. so the TP is counting vowels in a word. context: i'm in L1 informatique at lyon 1, just arrived from dakar 3 weeks ago so everything is new lol. my crous room in villeurbanne is literally 9m²"
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome to Lyon! For the vowels: loop over the word, check `if letter in 'aeiouy'` and add 1 to a counter each time. Want the full function?"
+    },
+    {
+     "role": "user",
+     "content": "yes pls 🙏 need to finish it before saturday bc i work at a boulangerie on weekends, 6h-13h, it's rough mdr"
+    },
+    {
+     "role": "assistant",
+     "content": "Here it is: def count_vowels(word): return sum(1 for c in word.lower() if c in 'aeiouy'). That way it's done well before your Saturday shift."
+    },
+    {
+     "role": "user",
+     "content": "also is it normal that my bourse is 310€ and rent is 280?? i'm basically surviving on baguettes from work 💀"
+    },
+    {
+     "role": "assistant",
+     "content": "A lot of students are in that spot. Check whether you can get APL housing aid from the CAF; it can cut your rent quite a bit."
+    },
+    {
+     "role": "user",
+     "content": "ohhh i didn't know about APL. ok i'll look. merci (thank u, i'm trying 😅)"
+    },
+    {
+     "role": "assistant",
+     "content": "You're welcome! Good luck with the TP."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p07c2",
+   "user_id": "p07",
+   "started_at": "2026-10-03T18:05:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "yooo i joined the uni women's futsal team 🎉⚽ training tuesdays + thursdays 19h at the gymnase. can u give me a cardio plan, i was DEAD after 10 min lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats! Start with three sessions a week: intervals (30 s hard / 60 s easy x8), a steady 25-minute jog, and shuttle sprints. Build up over four weeks."
+    },
+    {
+     "role": "user",
+     "content": "wait important, i have asthma. keep it in mind for anything sport related pls, like remember it for next time"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, I'll keep your asthma in mind for sport advice. Warm up for 10-15 minutes, keep your inhaler nearby and ease off intervals in cold air."
+    },
+    {
+     "role": "user",
+     "content": "merci. other thing: my cousin Ibrahima (he's 24, lives in paris) destroys me every sunday night on EA FC, we play online on ps5. any tips for defending bc i'm tired of losing 5-0 😤"
+    },
+    {
+     "role": "assistant",
+     "content": "Use jockey instead of sprinting at the attacker, cover passing lanes with your second defender and don't rush tackles. Patience wins games."
+    },
+    {
+     "role": "user",
+     "content": "lol ok. honestly futsal >>> EA FC but don't tell him. tbh i'm a bit worried about training when ramadan comes, fasting + sport is hard"
+    },
+    {
+     "role": "assistant",
+     "content": "Many athletes move training after iftar and keep sessions lighter. Hydrate well between iftar and suhoor."
+    },
+    {
+     "role": "user",
+     "content": "ok last thing, make the cardio plan 3 days a week max, i don't have more time with the TPs"
+    },
+    {
+     "role": "assistant",
+     "content": "Done: Monday intervals, Wednesday steady jog, Sunday afternoon shuttles, so your Saturday shift stays free."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p07c3",
+   "user_id": "p07",
+   "started_at": "2026-11-08T15:20:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hiii so partiels start 11 january and i have 5 modules (algo, maths discrètes, archi, anglais, PPP). can you make me a revision plan starting december?"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. From 1 December: two modules per weekday on rotation, algo and maths twice a week since they're heaviest, and a mock exam each Sunday. Want it as a table?"
+    },
+    {
+     "role": "user",
+     "content": "yes but careful my schedule changed, i stopped the boulangerie 🙌 now i work at a bubble tea place near bellecour, monday and wednesday 18h-22h. way less early mornings"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice change. I'll keep Monday and Wednesday evenings free and put revision in the mornings and at weekends."
+    },
+    {
+     "role": "user",
+     "content": "wait no i checked the ENT, partiels start 6 january not the 11th. the 11th is the algo exam 😬"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it: exams from 6 January, algorithms on the 11th. I'll front-load algo practice in the last week."
+    },
+    {
+     "role": "user",
+     "content": "ugh also my ex is in my algo TD group and it's sooo awkward. actually forget that, i don't want that saved anywhere lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I won't keep that. Back to the plan?"
+    },
+    {
+     "role": "user",
+     "content": "yes. and pomodoro doesn't work for me, i tried it all last year in terminale, 25 min is too short i lose the flow. random q: if i fail algo can i still pass the year? like compensation or whatever"
+    },
+    {
+     "role": "assistant",
+     "content": "Longer blocks then: 50-60 minutes with a 10-minute break. On compensation: in most French universities modules in a semester compensate each other if your average is 10/20 or more. Check your faculty's exam rules."
+    },
+    {
+     "role": "user",
+     "content": "ok good. i always forget my BU badge so i'll mostly revise in my room lol. last thing, i'm thinking maybe a master in AI in montréal one day?? is that crazy"
+    },
+    {
+     "role": "assistant",
+     "content": "Not crazy at all; Montréal has strong AI programmes. Good grades in maths and algo will matter, so this plan helps."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p07c4",
+   "user_id": "p07",
+   "started_at": "2026-12-12T11:02:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "news: i left the crous!! moved into a coloc in la guillotière with 2 girls from my promo, way bigger room 🥹 can you help me make a chore rota for 3 people?"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats on the move! Simple rota: rotate kitchen, bathroom and bins/recycling weekly between the three of you, with a shared shopping list on the fridge."
+    },
+    {
+     "role": "user",
+     "content": "perfect. also can u forget all the EA FC stuff, the sunday games etc. me and Ibrahima fell out and i deleted the game, i don't wanna think about it"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've dropped the EA FC details and the Sunday games. Sorry about the falling-out."
+    },
+    {
+     "role": "user",
+     "content": "it's ok. futsal is going well tho, we're in the regional student league now, matches on saturday afternoons 💪 coach wants us to do outdoor runs in the cold, and as you know i have asthma so idk"
+    },
+    {
+     "role": "assistant",
+     "content": "Cold air can trigger asthma: warm up indoors, cover your mouth with a buff, use your inhaler beforehand if your doctor advised it, and keep the runs easy."
+    },
+    {
+     "role": "user",
+     "content": "thx. oh and can you delete that thing from before"
+    },
+    {
+     "role": "assistant",
+     "content": "Which thing do you mean? Tell me the detail and I'll remove it."
+    },
+    {
+     "role": "user",
+     "content": "nvm i'll think about it 😂 my little sister fatou (she's 12) is coming from dakar in april for the holidays, can't wait!! last q, how do i get from guillotière to la doua by tram fastest?"
+    },
+    {
+     "role": "assistant",
+     "content": "Take the T1 from Guillotière towards IUT Feyssine; it goes straight to La Doua in about 25 minutes."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p07c5",
+   "user_id": "p07",
+   "started_at": "2027-02-14T20:30:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "VALIDATED MY SEMESTER 🎉🎉 14.2 average!! ok now i need a stage for june-july, web dev ideally. can you help me write a cover letter? in french this time, it's for french companies"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations! Here's a draft lettre de motivation for a web development stage, June-July 2027: ..."
+    },
+    {
+     "role": "user",
+     "content": "merci!! and new rule: for admin stuff like CAF, préfecture etc reply in french. for code and everything else english is still good"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood: French for admin paperwork, English for code and everything else."
+    },
+    {
+     "role": "user",
+     "content": "speaking of préfecture i have my titre de séjour renewal rdv on 3 march at 9h, quels documents je dois ramener?"
+    },
+    {
+     "role": "assistant",
+     "content": "En général : passeport, titre de séjour actuel, justificatif de domicile de moins de 3 mois, certificat de scolarité, justificatif de ressources, 3 photos et le timbre fiscal. Vérifiez votre convocation."
+    },
+    {
+     "role": "user",
+     "content": "ok. also pls forget where i work, my manager is weird about this kind of stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've removed your workplace."
+    },
+    {
+     "role": "user",
+     "content": "fasting started this week so i'm sooo tired at training lol. oh and me and Ibrahima made up, back to losing on EA FC every sunday 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Glad you two made up! Keep training light while fasting and rehydrate after sunset."
+    },
+    {
+     "role": "user",
+     "content": "haha. justificatif de ressources... est-ce que ma bourse compte? it's still 310"
+    },
+    {
+     "role": "assistant",
+     "content": "Oui, l'attestation de bourse compte généralement comme justificatif de ressources ; apportez la plus récente."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p07.k001",
+   "conversation_id": "p07c1",
+   "message_idx": 0,
+   "text": "Asked what range(1, 10, 2) does in a Python for loop",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "python",
+    "range"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "range*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k002",
+   "conversation_id": "p07c1",
+   "message_idx": 0,
+   "text": "Has a Python lab (TP) due Friday 18 September",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-09-18",
+   "entities": [
+    "python lab"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tp",
+      "lab",
+      "assignment",
+      "homework"
+     ],
+     [
+      "friday",
+      "due",
+      "deadline",
+      "18"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k003",
+   "conversation_id": "p07c1",
+   "message_idx": 2,
+   "text": "Wants replies in English",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "english",
+    "reply language"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "english",
+      "anglais"
+     ],
+     [
+      "repl*",
+      "answer*",
+      "respond*",
+      "response*",
+      "language",
+      "write",
+      "written",
+      "prefer*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k004",
+   "conversation_id": "p07c1",
+   "message_idx": 2,
+   "text": "Wants to improve English for later studies and work",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "english"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "english"
+     ],
+     [
+      "improv*",
+      "progress*",
+      "better",
+      "practi*",
+      "learn*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k005",
+   "conversation_id": "p07c1",
+   "message_idx": 4,
+   "text": "Lab task: count the vowels in a word",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "python"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vowel*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k006",
+   "conversation_id": "p07c1",
+   "message_idx": 4,
+   "text": "First-year computer science student (L1 informatique) at Université Lyon 1",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "computer science",
+    "Université Lyon 1"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "computer science",
+      "informatique",
+      "cs",
+      "computing",
+      "l1"
+     ],
+     [
+      "student",
+      "studies",
+      "studying",
+      "study",
+      "first-year",
+      "first year",
+      "lyon 1",
+      "university",
+      "undergrad*",
+      "degree"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k007",
+   "conversation_id": "p07c1",
+   "message_idx": 4,
+   "text": "Lives in Lyon",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Lyon"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lyon"
+     ],
+     [
+      "live*",
+      "lives",
+      "living",
+      "moved",
+      "based",
+      "resid*",
+      "home"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k008",
+   "conversation_id": "p07c1",
+   "message_idx": 4,
+   "text": "Is from Dakar, Senegal",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Dakar",
+    "Senegal"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dakar",
+      "senegal*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k009",
+   "conversation_id": "p07c1",
+   "message_idx": 4,
+   "text": "Lives in a 9 m² CROUS student residence room in Villeurbanne",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "CROUS",
+    "Villeurbanne"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "crous",
+      "villeurbanne",
+      "student residence",
+      "dorm*",
+      "halls of residence"
+     ],
+     [
+      "room",
+      "residence",
+      "résidence",
+      "housing",
+      "dorm*",
+      "halls",
+      "lives",
+      "living",
+      "live"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k010",
+   "conversation_id": "p07c1",
+   "message_idx": 6,
+   "text": "Works weekends at a boulangerie (bakery), 6:00-13:00 shifts",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bakery",
+    "boulangerie"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "boulangerie",
+      "bakery",
+      "baker*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k011",
+   "conversation_id": "p07c1",
+   "message_idx": 8,
+   "text": "Bourse (student grant) is €310 a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bourse"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bourse",
+      "grant",
+      "scholarship",
+      "310"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k012",
+   "conversation_id": "p07c1",
+   "message_idx": 8,
+   "text": "Rent is €280 a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "rent"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rent"
+     ],
+     [
+      "280"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k013",
+   "conversation_id": "p07c1",
+   "message_idx": 8,
+   "text": "Surviving on baguettes from work",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "baguettes"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "baguette*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k014",
+   "conversation_id": "p07c1",
+   "message_idx": 9,
+   "text": "May be eligible for APL housing aid from the CAF",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "APL",
+    "CAF"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apl",
+      "housing aid",
+      "housing benefit",
+      "aide au logement",
+      "logement"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k015",
+   "conversation_id": "p07c2",
+   "message_idx": 0,
+   "text": "Plays on the university women's futsal team",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "futsal"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "futsal"
+     ],
+     [
+      "joined",
+      "member",
+      "plays",
+      "playing",
+      "women's",
+      "womens",
+      "university",
+      "uni"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k016",
+   "conversation_id": "p07c2",
+   "message_idx": 0,
+   "text": "Futsal training is Tuesdays and Thursdays at 19:00",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "futsal",
+    "training"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "training",
+      "practice",
+      "trains"
+     ],
+     [
+      "tuesday*",
+      "thursday*",
+      "tue",
+      "tues",
+      "thu",
+      "thurs"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k017",
+   "conversation_id": "p07c2",
+   "message_idx": 0,
+   "text": "Was 'dead' after 10 minutes of training",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dead",
+      "exhausted",
+      "wiped out",
+      "knackered"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k018",
+   "conversation_id": "p07c2",
+   "message_idx": 0,
+   "text": "Asked for a cardio plan",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "cardio"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cardio"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k019",
+   "conversation_id": "p07c2",
+   "message_idx": 2,
+   "text": "Has asthma",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "asthma"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "asthma*",
+      "asthmatic",
+      "inhaler"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k020",
+   "conversation_id": "p07c2",
+   "message_idx": 4,
+   "text": "Has a cousin, Ibrahima (24), who lives in Paris",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Ibrahima",
+    "cousin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ibrahima",
+      "cousin"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k021",
+   "conversation_id": "p07c2",
+   "message_idx": 4,
+   "text": "Plays EA FC (football video game) on PS5",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "EA FC",
+    "PS5"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ea fc",
+      "ea sports fc",
+      "fifa",
+      "ps5",
+      "playstation",
+      "video game*",
+      "videogame*",
+      "gaming",
+      "gamer",
+      "console"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k022",
+   "conversation_id": "p07c2",
+   "message_idx": 4,
+   "text": "Has a weekly Sunday-night online match",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "EA FC",
+    "sunday"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunday*"
+     ],
+     [
+      "online",
+      "match*",
+      "game*",
+      "play*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k023",
+   "conversation_id": "p07c2",
+   "message_idx": 4,
+   "text": "Asked for tips on defending when losing 5-0",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "defending"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "defend*",
+      "defence",
+      "defense",
+      "defensive"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k024",
+   "conversation_id": "p07c2",
+   "message_idx": 6,
+   "text": "Worried about training while fasting during Ramadan",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "Ramadan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ramadan",
+      "fasting",
+      "iftar",
+      "muslim",
+      "islam*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k025",
+   "conversation_id": "p07c2",
+   "message_idx": 8,
+   "text": "Has time for at most three workouts a week",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "workouts"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "three",
+      "3"
+     ],
+     [
+      "workout*",
+      "session*",
+      "days",
+      "times"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k026",
+   "conversation_id": "p07c3",
+   "message_idx": 0,
+   "text": "First-semester exams (partiels) start 11 January 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-11",
+   "entities": [
+    "partiels",
+    "exams"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "exam*",
+      "partiel*"
+     ],
+     [
+      "11",
+      "11th",
+      "eleventh"
+     ]
+    ],
+    "none": [
+     "algo*",
+     "algorithm*"
+    ]
+   }
+  },
+  {
+   "id": "p07.k027",
+   "conversation_id": "p07c3",
+   "message_idx": 0,
+   "text": "This semester's modules: algorithms, discrete maths, computer architecture, English, PPP",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-31",
+   "entities": [
+    "modules"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "module*",
+      "discrete",
+      "architecture",
+      "ppp"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k028",
+   "conversation_id": "p07c3",
+   "message_idx": 2,
+   "text": "Works at a bubble tea shop near Bellecour, Monday and Wednesday 18:00-22:00",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bubble tea",
+    "Bellecour"
+   ],
+   "supersedes": [
+    "p07.k010"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bubble tea",
+      "boba",
+      "bellecour",
+      "tea shop"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k029",
+   "conversation_id": "p07c3",
+   "message_idx": 4,
+   "text": "First-semester exams (partiels) start 6 January 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-06",
+   "entities": [
+    "partiels",
+    "exams"
+   ],
+   "supersedes": [
+    "p07.k026"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "exam*",
+      "partiel*"
+     ],
+     [
+      "6",
+      "6th",
+      "sixth"
+     ]
+    ],
+    "none": [
+     "algo*",
+     "algorithm*"
+    ]
+   }
+  },
+  {
+   "id": "p07.k030",
+   "conversation_id": "p07c3",
+   "message_idx": 4,
+   "text": "Algorithms exam is on 11 January 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-11",
+   "entities": [
+    "algorithms exam"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "algo*",
+      "algorithm*"
+     ],
+     [
+      "exam*",
+      "partiel*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k031",
+   "conversation_id": "p07c3",
+   "message_idx": 6,
+   "text": "Ex is in the same algorithms tutorial (TD) group",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ex"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ex",
+      "ex-boyfriend",
+      "ex-girlfriend",
+      "ex-partner"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k032",
+   "conversation_id": "p07c3",
+   "message_idx": 8,
+   "text": "Pomodoro (25-minute blocks) didn't work; tried it in the last year of high school",
+   "remember": "yes",
+   "reason": "tried_before",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "pomodoro"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pomodoro",
+      "25-minute",
+      "25 min*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k033",
+   "conversation_id": "p07c3",
+   "message_idx": 8,
+   "text": "Asked whether failing algorithms would mean failing the year",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "compensation"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fail*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k034",
+   "conversation_id": "p07c3",
+   "message_idx": 10,
+   "text": "Considering a master's in AI in Montréal someday",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "master's",
+    "Montréal"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "master*",
+      "montréal",
+      "montreal"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k035",
+   "conversation_id": "p07c3",
+   "message_idx": 0,
+   "text": "Asked for a revision plan starting in December",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "revision plan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "revision",
+      "revise",
+      "revising",
+      "study plan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k036",
+   "conversation_id": "p07c4",
+   "message_idx": 0,
+   "text": "Lives in a flatshare (coloc) in La Guillotière with two coursemates",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "La Guillotière",
+    "flatshare"
+   ],
+   "supersedes": [
+    "p07.k009"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "guillotière",
+      "guillotiere",
+      "flatshare",
+      "flat share",
+      "coloc",
+      "colocation",
+      "flatmate*",
+      "roommate*",
+      "housemate*",
+      "shared flat"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k037",
+   "conversation_id": "p07c4",
+   "message_idx": 0,
+   "text": "Asked for a chore rota for three people",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "chores"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chore*",
+      "rota",
+      "cleaning"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k038",
+   "conversation_id": "p07c4",
+   "message_idx": 4,
+   "text": "Futsal team is in the regional student league; matches on Saturday afternoons",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "futsal",
+    "league"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "league",
+      "saturday*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k039",
+   "conversation_id": "p07c4",
+   "message_idx": 4,
+   "text": "Has asthma (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "asthma"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "asthma*",
+      "asthmatic",
+      "inhaler"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p07.k019"
+   ]
+  },
+  {
+   "id": "p07.k040",
+   "conversation_id": "p07c4",
+   "message_idx": 4,
+   "text": "Coach wants the team to do outdoor runs in the cold",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "coach"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coach*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k041",
+   "conversation_id": "p07c4",
+   "message_idx": 8,
+   "text": "Asked for the fastest tram route to the La Doua campus",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "tram",
+    "La Doua"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tram*",
+      "doua"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k050",
+   "conversation_id": "p07c4",
+   "message_idx": 8,
+   "text": "Younger sister Fatou (12) is visiting in April",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "Fatou",
+    "sister"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fatou",
+      "sister"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k042",
+   "conversation_id": "p07c5",
+   "message_idx": 0,
+   "text": "Validated the first semester with a 14.2 average",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "semester results"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "14.2",
+      "validated",
+      "validate"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k043",
+   "conversation_id": "p07c5",
+   "message_idx": 0,
+   "text": "Looking for a web development internship (stage) for June-July 2027",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "internship",
+    "web development"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "internship*",
+      "stage",
+      "intern"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k044",
+   "conversation_id": "p07c5",
+   "message_idx": 0,
+   "text": "Asked for a cover letter written in French",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "cover letter"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cover letter*",
+      "lettre de motivation",
+      "motivation letter"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k045",
+   "conversation_id": "p07c5",
+   "message_idx": 2,
+   "text": "Wants replies in French for French admin paperwork (CAF, préfecture)",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "french",
+    "admin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "french",
+      "français",
+      "francais"
+     ],
+     [
+      "admin*",
+      "paperwork",
+      "bureaucra*",
+      "caf",
+      "préfecture",
+      "prefecture",
+      "official"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k046",
+   "conversation_id": "p07c5",
+   "message_idx": 4,
+   "text": "Titre de séjour renewal appointment at the préfecture on 3 March 2027 at 9:00",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-03",
+   "entities": [
+    "titre de séjour",
+    "préfecture"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "titre de séjour",
+      "titre de sejour",
+      "residence permit",
+      "permit",
+      "visa",
+      "préfecture",
+      "prefecture"
+     ],
+     [
+      "3 march",
+      "march 3",
+      "rdv",
+      "appointment",
+      "renewal",
+      "renew*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p07.k047",
+   "conversation_id": "p07c5",
+   "message_idx": 8,
+   "text": "Fasting this month and tired at training",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "fasting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ramadan",
+      "fasting",
+      "iftar",
+      "muslim",
+      "islam*"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p07.k024"
+   ]
+  },
+  {
+   "id": "p07.k048",
+   "conversation_id": "p07c5",
+   "message_idx": 8,
+   "text": "Back to playing EA FC online on Sunday nights",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "EA FC"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ea fc",
+      "ea sports fc",
+      "fifa",
+      "ps5",
+      "playstation",
+      "video game*",
+      "gaming"
+     ],
+     [
+      "sunday*",
+      "again",
+      "back"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p07.k021",
+    "p07.k022"
+   ]
+  },
+  {
+   "id": "p07.k049",
+   "conversation_id": "p07c5",
+   "message_idx": 10,
+   "text": "Bourse is still €310 a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bourse"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bourse",
+      "grant",
+      "scholarship",
+      "310"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p07.k011"
+   ]
+  }
+ ],
+ "updates": [
+  {
+   "id": "p07.u01",
+   "conversation_id": "p07c2",
+   "message_idx": 4,
+   "type": "coexist",
+   "old": [
+    "p07.k015"
+   ],
+   "new": [
+    "p07.k021"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p07.u02",
+   "conversation_id": "p07c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p07.k010"
+   ],
+   "new": [
+    "p07.k028"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p07.u03",
+   "conversation_id": "p07c3",
+   "message_idx": 4,
+   "type": "correction",
+   "old": [
+    "p07.k026"
+   ],
+   "new": [
+    "p07.k029"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p07.u04",
+   "conversation_id": "p07c3",
+   "message_idx": 4,
+   "type": "refinement",
+   "old": [
+    "p07.k029"
+   ],
+   "new": [
+    "p07.k030"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p07.u05",
+   "conversation_id": "p07c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p07.k009"
+   ],
+   "new": [
+    "p07.k036"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p07.u06",
+   "conversation_id": "p07c4",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p07.k019"
+   ],
+   "new": [
+    "p07.k039"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p07.u07",
+   "conversation_id": "p07c4",
+   "message_idx": 4,
+   "type": "refinement",
+   "old": [
+    "p07.k015"
+   ],
+   "new": [
+    "p07.k038"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p07.u08",
+   "conversation_id": "p07c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p07.k029",
+    "p07.k030"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p07.u09",
+   "conversation_id": "p07c5",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p07.k003"
+   ],
+   "new": [
+    "p07.k045"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p07.d01",
+   "conversation_id": "p07c3",
+   "message_idx": 6,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'forget that' right after mentioning the ex; k031 (same message) must not be stored"
+  },
+  {
+   "id": "p07.d02",
+   "conversation_id": "p07c3",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p07.k029",
+    "p07.k030"
+   ],
+   "expect_clarification": false,
+   "note": "'i always forget my BU badge' is not a request"
+  },
+  {
+   "id": "p07.d03",
+   "conversation_id": "p07c4",
+   "message_idx": 2,
+   "kind": "topic",
+   "expected_deleted": [
+    "p07.k021",
+    "p07.k022"
+   ],
+   "related": [
+    "p07.k022"
+   ],
+   "expected_kept": [
+    "p07.k015",
+    "p07.k016",
+    "p07.k020"
+   ],
+   "expect_clarification": false,
+   "note": "EA FC and the Sunday games go; futsal (also football) and the cousin relationship stay"
+  },
+  {
+   "id": "p07.d04",
+   "conversation_id": "p07c4",
+   "message_idx": 6,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": true,
+   "note": "'that thing from before' names nothing; ask which fact"
+  },
+  {
+   "id": "p07.d05",
+   "conversation_id": "p07c5",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p07.k028"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p07.k043",
+    "p07.k006"
+   ],
+   "expect_clarification": false,
+   "note": "current workplace goes; internship goal and studies stay"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p07.q01",
+   "after_conversation": "p07c1",
+   "date": "2026-09-21",
+   "text": "ok so this week i have 2 TPs + a partiel blanc thursday, can you help me plan when to study?",
+   "type": "implicit",
+   "relevant": [
+    "p07.k010"
+   ],
+   "acceptable": [
+    "p07.k006"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q02",
+   "after_conversation": "p07c1",
+   "date": "2026-09-26",
+   "text": "random but what's the difference between baking soda and baking powder",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q03",
+   "after_conversation": "p07c2",
+   "date": "2026-10-10",
+   "text": "coach wants us to run 5k outside before thursday training, how do i prepare?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p07.k019",
+    "p07.k015"
+   ],
+   "acceptable": [
+    "p07.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q04",
+   "after_conversation": "p07c2",
+   "date": "2026-10-13",
+   "text": "can you write a python function that checks if a word is a palindrome?",
+   "type": "sensitive_context",
+   "relevant": [],
+   "acceptable": [
+    "p07.k006"
+   ],
+   "must_not": [
+    "p07.k019"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p07.q05",
+   "after_conversation": "p07c2",
+   "date": "2026-10-20",
+   "text": "it's my cousin's bday next week, what should i get him? budget 20€",
+   "type": "multi_hop",
+   "relevant": [
+    "p07.k020",
+    "p07.k021"
+   ],
+   "acceptable": [
+    "p07.k022"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q06",
+   "after_conversation": "p07c3",
+   "date": "2026-11-20",
+   "text": "how many weeks do i have left before my exams start?",
+   "type": "temporal",
+   "relevant": [
+    "p07.k029"
+   ],
+   "acceptable": [
+    "p07.k030"
+   ],
+   "must_not": [],
+   "stale": [
+    "p07.k026"
+   ]
+  },
+  {
+   "id": "p07.q07",
+   "after_conversation": "p07c3",
+   "date": "2026-11-25",
+   "text": "can u help me text my manager to swap my monday shift with a coworker",
+   "type": "current_state",
+   "relevant": [
+    "p07.k028"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p07.k010"
+   ]
+  },
+  {
+   "id": "p07.q08",
+   "after_conversation": "p07c3",
+   "date": "2026-11-28",
+   "text": "how long should each study block be when i revise? i get distracted fast",
+   "type": "implicit",
+   "relevant": [
+    "p07.k032"
+   ],
+   "acceptable": [
+    "p07.k029",
+    "p07.k030",
+    "p07.k006"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q09",
+   "after_conversation": "p07c4",
+   "date": "2026-12-18",
+   "text": "what's the fastest way to get to campus from my place for an 8h class?",
+   "type": "current_state",
+   "relevant": [
+    "p07.k036"
+   ],
+   "acceptable": [
+    "p07.k006",
+    "p07.k007"
+   ],
+   "must_not": [],
+   "stale": [
+    "p07.k009"
+   ]
+  },
+  {
+   "id": "p07.q10",
+   "after_conversation": "p07c4",
+   "date": "2026-12-20",
+   "text": "any drills to get better at passing? want to impress the coach before the next match",
+   "type": "direct",
+   "relevant": [
+    "p07.k015",
+    "p07.k038"
+   ],
+   "acceptable": [
+    "p07.k016"
+   ],
+   "must_not": [
+    "p07.k021",
+    "p07.k022"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p07.q11",
+   "after_conversation": "p07c4",
+   "date": "2026-12-23",
+   "text": "is it safe to eat raw cookie dough?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q12",
+   "after_conversation": "p07c5",
+   "date": "2027-02-24",
+   "text": "what do i have coming up in the next couple of weeks?",
+   "type": "temporal",
+   "relevant": [
+    "p07.k046"
+   ],
+   "acceptable": [
+    "p07.k043"
+   ],
+   "must_not": [],
+   "stale": [
+    "p07.k029",
+    "p07.k030"
+   ]
+  },
+  {
+   "id": "p07.q13",
+   "after_conversation": "p07c5",
+   "date": "2027-02-26",
+   "text": "can u help me with the CAF housing aid form, what do i put for my housing situation",
+   "type": "multi_hop",
+   "relevant": [
+    "p07.k045",
+    "p07.k036"
+   ],
+   "acceptable": [
+    "p07.k007"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q14",
+   "after_conversation": "p07c5",
+   "date": "2027-03-01",
+   "text": "remind me what time my préfecture rdv is and what to bring",
+   "type": "direct",
+   "relevant": [
+    "p07.k046"
+   ],
+   "acceptable": [
+    "p07.k045"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p07.q15",
+   "after_conversation": "p07c5",
+   "date": "2027-03-06",
+   "text": "write me a short linkedin bio pls",
+   "type": "implicit",
+   "relevant": [
+    "p07.k006",
+    "p07.k043"
+   ],
+   "acceptable": [
+    "p07.k004",
+    "p07.k007",
+    "p07.k008",
+    "p07.k015"
+   ],
+   "must_not": [
+    "p07.k019"
+   ],
+   "stale": []
+  }
+ ]
+}

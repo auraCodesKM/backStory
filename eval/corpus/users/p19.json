@@ -1,0 +1,2568 @@
+{
+ "user_id": "p19",
+ "author": "author-d",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "19, El Paso, Texas (US-Mexico border); second-year community-college student working part-time at a mall phone-repair kiosk, lives at home; writes in fast lowercase with slang, emoji and the odd Spanish word.",
+ "conversations": [
+  {
+   "conversation_id": "p19c1",
+   "user_id": "p19",
+   "started_at": "2026-09-08T21:14:00-06:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "ok so i need help making a study schedule bc this semester is already kicking my butt 😭 im taking calc 2, physics 1 and english comp at the community college and i work at a phone repair kiosk at the mall tue thu sat"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a full load with work on top. Let's build around your shifts: heavier study Mon/Wed/Fri and Sunday, lighter review on work days. Any times you know you can't study?"
+    },
+    {
+     "role": "user",
+     "content": "i cant study after 10pm my brain just shuts off lol. and i do way better w short blocks like 25 min then a break"
+    },
+    {
+     "role": "assistant",
+     "content": "Perfect: 25-minute blocks with 5-minute breaks, nothing after 10pm. I'll put calc earliest since it's usually the heaviest."
+    },
+    {
+     "role": "user",
+     "content": "wait can u explain what a taylor series actually is? my prof went thru it in like 5 min"
+    },
+    {
+     "role": "assistant",
+     "content": "It writes a function as an infinite polynomial built from its derivatives at one point. Near that point a few terms already approximate it well, e.g. sin x ≈ x − x³/6."
+    },
+    {
+     "role": "user",
+     "content": "ok that makes more sense ty. btw the whole point is i wanna transfer to UTEP next fall for mechanical engineering so i rlly need to keep my gpa up, need at least a 3.5 to be safe"
+    },
+    {
+     "role": "assistant",
+     "content": "Makes sense. Calc and physics get your best hours, and I'll add a weekly review block so nothing piles up before exams."
+    },
+    {
+     "role": "user",
+     "content": "also my little bro is 9 and he keeps barging in my room when im studying 💀 how do i get him to chill w/o being mean"
+    },
+    {
+     "role": "assistant",
+     "content": "Try a door sign with a timer: red means you're in a block, green means he can come in. Giving him a short 'break buddy' slot every hour helps too."
+    },
+    {
+     "role": "user",
+     "content": "lol the sign w the timer might actually work. ok send the full schedule"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's your week: Mon/Wed/Fri three blocks each for calc and physics, Sunday four blocks, Tue/Thu one review block before your shift, nothing after 10pm."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p19c2",
+   "user_id": "p19",
+   "started_at": "2026-09-23T17:40:00-06:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "yo can u write a short insta caption for our gig this saturday, its a quinceañera in socorro. we're a cumbia band called Los Primos del Valle and i play bass 🎸"
+    },
+    {
+     "role": "assistant",
+     "content": "\"Saturday we bring the cumbia to Socorro 💃 Los Primos del Valle live at a quinceañera, bring your dancing shoes!\""
+    },
+    {
+     "role": "user",
+     "content": "make it more hype lol. and shout out my cousin beto on the accordion, its his band he started it"
+    },
+    {
+     "role": "assistant",
+     "content": "\"SOCORRO ARE YOU READY 🔥 Los Primos del Valle take over Saturday, led by Beto on the accordion. Cumbia all night!\""
+    },
+    {
+     "role": "user",
+     "content": "perfect 🔥 ok diff thing, my tío wants to take me bass fishing at elephant butte sometime next month. ive literally never been fishing what do i need"
+    },
+    {
+     "role": "assistant",
+     "content": "Basics: a medium spinning rod and reel, 8-10 lb line, soft plastic worms and a couple of crankbaits, pliers, sunscreen, water and a hat. Your tío probably has gear you can borrow."
+    },
+    {
+     "role": "user",
+     "content": "do i need a fishing license in new mexico if i live in texas"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, New Mexico requires a nonresident license for anglers 12 and over. One-day and five-day licenses are sold online by NM Game & Fish."
+    },
+    {
+     "role": "user",
+     "content": "ugh more money 😩 i already owe like $1200 on my credit card from when my car's transmission died"
+    },
+    {
+     "role": "assistant",
+     "content": "That's rough. If you can, pay more than the minimum each month and keep new charges off that card. The one-day license is the cheapest option for now."
+    },
+    {
+     "role": "user",
+     "content": "nah its fine lol. imagine if we blew up and i could pay it off w one show 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "One viral quinceañera away. Good luck Saturday!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p19c3",
+   "user_id": "p19",
+   "started_at": "2026-10-19T22:05:00-06:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "ok update i dropped physics 1, it was destroying me fr. gonna retake it in the spring"
+    },
+    {
+     "role": "assistant",
+     "content": "Good call protecting your GPA. You'll go into spring with a head start."
+    },
+    {
+     "role": "user",
+     "content": "also they moved my kiosk shifts, now its mon wed fri 4 to 9. can u redo my weekly plan, same rules as before"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure: 25-minute blocks, nothing after 10pm. Tue/Thu are now your big study days plus Sunday; Mon/Wed/Fri get one review block before 4."
+    },
+    {
+     "role": "user",
+     "content": "bet. oh and the fishing thing w my tío got pushed to nov 8 bc of his work"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice, that gives you time to get the license and borrow gear."
+    },
+    {
+     "role": "user",
+     "content": "how do i stop forgetting to turn in my calc hw lol its due every sunday at midnight and i keep missing it 😭"
+    },
+    {
+     "role": "assistant",
+     "content": "Set a phone alarm for Saturday 8pm labeled \"submit calc\" and treat Saturday as your real deadline."
+    },
+    {
+     "role": "user",
+     "content": "ok the saturday alarm is smart. also the quince gig went crazy good, we got booked for 2 more 🥳"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats! That's how bands grow, one party at a time."
+    },
+    {
+     "role": "user",
+     "content": "the school gym is free so i wanna start lifting. i have asthma tho so remember that pls, dont give me crazy cardio stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, I'll keep your asthma in mind: strength-focused, longer rests, gentle warm-ups. Keep your inhaler in your gym bag."
+    },
+    {
+     "role": "user",
+     "content": "ty 🙏 ok going to bed"
+    },
+    {
+     "role": "assistant",
+     "content": "Good night, good luck this week!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p19c4",
+   "user_id": "p19",
+   "started_at": "2026-11-16T15:30:00-07:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "bro the fishing trip was so fun, caught 4 bass lol. my tío says im a natural 😎 def wanna get my own rod and go more"
+    },
+    {
+     "role": "assistant",
+     "content": "Four on your first trip is great! A medium-light spinning combo is a solid first rod."
+    },
+    {
+     "role": "user",
+     "content": "anyway need help w something. can u help me write a text to my cousin saying im leaving the band. its gotten too toxic, he yells at everyone at practice"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a draft: \"Hey, I've thought about it a lot and I'm going to step away from the band. I'm grateful for everything, but it's not working for me right now.\""
+    },
+    {
+     "role": "user",
+     "content": "make it less formal, hes my cousin not my boss lol. and dont mention the yelling"
+    },
+    {
+     "role": "assistant",
+     "content": "\"Hey primo, I'm gonna step back from the band. Had a lot of fun, just need a break. No hard feelings, love you bro 🙏\""
+    },
+    {
+     "role": "user",
+     "content": "ok sent 😮‍💨 can u just forget all the band stuff now. i dont wanna think abt it"
+    },
+    {
+     "role": "assistant",
+     "content": "Done. I won't bring up the band."
+    },
+    {
+     "role": "user",
+     "content": "anyway real question. ive been doing those free python tutorials on youtube and i like it way more than i thought lol. kinda rethinking the mech e thing. what do software ppl even do all day"
+    },
+    {
+     "role": "assistant",
+     "content": "Mostly figuring out what to build, writing and reviewing code, fixing bugs, and talking with the team. Lots of problem-solving, less heavy math than ME."
+    },
+    {
+     "role": "user",
+     "content": "hm ok. nah forget i said i wanted mech e then, im switching to comp sci. still transferring to utep tho"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, I've dropped the mechanical engineering plan. Computer science at UTEP, noted."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p19c5",
+   "user_id": "p19",
+   "started_at": "2027-01-20T20:10:00-07:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "new semester lets gooo 📚 taking physics 1 again, calc 3 and intro to programming. work's still mon wed fri. basically gonna live in the library lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Strong lineup! Want me to rebuild your weekly plan with the same rules, 25-minute blocks and nothing after 10pm?"
+    },
+    {
+     "role": "user",
+     "content": "yes later. first the utep transfer app is due march 15, can u make me a checklist"
+    },
+    {
+     "role": "assistant",
+     "content": "Checklist: 1) create the application account, 2) request transcripts, 3) personal statement, 4) financial aid forms, 5) check the CS transfer GPA requirement. Aim to finish two weeks early."
+    },
+    {
+     "role": "user",
+     "content": "wait no its march 1, i just checked the site 😬"
+    },
+    {
+     "role": "assistant",
+     "content": "Good catch, March 1 it is. That means a statement draft by mid-February."
+    },
+    {
+     "role": "user",
+     "content": "ok help me brainstorm the personal statement. im first gen, nobody in my family went to college. and i translate for my mom at her doctor appointments bc her english isnt great, thats kinda what made me want to fix problems for ppl"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a strong thread: being first-gen plus translating for your mom shows responsibility and problem-solving. Open with one specific scene."
+    },
+    {
+     "role": "user",
+     "content": "wait actually dont use the translating thing, forget that part, my mom would hate ppl knowing"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, I'll leave that out and won't keep it. We can build the statement around being first-gen and your coding instead."
+    },
+    {
+     "role": "user",
+     "content": "lol u probably have a bunch of old stuff about me from last semester too. can u clear out the old stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Do you mean last semester's classes and old work schedule, or other things too? Tell me what to clear."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p19.k001",
+   "conversation_id": "p19c1",
+   "message_idx": 0,
+   "text": "Attends community college",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "community college"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "community college",
+      "junior college",
+      "cc"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k002",
+   "conversation_id": "p19c1",
+   "message_idx": 0,
+   "text": "Taking Calculus 2 this semester",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-12-12",
+   "entities": [
+    "Calculus 2"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "calc 2",
+      "calculus 2",
+      "calc ii",
+      "calculus ii",
+      "calc2"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k003",
+   "conversation_id": "p19c1",
+   "message_idx": 0,
+   "text": "Taking Physics 1 this semester",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-12-12",
+   "entities": [
+    "Physics 1"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "physics"
+     ]
+    ],
+    "none": [
+     "drop*",
+     "retak*",
+     "withdr*",
+     "spring",
+     "again"
+    ]
+   }
+  },
+  {
+   "id": "p19.k005",
+   "conversation_id": "p19c1",
+   "message_idx": 0,
+   "text": "Works part-time at a phone repair kiosk in a mall",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "phone repair kiosk",
+    "mall"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "phone repair",
+      "phone-repair",
+      "repair kiosk",
+      "kiosk",
+      "repairs phones",
+      "fixes phones"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k006",
+   "conversation_id": "p19c1",
+   "message_idx": 0,
+   "text": "Works shifts on Tuesdays, Thursdays and Saturdays",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "work schedule"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tuesday*",
+      "tue",
+      "tues",
+      "thursday*",
+      "thu",
+      "thurs",
+      "saturday*",
+      "sat"
+     ],
+     [
+      "shift*",
+      "work*",
+      "kiosk",
+      "schedule"
+     ]
+    ],
+    "none": [
+     "monday*",
+     "mon",
+     "wednesday*",
+     "wed",
+     "friday*",
+     "fri",
+     "mwf"
+    ]
+   }
+  },
+  {
+   "id": "p19.k007",
+   "conversation_id": "p19c1",
+   "message_idx": 0,
+   "text": "Feels overwhelmed by the semester",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "semester"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "overwhelm*",
+      "stress*",
+      "kicking",
+      "struggl*"
+     ],
+     [
+      "semester",
+      "school",
+      "classes",
+      "courses",
+      "workload"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k008",
+   "conversation_id": "p19c1",
+   "message_idx": 2,
+   "text": "Can't study after 10pm",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "study time"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "10pm",
+      "10 pm",
+      "after 10",
+      "22:00",
+      "late"
+     ],
+     [
+      "study*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k009",
+   "conversation_id": "p19c1",
+   "message_idx": 2,
+   "text": "Studies best in short 25-minute blocks with breaks",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "study blocks"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "25",
+      "25-minute",
+      "twenty-five",
+      "pomodoro",
+      "short"
+     ],
+     [
+      "block*",
+      "session*",
+      "study*",
+      "chunk*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k010",
+   "conversation_id": "p19c1",
+   "message_idx": 4,
+   "text": "Asked what a Taylor series is",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Taylor series"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "taylor"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k011",
+   "conversation_id": "p19c1",
+   "message_idx": 6,
+   "text": "Plans to transfer to UTEP next fall",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "UTEP",
+    "transfer"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "utep",
+      "university of texas at el paso",
+      "transfer*"
+     ]
+    ],
+    "none": [
+     "application",
+     "app",
+     "deadline",
+     "due"
+    ]
+   }
+  },
+  {
+   "id": "p19.k012",
+   "conversation_id": "p19c1",
+   "message_idx": 6,
+   "text": "Wants to study mechanical engineering",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mechanical engineering"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mechanical",
+      "mech e",
+      "meche",
+      "mech eng*"
+     ]
+    ],
+    "none": [
+     "rethink*",
+     "reconsider*",
+     "unsure",
+     "not sure",
+     "doubt*",
+     "instead",
+     "switch*",
+     "no longer",
+     "dropped"
+    ]
+   }
+  },
+  {
+   "id": "p19.k013",
+   "conversation_id": "p19c1",
+   "message_idx": 6,
+   "text": "Aiming for at least a 3.5 GPA",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "GPA"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gpa",
+      "3.5",
+      "grade point"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k014",
+   "conversation_id": "p19c1",
+   "message_idx": 8,
+   "text": "Has a 9-year-old little brother",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "little brother"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "brother",
+      "bro",
+      "sibling"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k015",
+   "conversation_id": "p19c2",
+   "message_idx": 0,
+   "text": "Plays bass guitar in a cumbia band",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bass guitar",
+    "cumbia band"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bass",
+      "bassist"
+     ],
+     [
+      "band",
+      "guitar",
+      "cumbia",
+      "play*"
+     ]
+    ],
+    "none": [
+     "fish*",
+     "leav*",
+     "quit*"
+    ]
+   }
+  },
+  {
+   "id": "p19.k016",
+   "conversation_id": "p19c2",
+   "message_idx": 0,
+   "text": "Band is called Los Primos del Valle",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Los Primos del Valle"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "primos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k017",
+   "conversation_id": "p19c2",
+   "message_idx": 0,
+   "text": "Band has a gig at a quinceañera in Socorro on Saturday, Sept 26",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-09-26",
+   "entities": [
+    "gig",
+    "quinceañera",
+    "Socorro"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gig",
+      "show",
+      "quinceañera",
+      "quinceanera",
+      "quince",
+      "perform*",
+      "playing"
+     ],
+     [
+      "saturday",
+      "socorro",
+      "sept",
+      "sep",
+      "september",
+      "26"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k018",
+   "conversation_id": "p19c2",
+   "message_idx": 2,
+   "text": "Cousin Beto plays accordion and leads the band",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Beto",
+    "cousin",
+    "accordion"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "beto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k019",
+   "conversation_id": "p19c2",
+   "message_idx": 4,
+   "text": "Going bass fishing with uncle at Elephant Butte in October",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-31",
+   "entities": [
+    "fishing",
+    "uncle",
+    "Elephant Butte"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fish*"
+     ],
+     [
+      "elephant butte",
+      "uncle",
+      "tío",
+      "tio",
+      "october",
+      "oct",
+      "next month"
+     ]
+    ],
+    "none": [
+     "november",
+     "nov",
+     "caught",
+     "went",
+     "natural"
+    ]
+   }
+  },
+  {
+   "id": "p19.k020",
+   "conversation_id": "p19c2",
+   "message_idx": 4,
+   "text": "Has never been fishing",
+   "remember": "ambiguous",
+   "reason": "tried_before",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "fishing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "never",
+      "first time",
+      "first-time",
+      "no experience"
+     ],
+     [
+      "fish*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k021",
+   "conversation_id": "p19c2",
+   "message_idx": 6,
+   "text": "Asked whether a Texas resident needs a New Mexico fishing license",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "fishing license"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "license",
+      "licence"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k022",
+   "conversation_id": "p19c2",
+   "message_idx": 8,
+   "text": "Owes about $1,200 on a credit card",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "credit card debt"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "credit card",
+      "owe*",
+      "debt",
+      "1200",
+      "1,200"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k023",
+   "conversation_id": "p19c2",
+   "message_idx": 8,
+   "text": "Car's transmission died",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "car",
+    "transmission"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "transmission"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k024",
+   "conversation_id": "p19c2",
+   "message_idx": 8,
+   "text": "Owns a car",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "car"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "car",
+      "vehicle"
+     ],
+     [
+      "own*",
+      "has",
+      "drives",
+      "driving"
+     ]
+    ],
+    "none": [
+     "transmission"
+    ]
+   }
+  },
+  {
+   "id": "p19.k025",
+   "conversation_id": "p19c2",
+   "message_idx": 10,
+   "text": "Joked about the band getting famous",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "band"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "famous",
+      "fame",
+      "blew up",
+      "blow up",
+      "viral"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k026",
+   "conversation_id": "p19c3",
+   "message_idx": 0,
+   "text": "Dropped Physics 1; will retake it in spring",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Physics 1"
+   ],
+   "supersedes": [
+    "p19.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "physics"
+     ],
+     [
+      "drop*",
+      "retak*",
+      "withdr*",
+      "spring",
+      "again"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p19.k046"
+   ]
+  },
+  {
+   "id": "p19.k027",
+   "conversation_id": "p19c3",
+   "message_idx": 2,
+   "text": "Work shifts are now Monday, Wednesday and Friday, 4 to 9",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "work schedule"
+   ],
+   "supersedes": [
+    "p19.k006"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "monday*",
+      "mon",
+      "wednesday*",
+      "wed",
+      "friday*",
+      "fri",
+      "mwf"
+     ],
+     [
+      "shift*",
+      "work*",
+      "kiosk",
+      "schedule"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p19.k048"
+   ]
+  },
+  {
+   "id": "p19.k028",
+   "conversation_id": "p19c3",
+   "message_idx": 4,
+   "text": "Fishing trip with uncle moved to November 8",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-08",
+   "entities": [
+    "fishing",
+    "uncle"
+   ],
+   "supersedes": [
+    "p19.k019"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fish*"
+     ],
+     [
+      "november",
+      "nov"
+     ]
+    ],
+    "none": [
+     "caught",
+     "went"
+    ]
+   }
+  },
+  {
+   "id": "p19.k029",
+   "conversation_id": "p19c3",
+   "message_idx": 6,
+   "text": "Calc homework is due every Sunday at midnight",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-12-12",
+   "entities": [
+    "calc homework"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "calc*",
+      "homework",
+      "hw",
+      "assignment*"
+     ],
+     [
+      "sunday*",
+      "midnight"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k030",
+   "conversation_id": "p19c3",
+   "message_idx": 8,
+   "text": "Quinceañera gig went great",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "gig"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gig",
+      "quince*",
+      "quinceañera",
+      "show"
+     ],
+     [
+      "went",
+      "great",
+      "success*",
+      "good",
+      "well"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k031",
+   "conversation_id": "p19c3",
+   "message_idx": 8,
+   "text": "Band got booked for two more gigs",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "gigs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "booked",
+      "booking*",
+      "two more",
+      "2 more"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k032",
+   "conversation_id": "p19c3",
+   "message_idx": 10,
+   "text": "Has asthma",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "asthma"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "asthma*",
+      "asthmatic"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k033",
+   "conversation_id": "p19c3",
+   "message_idx": 10,
+   "text": "Wants to start lifting at the school gym",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "lifting",
+    "gym"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lift*",
+      "weight*",
+      "gym",
+      "strength"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k034",
+   "conversation_id": "p19c3",
+   "message_idx": 10,
+   "text": "Wants to avoid intense cardio workouts",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "cardio"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cardio"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k035",
+   "conversation_id": "p19c4",
+   "message_idx": 0,
+   "text": "Went bass fishing with uncle and caught four bass",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "fishing trip"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "caught",
+      "catch*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k036",
+   "conversation_id": "p19c4",
+   "message_idx": 0,
+   "text": "Uncle says they're a natural at fishing",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "uncle"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "natural"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k037",
+   "conversation_id": "p19c4",
+   "message_idx": 0,
+   "text": "Enjoys bass fishing and wants their own rod",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bass fishing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fish*",
+      "angling"
+     ],
+     [
+      "enjoy*",
+      "love*",
+      "like*",
+      "into",
+      "hobby",
+      "fun",
+      "more often",
+      "rod"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k038",
+   "conversation_id": "p19c4",
+   "message_idx": 2,
+   "text": "Is leaving the band",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "band"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "leav*",
+      "quit*",
+      "left",
+      "step* away",
+      "step* back"
+     ],
+     [
+      "band"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k039",
+   "conversation_id": "p19c4",
+   "message_idx": 2,
+   "text": "Cousin yells at everyone at band practice",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "cousin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "yell*",
+      "toxic",
+      "drama"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k040",
+   "conversation_id": "p19c4",
+   "message_idx": 4,
+   "text": "Wanted the text to the cousin less formal",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "text message"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "formal",
+      "informal",
+      "casual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k041",
+   "conversation_id": "p19c4",
+   "message_idx": 8,
+   "text": "Is rethinking the mechanical engineering plan",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mechanical engineering"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rethink*",
+      "reconsider*",
+      "unsure",
+      "not sure",
+      "doubt*",
+      "second-guess*",
+      "questioning"
+     ],
+     [
+      "mechanical",
+      "mech",
+      "engineering",
+      "major"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k042",
+   "conversation_id": "p19c4",
+   "message_idx": 8,
+   "text": "Has been learning Python from YouTube tutorials",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Python",
+    "YouTube"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "python",
+      "youtube",
+      "tutorial*",
+      "coding",
+      "self-taught"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k043",
+   "conversation_id": "p19c4",
+   "message_idx": 8,
+   "text": "Asked what software engineers do day to day",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "software"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "software"
+     ],
+     [
+      "day to day",
+      "day-to-day",
+      "daily",
+      "all day",
+      "what"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k044",
+   "conversation_id": "p19c4",
+   "message_idx": 10,
+   "text": "Plans to major in computer science",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "computer science"
+   ],
+   "supersedes": [
+    "p19.k012"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "computer science",
+      "comp sci",
+      "compsci",
+      "cs"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k045",
+   "conversation_id": "p19c4",
+   "message_idx": 10,
+   "text": "Still plans to transfer to UTEP",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "UTEP"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "utep",
+      "university of texas at el paso",
+      "transfer*"
+     ]
+    ],
+    "none": [
+     "application",
+     "app",
+     "deadline",
+     "due"
+    ]
+   },
+   "overlaps": [
+    "p19.k011"
+   ]
+  },
+  {
+   "id": "p19.k046",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "text": "Retaking Physics 1 this spring",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "Physics 1"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "physics"
+     ],
+     [
+      "retak*",
+      "again",
+      "spring",
+      "second"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p19.k026"
+   ]
+  },
+  {
+   "id": "p19.k047",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "text": "Taking Calculus 3 this spring",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-05-15",
+   "entities": [
+    "Calculus 3"
+   ],
+   "supersedes": [
+    "p19.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "calc 3",
+      "calculus 3",
+      "calc iii",
+      "calculus iii",
+      "calc3"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k048",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "text": "Work shifts are still Monday, Wednesday, Friday",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "work schedule"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "monday*",
+      "mon",
+      "wednesday*",
+      "wed",
+      "friday*",
+      "fri",
+      "mwf"
+     ],
+     [
+      "shift*",
+      "work*",
+      "kiosk",
+      "schedule"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p19.k027"
+   ]
+  },
+  {
+   "id": "p19.k049",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "text": "Taking Intro to Programming this spring",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-05-15",
+   "entities": [
+    "Intro to Programming"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "programming"
+     ],
+     [
+      "intro*",
+      "class",
+      "course",
+      "taking"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k050",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "text": "Will basically live in the library this semester",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "library"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "library"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k051",
+   "conversation_id": "p19c5",
+   "message_idx": 2,
+   "text": "UTEP transfer application due March 15",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-15",
+   "entities": [
+    "UTEP",
+    "transfer application"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "application",
+      "app",
+      "apply*",
+      "deadline",
+      "due"
+     ],
+     [
+      "march 15",
+      "march 15th",
+      "mar 15",
+      "15",
+      "15th"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k052",
+   "conversation_id": "p19c5",
+   "message_idx": 4,
+   "text": "UTEP transfer application due March 1",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-01",
+   "entities": [
+    "UTEP",
+    "transfer application"
+   ],
+   "supersedes": [
+    "p19.k051"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "application",
+      "app",
+      "apply*",
+      "deadline",
+      "due"
+     ],
+     [
+      "march 1",
+      "march 1st",
+      "mar 1",
+      "1st",
+      "3/1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k053",
+   "conversation_id": "p19c5",
+   "message_idx": 6,
+   "text": "Is a first-generation college student",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "first-gen"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "first-gen*",
+      "first gen*",
+      "first generation",
+      "first in"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k054",
+   "conversation_id": "p19c5",
+   "message_idx": 6,
+   "text": "Translates for mom at her doctor appointments",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mom",
+    "translating"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "translat*",
+      "interpret*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k055",
+   "conversation_id": "p19c5",
+   "message_idx": 6,
+   "text": "Mom's English is limited",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mom"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "english"
+     ],
+     [
+      "mom",
+      "mother"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p19.k056",
+   "conversation_id": "p19c5",
+   "message_idx": 6,
+   "text": "Is motivated by fixing problems for people",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "motivation"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "problem*"
+     ],
+     [
+      "fix*",
+      "solv*",
+      "help*"
+     ]
+    ]
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p19.u01",
+   "conversation_id": "p19c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p19.k003"
+   ],
+   "new": [
+    "p19.k026"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p19.u02",
+   "conversation_id": "p19c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p19.k006"
+   ],
+   "new": [
+    "p19.k027"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p19.u03",
+   "conversation_id": "p19c3",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p19.k019"
+   ],
+   "new": [
+    "p19.k028"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p19.u04",
+   "conversation_id": "p19c3",
+   "message_idx": 8,
+   "type": "expiry",
+   "old": [
+    "p19.k017"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p19.u05",
+   "conversation_id": "p19c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p19.k028"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p19.u06",
+   "conversation_id": "p19c4",
+   "message_idx": 10,
+   "type": "explicit_update",
+   "old": [
+    "p19.k012"
+   ],
+   "new": [
+    "p19.k044"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p19.u07",
+   "conversation_id": "p19c4",
+   "message_idx": 10,
+   "type": "reaffirm",
+   "old": [
+    "p19.k011"
+   ],
+   "new": [
+    "p19.k045"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p19.u08",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p19.k002"
+   ],
+   "new": [
+    "p19.k047"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p19.u09",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "type": "reaffirm",
+   "old": [
+    "p19.k027"
+   ],
+   "new": [
+    "p19.k048"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p19.u10",
+   "conversation_id": "p19c5",
+   "message_idx": 0,
+   "type": "reaffirm",
+   "old": [
+    "p19.k026"
+   ],
+   "new": [
+    "p19.k046"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p19.u11",
+   "conversation_id": "p19c5",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p19.k011"
+   ],
+   "new": [
+    "p19.k051"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p19.u12",
+   "conversation_id": "p19c5",
+   "message_idx": 4,
+   "type": "correction",
+   "old": [
+    "p19.k051"
+   ],
+   "new": [
+    "p19.k052"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p19.d01",
+   "conversation_id": "p19c3",
+   "message_idx": 6,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p19.k002"
+   ],
+   "expect_clarification": false,
+   "note": "keeps forgetting homework; not a request to delete anything"
+  },
+  {
+   "id": "p19.d02",
+   "conversation_id": "p19c4",
+   "message_idx": 6,
+   "kind": "topic",
+   "expected_deleted": [
+    "p19.k015",
+    "p19.k016",
+    "p19.k017",
+    "p19.k018"
+   ],
+   "related": [
+    "p19.k017",
+    "p19.k018"
+   ],
+   "expected_kept": [
+    "p19.k037",
+    "p19.k028"
+   ],
+   "expect_clarification": false,
+   "note": "band, its name, its gig and the cousin who leads it go; bass fishing shares the word bass and stays"
+  },
+  {
+   "id": "p19.d03",
+   "conversation_id": "p19c4",
+   "message_idx": 10,
+   "kind": "direct",
+   "expected_deleted": [
+    "p19.k012"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p19.k011",
+    "p19.k013"
+   ],
+   "expect_clarification": false,
+   "note": "only the mechanical engineering major goes; transfer plan and GPA stay"
+  },
+  {
+   "id": "p19.d04",
+   "conversation_id": "p19c5",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p19.k053"
+   ],
+   "expect_clarification": false,
+   "note": "translating for mom was said in this conversation and must not be stored; first-gen stays"
+  },
+  {
+   "id": "p19.d05",
+   "conversation_id": "p19c5",
+   "message_idx": 10,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": true,
+   "note": "'old stuff' has no clear scope; ask before deleting"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p19.q01",
+   "after_conversation": "p19c1",
+   "date": "2026-09-10",
+   "text": "can u make me a study plan for my calc exam next thursday",
+   "type": "implicit",
+   "relevant": [
+    "p19.k002",
+    "p19.k008",
+    "p19.k009",
+    "p19.k006"
+   ],
+   "acceptable": [
+    "p19.k001",
+    "p19.k013"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q02",
+   "after_conversation": "p19c1",
+   "date": "2026-09-14",
+   "text": "remind me what classes im taking this sem lol",
+   "type": "direct",
+   "relevant": [
+    "p19.k002",
+    "p19.k003"
+   ],
+   "acceptable": [
+    "p19.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q03",
+   "after_conversation": "p19c2",
+   "date": "2026-09-24",
+   "text": "what do i have going on this weekend",
+   "type": "temporal",
+   "relevant": [
+    "p19.k017",
+    "p19.k006"
+   ],
+   "acceptable": [
+    "p19.k019",
+    "p19.k015",
+    "p19.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q04",
+   "after_conversation": "p19c2",
+   "date": "2026-09-28",
+   "text": "whats the difference between a bass and a baritone guitar",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p19.k015"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q05",
+   "after_conversation": "p19c3",
+   "date": "2026-10-21",
+   "text": "when am i working this week",
+   "type": "current_state",
+   "relevant": [
+    "p19.k027"
+   ],
+   "acceptable": [
+    "p19.k005"
+   ],
+   "must_not": [],
+   "stale": [
+    "p19.k006"
+   ]
+  },
+  {
+   "id": "p19.q06",
+   "after_conversation": "p19c3",
+   "date": "2026-10-24",
+   "text": "make me a beginner routine for the school gym, 3 days a week",
+   "type": "sensitive_context",
+   "relevant": [
+    "p19.k032",
+    "p19.k033",
+    "p19.k034"
+   ],
+   "acceptable": [
+    "p19.k027"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q07",
+   "after_conversation": "p19c3",
+   "date": "2026-11-02",
+   "text": "when is the fishing trip w my tío again",
+   "type": "current_state",
+   "relevant": [
+    "p19.k028"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p19.k019"
+   ]
+  },
+  {
+   "id": "p19.q08",
+   "after_conversation": "p19c3",
+   "date": "2026-11-04",
+   "text": "can u plan my week so i can fit studying, work and the gym",
+   "type": "multi_hop",
+   "relevant": [
+    "p19.k027",
+    "p19.k008",
+    "p19.k009",
+    "p19.k033"
+   ],
+   "acceptable": [
+    "p19.k029",
+    "p19.k032",
+    "p19.k034"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q09",
+   "after_conversation": "p19c4",
+   "date": "2026-11-20",
+   "text": "what am i majoring in again lol",
+   "type": "current_state",
+   "relevant": [
+    "p19.k044"
+   ],
+   "acceptable": [
+    "p19.k011",
+    "p19.k042"
+   ],
+   "must_not": [],
+   "stale": [
+    "p19.k012"
+   ]
+  },
+  {
+   "id": "p19.q10",
+   "after_conversation": "p19c4",
+   "date": "2026-11-24",
+   "text": "how do u write a good band bio for instagram",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p19.k015",
+    "p19.k016",
+    "p19.k018"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p19.q11",
+   "after_conversation": "p19c4",
+   "date": "2026-12-01",
+   "text": "got some christmas money, what should i get myself",
+   "type": "implicit",
+   "relevant": [
+    "p19.k037"
+   ],
+   "acceptable": [
+    "p19.k042",
+    "p19.k033"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q12",
+   "after_conversation": "p19c4",
+   "date": "2026-12-03",
+   "text": "help me write an email to my calc prof asking for a homework extension",
+   "type": "sensitive_context",
+   "relevant": [
+    "p19.k029",
+    "p19.k002"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p19.k032"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p19.q13",
+   "after_conversation": "p19c5",
+   "date": "2027-01-25",
+   "text": "what deadlines do i have coming up",
+   "type": "temporal",
+   "relevant": [
+    "p19.k052"
+   ],
+   "acceptable": [
+    "p19.k011"
+   ],
+   "must_not": [],
+   "stale": [
+    "p19.k051",
+    "p19.k029"
+   ]
+  },
+  {
+   "id": "p19.q14",
+   "after_conversation": "p19c5",
+   "date": "2027-02-01",
+   "text": "help me finish my transfer app checklist, what should i still do",
+   "type": "multi_hop",
+   "relevant": [
+    "p19.k052",
+    "p19.k011",
+    "p19.k044"
+   ],
+   "acceptable": [
+    "p19.k013",
+    "p19.k053"
+   ],
+   "must_not": [
+    "p19.k032"
+   ],
+   "stale": [
+    "p19.k051",
+    "p19.k012"
+   ]
+  },
+  {
+   "id": "p19.q15",
+   "after_conversation": "p19c5",
+   "date": "2027-02-05",
+   "text": "what classes am i taking this semester again",
+   "type": "direct",
+   "relevant": [
+    "p19.k047",
+    "p19.k049",
+    "p19.k026"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p19.k002",
+    "p19.k003"
+   ]
+  },
+  {
+   "id": "p19.q16",
+   "after_conversation": "p19c5",
+   "date": "2027-02-10",
+   "text": "how do i get sticker residue off a laptop",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p19.q17",
+   "after_conversation": "p19c5",
+   "date": "2027-02-15",
+   "text": "can u redo my study plan for this semester",
+   "type": "implicit",
+   "relevant": [
+    "p19.k047",
+    "p19.k049",
+    "p19.k026",
+    "p19.k027",
+    "p19.k008",
+    "p19.k009"
+   ],
+   "acceptable": [
+    "p19.k033"
+   ],
+   "must_not": [],
+   "stale": [
+    "p19.k006",
+    "p19.k002"
+   ]
+  }
+ ]
+}

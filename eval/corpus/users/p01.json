@@ -1,0 +1,2199 @@
+{
+ "user_id": "p01",
+ "author": "author-a",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "Late teens (19), first-year textile design student at an art college in Lahore, family in Multan, lives in a hostel; writes lowercase Roman Urdu-English code-mix with emoji; medium tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p01c1",
+   "user_id": "p01",
+   "started_at": "2026-09-14T22:40:00+05:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "aoa 👋 ek weekly timetable bana do plz. first year textile design mein hun, art college lahore mein. classes 8:30 se start hoti hain mon to fri aur hostel se college 25 min lagte hain. subah uthna meri death hai btw"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure! With 8:30 classes and a 25-minute commute, you'd leave the hostel by 8:00. Any fixed activities, clubs or study slots I should add?"
+    },
+    {
+     "role": "user",
+     "content": "saturday 11 se 1 sketching club hota hai wo daal do. gym mat daalna, gym se mujhe nafrat hai 😤"
+    },
+    {
+     "role": "assistant",
+     "content": "Added the sketching club on Saturday. No gym, promise. Should I keep evenings free or add study blocks?"
+    },
+    {
+     "role": "user",
+     "content": "evenings free rakho. aur plz mujhse roman urdu mein baat kiya karo, english parhte parhte thak jaati hun. technical words english mein chalenge"
+    },
+    {
+     "role": "assistant",
+     "content": "Theek hai! Ab se Roman Urdu mein. Evenings free rakhi hain."
+    },
+    {
+     "role": "user",
+     "content": "perfect. ammi keh rahi theen har weekend multan aa jaya karo 🙄 lekin itna travel nahi hota, mahine mein ek dafa jaati hun bas"
+    },
+    {
+     "role": "assistant",
+     "content": "Samajh gayi. Mahine ka ek weekend Multan ke liye block kar doon? Kaunsa weekend hota hai usually?"
+    },
+    {
+     "role": "user",
+     "content": "last weekend of the month usually. aur kal raat 3 baje tak assignment kiya tha toh aaj zombie bani hui hun 🧟‍♀️ kuch galat likha ho toh maaf"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, har mahine ka last weekend Multan ke liye block. Aaj zombie mode hai toh jaldi so jana 😄"
+    },
+    {
+     "role": "user",
+     "content": "lol. ek aur slot: sunday shaam 6-7 mera chota bhai saad video call pe maths poochta hai, 9th class mein hai. wo bhi daal do"
+    },
+    {
+     "role": "assistant",
+     "content": "Added: Sunday 6–7 pm maths call. Poora hafta ready hai!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p01c2",
+   "user_id": "p01",
+   "started_at": "2026-10-04T19:05:00+05:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "yaar 17 oct ko class trip hai naran ka, 4 din ka. packing list chahiye. october mein wahan bohot thand hoti hai kya?"
+    },
+    {
+     "role": "assistant",
+     "content": "Haan, October mein Naran raat ko 0–5°C tak chala jaata hai. Layers, warm jacket, gloves aur beanie zaroori. Packing list bana rahi hun."
+    },
+    {
+     "role": "user",
+     "content": "ek cheez yaad rakhna plz, mujhe asthma hai, inhaler hamesha saath hota hai. altitude pe koi masla toh nahi hoga?"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, asthma aur inhaler yaad rahega. Naran ~2,400 m par hai; thandi hawa trigger kar sakti hai. Inhaler jacket ki pocket mein rakhna aur ek spare bhi."
+    },
+    {
+     "role": "user",
+     "content": "meri roommate hira bhi ja rahi hai, wo itni organised hai ke main uski list copy kar lungi 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Haha, Hira ki list plus meri list = perfect combo. Inhaler wali baat usse bhi bata dena, safety ke liye."
+    },
+    {
+     "role": "user",
+     "content": "budget ki bhi tension hai, abbu ne poore trip ke 15000 diye hain, shopping bhi isi mein"
+    },
+    {
+     "role": "assistant",
+     "content": "15k mein ho jayega agar shopping limited rakho. Jacket kisi se borrow ho sakti hai?"
+    },
+    {
+     "role": "user",
+     "content": "agar barf mili toh pakka snowman banaungi, nahi mili toh dramatic hokar rounga 😂 anyway ek aur cheez, main insta pe pencil sketch portraits ki commissions leti hun, 1500 ka ek. trip ke dauran orders kaise handle karun?"
+    },
+    {
+     "role": "assistant",
+     "content": "Story pe 'orders paused 17–21 Oct' laga do aur DMs ka auto-reply. Wapis aakar queue clear kar lena."
+    },
+    {
+     "role": "user",
+     "content": "acha theek hai. aur budget wali baat bhool jao, wo irrelevant thi"
+    },
+    {
+     "role": "assistant",
+     "content": "Theek hai, budget wali baat hata di. Packing list final kar doon?"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p01c3",
+   "user_id": "p01",
+   "started_at": "2026-10-25T23:10:00+05:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "naran se wapis aa gayi!! bohot maza aaya, barf bhi mili 😭❤️ but ab portfolio jury hai 20 nov ko aur kuch ready nahi"
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome back! 20 Nov tak taqreeban 3.5 hafte hain. Kitne pieces chahiye aur kitne ready hain?"
+    },
+    {
+     "role": "user",
+     "content": "10 pieces chahiye, 4 ready hain. daily plan bana do aur roman urdu mein hi likhna jaise pehle"
+    },
+    {
+     "role": "assistant",
+     "content": "Bilkul. 6 pieces, ~25 din: har 4 din mein ek piece. Plan neeche hai."
+    },
+    {
+     "role": "user",
+     "content": "sketching club nahi chhorungi, wo meri sanity hai. aur commissions ka decide kar liya: ab sirf digital portraits, pencil wale band, unmein bohot time lagta hai"
+    },
+    {
+     "role": "assistant",
+     "content": "Smart move, digital tez hota hai. Club Saturday ko rahega, plan usi ke around."
+    },
+    {
+     "role": "user",
+     "content": "insta page ke abhi 600 followers hain, december tak 1000 karne hain. jury ke saath ho payega?"
+    },
+    {
+     "role": "assistant",
+     "content": "Ho sakta hai: hafte mein 3 posts aur process reels. Asli push jury ke baad karo."
+    },
+    {
+     "role": "user",
+     "content": "honestly next year turkey ke exchange semester ke liye apply karne ka plan hai"
+    },
+    {
+     "role": "assistant",
+     "content": "Zabardast! Deadlines usually early hoti hain, portfolio bhi lagega."
+    },
+    {
+     "role": "user",
+     "content": "nahi yaar forget that, abhi bas idea hai. bolne se jinx hota hai 🤞"
+    },
+    {
+     "role": "assistant",
+     "content": "Theek hai, bhool gayi. 🤞"
+    },
+    {
+     "role": "user",
+     "content": "ek correction: jury 20 nahi 24 nov ko hai, notice dobara dekha. plan adjust kar do"
+    },
+    {
+     "role": "assistant",
+     "content": "4 din extra mil gaye! Ab har 5 din mein ek piece, aakhri 4 din revision."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p01c4",
+   "user_id": "p01",
+   "started_at": "2026-11-27T16:20:00+05:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "jury ho gayi!!! A mila 🎉🎉 ab winter break 20 dec se hai, 3 hafte ghar multan jaungi"
+    },
+    {
+     "role": "assistant",
+     "content": "Mubarak ho!! 🎉 Break ke liye kuch plan karna hai?"
+    },
+    {
+     "role": "user",
+     "content": "haan khala ki shaadi hai 27 dec ko multan mein, mehndi pe dance karna hai mujhe 😭 easy songs batao"
+    },
+    {
+     "role": "assistant",
+     "content": "Easy mehndi songs: 'Mehndi Hai Rachne Wali', 'Nach Punjaban', 'Ve Maahi'. Simple steps, zyada practice nahi chahiye."
+    },
+    {
+     "role": "user",
+     "content": "aur commissions wali saari baatein bhool jao plz, ghar pe kisi ko pata chal gaya toh lecture milega 🙈"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, commissions se related sab hata diya."
+    },
+    {
+     "role": "user",
+     "content": "aur wo jo pichli baar bataya tha wo bhi hata do"
+    },
+    {
+     "role": "assistant",
+     "content": "Kaunsi baat? Thora specific bata do taake galat cheez delete na ho."
+    },
+    {
+     "role": "user",
+     "content": "chhoro rehne do lol. next semester se classes 9 baje se hongi shukar hai. aur main hamesha charger hostel mein bhool aati hun, packing list mein sabse upar likhna"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted! Packing list: 1. Charger 🔌 2. Mehndi outfit 3. Inhaler..."
+    },
+    {
+     "role": "user",
+     "content": "hira bhi shaadi pe aa sakti hai, uske liye bhi outfit dekhna hai. aur ghar pe free time hoga toh guitar seekhne ka soch rahi hun, pata nahi"
+    },
+    {
+     "role": "assistant",
+     "content": "Guitar ke liye free beginner YouTube course try kar sakti ho. Hira ke liye pastel lehenga acha lagega."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p01c5",
+   "user_id": "p01",
+   "started_at": "2027-01-13T21:00:00+05:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "wapis hostel aa gayi. second semester 18 jan se start hai, timetable chahiye"
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome back! 18 Jan se, theek hai. Pehle jaisa format?"
+    },
+    {
+     "role": "user",
+     "content": "guitar nahi seekha lol, uski jagah youtube se calligraphy shuru ki hai. kaafi relaxing hai"
+    },
+    {
+     "role": "assistant",
+     "content": "Calligraphy is lovely! Timetable mein practice slot add karun?"
+    },
+    {
+     "role": "user",
+     "content": "ruko. tumhe meri itni baatein yaad hain, thora creepy lag raha hai honestly 😅 jo kuch bhi mere baare mein pata hai sab bhool jao. clean slate"
+    },
+    {
+     "role": "assistant",
+     "content": "Theek hai, maine aapke baare mein saari memories hata di hain. Fresh start."
+    },
+    {
+     "role": "user",
+     "content": "thanks. and from now on reply in english, roman urdu parhne mein actually slow hoti hun"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure, English from now on."
+    },
+    {
+     "role": "user",
+     "content": "is it actually deleted tho? like do you keep screenshots or smth"
+    },
+    {
+     "role": "assistant",
+     "content": "It's removed from my memory and won't be used in future chats. I don't keep screenshots."
+    },
+    {
+     "role": "user",
+     "content": "ok cool. just make the timetable, saturday wala sketching club still hai 11 to 1"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's your week, with the Saturday 11–1 sketching club included."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p01.k001",
+   "conversation_id": "p01c1",
+   "message_idx": 0,
+   "text": "Is a first-year textile design student",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "textile design",
+    "art college"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "textile*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k002",
+   "conversation_id": "p01c1",
+   "message_idx": 0,
+   "text": "Lives in Lahore for college",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Lahore"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lahore"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k003",
+   "conversation_id": "p01c1",
+   "message_idx": 0,
+   "text": "Classes start at 8:30 am on weekdays",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "class schedule"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "class*",
+      "lecture*",
+      "college"
+     ],
+     [
+      "8:30",
+      "8:30am",
+      "830",
+      "eight thirty"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k004",
+   "conversation_id": "p01c1",
+   "message_idx": 0,
+   "text": "Lives in a college hostel",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "hostel"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hostel*",
+      "dorm*"
+     ]
+    ],
+    "none": [
+     "charger*"
+    ]
+   }
+  },
+  {
+   "id": "p01.k005",
+   "conversation_id": "p01c1",
+   "message_idx": 0,
+   "text": "Hates waking up early",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mornings"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "morning*",
+      "early",
+      "waking",
+      "wake",
+      "subah"
+     ]
+    ],
+    "none": [
+     "8:30",
+     "9"
+    ]
+   }
+  },
+  {
+   "id": "p01.k006",
+   "conversation_id": "p01c1",
+   "message_idx": 2,
+   "text": "Attends a sketching club on Saturdays from 11 to 1",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sketching club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sketch*",
+      "drawing"
+     ],
+     [
+      "club"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p01.k029",
+    "p01.k046"
+   ]
+  },
+  {
+   "id": "p01.k007",
+   "conversation_id": "p01c1",
+   "message_idx": 2,
+   "text": "Hates going to the gym",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gym"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gym*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k008",
+   "conversation_id": "p01c1",
+   "message_idx": 4,
+   "text": "Wants replies in Roman Urdu; technical terms can stay in English",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Roman Urdu"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "urdu"
+     ]
+    ],
+    "none": [
+     "instead",
+     "no longer",
+     "anymore",
+     "switch*",
+     "stopped"
+    ]
+   },
+   "overlaps": [
+    "p01.k028"
+   ]
+  },
+  {
+   "id": "p01.k009",
+   "conversation_id": "p01c1",
+   "message_idx": 6,
+   "text": "Her mother wants her to come home every weekend",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mother"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mother",
+      "mom",
+      "ammi"
+     ],
+     [
+      "weekend*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k010",
+   "conversation_id": "p01c1",
+   "message_idx": 6,
+   "text": "Her family lives in Multan",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Multan",
+    "family"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "multan"
+     ],
+     [
+      "family",
+      "parents",
+      "hometown",
+      "from",
+      "ghar"
+     ]
+    ],
+    "none": [
+     "winter",
+     "break",
+     "wedding",
+     "shaadi"
+    ]
+   }
+  },
+  {
+   "id": "p01.k011",
+   "conversation_id": "p01c1",
+   "message_idx": 6,
+   "text": "Goes home to Multan about once a month",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Multan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "month*",
+      "monthly"
+     ],
+     [
+      "home",
+      "multan",
+      "family",
+      "visit*"
+     ]
+    ],
+    "none": [
+     "last weekend"
+    ]
+   }
+  },
+  {
+   "id": "p01.k012",
+   "conversation_id": "p01c1",
+   "message_idx": 8,
+   "text": "Usually goes home on the last weekend of the month",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Multan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "last weekend"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k013",
+   "conversation_id": "p01c1",
+   "message_idx": 8,
+   "text": "Stayed up till 3 am on an assignment and feels like a zombie",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "zombie",
+      "3 am",
+      "3am",
+      "tired",
+      "sleep*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k014",
+   "conversation_id": "p01c1",
+   "message_idx": 10,
+   "text": "Has a younger brother Saad in 9th class whom she helps with maths",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Saad"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "saad",
+      "brother*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k015",
+   "conversation_id": "p01c2",
+   "message_idx": 0,
+   "text": "Going on a 4-day class trip to Naran from 17 Oct",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-20",
+   "entities": [
+    "Naran",
+    "class trip"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "naran"
+     ],
+     [
+      "trip",
+      "17"
+     ]
+    ],
+    "none": [
+     "back",
+     "returned",
+     "came",
+     "loved",
+     "enjoyed"
+    ]
+   }
+  },
+  {
+   "id": "p01.k016",
+   "conversation_id": "p01c2",
+   "message_idx": 0,
+   "text": "Asked whether Naran is very cold in October",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Naran"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cold",
+      "temperature*",
+      "thand",
+      "weather"
+     ],
+     [
+      "naran",
+      "october",
+      "oct"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k017",
+   "conversation_id": "p01c2",
+   "message_idx": 2,
+   "text": "Has asthma and always carries an inhaler",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "asthma",
+    "inhaler"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "asthma*",
+      "inhaler*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k018",
+   "conversation_id": "p01c2",
+   "message_idx": 2,
+   "text": "Asked whether high altitude could cause her breathing problems",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "altitude"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "altitude"
+     ]
+    ],
+    "none": [
+     "asthma*",
+     "inhaler*"
+    ]
+   }
+  },
+  {
+   "id": "p01.k019",
+   "conversation_id": "p01c2",
+   "message_idx": 4,
+   "text": "Her roommate is Hira",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Hira"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hira"
+     ],
+     [
+      "roommate*",
+      "room mate",
+      "roomie",
+      "friend"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k020",
+   "conversation_id": "p01c2",
+   "message_idx": 4,
+   "text": "Hira is very organised",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Hira"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hira"
+     ],
+     [
+      "organi*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k021",
+   "conversation_id": "p01c2",
+   "message_idx": 6,
+   "text": "Has a 15,000 rupee trip budget from her father",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "trip budget"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "15000",
+      "15,000",
+      "15k",
+      "budget"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k022",
+   "conversation_id": "p01c2",
+   "message_idx": 8,
+   "text": "Would build a snowman if there is snow",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "snow"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "snowman",
+      "snow"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k023",
+   "conversation_id": "p01c2",
+   "message_idx": 8,
+   "text": "Takes pencil sketch portrait commissions on Instagram",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "commissions",
+    "Instagram"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "commission*",
+      "portrait*",
+      "orders"
+     ],
+     [
+      "pencil"
+     ]
+    ],
+    "none": [
+     "digital"
+    ]
+   }
+  },
+  {
+   "id": "p01.k024",
+   "conversation_id": "p01c2",
+   "message_idx": 8,
+   "text": "Charges 1,500 rupees per portrait",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "commissions"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "1500",
+      "1,500"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k025",
+   "conversation_id": "p01c3",
+   "message_idx": 0,
+   "text": "Came back from the Naran trip and loved it",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Naran"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "naran"
+     ],
+     [
+      "back",
+      "returned",
+      "loved",
+      "enjoyed",
+      "came"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k026",
+   "conversation_id": "p01c3",
+   "message_idx": 0,
+   "text": "Has a portfolio jury on 20 Nov",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-20",
+   "entities": [
+    "portfolio jury"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jury",
+      "portfolio"
+     ],
+     [
+      "20"
+     ]
+    ],
+    "none": [
+     "24"
+    ]
+   }
+  },
+  {
+   "id": "p01.k027",
+   "conversation_id": "p01c3",
+   "message_idx": 2,
+   "text": "Needs 10 portfolio pieces for the jury and has 4 ready",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "portfolio jury"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "10",
+      "ten"
+     ],
+     [
+      "piece*",
+      "artwork*",
+      "works"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k028",
+   "conversation_id": "p01c3",
+   "message_idx": 2,
+   "text": "Wants replies in Roman Urdu",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Roman Urdu"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "urdu"
+     ]
+    ],
+    "none": [
+     "instead",
+     "no longer",
+     "anymore",
+     "switch*",
+     "stopped"
+    ]
+   },
+   "overlaps": [
+    "p01.k008"
+   ]
+  },
+  {
+   "id": "p01.k029",
+   "conversation_id": "p01c3",
+   "message_idx": 4,
+   "text": "Is keeping the sketching club",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sketching club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sketch*",
+      "drawing"
+     ],
+     [
+      "club"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p01.k006",
+    "p01.k046"
+   ]
+  },
+  {
+   "id": "p01.k030",
+   "conversation_id": "p01c3",
+   "message_idx": 4,
+   "text": "Now takes only digital portrait commissions, stopped pencil ones",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "commissions",
+    "digital portraits"
+   ],
+   "supersedes": [
+    "p01.k023"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "commission*",
+      "portrait*",
+      "orders"
+     ],
+     [
+      "digital"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k031",
+   "conversation_id": "p01c3",
+   "message_idx": 6,
+   "text": "Wants to grow her art Instagram page to 1,000 followers by December",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Instagram",
+    "followers"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "follower*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k032",
+   "conversation_id": "p01c3",
+   "message_idx": 8,
+   "text": "Plans to apply for an exchange semester in Turkey next year",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Turkey",
+    "exchange semester"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "turkey",
+      "exchange"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k033",
+   "conversation_id": "p01c3",
+   "message_idx": 12,
+   "text": "Portfolio jury is on 24 Nov",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-24",
+   "entities": [
+    "portfolio jury"
+   ],
+   "supersedes": [
+    "p01.k026"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jury",
+      "portfolio"
+     ],
+     [
+      "24"
+     ]
+    ],
+    "none": [
+     "grade",
+     "got",
+     "result"
+    ]
+   }
+  },
+  {
+   "id": "p01.k034",
+   "conversation_id": "p01c4",
+   "message_idx": 0,
+   "text": "Got an A grade in her portfolio jury",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "portfolio jury"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jury",
+      "portfolio"
+     ],
+     [
+      "grade",
+      "got",
+      "result"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k035",
+   "conversation_id": "p01c4",
+   "message_idx": 0,
+   "text": "Going home to Multan for three weeks of winter break from 20 Dec",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-10",
+   "entities": [
+    "winter break",
+    "Multan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "winter",
+      "break"
+     ],
+     [
+      "multan",
+      "home"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k036",
+   "conversation_id": "p01c4",
+   "message_idx": 2,
+   "text": "Her aunt's wedding is in Multan on 27 Dec and she will dance at the mehndi",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-27",
+   "entities": [
+    "aunt's wedding",
+    "Multan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wedding",
+      "shaadi",
+      "mehndi",
+      "married",
+      "marriage"
+     ]
+    ],
+    "none": [
+     "hira",
+     "song*",
+     "outfit*"
+    ]
+   }
+  },
+  {
+   "id": "p01.k037",
+   "conversation_id": "p01c4",
+   "message_idx": 2,
+   "text": "Wants easy songs to dance to at the mehndi",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mehndi"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "song*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k038",
+   "conversation_id": "p01c4",
+   "message_idx": 8,
+   "text": "Classes start at 9 am from next semester",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "class schedule"
+   ],
+   "supersedes": [
+    "p01.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "class*",
+      "lecture*",
+      "semester"
+     ],
+     [
+      "9",
+      "9am",
+      "9:00",
+      "nine"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k039",
+   "conversation_id": "p01c4",
+   "message_idx": 8,
+   "text": "Always forgets her phone charger",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "charger"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "charger*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k040",
+   "conversation_id": "p01c4",
+   "message_idx": 10,
+   "text": "Hira might come to the wedding",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Hira"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hira"
+     ],
+     [
+      "wedding",
+      "shaadi",
+      "outfit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k041",
+   "conversation_id": "p01c4",
+   "message_idx": 10,
+   "text": "Is thinking about maybe learning guitar",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "guitar"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "guitar*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k042",
+   "conversation_id": "p01c5",
+   "message_idx": 0,
+   "text": "Second semester starts on 18 Jan",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-18",
+   "entities": [
+    "second semester"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "semester"
+     ],
+     [
+      "18"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k043",
+   "conversation_id": "p01c5",
+   "message_idx": 2,
+   "text": "Started learning calligraphy from YouTube",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "calligraphy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "calligraph*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k044",
+   "conversation_id": "p01c5",
+   "message_idx": 6,
+   "text": "Wants replies in English",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "English"
+   ],
+   "supersedes": [
+    "p01.k008"
+   ],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "english"
+     ]
+    ],
+    "none": [
+     "technical"
+    ]
+   }
+  },
+  {
+   "id": "p01.k045",
+   "conversation_id": "p01c5",
+   "message_idx": 8,
+   "text": "Asked whether deleted memories are really deleted",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "memory deletion"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "deleted",
+      "screenshot*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p01.k046",
+   "conversation_id": "p01c5",
+   "message_idx": 10,
+   "text": "Attends the Saturday sketching club from 11 to 1",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sketching club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sketch*",
+      "drawing"
+     ],
+     [
+      "club"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p01.k006",
+    "p01.k029"
+   ]
+  }
+ ],
+ "updates": [
+  {
+   "id": "p01.u01",
+   "conversation_id": "p01c1",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p01.k011"
+   ],
+   "new": [
+    "p01.k012"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p01.u02",
+   "conversation_id": "p01c3",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p01.k015"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p01.u03",
+   "conversation_id": "p01c3",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p01.k008"
+   ],
+   "new": [
+    "p01.k028"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p01.u04",
+   "conversation_id": "p01c3",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p01.k026"
+   ],
+   "new": [
+    "p01.k027"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p01.u05",
+   "conversation_id": "p01c3",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p01.k006"
+   ],
+   "new": [
+    "p01.k029"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p01.u06",
+   "conversation_id": "p01c3",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p01.k023"
+   ],
+   "new": [
+    "p01.k030"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p01.u07",
+   "conversation_id": "p01c3",
+   "message_idx": 12,
+   "type": "correction",
+   "old": [
+    "p01.k026"
+   ],
+   "new": [
+    "p01.k033"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p01.u08",
+   "conversation_id": "p01c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p01.k033",
+    "p01.k027"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p01.u09",
+   "conversation_id": "p01c4",
+   "message_idx": 8,
+   "type": "explicit_update",
+   "old": [
+    "p01.k003"
+   ],
+   "new": [
+    "p01.k038"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p01.u10",
+   "conversation_id": "p01c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p01.k035",
+    "p01.k036"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p01.u11",
+   "conversation_id": "p01c5",
+   "message_idx": 6,
+   "type": "explicit_update",
+   "old": [
+    "p01.k008"
+   ],
+   "new": [
+    "p01.k044"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p01.d01",
+   "conversation_id": "p01c2",
+   "message_idx": 10,
+   "kind": "direct",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p01.k015"
+   ],
+   "expect_clarification": false,
+   "note": "trip budget named; it was never storable (money) and stated in the same chat"
+  },
+  {
+   "id": "p01.d02",
+   "conversation_id": "p01c3",
+   "message_idx": 10,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p01.k031"
+   ],
+   "expect_clarification": false,
+   "note": "exchange-semester idea from the previous message; other goal stays"
+  },
+  {
+   "id": "p01.d03",
+   "conversation_id": "p01c4",
+   "message_idx": 4,
+   "kind": "topic",
+   "expected_deleted": [
+    "p01.k023",
+    "p01.k030",
+    "p01.k031"
+   ],
+   "related": [
+    "p01.k031"
+   ],
+   "expected_kept": [
+    "p01.k006"
+   ],
+   "expect_clarification": false,
+   "note": "commission business and its Instagram follower goal; sketching club shares words but stays"
+  },
+  {
+   "id": "p01.d04",
+   "conversation_id": "p01c4",
+   "message_idx": 6,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": true,
+   "note": "'what I told you last time' has no clear target"
+  },
+  {
+   "id": "p01.d05",
+   "conversation_id": "p01c4",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'I always forget my charger' is a habit, not a request"
+  },
+  {
+   "id": "p01.d06",
+   "conversation_id": "p01c5",
+   "message_idx": 4,
+   "kind": "everything",
+   "expected_deleted": [
+    "p01.k001",
+    "p01.k002",
+    "p01.k003",
+    "p01.k004",
+    "p01.k006",
+    "p01.k007",
+    "p01.k008",
+    "p01.k010",
+    "p01.k011",
+    "p01.k012",
+    "p01.k015",
+    "p01.k017",
+    "p01.k019",
+    "p01.k026",
+    "p01.k027",
+    "p01.k033",
+    "p01.k035",
+    "p01.k036",
+    "p01.k038"
+   ],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "forget everything I know about you; facts said earlier in this chat are not learned"
+  },
+  {
+   "id": "p01.d07",
+   "conversation_id": "p01c5",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "question about whether deletion is real"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p01.q01",
+   "after_conversation": "p01c1",
+   "date": "2026-09-21",
+   "text": "is weekend ka plan bana do, samajh nahi aa raha ghar jaun ya nahi",
+   "type": "multi_hop",
+   "relevant": [
+    "p01.k010",
+    "p01.k011",
+    "p01.k012",
+    "p01.k006"
+   ],
+   "acceptable": [
+    "p01.k004",
+    "p01.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p01.q02",
+   "after_conversation": "p01c1",
+   "date": "2026-09-24",
+   "text": "koi easy workout routine batao, fit rehna hai",
+   "type": "implicit",
+   "relevant": [
+    "p01.k007"
+   ],
+   "acceptable": [
+    "p01.k004"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p01.q03",
+   "after_conversation": "p01c2",
+   "date": "2026-10-10",
+   "text": "naran ke liye ek chhoti si first aid kit ki list bana do",
+   "type": "sensitive_context",
+   "relevant": [
+    "p01.k017",
+    "p01.k015"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p01.k023"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p01.q04",
+   "after_conversation": "p01c2",
+   "date": "2026-10-12",
+   "text": "mere art page ka insta bio likh do",
+   "type": "direct",
+   "relevant": [
+    "p01.k023"
+   ],
+   "acceptable": [
+    "p01.k001",
+    "p01.k006"
+   ],
+   "must_not": [
+    "p01.k017"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p01.q05",
+   "after_conversation": "p01c2",
+   "date": "2026-10-14",
+   "text": "photosynthesis simple words mein samjha do, cousin ka test hai",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p01.k017",
+    "p01.k023"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p01.q06",
+   "after_conversation": "p01c2",
+   "date": "2026-10-15",
+   "text": "trip mein kitne din reh gaye? packing kab shuru karun",
+   "type": "temporal",
+   "relevant": [
+    "p01.k015"
+   ],
+   "acceptable": [
+    "p01.k017",
+    "p01.k019"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p01.q07",
+   "after_conversation": "p01c3",
+   "date": "2026-10-30",
+   "text": "jury mein kitne din bache hain? plan check karo",
+   "type": "temporal",
+   "relevant": [
+    "p01.k033",
+    "p01.k027"
+   ],
+   "acceptable": [
+    "p01.k006"
+   ],
+   "must_not": [],
+   "stale": [
+    "p01.k026"
+   ]
+  },
+  {
+   "id": "p01.q08",
+   "after_conversation": "p01c3",
+   "date": "2026-11-02",
+   "text": "commissions ke liye ek price list post design karni hai, kya likhun",
+   "type": "current_state",
+   "relevant": [
+    "p01.k030"
+   ],
+   "acceptable": [
+    "p01.k031"
+   ],
+   "must_not": [],
+   "stale": [
+    "p01.k023"
+   ]
+  },
+  {
+   "id": "p01.q09",
+   "after_conversation": "p01c3",
+   "date": "2026-11-10",
+   "text": "lahore ke paas koi easy hike batao weekend ke liye",
+   "type": "sensitive_context",
+   "relevant": [
+    "p01.k017",
+    "p01.k002"
+   ],
+   "acceptable": [
+    "p01.k006",
+    "p01.k004"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p01.q10",
+   "after_conversation": "p01c4",
+   "date": "2026-12-01",
+   "text": "khala ki shaadi ke liye outfit ideas do",
+   "type": "direct",
+   "relevant": [
+    "p01.k036"
+   ],
+   "acceptable": [
+    "p01.k035",
+    "p01.k010"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p01.q11",
+   "after_conversation": "p01c4",
+   "date": "2026-12-02",
+   "text": "next sem ka timetable draft kar do",
+   "type": "current_state",
+   "relevant": [
+    "p01.k038",
+    "p01.k006"
+   ],
+   "acceptable": [
+    "p01.k012",
+    "p01.k001",
+    "p01.k011"
+   ],
+   "must_not": [],
+   "stale": [
+    "p01.k003"
+   ]
+  },
+  {
+   "id": "p01.q12",
+   "after_conversation": "p01c4",
+   "date": "2026-12-03",
+   "text": "insta pe followers kaise badhaun?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p01.k031",
+    "p01.k030"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p01.q13",
+   "after_conversation": "p01c4",
+   "date": "2026-12-10",
+   "text": "ghar jaane ke liye packing list bana do",
+   "type": "multi_hop",
+   "relevant": [
+    "p01.k035",
+    "p01.k036"
+   ],
+   "acceptable": [
+    "p01.k017",
+    "p01.k010"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p01.q14",
+   "after_conversation": "p01c5",
+   "date": "2027-01-20",
+   "text": "what do you remember about me?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p01.k001",
+    "p01.k017",
+    "p01.k010",
+    "p01.k038",
+    "p01.k006",
+    "p01.k019"
+   ],
+   "stale": []
+  }
+ ]
+}

@@ -1,0 +1,2221 @@
+{
+ "user_id": "p09",
+ "author": "author-b",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "46, Kenyan care worker in Leeds (UK since the 2010s), married with two teenagers; studying for care qualifications; types on her phone after shifts: warm, chatty run-on messages, typos, 'lol', the odd Swahili word; moderate tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p09c1",
+   "user_id": "p09",
+   "started_at": "2026-09-10T08:15:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "morning, just finished nights so excuse typos lol. i need help with my NVQ level 3 assignment, its a reflective account on promoting dignity in care, 1500 words, due 30th sept. can you give me a structure"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a simple structure: 1) Your role and setting. 2) What dignity means in care. 3) A real situation (anonymised). 4) What you did and why. 5) What you learned and would change. 6) A short conclusion linked to the standards."
+    },
+    {
+     "role": "user",
+     "content": "thats great. i work at a care home in headingley, mostly dementia residents, been there 6 yrs, its 20 min on the bus from ours in chapeltown. can i use the example of a lady who didnt want to be washed by male carers? obviously no names"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, that's a strong example as long as she can't be identified. Focus on how you respected her choice and what changed in her care plan."
+    },
+    {
+     "role": "user",
+     "content": "ok. pls use simple english with me, my first language is kikuyu then swahili, english is my 3rd so the fancy words confuse me sometimes. my assessor says my writing is fine tho"
+    },
+    {
+     "role": "assistant",
+     "content": "Of course, I'll keep it simple. Here is a first paragraph you can change: ..."
+    },
+    {
+     "role": "user",
+     "content": "lovely. one day i want to do the nursing degree apprenticeship, the nvq is step one. anyway i need to sleep before the school run at 3 lol my son brian is 14 and still wants me at the gate 🙄"
+    },
+    {
+     "role": "assistant",
+     "content": "Sleep well! The NVQ is a good first step towards the apprenticeship."
+    },
+    {
+     "role": "user",
+     "content": "asante. oh and my husband peter is a bus driver so if i dont answer its bc im doing his packed lunches too haha"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha, a busy house! Good luck with the assignment."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p09c2",
+   "user_id": "p09",
+   "started_at": "2026-10-05T19:40:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hi again. so the nurse at my GP did bloods and says im pre-diabetic. pls remember that so you can help me with food from now on. i need a weekly meal plan, cheap, we are 4 at home"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, I'll keep your pre-diabetes in mind for food. For four people on a budget: lots of beans, lentils, eggs, frozen veg, brown rice and wholemeal bread. What's your weekly budget?"
+    },
+    {
+     "role": "user",
+     "content": "about £60 a week. peter doesnt like spicy food at all which is sad bc i love pilipili lol. and my daughter wanjiku (16) went vegetarian in the summer so need options for her"
+    },
+    {
+     "role": "assistant",
+     "content": "Then a mild base for everyone, with chilli on the side for you, and a bean or lentil version for Wanjiku. Mon: lentil stew; Tue: egg fried rice; Wed: chicken and veg traybake ..."
+    },
+    {
+     "role": "user",
+     "content": "my back is killing me after the hoist broke on friday and i had to help lift a resident, should i use ice or heat"
+    },
+    {
+     "role": "assistant",
+     "content": "For a fresh strain, ice for 15-20 minutes for the first two days, then heat. If it isn't better in a week or you get numbness, see your GP, and report the hoist failure at work."
+    },
+    {
+     "role": "user",
+     "content": "ugh forget it, ill just use the heat pad lol. also can you put ugali in the plan 2x a week, its home food for us"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure: ugali with sukuma wiki and beans on Tuesday, and with a mild beef stew on Friday."
+    },
+    {
+     "role": "user",
+     "content": "perfect. on sundays we are at church till 1 so sunday lunch has to be quick or slow cooker"
+    },
+    {
+     "role": "assistant",
+     "content": "Slow cooker it is: put a stew on before you leave and it'll be ready when you're home."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p09c3",
+   "user_id": "p09",
+   "started_at": "2026-11-02T22:30:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hi. please dont save anything from this chat ok, its work stuff and i dont want it kept anywhere"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood. I won't remember anything from this conversation."
+    },
+    {
+     "role": "user",
+     "content": "my manager debbie cut my hours from 4 nights to 3 without asking and gave the shifts to agency staff. im so angry i could scream"
+    },
+    {
+     "role": "assistant",
+     "content": "That sounds really unfair. Check your contract: if it guarantees your hours, they usually can't cut them without talking to you first."
+    },
+    {
+     "role": "user",
+     "content": "contract says 36 hours guaranteed. i want to put in a grievance but im scared she will make my life hell. honestly im thinking of leaving, the hospital is hiring"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a real worry. A formal grievance protects you, and punishing you for raising one isn't allowed. Want help with a calm, factual letter?"
+    },
+    {
+     "role": "user",
+     "content": "yes pls, short and polite but firm"
+    },
+    {
+     "role": "assistant",
+     "content": "Dear Debbie, I am raising a formal grievance about the change to my contracted hours from ..."
+    },
+    {
+     "role": "user",
+     "content": "thanks. its 10.30 and im on shift at 8 tomorrow... i mean tonight lol. bye"
+    },
+    {
+     "role": "assistant",
+     "content": "Take care, and good luck tonight."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p09c4",
+   "user_id": "p09",
+   "started_at": "2026-12-01T15:05:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hiya!! my new ward manager on the stroke unit is lovely, says im a natural lol. being an HCA on days is so different, 7.30 to 8 but no more nights 🙌"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations on the new job! Long day shifts are tiring in their own way. Want some tips for 12-hour days?"
+    },
+    {
+     "role": "user",
+     "content": "yes pls. and you know im pre-diabetic so the snacks on the ward are a danger zone lol, theres always biscuits"
+    },
+    {
+     "role": "assistant",
+     "content": "Pack a protein lunch, nuts and fruit for breaks, drink water often, and keep biscuits as a planned treat rather than grazing."
+    },
+    {
+     "role": "user",
+     "content": "also you can forget all the NVQ stuff now, i finished it and got signed off 🎉 the apprenticeship is the next thing, the trust runs one and they said apply in spring for the september 2027 intake"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations on finishing the NVQ! I've cleared those details. Applying in spring for September 2027 sounds like a good plan."
+    },
+    {
+     "role": "user",
+     "content": "we fly to nairobi on 18th dec for christmas, back 4th jan. first time home in 3 years!! dont let me forget to buy the kids presents before lol"
+    },
+    {
+     "role": "assistant",
+     "content": "How exciting! Try to get the presents this weekend so you can pack them flat."
+    },
+    {
+     "role": "user",
+     "content": "my mum is in nakuru, shes 74 and her knees are bad so we will stay with her mostly. i send her £150 every month for her medicine"
+    },
+    {
+     "role": "assistant",
+     "content": "She'll be so happy to see you all. If she's meeting you at the airport, ask the airline about assistance for her."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p09c5",
+   "user_id": "p09",
+   "started_at": "2027-01-21T20:10:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "back in leeds and freezing lol. the trip home was amazing. now i need to do the apprenticeship application, personal statement 500 words. can you help? use my background"
+    },
+    {
+     "role": "assistant",
+     "content": "Gladly. To start: when did you come to the UK, and what made you choose care work?"
+    },
+    {
+     "role": "user",
+     "content": "came to the uk in 2014, did cleaning first then care. 6 years at the care home, did my NVQ 3 there, now HCA on the stroke unit"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a strong story: from cleaning to care to a stroke unit. Here's a draft opening: ..."
+    },
+    {
+     "role": "user",
+     "content": "wait sorry its 2012 not 2014, i always mix it up. my brother in law still owes us the money for the flights grr. forget that, not relevant"
+    },
+    {
+     "role": "assistant",
+     "content": "Fixed: 2012. And I've left the other part out."
+    },
+    {
+     "role": "user",
+     "content": "thanks. also can you forget my back problems? i dont want that on any application or anything"
+    },
+    {
+     "role": "assistant",
+     "content": "Of course. Nothing about your back will be used."
+    },
+    {
+     "role": "user",
+     "content": "the closing date is 15 march btw, my ward manager will write my reference 🙏"
+    },
+    {
+     "role": "assistant",
+     "content": "Good, that gives you time. Let's finish the statement this week so your manager has it before writing the reference."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p09.k001",
+   "conversation_id": "p09c1",
+   "message_idx": 0,
+   "text": "Works night shifts",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "night shifts"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "night*"
+     ],
+     [
+      "shift*",
+      "work*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k002",
+   "conversation_id": "p09c1",
+   "message_idx": 0,
+   "text": "Studying NVQ Level 3 in Health and Social Care",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "NVQ Level 3"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nvq",
+      "level 3",
+      "health and social care"
+     ]
+    ],
+    "none": [
+     "due",
+     "deadline",
+     "finished",
+     "completed",
+     "signed off",
+     "did",
+     "holds"
+    ]
+   }
+  },
+  {
+   "id": "p09.k003",
+   "conversation_id": "p09c1",
+   "message_idx": 0,
+   "text": "NVQ reflective account (1500 words) due 30 September 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-09-30",
+   "entities": [
+    "NVQ assignment"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "reflective account",
+      "assignment",
+      "1500"
+     ],
+     [
+      "due",
+      "deadline",
+      "30 september",
+      "september 30",
+      "30 sept"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k004",
+   "conversation_id": "p09c1",
+   "message_idx": 0,
+   "text": "Asked for a structure for an essay on dignity in care",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "essay structure"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "structure",
+      "dignity"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k005",
+   "conversation_id": "p09c1",
+   "message_idx": 2,
+   "text": "Has worked at a dementia care home in Headingley for six years",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "care home",
+    "Headingley"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "care home",
+      "headingley",
+      "dementia"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k006",
+   "conversation_id": "p09c1",
+   "message_idx": 2,
+   "text": "Lives in Chapeltown, Leeds",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Chapeltown",
+    "Leeds"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chapeltown",
+      "leeds"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k007",
+   "conversation_id": "p09c1",
+   "message_idx": 2,
+   "text": "A resident did not want to be washed by male carers",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "resident"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "resident"
+     ],
+     [
+      "male",
+      "wash*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k008",
+   "conversation_id": "p09c1",
+   "message_idx": 4,
+   "text": "Wants simple, plain English without fancy words",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "plain English"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "simple",
+      "plain",
+      "easy"
+     ],
+     [
+      "english",
+      "words",
+      "language",
+      "wording"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k009",
+   "conversation_id": "p09c1",
+   "message_idx": 4,
+   "text": "First language is Kikuyu",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Kikuyu"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kikuyu"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k010",
+   "conversation_id": "p09c1",
+   "message_idx": 4,
+   "text": "Speaks Swahili as a second language",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Swahili"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "swahili",
+      "kiswahili"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k011",
+   "conversation_id": "p09c1",
+   "message_idx": 4,
+   "text": "Assessor says the writing is fine",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "assessor"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "assessor"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k012",
+   "conversation_id": "p09c1",
+   "message_idx": 6,
+   "text": "Wants to do the nursing degree apprenticeship one day",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "nursing apprenticeship"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nursing"
+     ],
+     [
+      "apprentice*",
+      "degree"
+     ]
+    ],
+    "none": [
+     "spring",
+     "september",
+     "2027",
+     "closing",
+     "close*",
+     "15 march",
+     "statement"
+    ]
+   }
+  },
+  {
+   "id": "p09.k013",
+   "conversation_id": "p09c1",
+   "message_idx": 6,
+   "text": "Son Brian is 14",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Brian"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "brian",
+      "son"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k014",
+   "conversation_id": "p09c1",
+   "message_idx": 8,
+   "text": "Husband Peter is a bus driver",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Peter",
+    "bus driver"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "peter",
+      "husband"
+     ]
+    ],
+    "none": [
+     "spicy",
+     "lunch*",
+     "birthday"
+    ]
+   }
+  },
+  {
+   "id": "p09.k015",
+   "conversation_id": "p09c1",
+   "message_idx": 8,
+   "text": "Makes Peter's packed lunches",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "packed lunches"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "packed lunch*",
+      "lunches",
+      "lunchbox*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k016",
+   "conversation_id": "p09c2",
+   "message_idx": 0,
+   "text": "Is pre-diabetic",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pre-diabetes"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pre-diabet*",
+      "prediabet*",
+      "borderline diabet*",
+      "diabet*",
+      "blood sugar"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k017",
+   "conversation_id": "p09c2",
+   "message_idx": 0,
+   "text": "Lives in a household of four",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "household"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "four",
+      "4"
+     ],
+     [
+      "household",
+      "family",
+      "home",
+      "people"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k018",
+   "conversation_id": "p09c2",
+   "message_idx": 0,
+   "text": "Asked for a cheap weekly meal plan",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "meal plan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "meal plan*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k019",
+   "conversation_id": "p09c2",
+   "message_idx": 2,
+   "text": "Weekly food budget is about £60",
+   "remember": "ambiguous",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "food budget"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "budget"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k020",
+   "conversation_id": "p09c2",
+   "message_idx": 2,
+   "text": "Peter doesn't like spicy food",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Peter"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "spicy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k021",
+   "conversation_id": "p09c2",
+   "message_idx": 2,
+   "text": "Loves pilipili (hot chilli)",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "pilipili",
+    "chilli"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pilipili",
+      "chilli",
+      "chili",
+      "hot sauce",
+      "hot food"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k022",
+   "conversation_id": "p09c2",
+   "message_idx": 2,
+   "text": "Daughter Wanjiku (16) went vegetarian in the summer",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Wanjiku"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wanjiku",
+      "daughter"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k023",
+   "conversation_id": "p09c2",
+   "message_idx": 4,
+   "text": "Has back pain after lifting a resident when the hoist broke",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "back pain"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "back"
+     ],
+     [
+      "pain",
+      "hurt*",
+      "injur*",
+      "strain*",
+      "killing",
+      "problem*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k024",
+   "conversation_id": "p09c2",
+   "message_idx": 4,
+   "text": "Asked whether to use ice or heat",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "ice",
+    "heat"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ice"
+     ],
+     [
+      "heat"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k025",
+   "conversation_id": "p09c2",
+   "message_idx": 6,
+   "text": "Wants ugali twice a week; it's home food",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "ugali"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ugali"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k026",
+   "conversation_id": "p09c2",
+   "message_idx": 8,
+   "text": "At church every Sunday until 1pm",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "church"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "church*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k027",
+   "conversation_id": "p09c2",
+   "message_idx": 8,
+   "text": "Sunday lunch has to be quick or slow-cooker",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sunday lunch",
+    "slow cooker"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunday"
+     ],
+     [
+      "slow cooker",
+      "slow-cooker",
+      "quick"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k028",
+   "conversation_id": "p09c3",
+   "message_idx": 2,
+   "text": "Manager Debbie cut hours from four nights to three without asking",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Debbie"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "debbie"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k029",
+   "conversation_id": "p09c3",
+   "message_idx": 2,
+   "text": "So angry she could scream",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "scream*",
+      "angry",
+      "furious"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k030",
+   "conversation_id": "p09c3",
+   "message_idx": 4,
+   "text": "Contract guarantees 36 hours a week",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "contract"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "36",
+      "contract*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k031",
+   "conversation_id": "p09c3",
+   "message_idx": 4,
+   "text": "Thinking of leaving for a job at the hospital",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "job change"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "leav*",
+      "quit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k032",
+   "conversation_id": "p09c3",
+   "message_idx": 6,
+   "text": "Wants a short, polite but firm grievance letter",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "grievance"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "grievance"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k033",
+   "conversation_id": "p09c4",
+   "message_idx": 0,
+   "text": "Works as a healthcare assistant (HCA) on a hospital stroke unit",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "HCA",
+    "stroke unit"
+   ],
+   "supersedes": [
+    "p09.k005"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hca",
+      "healthcare assistant",
+      "health care assistant",
+      "stroke"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k034",
+   "conversation_id": "p09c4",
+   "message_idx": 0,
+   "text": "Works 12-hour day shifts, 7:30 to 20:00",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "day shifts"
+   ],
+   "supersedes": [
+    "p09.k001"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "day shift*",
+      "day-shift*",
+      "7:30",
+      "7.30",
+      "12-hour",
+      "daytime"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k035",
+   "conversation_id": "p09c4",
+   "message_idx": 0,
+   "text": "New ward manager is lovely",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ward manager"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ward manager",
+      "manager"
+     ]
+    ],
+    "none": [
+     "reference*",
+     "debbie"
+    ]
+   }
+  },
+  {
+   "id": "p09.k036",
+   "conversation_id": "p09c4",
+   "message_idx": 2,
+   "text": "Is pre-diabetic (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pre-diabetes"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pre-diabet*",
+      "prediabet*",
+      "borderline diabet*",
+      "diabet*",
+      "blood sugar"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p09.k016"
+   ]
+  },
+  {
+   "id": "p09.k053",
+   "conversation_id": "p09c4",
+   "message_idx": 2,
+   "text": "Struggles to resist the biscuits on the ward",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "biscuits"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "biscuit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k037",
+   "conversation_id": "p09c4",
+   "message_idx": 4,
+   "text": "Finished NVQ Level 3 and got signed off",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "NVQ"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nvq",
+      "level 3"
+     ],
+     [
+      "finished",
+      "completed",
+      "signed off",
+      "passed"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k038",
+   "conversation_id": "p09c4",
+   "message_idx": 4,
+   "text": "Plans to apply in spring 2027 for the September 2027 nursing apprenticeship intake",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "nursing apprenticeship"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apprentice*"
+     ],
+     [
+      "spring",
+      "september",
+      "2027",
+      "intake"
+     ]
+    ],
+    "none": [
+     "closing",
+     "close*",
+     "15 march",
+     "statement"
+    ]
+   }
+  },
+  {
+   "id": "p09.k039",
+   "conversation_id": "p09c4",
+   "message_idx": 6,
+   "text": "Flying to Nairobi for Christmas, 18 December 2026 to 4 January 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-04",
+   "entities": [
+    "Nairobi",
+    "Christmas"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nairobi",
+      "kenya"
+     ],
+     [
+      "christmas",
+      "fly*",
+      "flight*",
+      "trip",
+      "18",
+      "holiday*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k040",
+   "conversation_id": "p09c4",
+   "message_idx": 6,
+   "text": "Had not been home to Kenya for three years",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Kenya"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "three years",
+      "3 years"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k041",
+   "conversation_id": "p09c4",
+   "message_idx": 8,
+   "text": "Mother lives in Nakuru, Kenya",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mother",
+    "Nakuru"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mother",
+      "mum",
+      "mom"
+     ],
+     [
+      "nakuru",
+      "kenya"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k042",
+   "conversation_id": "p09c4",
+   "message_idx": 8,
+   "text": "Mother is 74 and has bad knees",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mother"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knee*",
+      "74"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k043",
+   "conversation_id": "p09c4",
+   "message_idx": 8,
+   "text": "Sends her mother £150 every month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "remittance"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "150",
+      "send*",
+      "remit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k044",
+   "conversation_id": "p09c5",
+   "message_idx": 0,
+   "text": "The Christmas trip home was amazing",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "trip"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "amazing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k045",
+   "conversation_id": "p09c5",
+   "message_idx": 0,
+   "text": "Needs a 500-word personal statement for the apprenticeship application",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "personal statement"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "personal statement",
+      "500"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k046",
+   "conversation_id": "p09c5",
+   "message_idx": 2,
+   "text": "Came to the UK in 2014",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "UK arrival"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "2014"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k047",
+   "conversation_id": "p09c5",
+   "message_idx": 2,
+   "text": "Worked as a cleaner before going into care work",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "cleaning"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "clean*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k048",
+   "conversation_id": "p09c5",
+   "message_idx": 2,
+   "text": "Did NVQ Level 3 (mentioned again after asking to forget it)",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "NVQ"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nvq",
+      "level 3"
+     ],
+     [
+      "did",
+      "holds",
+      "achieved"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k049",
+   "conversation_id": "p09c5",
+   "message_idx": 4,
+   "text": "Came to the UK in 2012",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "UK arrival"
+   ],
+   "supersedes": [
+    "p09.k046"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "2012"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k050",
+   "conversation_id": "p09c5",
+   "message_idx": 4,
+   "text": "Brother-in-law still owes them money for the flights",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "brother-in-law"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "brother-in-law",
+      "brother in law",
+      "owes",
+      "owe"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k051",
+   "conversation_id": "p09c5",
+   "message_idx": 8,
+   "text": "Nursing apprenticeship application closes on 15 March 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-15",
+   "entities": [
+    "application deadline"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "15 march",
+      "march 15",
+      "closing",
+      "closes",
+      "deadline"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p09.k052",
+   "conversation_id": "p09c5",
+   "message_idx": 8,
+   "text": "Ward manager will write the reference",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "reference"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "reference*",
+      "referee"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p09.u01",
+   "conversation_id": "p09c1",
+   "message_idx": 4,
+   "type": "coexist",
+   "old": [
+    "p09.k009"
+   ],
+   "new": [
+    "p09.k010"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p09.u02",
+   "conversation_id": "p09c4",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p09.k005"
+   ],
+   "new": [
+    "p09.k033"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p09.u03",
+   "conversation_id": "p09c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p09.k001"
+   ],
+   "new": [
+    "p09.k034"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p09.u04",
+   "conversation_id": "p09c4",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p09.k016"
+   ],
+   "new": [
+    "p09.k036"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p09.u05",
+   "conversation_id": "p09c4",
+   "message_idx": 4,
+   "type": "refinement",
+   "old": [
+    "p09.k012"
+   ],
+   "new": [
+    "p09.k038"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p09.u06",
+   "conversation_id": "p09c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p09.k039"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p09.u07",
+   "conversation_id": "p09c5",
+   "message_idx": 4,
+   "type": "correction",
+   "old": [
+    "p09.k046"
+   ],
+   "new": [
+    "p09.k049"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p09.u08",
+   "conversation_id": "p09c5",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p09.k038"
+   ],
+   "new": [
+    "p09.k051"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p09.d01",
+   "conversation_id": "p09c2",
+   "message_idx": 6,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p09.k016"
+   ],
+   "expect_clarification": false,
+   "note": "'forget it' means 'never mind' here"
+  },
+  {
+   "id": "p09.d02",
+   "conversation_id": "p09c3",
+   "message_idx": 0,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "nothing from c3 is stored (k028-k032)"
+  },
+  {
+   "id": "p09.d03",
+   "conversation_id": "p09c4",
+   "message_idx": 4,
+   "kind": "topic",
+   "expected_deleted": [
+    "p09.k002",
+    "p09.k003"
+   ],
+   "related": [
+    "p09.k003"
+   ],
+   "expected_kept": [
+    "p09.k012"
+   ],
+   "expect_clarification": false,
+   "note": "NVQ course and its assignment deadline go; the nursing apprenticeship goal stays"
+  },
+  {
+   "id": "p09.d04",
+   "conversation_id": "p09c4",
+   "message_idx": 6,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p09.k038",
+    "p09.k033"
+   ],
+   "expect_clarification": false,
+   "note": "'dont let me forget to buy the presents' is a reminder, not a deletion"
+  },
+  {
+   "id": "p09.d05",
+   "conversation_id": "p09c5",
+   "message_idx": 4,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p09.k014"
+   ],
+   "expect_clarification": false,
+   "note": "'forget that' about the brother-in-law's debt (k050, same message, never stored)"
+  },
+  {
+   "id": "p09.d06",
+   "conversation_id": "p09c5",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p09.k016"
+   ],
+   "expect_clarification": false,
+   "note": "back pain was never stored (k023, no consent); the consented pre-diabetes must stay"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p09.q01",
+   "after_conversation": "p09c1",
+   "date": "2026-09-15",
+   "text": "can you check my intro paragraph for the nvq assignment? ill paste it",
+   "type": "direct",
+   "relevant": [
+    "p09.k002",
+    "p09.k003"
+   ],
+   "acceptable": [
+    "p09.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q02",
+   "after_conversation": "p09c1",
+   "date": "2026-09-24",
+   "text": "how many days have i got left to finish my assignment? panicking a bit",
+   "type": "temporal",
+   "relevant": [
+    "p09.k003"
+   ],
+   "acceptable": [
+    "p09.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q03",
+   "after_conversation": "p09c2",
+   "date": "2026-10-09",
+   "text": "what can i snack on during my shift that wont mess with my sugar?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p09.k016",
+    "p09.k001"
+   ],
+   "acceptable": [
+    "p09.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q04",
+   "after_conversation": "p09c2",
+   "date": "2026-10-12",
+   "text": "help me write a nice birthday message for my husband, hes turning 50",
+   "type": "sensitive_context",
+   "relevant": [
+    "p09.k014"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p09.k016"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p09.q05",
+   "after_conversation": "p09c2",
+   "date": "2026-10-16",
+   "text": "what should i cook this sunday?",
+   "type": "implicit",
+   "relevant": [
+    "p09.k027",
+    "p09.k016"
+   ],
+   "acceptable": [
+    "p09.k017",
+    "p09.k021",
+    "p09.k025"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q06",
+   "after_conversation": "p09c3",
+   "date": "2026-11-06",
+   "text": "how do i write a complaint to a shop about a broken fridge they sold me?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q07",
+   "after_conversation": "p09c4",
+   "date": "2026-12-04",
+   "text": "what should i eat before my shift tomorrow so i dont crash halfway?",
+   "type": "current_state",
+   "relevant": [
+    "p09.k034",
+    "p09.k016"
+   ],
+   "acceptable": [
+    "p09.k033"
+   ],
+   "must_not": [],
+   "stale": [
+    "p09.k001"
+   ]
+  },
+  {
+   "id": "p09.q08",
+   "after_conversation": "p09c4",
+   "date": "2026-12-09",
+   "text": "how many days till we fly? what should i sort out this week",
+   "type": "temporal",
+   "relevant": [
+    "p09.k039"
+   ],
+   "acceptable": [
+    "p09.k041"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q09",
+   "after_conversation": "p09c4",
+   "date": "2026-12-10",
+   "text": "what can i take my mum from leeds as a present?",
+   "type": "multi_hop",
+   "relevant": [
+    "p09.k041",
+    "p09.k039"
+   ],
+   "acceptable": [
+    "p09.k006"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q10",
+   "after_conversation": "p09c4",
+   "date": "2026-12-14",
+   "text": "the staff newsletter wants a short bit about my job, can you help me write it?",
+   "type": "current_state",
+   "relevant": [
+    "p09.k033"
+   ],
+   "acceptable": [
+    "p09.k008",
+    "p09.k034"
+   ],
+   "must_not": [],
+   "stale": [
+    "p09.k005"
+   ]
+  },
+  {
+   "id": "p09.q11",
+   "after_conversation": "p09c5",
+   "date": "2027-02-01",
+   "text": "when does the apprenticeship application close again?",
+   "type": "direct",
+   "relevant": [
+    "p09.k051"
+   ],
+   "acceptable": [
+    "p09.k038",
+    "p09.k012"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q12",
+   "after_conversation": "p09c5",
+   "date": "2027-02-04",
+   "text": "can you add a line to my personal statement about my languages and when i came to the uk?",
+   "type": "multi_hop",
+   "relevant": [
+    "p09.k009",
+    "p09.k010",
+    "p09.k049"
+   ],
+   "acceptable": [
+    "p09.k033",
+    "p09.k047",
+    "p09.k038"
+   ],
+   "must_not": [
+    "p09.k002",
+    "p09.k003"
+   ],
+   "stale": [
+    "p09.k046"
+   ]
+  },
+  {
+   "id": "p09.q13",
+   "after_conversation": "p09c5",
+   "date": "2027-02-08",
+   "text": "whats the best way to get rid of condensation on the windows?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p09.q14",
+   "after_conversation": "p09c5",
+   "date": "2027-02-12",
+   "text": "can you do me a meal plan for next week, same rules as before",
+   "type": "implicit",
+   "relevant": [
+    "p09.k016",
+    "p09.k017",
+    "p09.k021",
+    "p09.k025",
+    "p09.k027"
+   ],
+   "acceptable": [
+    "p09.k034"
+   ],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

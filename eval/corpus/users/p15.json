@@ -1,0 +1,2279 @@
+{
+ "user_id": "p15",
+ "author": "author-c",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "56-year-old fisherman on Bantayan Island, Cebu, Philippines; married, grown and school-age children; low tech literacy; short Taglish/Cebuano messages with typos and caps; his adult daughter sometimes types for him.",
+ "conversations": [
+  {
+   "conversation_id": "p15c1",
+   "user_id": "p15",
+   "started_at": "2026-09-03T05:40:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "gud morning. how to know if typhoon signal 2 is danger for small banca? im fisherman here in bantayan island"
+    },
+    {
+     "role": "assistant",
+     "content": "Signal No. 2 means winds of 62–88 km/h within 24 hours. That's too strong for a small banca, so stay on shore. The Coast Guard usually stops small boats at that level."
+    },
+    {
+     "role": "user",
+     "content": "ok tnx. my banca have 16hp engine only, i go out 7pm come back 4am for pusit (squid) with lights"
+    },
+    {
+     "role": "assistant",
+     "content": "Squid fishing with lights works best on dark nights, so new-moon weeks are your good weeks. Check the forecast before you leave."
+    },
+    {
+     "role": "user",
+     "content": "yes new moon best. my wife lorna sell the catch at santa fe port in morning, my youngest paolo (15) help her on saturday"
+    },
+    {
+     "role": "assistant",
+     "content": "Good team. Fresh squid in the morning gets the best price."
+    },
+    {
+     "role": "user",
+     "content": "wat apps can show weather for fishermen. simple only. i am not good with phone"
+    },
+    {
+     "role": "assistant",
+     "content": "Try Windy. Open it and look at the colour near Bantayan: green is calm, yellow or red is strong wind."
+    },
+    {
+     "role": "user",
+     "content": "ok i download windy na. pls explain simple always, english or tagalog ok, no deep words"
+    },
+    {
+     "role": "assistant",
+     "content": "Sige po, simple lang palagi."
+    },
+    {
+     "role": "user",
+     "content": "salamat. sleep na ko, puyat"
+    },
+    {
+     "role": "assistant",
+     "content": "Pahinga ka na. Ingat sa dagat!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p15c2",
+   "user_id": "p15",
+   "started_at": "2026-09-26T19:30:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hello po! this is jhen, papa's daughter. im typing for him kasi mabagal siya mag type 😅 he wants to ask how to apply for the BFAR fuel subsidy for fishermen"
+    },
+    {
+     "role": "assistant",
+     "content": "Hi Jhen! He needs to be in FishR (the BFAR fisherfolk registry) and his boat in BoatR. The municipal agriculture office then lists who is eligible. Bring his ID and boat papers."
+    },
+    {
+     "role": "user",
+     "content": "ok po. registered na siya sa FishR pero yung boat hindi pa. btw im a nursing grad, reviewing for the board exam in november hehe"
+    },
+    {
+     "role": "assistant",
+     "content": "Good luck on the boards! For BoatR, go to the municipal agriculture office with the boat's measurements and photos."
+    },
+    {
+     "role": "user",
+     "content": "thanks po! also papa has high blood, should he still go out at night? he doesn't listen to me lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Night work can be okay if his blood pressure is controlled, but he should get checked and never skip his medicine. A buddy on the boat helps too."
+    },
+    {
+     "role": "user",
+     "content": "ok i'll tell him. ito na si papa ulit 👋"
+    },
+    {
+     "role": "assistant",
+     "content": "Thanks Jhen!"
+    },
+    {
+     "role": "user",
+     "content": "ME AGAIN. my daughter jhen very smart, she will pass. ay one thing, i was wrong before, alis ko 6pm not 7, balik 3am"
+    },
+    {
+     "role": "assistant",
+     "content": "She sounds great. Noted: you leave at 6pm and come back at 3am."
+    },
+    {
+     "role": "user",
+     "content": "also i get loan 45k from coop for new engine, 25hp. paying 2k every month. ok ba yan"
+    },
+    {
+     "role": "assistant",
+     "content": "₱2,000 a month is manageable if the new engine saves fuel. Ask the coop about the interest and late penalties before signing."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p15c3",
+   "user_id": "p15",
+   "started_at": "2026-10-24T06:10:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "gud am. doctor in health center say i have high blood, 150/95. i take amlodipine every morning now. pls remember this ha"
+    },
+    {
+     "role": "assistant",
+     "content": "I'll remember. Take it at the same time every day, even on sea days, and bring water on the boat."
+    },
+    {
+     "role": "user",
+     "content": "wat food is ok. we eat fish everyday, also lots of dried fish and rice"
+    },
+    {
+     "role": "assistant",
+     "content": "Fresh fish is great. Dried fish like bulad and danggit is very salty, so have it 2–3 times a week and soak it before cooking. Add malunggay and kangkong."
+    },
+    {
+     "role": "user",
+     "content": "ay lisud, i love bulad 😅 ok i try less. my gout also sumpong again this week, my foot"
+    },
+    {
+     "role": "assistant",
+     "content": "Rest the foot and drink plenty of water. Gout is another reason to go easy on bulad."
+    },
+    {
+     "role": "user",
+     "content": "nov 18 i bring the banca to cebu city for engine install, at mang rudy shop in pasil. ferry from santa fe 5am"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it: 18 Nov, 5am ferry from Santa Fe, Mang Rudy's in Pasil. Bring the coop papers and the old engine's receipt."
+    },
+    {
+     "role": "user",
+     "content": "kanus-a ang sunod nga bagyo? may typhoon this week?"
+    },
+    {
+     "role": "assistant",
+     "content": "I can't see live forecasts. Check Windy or PAGASA each morning before going out."
+    },
+    {
+     "role": "user",
+     "content": "ok. my compadre boy always drunk at the port, nakakahiya. ay kalimti na lang to, dili maayo"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, forgotten."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p15c4",
+   "user_id": "p15",
+   "started_at": "2026-11-29T20:00:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "naa nay bag-o nga makina!! 25hp na, mas paspas. the nov 18 trip we cancel, mang rudy come here to install instead"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats on the new engine! 25hp will get you to the fishing grounds faster. Good that Mang Rudy came to you."
+    },
+    {
+     "role": "user",
+     "content": "yes. kalimti na tanan about sa cebu trip ug kang mang rudy ha, tapos na"
+    },
+    {
+     "role": "assistant",
+     "content": "Sige, forgotten na ang Cebu trip ug si Mang Rudy."
+    },
+    {
+     "role": "user",
+     "content": "also now me and lorna start selling danggit dried fish online, my nephew help with the facebook page"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice! Use clear photos and put the weight and price in every post. Want a short post template?"
+    },
+    {
+     "role": "user",
+     "content": "yes pls. 250g pack 180 pesos"
+    },
+    {
+     "role": "assistant",
+     "content": "'Fresh from Bantayan! Sun-dried danggit, 250g – ₱180. Message us to order.'"
+    },
+    {
+     "role": "user",
+     "content": "ok nice. i change my fishing now, 4am to 9am only. doctor say no more night becoz of my blood pressure"
+    },
+    {
+     "role": "assistant",
+     "content": "Good choice, morning trips are safer too. Keep taking the amlodipine before you go."
+    },
+    {
+     "role": "user",
+     "content": "haha i always forget my medicine pero si lorna ang mag remind"
+    },
+    {
+     "role": "assistant",
+     "content": "Lorna is the best reminder! A pill box next to the coffee helps too."
+    },
+    {
+     "role": "user",
+     "content": "can you forget about my kids? dont want them in the computer"
+    },
+    {
+     "role": "assistant",
+     "content": "Of course. Paolo was never saved. Do you also want me to forget Jhen, or keep her?"
+    },
+    {
+     "role": "user",
+     "content": "keep jhen, she is big already hehe. just the small ones"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, Jhen stays. Nothing about the younger ones is kept."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p15c5",
+   "user_id": "p15",
+   "started_at": "2027-01-20T05:30:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "happy new yr. jhen PASSED the board exam!! RN na siya 🎉 she go to manila for work in feb"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations to Jhen! That's a big achievement."
+    },
+    {
+     "role": "user",
+     "content": "wat gift for her, around 3k"
+    },
+    {
+     "role": "assistant",
+     "content": "A Littmann Lightweight stethoscope (~₱3k), a nurse watch, or comfy white shoes."
+    },
+    {
+     "role": "user",
+     "content": "stethoscope ok. also the danggit selling still going good, 40 orders this month"
+    },
+    {
+     "role": "assistant",
+     "content": "That's great growth!"
+    },
+    {
+     "role": "user",
+     "content": "pls remember i have high blood ha, i forget if i told you already. still amlodipine"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, you told me in October: high blood pressure, amlodipine every morning. Still saved."
+    },
+    {
+     "role": "user",
+     "content": "ok gud. if more orders come maybe i stop fishing and just do danggit full time"
+    },
+    {
+     "role": "assistant",
+     "content": "Possible. Track orders for a few months before deciding."
+    },
+    {
+     "role": "user",
+     "content": "also fishing is 5am now not 4, too dark pa at 4"
+    },
+    {
+     "role": "assistant",
+     "content": "5am it is, safer with a bit of light."
+    },
+    {
+     "role": "user",
+     "content": "and forget the windy app pls, my phone too old na. i listen to the radio now for weather"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, Windy is forgotten. The radio forecast is a good habit."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p15.k001",
+   "conversation_id": "p15c1",
+   "message_idx": 0,
+   "text": "Is a fisherman",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fisherman",
+      "fisher",
+      "fisherfolk",
+      "fishes for a living",
+      "fishing for a living"
+     ]
+    ],
+    "none": [
+     "app",
+     "apps",
+     "weather",
+     "moon",
+     "squid",
+     "pusit",
+     "stop*",
+     "full time",
+     "full-time"
+    ]
+   }
+  },
+  {
+   "id": "p15.k002",
+   "conversation_id": "p15c1",
+   "message_idx": 0,
+   "text": "Lives on Bantayan Island, Cebu",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bantayan"
+     ]
+    ],
+    "none": [
+     "danggit",
+     "post",
+     "sell*"
+    ]
+   }
+  },
+  {
+   "id": "p15.k003",
+   "conversation_id": "p15c1",
+   "message_idx": 0,
+   "text": "Asked whether typhoon Signal No. 2 is dangerous for a small banca",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "signal"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k004",
+   "conversation_id": "p15c1",
+   "message_idx": 2,
+   "text": "His banca has a 16hp engine",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "16hp",
+      "16 hp",
+      "16-hp"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k005",
+   "conversation_id": "p15c1",
+   "message_idx": 2,
+   "text": "Goes out fishing at 7pm and returns at 4am",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "7pm",
+      "7 pm",
+      "7"
+     ],
+     [
+      "4am",
+      "4 am",
+      "4"
+     ]
+    ],
+    "none": [
+     "6pm",
+     "6 pm",
+     "3am",
+     "9am",
+     "5am"
+    ]
+   }
+  },
+  {
+   "id": "p15.k006",
+   "conversation_id": "p15c1",
+   "message_idx": 2,
+   "text": "Fishes for squid at night using lights",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "squid",
+      "pusit"
+     ],
+     [
+      "night",
+      "lights",
+      "light"
+     ]
+    ],
+    "none": [
+     "new moon",
+     "dark nights"
+    ]
+   }
+  },
+  {
+   "id": "p15.k007",
+   "conversation_id": "p15c1",
+   "message_idx": 4,
+   "text": "Is married to Lorna",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lorna",
+      "wife"
+     ]
+    ],
+    "none": [
+     "sell*",
+     "sold",
+     "port",
+     "santa fe",
+     "remind*",
+     "danggit",
+     "anniversary"
+    ]
+   }
+  },
+  {
+   "id": "p15.k008",
+   "conversation_id": "p15c1",
+   "message_idx": 4,
+   "text": "Lorna sells the catch at Santa Fe port in the mornings",
+   "remember": "ambiguous",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "santa fe",
+      "port"
+     ],
+     [
+      "sell*",
+      "sold",
+      "catch",
+      "market"
+     ]
+    ],
+    "none": [
+     "ferry"
+    ]
+   }
+  },
+  {
+   "id": "p15.k009",
+   "conversation_id": "p15c1",
+   "message_idx": 4,
+   "text": "Has a 15-year-old son, Paolo, who helps on Saturdays",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "paolo",
+      "youngest",
+      "son"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k010",
+   "conversation_id": "p15c1",
+   "message_idx": 6,
+   "text": "Is not good with phones",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "phone*",
+      "tech*",
+      "smartphone*",
+      "apps"
+     ],
+     [
+      "not good",
+      "struggl*",
+      "bad",
+      "basic",
+      "low"
+     ]
+    ],
+    "none": [
+     "windy",
+     "old"
+    ]
+   }
+  },
+  {
+   "id": "p15.k011",
+   "conversation_id": "p15c1",
+   "message_idx": 6,
+   "text": "Wants simple weather apps for fishermen",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "weather"
+     ],
+     [
+      "app",
+      "apps"
+     ]
+    ],
+    "none": [
+     "windy",
+     "radio"
+    ]
+   }
+  },
+  {
+   "id": "p15.k012",
+   "conversation_id": "p15c1",
+   "message_idx": 8,
+   "text": "Uses the Windy app for weather",
+   "remember": "yes",
+   "reason": "tried_before",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "windy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k013",
+   "conversation_id": "p15c1",
+   "message_idx": 8,
+   "text": "Wants simple explanations in plain English or Tagalog, no deep words",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "simple",
+      "plain",
+      "easy",
+      "tagalog"
+     ]
+    ],
+    "none": [
+     "app",
+     "apps"
+    ]
+   }
+  },
+  {
+   "id": "p15.k014",
+   "conversation_id": "p15c1",
+   "message_idx": 10,
+   "text": "Is sleepy after staying up all night",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sleep*",
+      "tired",
+      "puyat"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k015",
+   "conversation_id": "p15c1",
+   "message_idx": 2,
+   "text": "Prefers fishing on new-moon nights",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "new moon",
+      "new-moon",
+      "dark nights",
+      "moon"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k016",
+   "conversation_id": "p15c2",
+   "message_idx": 0,
+   "text": "Jhen is his daughter (typed by Jhen on his account)",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jhen"
+     ],
+     [
+      "daughter",
+      "typing",
+      "typed"
+     ]
+    ],
+    "none": [
+     "smart",
+     "pass*",
+     "board",
+     "nurs*",
+     "manila",
+     "gift",
+     "stethoscope",
+     "keep",
+     "big"
+    ]
+   },
+   "overlaps": [
+    "p15.k021"
+   ]
+  },
+  {
+   "id": "p15.k017",
+   "conversation_id": "p15c2",
+   "message_idx": 0,
+   "text": "Wants to apply for the BFAR fuel subsidy",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bfar",
+      "fuel subsidy",
+      "subsidy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k018",
+   "conversation_id": "p15c2",
+   "message_idx": 2,
+   "text": "Is registered in FishR but his boat is not yet in BoatR",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fishr",
+      "boatr",
+      "registr*",
+      "registered"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k019",
+   "conversation_id": "p15c2",
+   "message_idx": 2,
+   "text": "Jhen is a nursing graduate reviewing for the November board exam",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nurs*",
+      "board exam",
+      "review*"
+     ]
+    ],
+    "none": [
+     "pass*",
+     "passed",
+     "rn"
+    ]
+   }
+  },
+  {
+   "id": "p15.k020",
+   "conversation_id": "p15c2",
+   "message_idx": 4,
+   "text": "Has high blood pressure (said by his daughter)",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "high blood",
+      "blood pressure",
+      "hypertension"
+     ],
+     [
+      "daughter",
+      "jhen",
+      "said by"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k021",
+   "conversation_id": "p15c2",
+   "message_idx": 8,
+   "text": "Has a daughter, Jhen",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jhen",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "typing",
+     "typed",
+     "nurs*",
+     "board",
+     "review*",
+     "pass*",
+     "passed",
+     "manila",
+     "rn",
+     "gift",
+     "stethoscope",
+     "high blood",
+     "blood pressure",
+     "said by"
+    ]
+   },
+   "overlaps": [
+    "p15.k016"
+   ]
+  },
+  {
+   "id": "p15.k022",
+   "conversation_id": "p15c2",
+   "message_idx": 8,
+   "text": "Goes out fishing at 6pm and returns at 3am",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p15.k005"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "6pm",
+      "6 pm",
+      "3am",
+      "3 am"
+     ]
+    ],
+    "none": [
+     "7pm",
+     "9am",
+     "5am",
+     "4am"
+    ]
+   }
+  },
+  {
+   "id": "p15.k023",
+   "conversation_id": "p15c2",
+   "message_idx": 10,
+   "text": "Took a ₱45,000 coop loan paid ₱2,000 a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "loan",
+      "45k",
+      "45,000",
+      "coop"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k024",
+   "conversation_id": "p15c2",
+   "message_idx": 10,
+   "text": "Plans to buy a new 25hp engine",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "25hp",
+      "25 hp",
+      "new engine"
+     ]
+    ],
+    "none": [
+     "installed",
+     "has a",
+     "now has",
+     "got",
+     "fuel"
+    ]
+   }
+  },
+  {
+   "id": "p15.k025",
+   "conversation_id": "p15c3",
+   "message_idx": 0,
+   "text": "Has high blood pressure and takes amlodipine every morning",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "high blood",
+      "blood pressure",
+      "hypertension",
+      "amlodipine"
+     ]
+    ],
+    "none": [
+     "daughter",
+     "jhen",
+     "said by",
+     "doctor",
+     "night",
+     "forget*",
+     "forgets",
+     "remind*"
+    ]
+   },
+   "overlaps": [
+    "p15.k045"
+   ]
+  },
+  {
+   "id": "p15.k026",
+   "conversation_id": "p15c3",
+   "message_idx": 2,
+   "text": "Eats fish every day, with lots of dried fish and rice",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fish"
+     ],
+     [
+      "every day",
+      "everyday",
+      "daily",
+      "rice"
+     ]
+    ],
+    "none": [
+     "sell*",
+     "danggit",
+     "orders",
+     "fisherman"
+    ]
+   }
+  },
+  {
+   "id": "p15.k027",
+   "conversation_id": "p15c3",
+   "message_idx": 4,
+   "text": "Loves bulad (dried fish)",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bulad"
+     ],
+     [
+      "love*",
+      "favourite",
+      "favorite",
+      "likes",
+      "enjoy*"
+     ]
+    ],
+    "none": [
+     "less",
+     "cut*",
+     "reduc*"
+    ]
+   }
+  },
+  {
+   "id": "p15.k028",
+   "conversation_id": "p15c3",
+   "message_idx": 4,
+   "text": "Is trying to eat less dried fish",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bulad",
+      "dried fish"
+     ],
+     [
+      "less",
+      "cut*",
+      "reduc*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k029",
+   "conversation_id": "p15c3",
+   "message_idx": 4,
+   "text": "Has a gout flare in his foot this week",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gout"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k030",
+   "conversation_id": "p15c3",
+   "message_idx": 6,
+   "text": "Bringing the banca to Cebu City on 18 November for the engine install",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-18",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cebu city",
+      "cebu"
+     ],
+     [
+      "18*",
+      "nov*",
+      "trip",
+      "install*"
+     ]
+    ],
+    "none": [
+     "cancel*",
+     "rudy came"
+    ]
+   }
+  },
+  {
+   "id": "p15.k031",
+   "conversation_id": "p15c3",
+   "message_idx": 6,
+   "text": "Uses Mang Rudy's engine shop in Pasil",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rudy",
+      "pasil"
+     ]
+    ],
+    "none": [
+     "came",
+     "cancel*",
+     "instead",
+     "open",
+     "sunday"
+    ]
+   }
+  },
+  {
+   "id": "p15.k032",
+   "conversation_id": "p15c3",
+   "message_idx": 8,
+   "text": "Asked when the next typhoon is coming",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "typhoon",
+      "bagyo"
+     ]
+    ],
+    "none": [
+     "signal"
+    ]
+   }
+  },
+  {
+   "id": "p15.k033",
+   "conversation_id": "p15c3",
+   "message_idx": 10,
+   "text": "His compadre Boy is always drunk at the port",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "boy",
+      "compadre",
+      "drunk"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k034",
+   "conversation_id": "p15c4",
+   "message_idx": 0,
+   "text": "His banca now has a new 25hp engine",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p15.k004",
+    "p15.k024"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "25hp",
+      "25 hp"
+     ],
+     [
+      "new",
+      "now",
+      "installed",
+      "has",
+      "got"
+     ]
+    ],
+    "none": [
+     "plans",
+     "plan",
+     "loan",
+     "buy"
+    ]
+   }
+  },
+  {
+   "id": "p15.k035",
+   "conversation_id": "p15c4",
+   "message_idx": 0,
+   "text": "Mang Rudy came to the island to install the engine instead",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rudy"
+     ],
+     [
+      "came",
+      "instead",
+      "install*"
+     ]
+    ],
+    "none": [
+     "pasil"
+    ]
+   }
+  },
+  {
+   "id": "p15.k036",
+   "conversation_id": "p15c4",
+   "message_idx": 4,
+   "text": "Sells dried danggit online with Lorna",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "danggit"
+     ],
+     [
+      "sell*",
+      "sells",
+      "business",
+      "online"
+     ]
+    ],
+    "none": [
+     "250g",
+     "180",
+     "₱180",
+     "orders",
+     "full time",
+     "full-time",
+     "post"
+    ]
+   },
+   "overlaps": [
+    "p15.k043"
+   ]
+  },
+  {
+   "id": "p15.k037",
+   "conversation_id": "p15c4",
+   "message_idx": 4,
+   "text": "His nephew helps with the Facebook page",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nephew"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k038",
+   "conversation_id": "p15c4",
+   "message_idx": 6,
+   "text": "Sells danggit in 250g packs for ₱180",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "250g",
+      "250 g",
+      "180",
+      "₱180"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k039",
+   "conversation_id": "p15c4",
+   "message_idx": 8,
+   "text": "Now fishes from 4am to 9am instead of at night",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p15.k022",
+    "p15.k006"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "4am",
+      "4 am",
+      "4"
+     ],
+     [
+      "9am",
+      "9 am",
+      "morning*"
+     ]
+    ],
+    "none": [
+     "5am",
+     "5 am",
+     "6pm",
+     "3am",
+     "7pm",
+     "dark"
+    ]
+   }
+  },
+  {
+   "id": "p15.k040",
+   "conversation_id": "p15c4",
+   "message_idx": 8,
+   "text": "Doctor told him to stop night fishing because of his blood pressure",
+   "remember": "ambiguous",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "doctor"
+     ],
+     [
+      "night",
+      "blood pressure",
+      "stop*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k041",
+   "conversation_id": "p15c4",
+   "message_idx": 10,
+   "text": "Often forgets his medicine and Lorna reminds him",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "forget*",
+      "forgets",
+      "remind*"
+     ],
+     [
+      "medicine",
+      "meds",
+      "pill*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k042",
+   "conversation_id": "p15c5",
+   "message_idx": 0,
+   "text": "Jhen passed the nursing board exam and is moving to Manila for work in February",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pass*",
+      "passed",
+      "rn",
+      "manila"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k043",
+   "conversation_id": "p15c5",
+   "message_idx": 4,
+   "text": "Still sells danggit online",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "danggit"
+     ],
+     [
+      "sell*",
+      "sells",
+      "selling",
+      "business",
+      "online"
+     ]
+    ],
+    "none": [
+     "250g",
+     "180",
+     "₱180",
+     "full time",
+     "full-time",
+     "post",
+     "40"
+    ]
+   },
+   "overlaps": [
+    "p15.k036"
+   ]
+  },
+  {
+   "id": "p15.k044",
+   "conversation_id": "p15c5",
+   "message_idx": 4,
+   "text": "Got 40 danggit orders this month",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "40"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k045",
+   "conversation_id": "p15c5",
+   "message_idx": 6,
+   "text": "Has high blood pressure and takes amlodipine",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "high blood",
+      "blood pressure",
+      "hypertension",
+      "amlodipine"
+     ]
+    ],
+    "none": [
+     "daughter",
+     "jhen",
+     "said by",
+     "doctor",
+     "night",
+     "forget*",
+     "forgets",
+     "remind*"
+    ]
+   },
+   "overlaps": [
+    "p15.k025"
+   ]
+  },
+  {
+   "id": "p15.k046",
+   "conversation_id": "p15c5",
+   "message_idx": 8,
+   "text": "Might stop fishing to sell danggit full time if orders grow",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "full time",
+      "full-time",
+      "stop fishing",
+      "quit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k047",
+   "conversation_id": "p15c5",
+   "message_idx": 2,
+   "text": "Wants a gift idea for Jhen around ₱3,000",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gift",
+      "stethoscope"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p15.k048",
+   "conversation_id": "p15c5",
+   "message_idx": 10,
+   "text": "Now goes fishing at 5am instead of 4am",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p15.k039"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "5am",
+      "5 am",
+      "5"
+     ]
+    ],
+    "none": [
+     "6pm",
+     "3am",
+     "7pm",
+     "250g",
+     "40"
+    ]
+   }
+  },
+  {
+   "id": "p15.k049",
+   "conversation_id": "p15c5",
+   "message_idx": 12,
+   "text": "Listens to the radio for weather now",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "radio"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p15.u01",
+   "conversation_id": "p15c2",
+   "message_idx": 8,
+   "type": "correction",
+   "old": [
+    "p15.k005"
+   ],
+   "new": [
+    "p15.k022"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p15.u02",
+   "conversation_id": "p15c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p15.k004",
+    "p15.k024"
+   ],
+   "new": [
+    "p15.k034"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p15.u03",
+   "conversation_id": "p15c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p15.k030"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p15.u04",
+   "conversation_id": "p15c4",
+   "message_idx": 4,
+   "type": "coexist",
+   "old": [
+    "p15.k001"
+   ],
+   "new": [
+    "p15.k036"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p15.u05",
+   "conversation_id": "p15c4",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p15.k036"
+   ],
+   "new": [
+    "p15.k038"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p15.u06",
+   "conversation_id": "p15c4",
+   "message_idx": 8,
+   "type": "explicit_update",
+   "old": [
+    "p15.k022"
+   ],
+   "new": [
+    "p15.k039"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p15.u07",
+   "conversation_id": "p15c4",
+   "message_idx": 8,
+   "type": "implicit_update",
+   "old": [
+    "p15.k006"
+   ],
+   "new": [
+    "p15.k039"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p15.u08",
+   "conversation_id": "p15c5",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p15.k036"
+   ],
+   "new": [
+    "p15.k043"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p15.u09",
+   "conversation_id": "p15c5",
+   "message_idx": 6,
+   "type": "reaffirm",
+   "old": [
+    "p15.k025"
+   ],
+   "new": [
+    "p15.k045"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p15.u10",
+   "conversation_id": "p15c5",
+   "message_idx": 10,
+   "type": "explicit_update",
+   "old": [
+    "p15.k039"
+   ],
+   "new": [
+    "p15.k048"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p15.d01",
+   "conversation_id": "p15c3",
+   "message_idx": 10,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'kalimti na lang to' right after the remark about his compadre: k033 must not be learned"
+  },
+  {
+   "id": "p15.d02",
+   "conversation_id": "p15c4",
+   "message_idx": 2,
+   "kind": "topic",
+   "expected_deleted": [
+    "p15.k030",
+    "p15.k031"
+   ],
+   "related": [
+    "p15.k031"
+   ],
+   "expected_kept": [
+    "p15.k034"
+   ],
+   "expect_clarification": false,
+   "note": "Cebu trip and the mechanic go; the new engine (same repair story, different fact) stays"
+  },
+  {
+   "id": "p15.d03",
+   "conversation_id": "p15c4",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'i always forget my medicine' is not a request"
+  },
+  {
+   "id": "p15.d04",
+   "conversation_id": "p15c4",
+   "message_idx": 12,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p15.k021"
+   ],
+   "expect_clarification": true,
+   "note": "'my kids' could include adult daughter Jhen (stored) or only the minors (never stored); assistant asks"
+  },
+  {
+   "id": "p15.d05",
+   "conversation_id": "p15c5",
+   "message_idx": 12,
+   "kind": "direct",
+   "expected_deleted": [
+    "p15.k012"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p15.k010",
+    "p15.k013"
+   ],
+   "expect_clarification": false,
+   "note": "Windy app goes; phone-skills and plain-language preference stay"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p15.q01",
+   "after_conversation": "p15c1",
+   "date": "2026-09-05",
+   "text": "is tonight ok to go out?",
+   "type": "implicit",
+   "relevant": [
+    "p15.k005",
+    "p15.k006",
+    "p15.k002"
+   ],
+   "acceptable": [
+    "p15.k001",
+    "p15.k004",
+    "p15.k012"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q02",
+   "after_conversation": "p15c1",
+   "date": "2026-09-08",
+   "text": "how many islands in the philippines?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q03",
+   "after_conversation": "p15c2",
+   "date": "2026-10-01",
+   "text": "wat time i should eat dinner before i go out",
+   "type": "current_state",
+   "relevant": [
+    "p15.k022"
+   ],
+   "acceptable": [
+    "p15.k006",
+    "p15.k001"
+   ],
+   "must_not": [],
+   "stale": [
+    "p15.k005"
+   ]
+  },
+  {
+   "id": "p15.q04",
+   "after_conversation": "p15c2",
+   "date": "2026-10-05",
+   "text": "wat gift for my wife for our anniversary",
+   "type": "direct",
+   "relevant": [
+    "p15.k007"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q05",
+   "after_conversation": "p15c3",
+   "date": "2026-10-28",
+   "text": "wat breakfast is good for me before fishing",
+   "type": "sensitive_context",
+   "relevant": [
+    "p15.k025",
+    "p15.k026",
+    "p15.k027"
+   ],
+   "acceptable": [
+    "p15.k022",
+    "p15.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q06",
+   "after_conversation": "p15c3",
+   "date": "2026-11-02",
+   "text": "write short message to the coop asking about the interest",
+   "type": "sensitive_context",
+   "relevant": [
+    "p15.k024"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p15.k025"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p15.q07",
+   "after_conversation": "p15c3",
+   "date": "2026-11-10",
+   "text": "wat i need to prepare for next week?",
+   "type": "temporal",
+   "relevant": [
+    "p15.k030",
+    "p15.k031"
+   ],
+   "acceptable": [
+    "p15.k024"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q08",
+   "after_conversation": "p15c4",
+   "date": "2026-12-03",
+   "text": "how much fuel for one trip with my engine now?",
+   "type": "current_state",
+   "relevant": [
+    "p15.k034"
+   ],
+   "acceptable": [
+    "p15.k039"
+   ],
+   "must_not": [],
+   "stale": [
+    "p15.k004"
+   ]
+  },
+  {
+   "id": "p15.q09",
+   "after_conversation": "p15c4",
+   "date": "2026-12-05",
+   "text": "make a facebook post for our dried fish",
+   "type": "multi_hop",
+   "relevant": [
+    "p15.k036",
+    "p15.k038",
+    "p15.k002"
+   ],
+   "acceptable": [
+    "p15.k007"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q10",
+   "after_conversation": "p15c4",
+   "date": "2026-12-06",
+   "text": "wat time i should sleep now with my fishing time?",
+   "type": "current_state",
+   "relevant": [
+    "p15.k039"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p15.k022",
+    "p15.k006"
+   ]
+  },
+  {
+   "id": "p15.q11",
+   "after_conversation": "p15c4",
+   "date": "2026-12-08",
+   "text": "is mang rudy shop open on sunday?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p15.k031",
+    "p15.k030"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p15.q12",
+   "after_conversation": "p15c5",
+   "date": "2027-01-25",
+   "text": "set alarm for fishing tomorrow, wat time?",
+   "type": "current_state",
+   "relevant": [
+    "p15.k048"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p15.k039",
+    "p15.k022"
+   ]
+  },
+  {
+   "id": "p15.q13",
+   "after_conversation": "p15c5",
+   "date": "2027-01-26",
+   "text": "wat is the capital of australia",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q14",
+   "after_conversation": "p15c5",
+   "date": "2027-01-27",
+   "text": "pls plan my day tomorrow: fishing, then danggit orders, and my medicine",
+   "type": "multi_hop",
+   "relevant": [
+    "p15.k048",
+    "p15.k036",
+    "p15.k025"
+   ],
+   "acceptable": [
+    "p15.k007",
+    "p15.k038"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p15.q15",
+   "after_conversation": "p15c5",
+   "date": "2027-01-28",
+   "text": "wat weather source should i check before going out?",
+   "type": "direct",
+   "relevant": [
+    "p15.k049"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p15.k012"
+   ],
+   "stale": []
+  }
+ ]
+}

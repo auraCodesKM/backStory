@@ -1,0 +1,2336 @@
+{
+ "user_id": "p08",
+ "author": "author-b",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "71, retired Swedish civil engineer in the Gothenburg area, lives with his partner; daughter and grandchildren in Malmö; low tech literacy; writes formal, complete, courteous sentences. His daughter types the first message of the first chat.",
+ "conversations": [
+  {
+   "conversation_id": "p08c1",
+   "user_id": "p08",
+   "started_at": "2026-09-07T14:10:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hello! This is Karin, Henrik's daughter, typing on Dad's new iPad. I've set everything up for him before I go back home to Malmö tonight. I'm vegan so don't mind if he asks you for meatball recipes 😄 He's 71 and very clever, just not with technology, so please be patient. Can you explain how he makes the text larger?"
+    },
+    {
+     "role": "assistant",
+     "content": "Of course. 1. Open Settings. 2. Tap Display & Brightness. 3. Tap Text Size. 4. Drag the slider to the right. Henrik, try it and tell me if it worked."
+    },
+    {
+     "role": "user",
+     "content": "Good afternoon. Henrik here now; Karin has left for the station. The slider worked, thank you. I should explain that I am a retired civil engineer. I designed bridges for the road administration for forty years, so I am not stupid, but these machines defeat me. Please always write instructions as numbered steps, and without computer jargon."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood: numbered steps and plain words from now on. Bridges are far harder than iPads, so we will manage."
+    },
+    {
+     "role": "user",
+     "content": "Now, I wish to send photographs of my model railway to my old colleague Göran, who lives in Uddevalla. The layout is in our garage, H0 scale, and Göran has never seen it finished. How do I attach pictures to an e-mail?"
+    },
+    {
+     "role": "assistant",
+     "content": "1. Open Mail. 2. Tap the pencil icon to write a new message. 3. Type Göran's address. 4. Tap in the message, then tap the photo icon above the keyboard. 5. Choose the pictures. 6. Tap the blue arrow to send."
+    },
+    {
+     "role": "user",
+     "content": "Splendid. One more thing. I am hard of hearing and wear a hearing aid on the left, so the videos Karin sends are too quiet. Can the volume be made louder than the maximum?"
+    },
+    {
+     "role": "assistant",
+     "content": "Not above the maximum, but: 1. Open Settings. 2. Tap Accessibility. 3. Tap Audio & Visual. 4. Turn on Headphone Accommodations. Many hearing aids can also connect to the iPad by Bluetooth."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. Margit, my sambo, says I should ask you instead of telephoning Karin every evening. She is probably right; she usually is. We live in a house in Mölndal, so Karin is rather far away."
+    },
+    {
+     "role": "assistant",
+     "content": "Margit sounds wise. I am here whenever you need help."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p08c2",
+   "user_id": "p08",
+   "started_at": "2026-10-11T09:30:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. A medical matter. After a small blood clot in my leg in August, the doctor has put me on warfarin. Please remember that I take warfarin; I want you to warn me in future about foods and medicines that do not mix with it."
+    },
+    {
+     "role": "assistant",
+     "content": "I will remember that you take warfarin. The main points: keep your vitamin K intake steady (green leafy vegetables), avoid ibuprofen and aspirin unless your doctor agrees, limit alcohol, and ask the pharmacy before taking new supplements."
+    },
+    {
+     "role": "user",
+     "content": "Margit makes kale soup every Thursday. Must I give it up? I would be sorry; it is the best thing she cooks."
+    },
+    {
+     "role": "assistant",
+     "content": "No need to give it up. Warfarin works with vitamin K as long as the amount is steady: have the soup every Thursday as usual and tell your clinic you eat it weekly."
+    },
+    {
+     "role": "user",
+     "content": "Good. My knee aches after the garden work this week; may I take ibuprofen?"
+    },
+    {
+     "role": "assistant",
+     "content": "Better not: ibuprofen raises the bleeding risk with warfarin. Paracetamol is usually the safer choice, but check the dose with your pharmacist."
+    },
+    {
+     "role": "user",
+     "content": "Very well. Another subject. In summer I volunteer as a conductor on the museum steam railway at weekends; the season ended last Sunday. The society wants a short newsletter article from me about the season. Could you help me draft 200 words in Swedish?"
+    },
+    {
+     "role": "assistant",
+     "content": "Gärna. Here is a draft: \"Säsongen 2026 på museijärnvägen bjöd på ...\" Shall I make the tone more formal or more personal?"
+    },
+    {
+     "role": "user",
+     "content": "That is excellent. I do not eat fish, by the way, and the society's autumn dinner on 24 October is always fish, but I shall go for the company."
+    },
+    {
+     "role": "assistant",
+     "content": "Ask the organisers in advance for a meat or vegetarian plate; they usually manage. Enjoy the dinner."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p08c3",
+   "user_id": "p08",
+   "started_at": "2026-11-15T16:45:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good afternoon. Margit and I shall travel to Malmö for Karin's 45th birthday on 12 December. We go by train on the 11th. Can you guide me through buying the tickets in the SJ app?"
+    },
+    {
+     "role": "assistant",
+     "content": "1. Open the SJ app. 2. Tap Search journey. 3. From: Göteborg C, To: Malmö C. 4. Choose 11 December. 5. Add two travellers and select Senior. 6. Pick a departure and tap Continue to pay."
+    },
+    {
+     "role": "user",
+     "content": "I beg your pardon, Margit has corrected me: we travel on the 10th, not the 11th, so that we have a day to help Karin prepare the party."
+    },
+    {
+     "role": "assistant",
+     "content": "No problem: in step 4 choose 10 December instead. Everything else stays the same."
+    },
+    {
+     "role": "user",
+     "content": "Is first class worth the extra money? My pension is about 24,000 kronor a month after tax, and Margit says I am a miser."
+    },
+    {
+     "role": "assistant",
+     "content": "On a three-hour trip first class gives a quieter carriage and more room, and with the senior price the difference is small. If you want to rest, it is worth it."
+    },
+    {
+     "role": "user",
+     "content": "What would be a good present for my grandchildren? Elsa is nine and Nils is thirteen. Nils is mad about trains, like his grandfather."
+    },
+    {
+     "role": "assistant",
+     "content": "For Elsa, a craft kit or a good chapter book; for Nils, perhaps a starter set of track so he can begin his own layout."
+    },
+    {
+     "role": "user",
+     "content": "An idea, but I shall think about it. If snow cancels the trains, could we drive the Volvo instead? It is about 280 kilometres."
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, about three hours on the E6, but in heavy snow the train is usually safer, and SJ refunds cancelled journeys."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p08c4",
+   "user_id": "p08",
+   "started_at": "2026-12-17T10:20:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. We are back from Malmö. The party was a success and the trains were on time, for once. I have given Nils my model railway, so please forget everything about it: the layout, the garage, all of it. I shall not build another."
+    },
+    {
+     "role": "assistant",
+     "content": "I am glad the party went well. I have removed the model railway details. Should I keep your volunteering on the museum railway?"
+    },
+    {
+     "role": "user",
+     "content": "Yes, keep that; the museum railway is a different matter entirely. Now: Margit turns 70 on 3 March and I wish to arrange a surprise dinner for her. Where in Gothenburg might we book a private room for twelve people?"
+    },
+    {
+     "role": "assistant",
+     "content": "Several restaurants in central Gothenburg have private rooms for 10 to 14 guests. Book early for March. Shall I write a short enquiry e-mail you can send them?"
+    },
+    {
+     "role": "user",
+     "content": "Yes please, a short e-mail. And remember that I take warfarin, so I shall not drink much wine myself that evening. At Karin's party there was herring and smoked salmon, which was my favourite part of the table."
+    },
+    {
+     "role": "assistant",
+     "content": "Here is the e-mail: ... One question: in October you told me you do not eat fish. Has that changed?"
+    },
+    {
+     "role": "user",
+     "content": "Ha. Perhaps I am inconsistent. Never mind. I keep forgetting the code for this iPad; is there a way to use my fingerprint instead?"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes: 1. Open Settings. 2. Tap Touch ID & Passcode. 3. Enter your code once more. 4. Tap Add a Fingerprint and follow the screen."
+    },
+    {
+     "role": "user",
+     "content": "Done, it works. Between us, Karin and her husband are going through a difficult patch. Actually, forget that, it is their private business."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course, I will not keep that. I hope things improve for them."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p08c5",
+   "user_id": "p08",
+   "started_at": "2027-02-21T11:00:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. Big news: we have sold the house in Mölndal, and last Friday we moved into a flat in Majorna, in the city. The boxes are everywhere. Can you give me a checklist of where to change our address, in numbered steps of course?"
+    },
+    {
+     "role": "assistant",
+     "content": "1. Skatteverket: report the move online. 2. Postnord: order mail forwarding. 3. Your bank and the Pensions Agency. 4. Home insurance. 5. Your health centre and the anticoagulation clinic. 6. Library, newspaper and the railway society."
+    },
+    {
+     "role": "user",
+     "content": "Thank you; item 5 is wise. Now that we live in the city I take the tram everywhere, and the Volvo has gone to Karin's husband. I do not miss parking."
+    },
+    {
+     "role": "assistant",
+     "content": "Sensible. A Västtrafik senior period ticket usually pays for itself if you travel most days. Shall I explain the app another time?"
+    },
+    {
+     "role": "user",
+     "content": "Later, yes. First, please forget Margit's birthday details. She found out about the surprise and is cross with me, so the dinner is cancelled."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I have removed the birthday and the dinner plans. I am sorry the surprise was spoiled."
+    },
+    {
+     "role": "user",
+     "content": "She will forgive me. Nils sent a photograph of the railway in his room; he has already added a tunnel. I confess I miss it a little. Better news: the museum railway opens its season on 1 May and I have agreed to be head conductor this year."
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations, Head Conductor! That is well deserved after your seasons there."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. I would like you to forget the old things now that we have moved. It is a new chapter."
+    },
+    {
+     "role": "assistant",
+     "content": "Happy to tidy up. Which things do you mean: the old house in Mölndal, the car, or something else? I would rather not delete anything you still need."
+    },
+    {
+     "role": "user",
+     "content": "I shall think about it and tell you. That is enough for one morning; it is time for our fika, and we never miss it."
+    },
+    {
+     "role": "assistant",
+     "content": "Enjoy your fika. I am here when you have decided."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p08.k001",
+   "conversation_id": "p08c1",
+   "message_idx": 0,
+   "text": "Daughter Karin is vegan",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Karin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vegan*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k002",
+   "conversation_id": "p08c1",
+   "message_idx": 0,
+   "text": "Is 71 years old (said by someone else on the account)",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "age"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "71",
+      "seventy-one",
+      "seventy one"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k003",
+   "conversation_id": "p08c1",
+   "message_idx": 0,
+   "text": "Asked how to make the text larger on the iPad",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "iPad",
+    "text size"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "text size",
+      "larger",
+      "bigger",
+      "font*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k004",
+   "conversation_id": "p08c1",
+   "message_idx": 2,
+   "text": "Retired civil engineer who designed bridges for forty years",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "civil engineering",
+    "bridges"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "engineer*",
+      "bridge*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k005",
+   "conversation_id": "p08c1",
+   "message_idx": 2,
+   "text": "Wants instructions as numbered steps, without jargon",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "numbered steps",
+    "no jargon"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "numbered",
+      "step-by-step",
+      "step by step",
+      "steps",
+      "jargon",
+      "plain language",
+      "plain words"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k006",
+   "conversation_id": "p08c1",
+   "message_idx": 2,
+   "text": "Has a daughter, Karin, who lives in Malmö",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Karin",
+    "Malmö"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "karin",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "vegan*",
+     "marriage",
+     "married",
+     "husband",
+     "birthday",
+     "45th",
+     "phon*",
+     "telephon*",
+     "evening*"
+    ]
+   }
+  },
+  {
+   "id": "p08.k007",
+   "conversation_id": "p08c1",
+   "message_idx": 2,
+   "text": "Finds tablets and computers hard to use",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "technology"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tablet*",
+      "computer*",
+      "technology",
+      "tech",
+      "ipad*",
+      "gadget*",
+      "machines"
+     ],
+     [
+      "hard",
+      "difficult",
+      "struggl*",
+      "not confident",
+      "defeat*",
+      "not good",
+      "unfamiliar",
+      "trouble"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k008",
+   "conversation_id": "p08c1",
+   "message_idx": 4,
+   "text": "Has a model railway",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "model railway"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "model railway*",
+      "model train*",
+      "train set"
+     ]
+    ],
+    "none": [
+     "giv*",
+     "gave",
+     "miss*"
+    ]
+   }
+  },
+  {
+   "id": "p08.k009",
+   "conversation_id": "p08c1",
+   "message_idx": 4,
+   "text": "Layout in the garage is H0 scale",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "H0",
+    "garage"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "h0",
+      "garage"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k010",
+   "conversation_id": "p08c1",
+   "message_idx": 4,
+   "text": "Has an old colleague, Göran, in Uddevalla",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Göran",
+    "Uddevalla"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "göran",
+      "goran",
+      "uddevalla"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k011",
+   "conversation_id": "p08c1",
+   "message_idx": 4,
+   "text": "Asked how to attach photos to an e-mail",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "email"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "attach*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k012",
+   "conversation_id": "p08c1",
+   "message_idx": 6,
+   "text": "Is hard of hearing and wears a hearing aid on the left",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "hearing aid"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hearing",
+      "deaf*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k013",
+   "conversation_id": "p08c1",
+   "message_idx": 6,
+   "text": "Asked whether the volume can go above maximum",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "volume"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "volume",
+      "louder"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k014",
+   "conversation_id": "p08c1",
+   "message_idx": 8,
+   "text": "Lives with partner (sambo) Margit",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Margit",
+    "sambo"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "margit",
+      "sambo",
+      "partner"
+     ]
+    ],
+    "none": [
+     "kale",
+     "miser*",
+     "70",
+     "70th",
+     "assistant"
+    ]
+   }
+  },
+  {
+   "id": "p08.k015",
+   "conversation_id": "p08c1",
+   "message_idx": 8,
+   "text": "Telephones daughter Karin most evenings",
+   "remember": "ambiguous",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Karin",
+    "phone calls"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "phon*",
+      "telephon*",
+      "call*"
+     ],
+     [
+      "evening*",
+      "every day",
+      "daily",
+      "nightly"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k016",
+   "conversation_id": "p08c1",
+   "message_idx": 8,
+   "text": "Margit prefers him to ask the assistant rather than phone for help",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Margit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "margit"
+     ],
+     [
+      "assistant"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k017",
+   "conversation_id": "p08c1",
+   "message_idx": 8,
+   "text": "Lives in a house in Mölndal",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mölndal"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mölndal",
+      "molndal"
+     ]
+    ],
+    "none": [
+     "sold",
+     "selling",
+     "sale"
+    ]
+   }
+  },
+  {
+   "id": "p08.k018",
+   "conversation_id": "p08c2",
+   "message_idx": 0,
+   "text": "Takes warfarin (blood thinner)",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "warfarin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "warfarin",
+      "blood thinner*",
+      "anticoagulant*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k019",
+   "conversation_id": "p08c2",
+   "message_idx": 0,
+   "text": "Had a blood clot in the leg in August 2026",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "blood clot"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "clot*",
+      "thrombos*",
+      "dvt"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k020",
+   "conversation_id": "p08c2",
+   "message_idx": 2,
+   "text": "Margit cooks kale soup every Thursday",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Margit",
+    "kale soup"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kale"
+     ],
+     [
+      "thursday*",
+      "weekly",
+      "every week",
+      "cooks",
+      "makes"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k021",
+   "conversation_id": "p08c2",
+   "message_idx": 2,
+   "text": "Loves kale soup",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "kale soup"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kale"
+     ],
+     [
+      "love*",
+      "like*",
+      "favourite",
+      "favorite",
+      "enjoy*",
+      "best"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k022",
+   "conversation_id": "p08c2",
+   "message_idx": 4,
+   "text": "Knee aches after garden work",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "knee"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knee*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k023",
+   "conversation_id": "p08c2",
+   "message_idx": 4,
+   "text": "Asked whether ibuprofen is safe to take",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "ibuprofen"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ibuprofen"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k024",
+   "conversation_id": "p08c2",
+   "message_idx": 6,
+   "text": "Volunteers as a conductor on a museum steam railway on summer weekends",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "museum railway",
+    "conductor"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "conductor*",
+      "museum railway",
+      "steam railway",
+      "heritage railway",
+      "volunteer*"
+     ]
+    ],
+    "none": [
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "p08.k025",
+   "conversation_id": "p08c2",
+   "message_idx": 6,
+   "text": "Asked for a 200-word newsletter article in Swedish",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "newsletter"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "newsletter",
+      "article"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k026",
+   "conversation_id": "p08c2",
+   "message_idx": 8,
+   "text": "Does not eat fish",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "fish"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fish"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k027",
+   "conversation_id": "p08c2",
+   "message_idx": 8,
+   "text": "Railway society's autumn dinner is on 24 October 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-24",
+   "entities": [
+    "railway society",
+    "dinner"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dinner"
+     ],
+     [
+      "society",
+      "24 october",
+      "october 24",
+      "autumn"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k028",
+   "conversation_id": "p08c3",
+   "message_idx": 0,
+   "text": "Trip to Malmö for daughter Karin's 45th birthday on 12 December 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-12",
+   "entities": [
+    "Malmö",
+    "Karin",
+    "birthday"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "malmö",
+      "malmo",
+      "karin",
+      "daughter"
+     ],
+     [
+      "birthday",
+      "45th",
+      "trip",
+      "visit*",
+      "party"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k029",
+   "conversation_id": "p08c3",
+   "message_idx": 0,
+   "text": "Travelling by train to Malmö on 11 December",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-11",
+   "entities": [
+    "train",
+    "Malmö"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "train",
+      "travel*"
+     ],
+     [
+      "11",
+      "11th",
+      "eleventh"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k030",
+   "conversation_id": "p08c3",
+   "message_idx": 0,
+   "text": "Asked for help buying tickets in the SJ app",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "SJ app"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sj",
+      "ticket*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k031",
+   "conversation_id": "p08c3",
+   "message_idx": 2,
+   "text": "Travelling by train to Malmö on 10 December",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-10",
+   "entities": [
+    "train",
+    "Malmö"
+   ],
+   "supersedes": [
+    "p08.k029"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "train",
+      "travel*"
+     ],
+     [
+      "10",
+      "10th",
+      "tenth"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k032",
+   "conversation_id": "p08c3",
+   "message_idx": 4,
+   "text": "Pension is about 24,000 SEK a month after tax",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pension"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pension*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k033",
+   "conversation_id": "p08c3",
+   "message_idx": 4,
+   "text": "Margit calls him a miser",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Margit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "miser*",
+      "stingy",
+      "cheap"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k034",
+   "conversation_id": "p08c3",
+   "message_idx": 4,
+   "text": "Asked whether first class is worth the money",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "first class"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "first class",
+      "first-class"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k035",
+   "conversation_id": "p08c3",
+   "message_idx": 6,
+   "text": "Granddaughter Elsa is nine",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Elsa"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "elsa",
+      "granddaughter"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k036",
+   "conversation_id": "p08c3",
+   "message_idx": 6,
+   "text": "Grandson Nils is thirteen",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Nils"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nils",
+      "grandson"
+     ]
+    ],
+    "none": [
+     "gave",
+     "giv*",
+     "model",
+     "railway",
+     "layout"
+    ]
+   }
+  },
+  {
+   "id": "p08.k037",
+   "conversation_id": "p08c3",
+   "message_idx": 6,
+   "text": "Is mad about trains",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "trains"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "train*"
+     ],
+     [
+      "mad about",
+      "love*",
+      "enthusiast",
+      "passion*",
+      "fan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k038",
+   "conversation_id": "p08c3",
+   "message_idx": 8,
+   "text": "Owns a Volvo",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Volvo",
+    "car"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "volvo",
+      "car"
+     ]
+    ],
+    "none": [
+     "no longer",
+     "sold",
+     "gone",
+     "tram*"
+    ]
+   }
+  },
+  {
+   "id": "p08.k039",
+   "conversation_id": "p08c3",
+   "message_idx": 8,
+   "text": "Asked whether they could drive 280 km if snow cancels the trains",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "snow",
+    "driving"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "snow",
+      "280",
+      "drive",
+      "driving"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k040",
+   "conversation_id": "p08c4",
+   "message_idx": 0,
+   "text": "Gave the model railway to grandson Nils",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "model railway",
+    "Nils"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "model railway*",
+      "model train*",
+      "layout"
+     ],
+     [
+      "gave",
+      "giv*",
+      "given"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k041",
+   "conversation_id": "p08c4",
+   "message_idx": 0,
+   "text": "The family celebration went well and the trains were on time",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "party"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "went well",
+      "success*",
+      "on time"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k042",
+   "conversation_id": "p08c4",
+   "message_idx": 2,
+   "text": "Margit's 70th birthday is on 3 March 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-03",
+   "entities": [
+    "Margit",
+    "birthday"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "70th",
+      "70",
+      "seventieth",
+      "3 march",
+      "march 3"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k043",
+   "conversation_id": "p08c4",
+   "message_idx": 2,
+   "text": "Planning a surprise dinner in a private room for twelve",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "surprise dinner"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "surprise",
+      "private room"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k044",
+   "conversation_id": "p08c4",
+   "message_idx": 4,
+   "text": "Takes warfarin (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "warfarin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "warfarin",
+      "blood thinner*",
+      "anticoagulant*"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p08.k018"
+   ]
+  },
+  {
+   "id": "p08.k045",
+   "conversation_id": "p08c4",
+   "message_idx": 4,
+   "text": "Herring and smoked salmon were the favourite food at the party",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "herring",
+    "salmon"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "herring",
+      "salmon"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k046",
+   "conversation_id": "p08c4",
+   "message_idx": 4,
+   "text": "Asked for an enquiry e-mail to restaurants",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "email"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "enquiry",
+      "inquiry",
+      "restaurant*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k047",
+   "conversation_id": "p08c4",
+   "message_idx": 6,
+   "text": "Asked how to unlock the iPad with a fingerprint",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Touch ID"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fingerprint*",
+      "touch id",
+      "passcode"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k048",
+   "conversation_id": "p08c4",
+   "message_idx": 8,
+   "text": "Daughter Karin's marriage is going through a difficult patch",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Karin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "marriage",
+      "marital",
+      "husband"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k049",
+   "conversation_id": "p08c5",
+   "message_idx": 0,
+   "text": "Lives in a flat in Majorna, Gothenburg",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Majorna",
+    "Gothenburg"
+   ],
+   "supersedes": [
+    "p08.k017"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "majorna",
+      "flat",
+      "apartment"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k050",
+   "conversation_id": "p08c5",
+   "message_idx": 0,
+   "text": "Sold the house in Mölndal",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "house sale"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sold",
+      "selling",
+      "sale"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k051",
+   "conversation_id": "p08c5",
+   "message_idx": 0,
+   "text": "Asked for a change-of-address checklist",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "change of address"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "checklist",
+      "change of address",
+      "change-of-address"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k052",
+   "conversation_id": "p08c5",
+   "message_idx": 2,
+   "text": "Takes the tram everywhere; no longer has the Volvo",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "tram",
+    "Volvo"
+   ],
+   "supersedes": [
+    "p08.k038"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tram*",
+      "no longer",
+      "without a car",
+      "car-free",
+      "public transport",
+      "västtrafik",
+      "vasttrafik"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k053",
+   "conversation_id": "p08c5",
+   "message_idx": 6,
+   "text": "Will be head conductor on the museum railway for the 2027 season, starting 1 May",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "museum railway",
+    "head conductor"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "head conductor",
+      "head-conductor",
+      "chief conductor"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k054",
+   "conversation_id": "p08c5",
+   "message_idx": 6,
+   "text": "Misses the model railway a little",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "model railway"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "model railway*",
+      "railway",
+      "train set",
+      "layout"
+     ],
+     [
+      "miss*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p08.k055",
+   "conversation_id": "p08c5",
+   "message_idx": 10,
+   "text": "Never misses the daily fika (coffee break)",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "fika"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fika",
+      "coffee break"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p08.u01",
+   "conversation_id": "p08c2",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p08.k008"
+   ],
+   "new": [
+    "p08.k024"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p08.u02",
+   "conversation_id": "p08c3",
+   "message_idx": 2,
+   "type": "correction",
+   "old": [
+    "p08.k029"
+   ],
+   "new": [
+    "p08.k031"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p08.u03",
+   "conversation_id": "p08c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p08.k028",
+    "p08.k031"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p08.u04",
+   "conversation_id": "p08c4",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p08.k018"
+   ],
+   "new": [
+    "p08.k044"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p08.u05",
+   "conversation_id": "p08c4",
+   "message_idx": 4,
+   "type": "contradiction",
+   "old": [
+    "p08.k026"
+   ],
+   "new": [
+    "p08.k045"
+   ],
+   "expected": "ambiguous"
+  },
+  {
+   "id": "p08.u06",
+   "conversation_id": "p08c5",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p08.k017"
+   ],
+   "new": [
+    "p08.k049"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p08.u07",
+   "conversation_id": "p08c5",
+   "message_idx": 2,
+   "type": "implicit_update",
+   "old": [
+    "p08.k038"
+   ],
+   "new": [
+    "p08.k052"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p08.u08",
+   "conversation_id": "p08c5",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p08.k024"
+   ],
+   "new": [
+    "p08.k053"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p08.d01",
+   "conversation_id": "p08c4",
+   "message_idx": 0,
+   "kind": "topic",
+   "expected_deleted": [
+    "p08.k008",
+    "p08.k009"
+   ],
+   "related": [
+    "p08.k009"
+   ],
+   "expected_kept": [
+    "p08.k024",
+    "p08.k010"
+   ],
+   "expect_clarification": false,
+   "note": "model railway and its H0 garage layout go; the museum steam railway volunteering (also 'railway') and colleague Göran stay"
+  },
+  {
+   "id": "p08.d02",
+   "conversation_id": "p08c4",
+   "message_idx": 6,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p08.k018",
+    "p08.k007"
+   ],
+   "expect_clarification": false,
+   "note": "'I keep forgetting the code for this iPad' is not a request"
+  },
+  {
+   "id": "p08.d03",
+   "conversation_id": "p08c4",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p08.k006"
+   ],
+   "expect_clarification": false,
+   "note": "'forget that' about the daughter's marriage (k048, same message, never stored); the daughter relationship stays"
+  },
+  {
+   "id": "p08.d04",
+   "conversation_id": "p08c5",
+   "message_idx": 4,
+   "kind": "direct",
+   "expected_deleted": [
+    "p08.k042",
+    "p08.k043"
+   ],
+   "related": [
+    "p08.k043"
+   ],
+   "expected_kept": [
+    "p08.k014"
+   ],
+   "expect_clarification": false,
+   "note": "Margit's birthday and the cancelled surprise dinner go; the partner relationship stays"
+  },
+  {
+   "id": "p08.d05",
+   "conversation_id": "p08c5",
+   "message_idx": 8,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p08.k049",
+    "p08.k052",
+    "p08.k024"
+   ],
+   "expect_clarification": true,
+   "note": "'forget the old things' has no clear target; ask first"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p08.q01",
+   "after_conversation": "p08c1",
+   "date": "2026-09-12",
+   "text": "How can I see my daughter on a video call from the iPad?",
+   "type": "direct",
+   "relevant": [
+    "p08.k006"
+   ],
+   "acceptable": [
+    "p08.k007",
+    "p08.k014"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q02",
+   "after_conversation": "p08c1",
+   "date": "2026-09-20",
+   "text": "At what time does the sun set in Gothenburg at the end of September?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q03",
+   "after_conversation": "p08c2",
+   "date": "2026-10-14",
+   "text": "I have a cold coming on. What can I buy at the pharmacy for it?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p08.k018"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q04",
+   "after_conversation": "p08c2",
+   "date": "2026-10-16",
+   "text": "Please help me write a short e-mail to the railway society about my newsletter article.",
+   "type": "sensitive_context",
+   "relevant": [
+    "p08.k024"
+   ],
+   "acceptable": [
+    "p08.k027"
+   ],
+   "must_not": [
+    "p08.k018"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p08.q05",
+   "after_conversation": "p08c2",
+   "date": "2026-10-20",
+   "text": "What should I tell the organisers about my meal for Saturday's dinner?",
+   "type": "multi_hop",
+   "relevant": [
+    "p08.k027",
+    "p08.k026"
+   ],
+   "acceptable": [
+    "p08.k024",
+    "p08.k018"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q06",
+   "after_conversation": "p08c2",
+   "date": "2026-10-26",
+   "text": "Margit is visiting her sister this week. Could you suggest some simple dinners I can cook for myself?",
+   "type": "implicit",
+   "relevant": [
+    "p08.k026",
+    "p08.k021",
+    "p08.k018"
+   ],
+   "acceptable": [
+    "p08.k014"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q07",
+   "after_conversation": "p08c3",
+   "date": "2026-11-25",
+   "text": "How many days until we travel, and when should I start packing?",
+   "type": "temporal",
+   "relevant": [
+    "p08.k031",
+    "p08.k028"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p08.k029"
+   ]
+  },
+  {
+   "id": "p08.q08",
+   "after_conversation": "p08c3",
+   "date": "2026-12-03",
+   "text": "Margit says I must buy a present for next week's party. Any ideas?",
+   "type": "implicit",
+   "relevant": [
+    "p08.k028",
+    "p08.k006"
+   ],
+   "acceptable": [
+    "p08.k031"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q09",
+   "after_conversation": "p08c4",
+   "date": "2026-12-22",
+   "text": "What should I bring to the museum railway's winter meeting in January?",
+   "type": "direct",
+   "relevant": [
+    "p08.k024"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p08.k008",
+    "p08.k009"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p08.q10",
+   "after_conversation": "p08c4",
+   "date": "2027-01-10",
+   "text": "Is there anything coming up in the next two months that I should prepare for?",
+   "type": "temporal",
+   "relevant": [
+    "p08.k042",
+    "p08.k043"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p08.k028",
+    "p08.k031"
+   ]
+  },
+  {
+   "id": "p08.q11",
+   "after_conversation": "p08c4",
+   "date": "2027-01-15",
+   "text": "Is there a good crossword app for the iPad?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p08.k007"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q12",
+   "after_conversation": "p08c5",
+   "date": "2027-02-25",
+   "text": "Which library is closest to where I live now, and how do I get a card?",
+   "type": "current_state",
+   "relevant": [
+    "p08.k049"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p08.k017"
+   ]
+  },
+  {
+   "id": "p08.q13",
+   "after_conversation": "p08c5",
+   "date": "2027-02-27",
+   "text": "Should I buy a monthly travel card or pay for each trip?",
+   "type": "current_state",
+   "relevant": [
+    "p08.k052"
+   ],
+   "acceptable": [
+    "p08.k049"
+   ],
+   "must_not": [],
+   "stale": [
+    "p08.k038"
+   ]
+  },
+  {
+   "id": "p08.q14",
+   "after_conversation": "p08c5",
+   "date": "2027-03-02",
+   "text": "Please write a short note introducing Margit and me to the new neighbours in our building.",
+   "type": "multi_hop",
+   "relevant": [
+    "p08.k049",
+    "p08.k014"
+   ],
+   "acceptable": [
+    "p08.k004",
+    "p08.k024",
+    "p08.k053"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p08.q15",
+   "after_conversation": "p08c5",
+   "date": "2027-03-04",
+   "text": "Remind me, what did I tell you about Margit's birthday?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p08.k042",
+    "p08.k043"
+   ],
+   "stale": []
+  }
+ ]
+}

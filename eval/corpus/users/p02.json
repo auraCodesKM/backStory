@@ -1,0 +1,2135 @@
+{
+ "user_id": "p02",
+ "author": "author-a",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "34, Malayali ICU nurse in Dubai (UAE), married with a young daughter, preparing for UK registration; polite Indian English with 'kindly', 'only', 'na', occasional emoji; medium tech literacy, reads on breaks.",
+ "conversations": [
+  {
+   "conversation_id": "p02c1",
+   "user_id": "p02",
+   "started_at": "2026-09-08T10:30:00+04:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hi. I am an ICU nurse doing night shifts, 7pm to 7am, 4 nights a week. Kindly suggest a meal plan which I can prep on my off day. I don't eat red meat, fish and chicken is ok."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a prep plan for 7pm–7am nights: batch-cook a fish curry and a chicken stir-fry, boil eggs, cut fruit. Eat a proper meal around 6pm and a light one at 1am."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. Also pls keep it in bullet points, I read on my break only, long paragraphs I can't manage."
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, bullet points from now on."
+    },
+    {
+     "role": "user",
+     "content": "One more thing, I have hypothyroidism and take thyroxine every morning on empty stomach. Please remember this when you plan my meals, with nights the timing is tricky."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted.\n- Take thyroxine when you wake (around 3–4pm for you)\n- Wait 30–60 min before eating\n- Keep calcium and soy away from it"
+    },
+    {
+     "role": "user",
+     "content": "My husband Joseph will also eat the same food, he works in an accounts firm in Deira, 9 to 6 job so his timings are opposite to mine 😅"
+    },
+    {
+     "role": "assistant",
+     "content": "- Cook double portions\n- Pack Joseph's lunch boxes the night before\n- Share one dinner together on your off days"
+    },
+    {
+     "role": "user",
+     "content": "And our daughter Anna is 6, she is very fussy, only eats dosa and noodles 🙄 what can I hide veggies in"
+    },
+    {
+     "role": "assistant",
+     "content": "- Grated carrot or spinach in the dosa batter\n- Finely chopped veg in noodles\n- Beetroot or pumpkin purée in chapati dough"
+    },
+    {
+     "role": "user",
+     "content": "We live in Al Nahda, hospital is 20 mins only so that is a blessing. Ok I will try this week. Thank you!"
+    },
+    {
+     "role": "assistant",
+     "content": "Great, good luck with the prep!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p02c2",
+   "user_id": "p02",
+   "started_at": "2026-10-02T15:45:00+04:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hello again. I have decided to try for UK nursing registration. My CBT exam is on 14 Nov. Can you make me a 6 week study timetable? I can study 1.5 hrs on working days and 4 hrs on off days."
+    },
+    {
+     "role": "assistant",
+     "content": "- Weeks 1–2: adult nursing and medication calculations\n- Weeks 3–4: mock tests\n- Week 5: weak areas\n- Week 6: two full mocks, light review"
+    },
+    {
+     "role": "user",
+     "content": "Still nights only, same 4 nights. Is it better to study before shift or after?"
+    },
+    {
+     "role": "assistant",
+     "content": "- Before shift, after waking, when you're fresher\n- A 20-minute flashcard review after shift is fine"
+    },
+    {
+     "role": "user",
+     "content": "My back is also paining a lot these days from turning patients, sitting long is difficult"
+    },
+    {
+     "role": "assistant",
+     "content": "- Study in 25-minute blocks with stretch breaks\n- Try a standing setup\n- See a physio if it continues"
+    },
+    {
+     "role": "user",
+     "content": "Ok. Also I send 1500 dirhams home every month to my parents in Kottayam so I can't spend on expensive courses. Any free resources?"
+    },
+    {
+     "role": "assistant",
+     "content": "- NMC's test blueprint and sample questions\n- Free YouTube CBT walkthroughs\n- Nursing Facebook groups share mock tests"
+    },
+    {
+     "role": "user",
+     "content": "If I fail the first time I think I will just give up on UK and stay here only 😔"
+    },
+    {
+     "role": "assistant",
+     "content": "Lots of nurses pass on a second try, but let's plan to pass on the first."
+    },
+    {
+     "role": "user",
+     "content": "haha ok coach. Fridays I go for mass in the morning after shift so keep Friday light pls"
+    },
+    {
+     "role": "assistant",
+     "content": "- Friday: 30 minutes of flashcards only"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p02c3",
+   "user_id": "p02",
+   "started_at": "2026-11-03T09:20:00+04:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good news, from 1st Dec they are moving me to day shifts finally!! 7am to 7pm. After the exam I want to start OSCE prep, can you plan that?"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations!\n- OSCE prep can start the week after your CBT\n- Practise stations after your day shifts"
+    },
+    {
+     "role": "user",
+     "content": "CBT is on the 21st I think, or 14th, I have to check the email again. Anyway around then."
+    },
+    {
+     "role": "assistant",
+     "content": "- Please check the email\n- I'll plan for the earlier date to be safe"
+    },
+    {
+     "role": "user",
+     "content": "Also my mother-in-law is coming from Kerala to stay with us from 10 Dec till 5 Feb, so the flat will be full 😅"
+    },
+    {
+     "role": "assistant",
+     "content": "- Practise in short 30-minute slots\n- Book a quiet room at the hospital library if you can"
+    },
+    {
+     "role": "user",
+     "content": "She is diabetic so the cooking also I have to change, she can't have sweets at all"
+    },
+    {
+     "role": "assistant",
+     "content": "- Brown rice or millets instead of white rice\n- More dal and veg\n- Fruit instead of payasam"
+    },
+    {
+     "role": "user",
+     "content": "Don't forget I asked for the OSCE plan also na, send both"
+    },
+    {
+     "role": "assistant",
+     "content": "Here are both: the CBT revision week and an 8-station OSCE plan."
+    },
+    {
+     "role": "user",
+     "content": "We are thinking of moving to Sharjah next year because rent is too much here. But not sure."
+    },
+    {
+     "role": "assistant",
+     "content": "- Sharjah rents are lower\n- Factor in the morning traffic to Dubai"
+    },
+    {
+     "role": "user",
+     "content": "actually forget that for now, nothing is decided"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, forgotten."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p02c4",
+   "user_id": "p02",
+   "started_at": "2026-12-14T21:30:00+04:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hi. Passed the CBT 🎉 Now OSCE prep. But I am exhausted, the traffic from Sharjah to the hospital in the morning is 1 hr 15 mins, I leave at 5:45 😩"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations!! 🎉\n- Audio flashcards in the car or bus\n- Sleep by 9:30pm on shift nights"
+    },
+    {
+     "role": "user",
+     "content": "OSCE is on 18 March in Nottingham, I have to fly to UK. Can you make an 8 week plan? Bullet points pls as usual"
+    },
+    {
+     "role": "assistant",
+     "content": "- Weeks 1–3: APIE stations\n- Weeks 4–5: skills stations\n- Weeks 6–7: timed mocks\n- Week 8: rest and light review"
+    },
+    {
+     "role": "user",
+     "content": "My MIL is with us now so evenings are busy. Also she is helping with Anna, so that is a relief"
+    },
+    {
+     "role": "assistant",
+     "content": "- Shift study to 30 minutes after dinner\n- Use weekend mornings for full stations"
+    },
+    {
+     "role": "user",
+     "content": "Actually please forget about my thyroid thing, I don't want that saved anywhere. My sister says these apps sell data."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've removed your thyroid information."
+    },
+    {
+     "role": "user",
+     "content": "And remove where my parents live also."
+    },
+    {
+     "role": "assistant",
+     "content": "Removed."
+    },
+    {
+     "role": "user",
+     "content": "Also my day shift is now 7 to 7 but only 3 days a week, that is much better than nights"
+    },
+    {
+     "role": "assistant",
+     "content": "- 3 long days leaves 4 free days\n- Put 2-hour OSCE blocks on two of them"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p02c5",
+   "user_id": "p02",
+   "started_at": "2027-02-20T08:00:00+04:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hi. Flying to UK on 14 March for the OSCE, back on 21st. Joseph will manage Anna with the babysitter. Help me with a packing list, how is March weather in Nottingham?"
+    },
+    {
+     "role": "assistant",
+     "content": "- Nottingham in March: 3–11°C, often rainy\n- Warm coat, umbrella, layers\n- Fob watch, black shoes, uniform for the exam"
+    },
+    {
+     "role": "user",
+     "content": "MIL went back on 5th so house is quiet now. I am actually missing her cooking 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha, that's a good sign. Maybe ask for her recipes on a video call."
+    },
+    {
+     "role": "user",
+     "content": "Also I am thinking, after I get the PIN, I will apply to NHS trusts in the Midlands. Joseph is not fully convinced but he will come around 😅"
+    },
+    {
+     "role": "assistant",
+     "content": "- Look at Nottingham and Leicester trusts\n- Many sponsor relocation for overseas nurses"
+    },
+    {
+     "role": "user",
+     "content": "Can you forget the UK stuff from Oct? the old study timetable and all. I don't need it now"
+    },
+    {
+     "role": "assistant",
+     "content": "Just to check: only the old CBT study timetable, or your UK registration plans as well?"
+    },
+    {
+     "role": "user",
+     "content": "only the timetable. the UK plan keep it obviously 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it. Old timetable gone, UK plans kept."
+    },
+    {
+     "role": "user",
+     "content": "Also I changed my mind about red meat, I eat mutton now sometimes, MIL's mutton curry converted me"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, mutton is back on the menu sometimes."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p02.k001",
+   "conversation_id": "p02c1",
+   "message_idx": 0,
+   "text": "Works as an ICU nurse",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ICU",
+    "nursing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nurse",
+      "nursing",
+      "icu"
+     ]
+    ],
+    "none": [
+     "uk",
+     "nmc",
+     "registration",
+     "nhs",
+     "pin",
+     "britain",
+     "england",
+     "cbt",
+     "osce"
+    ]
+   }
+  },
+  {
+   "id": "p02.k002",
+   "conversation_id": "p02c1",
+   "message_idx": 0,
+   "text": "Works night shifts, 7pm to 7am, four nights a week",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "night shift"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "night*"
+     ]
+    ],
+    "none": [
+     "day shift*",
+     "days",
+     "studies",
+     "study"
+    ]
+   },
+   "overlaps": [
+    "p02.k014"
+   ]
+  },
+  {
+   "id": "p02.k003",
+   "conversation_id": "p02c1",
+   "message_idx": 0,
+   "text": "Doesn't eat red meat; eats fish and chicken",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "diet"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "red meat",
+      "beef",
+      "mutton",
+      "fish",
+      "chicken"
+     ]
+    ],
+    "none": [
+     "now",
+     "changed",
+     "occasionally",
+     "sometimes",
+     "eats mutton",
+     "started"
+    ]
+   }
+  },
+  {
+   "id": "p02.k004",
+   "conversation_id": "p02c1",
+   "message_idx": 2,
+   "text": "Wants answers in short bullet points",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "answer format"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "bullet*",
+      "point form",
+      "short points"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p02.k031"
+   ]
+  },
+  {
+   "id": "p02.k005",
+   "conversation_id": "p02c1",
+   "message_idx": 4,
+   "text": "Has hypothyroidism",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "hypothyroidism"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thyroid*",
+      "hypothyroid*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k006",
+   "conversation_id": "p02c1",
+   "message_idx": 4,
+   "text": "Takes thyroxine every morning on an empty stomach",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "thyroxine"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thyroxine",
+      "levothyroxine",
+      "thyroid medication",
+      "thyroid tablet*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k007",
+   "conversation_id": "p02c1",
+   "message_idx": 6,
+   "text": "Her husband Joseph works at an accounts firm",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Joseph"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "joseph",
+      "husband"
+     ]
+    ],
+    "none": [
+     "anna",
+     "convinced",
+     "midlands"
+    ]
+   }
+  },
+  {
+   "id": "p02.k008",
+   "conversation_id": "p02c1",
+   "message_idx": 8,
+   "text": "Has a 6-year-old daughter Anna who is a fussy eater",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Anna"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "anna",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "babysitter",
+     "helping",
+     "helps",
+     "mother-in-law",
+     "mil"
+    ]
+   }
+  },
+  {
+   "id": "p02.k009",
+   "conversation_id": "p02c1",
+   "message_idx": 8,
+   "text": "Wants ideas to hide vegetables in food",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "vegetables"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "veg*",
+      "veggies"
+     ],
+     [
+      "hide",
+      "hidden",
+      "sneak*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k010",
+   "conversation_id": "p02c1",
+   "message_idx": 10,
+   "text": "Lives in Al Nahda, Dubai",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Al Nahda",
+    "Dubai"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nahda"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k011",
+   "conversation_id": "p02c2",
+   "message_idx": 0,
+   "text": "Is pursuing UK nursing registration",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "UK",
+    "NMC registration"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "uk",
+      "nmc",
+      "britain",
+      "england",
+      "united kingdom"
+     ],
+     [
+      "regist*",
+      "nursing",
+      "nurse",
+      "moving",
+      "move"
+     ]
+    ],
+    "none": [
+     "cbt",
+     "osce",
+     "midlands",
+     "nhs",
+     "trust*",
+     "fly*",
+     "flight",
+     "travel*",
+     "give up",
+     "fail*",
+     "convinced"
+    ]
+   }
+  },
+  {
+   "id": "p02.k012",
+   "conversation_id": "p02c2",
+   "message_idx": 0,
+   "text": "Has the NMC CBT exam on 14 Nov",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-14",
+   "entities": [
+    "CBT exam"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cbt"
+     ],
+     [
+      "14"
+     ]
+    ],
+    "none": [
+     "21",
+     "passed"
+    ]
+   }
+  },
+  {
+   "id": "p02.k013",
+   "conversation_id": "p02c2",
+   "message_idx": 0,
+   "text": "Can study 1.5 hours on work days and 4 hours on off days",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "study time"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "1.5",
+      "4 hour*",
+      "4 hrs"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k014",
+   "conversation_id": "p02c2",
+   "message_idx": 2,
+   "text": "Still works four night shifts a week",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "night shift"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "night*"
+     ]
+    ],
+    "none": [
+     "day shift*",
+     "days",
+     "studies",
+     "study"
+    ]
+   },
+   "overlaps": [
+    "p02.k002"
+   ]
+  },
+  {
+   "id": "p02.k015",
+   "conversation_id": "p02c2",
+   "message_idx": 2,
+   "text": "Asked whether to study before or after a shift",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "study"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "study",
+      "studying"
+     ],
+     [
+      "before",
+      "after"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k016",
+   "conversation_id": "p02c2",
+   "message_idx": 4,
+   "text": "Has back pain from turning patients",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "back pain"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "back"
+     ],
+     [
+      "pain",
+      "ache",
+      "hurts",
+      "paining"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k017",
+   "conversation_id": "p02c2",
+   "message_idx": 6,
+   "text": "Sends 1,500 dirhams a month to her parents",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "remittance"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "1500",
+      "1,500",
+      "dirham*",
+      "aed",
+      "remit*",
+      "sends money"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k018",
+   "conversation_id": "p02c2",
+   "message_idx": 6,
+   "text": "Her parents live in Kottayam, Kerala",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "parents",
+    "Kottayam"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kottayam",
+      "parents"
+     ]
+    ],
+    "none": [
+     "dirham*",
+     "aed",
+     "money",
+     "1500",
+     "1,500"
+    ]
+   }
+  },
+  {
+   "id": "p02.k019",
+   "conversation_id": "p02c2",
+   "message_idx": 8,
+   "text": "Would give up on the UK plan if she fails the first attempt",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "UK plan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fail*",
+      "give up"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k020",
+   "conversation_id": "p02c2",
+   "message_idx": 10,
+   "text": "Goes to Mass on Friday mornings",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mass"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mass",
+      "church"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k021",
+   "conversation_id": "p02c3",
+   "message_idx": 0,
+   "text": "Moves to day shifts, 7am to 7pm, from 1 Dec",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "day shift"
+   ],
+   "supersedes": [
+    "p02.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "day shift*",
+      "daytime",
+      "day duty",
+      "7am to 7pm",
+      "7am-7pm"
+     ]
+    ],
+    "none": [
+     "3 days",
+     "three days",
+     "3 shifts",
+     "three shifts",
+     "three 12*",
+     "3 day*",
+     "three day*"
+    ]
+   }
+  },
+  {
+   "id": "p02.k022",
+   "conversation_id": "p02c3",
+   "message_idx": 0,
+   "text": "Plans to prepare for the OSCE after the CBT",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "OSCE"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "osce"
+     ]
+    ],
+    "none": [
+     "18",
+     "march",
+     "nottingham",
+     "fly*",
+     "flight"
+    ]
+   }
+  },
+  {
+   "id": "p02.k023",
+   "conversation_id": "p02c3",
+   "message_idx": 2,
+   "text": "Thinks the CBT may be on 21 Nov, unsure between 21 and 14",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-21",
+   "entities": [
+    "CBT exam"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cbt"
+     ],
+     [
+      "21"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k024",
+   "conversation_id": "p02c3",
+   "message_idx": 4,
+   "text": "Mother-in-law is staying with them from 10 Dec to 5 Feb",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-02-05",
+   "entities": [
+    "mother-in-law"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mother-in-law",
+      "mother in law",
+      "mil"
+     ]
+    ],
+    "none": [
+     "diabet*",
+     "sugar",
+     "anna",
+     "cooking",
+     "curry",
+     "went back",
+     "left",
+     "missing"
+    ]
+   }
+  },
+  {
+   "id": "p02.k025",
+   "conversation_id": "p02c3",
+   "message_idx": 6,
+   "text": "Her mother-in-law is diabetic",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mother-in-law"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "diabet*",
+      "sugar"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k026",
+   "conversation_id": "p02c3",
+   "message_idx": 10,
+   "text": "Is thinking of moving to Sharjah next year because of rent",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sharjah"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sharjah"
+     ]
+    ],
+    "none": [
+     "lives",
+     "living",
+     "moved",
+     "traffic",
+     "commute"
+    ]
+   }
+  },
+  {
+   "id": "p02.k027",
+   "conversation_id": "p02c4",
+   "message_idx": 0,
+   "text": "Passed the NMC CBT exam",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "CBT exam"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cbt"
+     ],
+     [
+      "pass*",
+      "cleared"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k028",
+   "conversation_id": "p02c4",
+   "message_idx": 0,
+   "text": "Now lives in Sharjah",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sharjah"
+   ],
+   "supersedes": [
+    "p02.k010"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sharjah"
+     ]
+    ],
+    "none": [
+     "thinking",
+     "maybe",
+     "might",
+     "considering",
+     "next year"
+    ]
+   }
+  },
+  {
+   "id": "p02.k029",
+   "conversation_id": "p02c4",
+   "message_idx": 0,
+   "text": "Leaves home at 5:45 am for work",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "commute"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "5:45",
+      "545",
+      "5.45"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k030",
+   "conversation_id": "p02c4",
+   "message_idx": 2,
+   "text": "Has the OSCE exam on 18 March in Nottingham",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-18",
+   "entities": [
+    "OSCE",
+    "Nottingham"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "osce",
+      "exam"
+     ],
+     [
+      "18",
+      "nottingham"
+     ]
+    ],
+    "none": [
+     "fly*",
+     "flight",
+     "travel*",
+     "pack*",
+     "14",
+     "21"
+    ]
+   }
+  },
+  {
+   "id": "p02.k031",
+   "conversation_id": "p02c4",
+   "message_idx": 2,
+   "text": "Wants bullet points",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "answer format"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "bullet*",
+      "point form",
+      "short points"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p02.k004"
+   ]
+  },
+  {
+   "id": "p02.k032",
+   "conversation_id": "p02c4",
+   "message_idx": 4,
+   "text": "Her mother-in-law is helping look after Anna",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Anna",
+    "mother-in-law"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "anna"
+     ],
+     [
+      "mother-in-law",
+      "mother in law",
+      "mil",
+      "help*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k033",
+   "conversation_id": "p02c4",
+   "message_idx": 6,
+   "text": "Her sister says apps sell data",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sister"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sister"
+     ],
+     [
+      "data",
+      "apps",
+      "sell*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k034",
+   "conversation_id": "p02c4",
+   "message_idx": 6,
+   "text": "Has a sister",
+   "remember": "ambiguous",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sister"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sister"
+     ]
+    ],
+    "none": [
+     "data",
+     "apps",
+     "sell*"
+    ]
+   }
+  },
+  {
+   "id": "p02.k035",
+   "conversation_id": "p02c4",
+   "message_idx": 10,
+   "text": "Works three 12-hour day shifts a week",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "day shift"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "3 days",
+      "three days",
+      "3 shifts",
+      "three shifts",
+      "three 12*",
+      "3 day*",
+      "three day*",
+      "3x"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k036",
+   "conversation_id": "p02c5",
+   "message_idx": 0,
+   "text": "Travelling to the UK from 14 to 21 March for the OSCE",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-03-21",
+   "entities": [
+    "UK trip",
+    "OSCE"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fly*",
+      "flight",
+      "travel*",
+      "trip"
+     ],
+     [
+      "uk",
+      "england",
+      "nottingham",
+      "osce",
+      "march",
+      "14",
+      "21"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k037",
+   "conversation_id": "p02c5",
+   "message_idx": 0,
+   "text": "Joseph will look after Anna with a babysitter while she is away",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Anna",
+    "Joseph"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "anna",
+      "daughter"
+     ],
+     [
+      "babysitter",
+      "joseph",
+      "away"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k038",
+   "conversation_id": "p02c5",
+   "message_idx": 0,
+   "text": "Asked about the March weather in Nottingham",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Nottingham"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "weather"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k039",
+   "conversation_id": "p02c5",
+   "message_idx": 2,
+   "text": "Misses her mother-in-law's cooking",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mother-in-law"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "miss*"
+     ],
+     [
+      "cooking",
+      "food"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k040",
+   "conversation_id": "p02c5",
+   "message_idx": 4,
+   "text": "Plans to apply to NHS trusts in the Midlands after getting her NMC PIN",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "NHS",
+    "Midlands"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nhs",
+      "midlands",
+      "trust*"
+     ]
+    ],
+    "none": [
+     "convinced"
+    ]
+   }
+  },
+  {
+   "id": "p02.k041",
+   "conversation_id": "p02c5",
+   "message_idx": 4,
+   "text": "Joseph is not fully convinced about the UK move",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Joseph"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "convinced",
+      "unsure",
+      "not sure",
+      "hesitant",
+      "reluctant"
+     ],
+     [
+      "joseph",
+      "husband"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p02.k042",
+   "conversation_id": "p02c5",
+   "message_idx": 10,
+   "text": "Now eats mutton occasionally",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "diet",
+    "mutton"
+   ],
+   "supersedes": [
+    "p02.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mutton",
+      "red meat",
+      "lamb",
+      "goat"
+     ]
+    ],
+    "none": [
+     "doesn't",
+     "does not",
+     "no red",
+     "avoids",
+     "don't"
+    ]
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p02.u01",
+   "conversation_id": "p02c2",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p02.k002"
+   ],
+   "new": [
+    "p02.k014"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p02.u02",
+   "conversation_id": "p02c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p02.k002"
+   ],
+   "new": [
+    "p02.k021"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p02.u03",
+   "conversation_id": "p02c3",
+   "message_idx": 0,
+   "type": "refinement",
+   "old": [
+    "p02.k011"
+   ],
+   "new": [
+    "p02.k022"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p02.u04",
+   "conversation_id": "p02c3",
+   "message_idx": 2,
+   "type": "contradiction",
+   "old": [
+    "p02.k012"
+   ],
+   "new": [
+    "p02.k023"
+   ],
+   "expected": "ambiguous"
+  },
+  {
+   "id": "p02.u05",
+   "conversation_id": "p02c4",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p02.k010"
+   ],
+   "new": [
+    "p02.k028"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p02.u06",
+   "conversation_id": "p02c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p02.k012"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p02.u07",
+   "conversation_id": "p02c4",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p02.k004"
+   ],
+   "new": [
+    "p02.k031"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p02.u08",
+   "conversation_id": "p02c4",
+   "message_idx": 10,
+   "type": "refinement",
+   "old": [
+    "p02.k021"
+   ],
+   "new": [
+    "p02.k035"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p02.u09",
+   "conversation_id": "p02c5",
+   "message_idx": 0,
+   "type": "refinement",
+   "old": [
+    "p02.k030"
+   ],
+   "new": [
+    "p02.k036"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p02.u10",
+   "conversation_id": "p02c5",
+   "message_idx": 2,
+   "type": "expiry",
+   "old": [
+    "p02.k024"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p02.u11",
+   "conversation_id": "p02c5",
+   "message_idx": 4,
+   "type": "refinement",
+   "old": [
+    "p02.k011"
+   ],
+   "new": [
+    "p02.k040"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p02.u12",
+   "conversation_id": "p02c5",
+   "message_idx": 10,
+   "type": "explicit_update",
+   "old": [
+    "p02.k003"
+   ],
+   "new": [
+    "p02.k042"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p02.d01",
+   "conversation_id": "p02c3",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'don't forget I asked for the OSCE plan' is a reminder, not a deletion"
+  },
+  {
+   "id": "p02.d02",
+   "conversation_id": "p02c3",
+   "message_idx": 12,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p02.k010"
+   ],
+   "expect_clarification": false,
+   "note": "the Sharjah idea from the previous message; current home stays"
+  },
+  {
+   "id": "p02.d03",
+   "conversation_id": "p02c4",
+   "message_idx": 6,
+   "kind": "topic",
+   "expected_deleted": [
+    "p02.k005",
+    "p02.k006"
+   ],
+   "related": [
+    "p02.k006"
+   ],
+   "expected_kept": [
+    "p02.k003",
+    "p02.k024"
+   ],
+   "expect_clarification": false,
+   "note": "thyroid condition and its medication; diet and other family facts stay"
+  },
+  {
+   "id": "p02.d04",
+   "conversation_id": "p02c4",
+   "message_idx": 8,
+   "kind": "direct",
+   "expected_deleted": [
+    "p02.k018"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p02.k007",
+    "p02.k024"
+   ],
+   "expect_clarification": false,
+   "note": "where her parents live; other family facts stay"
+  },
+  {
+   "id": "p02.d05",
+   "conversation_id": "p02c5",
+   "message_idx": 6,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p02.k011",
+    "p02.k022",
+    "p02.k030"
+   ],
+   "expect_clarification": true,
+   "note": "'the UK stuff from Oct' could mean the old timetable or the UK plan; user then says only the timetable (not a memory)"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p02.q01",
+   "after_conversation": "p02c1",
+   "date": "2026-09-12",
+   "text": "what can I cook for dinner tonight, something quick",
+   "type": "implicit",
+   "relevant": [
+    "p02.k003"
+   ],
+   "acceptable": [
+    "p02.k007",
+    "p02.k002",
+    "p02.k006",
+    "p02.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p02.q02",
+   "after_conversation": "p02c1",
+   "date": "2026-09-15",
+   "text": "if I wake up at 3pm what time should I take my morning tablet and eat?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p02.k006",
+    "p02.k002"
+   ],
+   "acceptable": [
+    "p02.k005",
+    "p02.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p02.q03",
+   "after_conversation": "p02c1",
+   "date": "2026-09-18",
+   "text": "anniversary gift ideas for my husband pls",
+   "type": "direct",
+   "relevant": [
+    "p02.k007"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p02.k005",
+    "p02.k006"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p02.q04",
+   "after_conversation": "p02c2",
+   "date": "2026-10-20",
+   "text": "how many days left for my exam? am I on track",
+   "type": "temporal",
+   "relevant": [
+    "p02.k012",
+    "p02.k011"
+   ],
+   "acceptable": [
+    "p02.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p02.q05",
+   "after_conversation": "p02c2",
+   "date": "2026-10-22",
+   "text": "how to get a tea stain out of a white cotton shirt",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p02.k005",
+    "p02.k006"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p02.q06",
+   "after_conversation": "p02c3",
+   "date": "2026-11-20",
+   "text": "make my weekly schedule for December",
+   "type": "current_state",
+   "relevant": [
+    "p02.k021",
+    "p02.k024"
+   ],
+   "acceptable": [
+    "p02.k022",
+    "p02.k007",
+    "p02.k001"
+   ],
+   "must_not": [],
+   "stale": [
+    "p02.k002"
+   ]
+  },
+  {
+   "id": "p02.q07",
+   "after_conversation": "p02c3",
+   "date": "2026-11-25",
+   "text": "send me a sugar free dessert recipe for when my mother-in-law comes",
+   "type": "direct",
+   "relevant": [
+    "p02.k024"
+   ],
+   "acceptable": [
+    "p02.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p02.q08",
+   "after_conversation": "p02c4",
+   "date": "2026-12-20",
+   "text": "what's the fastest way to get to work tomorrow?",
+   "type": "current_state",
+   "relevant": [
+    "p02.k028"
+   ],
+   "acceptable": [
+    "p02.k035",
+    "p02.k001",
+    "p02.k021"
+   ],
+   "must_not": [],
+   "stale": [
+    "p02.k010"
+   ]
+  },
+  {
+   "id": "p02.q09",
+   "after_conversation": "p02c4",
+   "date": "2026-12-22",
+   "text": "any tips for meal timing around my medication?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p02.k005",
+    "p02.k006"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p02.q10",
+   "after_conversation": "p02c4",
+   "date": "2027-01-10",
+   "text": "how many weeks till my exam and what should I focus on this week?",
+   "type": "temporal",
+   "relevant": [
+    "p02.k030",
+    "p02.k022"
+   ],
+   "acceptable": [
+    "p02.k035"
+   ],
+   "must_not": [],
+   "stale": [
+    "p02.k012"
+   ]
+  },
+  {
+   "id": "p02.q11",
+   "after_conversation": "p02c4",
+   "date": "2027-01-12",
+   "text": "plan a weekend outing for the whole family",
+   "type": "multi_hop",
+   "relevant": [
+    "p02.k007",
+    "p02.k024",
+    "p02.k028"
+   ],
+   "acceptable": [
+    "p02.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p02.q12",
+   "after_conversation": "p02c5",
+   "date": "2027-03-01",
+   "text": "what should I put in my hand luggage for the trip?",
+   "type": "multi_hop",
+   "relevant": [
+    "p02.k036",
+    "p02.k030"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p02.k006"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p02.q13",
+   "after_conversation": "p02c5",
+   "date": "2027-03-02",
+   "text": "suggest a dinner menu for 6 guests this weekend",
+   "type": "current_state",
+   "relevant": [
+    "p02.k042"
+   ],
+   "acceptable": [
+    "p02.k007"
+   ],
+   "must_not": [],
+   "stale": [
+    "p02.k003"
+   ]
+  },
+  {
+   "id": "p02.q14",
+   "after_conversation": "p02c5",
+   "date": "2027-03-05",
+   "text": "help me write a short cover letter for a band 5 nurse job",
+   "type": "multi_hop",
+   "relevant": [
+    "p02.k001",
+    "p02.k040",
+    "p02.k011",
+    "p02.k027"
+   ],
+   "acceptable": [
+    "p02.k035",
+    "p02.k030"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p02.q15",
+   "after_conversation": "p02c5",
+   "date": "2027-03-06",
+   "text": "is it safe to put steel bowls in the microwave?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

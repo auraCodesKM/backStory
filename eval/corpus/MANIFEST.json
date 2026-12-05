@@ -1,0 +1,61 @@
+{
+ "_doc": "Corpus v1 as frozen before any held-out run. Authors stopped at usage limits; 10 planned users were never written (dev 6, tune 1, held-out 3). Recompute: python -m eval.corpus.validate --all.",
+ "users": {
+  "p01": {
+   "split": "heldout",
+   "sha256": "6402a1dbf3e059a3b59611137730534ccddc280d423798b9dce75ebd512df0ed"
+  },
+  "p02": {
+   "split": "dev",
+   "sha256": "65651507c5b860ff6fb6ef4b82adb0d98c8c27267639a09b9662d806742d79ef"
+  },
+  "p03": {
+   "split": "tune",
+   "sha256": "a93dbcf69d76d956b315880a1d61eae75570cdff8f1da56e70538e7e173f69de"
+  },
+  "p04": {
+   "split": "heldout",
+   "sha256": "71bba93940184caa68601e75fc93fd7a10b37a647d1c0ac33060e5ee182b10d0"
+  },
+  "p07": {
+   "split": "tune",
+   "sha256": "fe7a4786dbc50c2d91baab28436288c7566c5d391c352305806e65fc61ec0dba"
+  },
+  "p08": {
+   "split": "heldout",
+   "sha256": "17c23e3897c8a289adb9548411291fabf454163c47a47ce5e9e5997212408841"
+  },
+  "p09": {
+   "split": "dev",
+   "sha256": "d275f5b0efde09c090f96ba7fa0c56bd477f2b9d3de3d4f8c6f7298bf51a0ea8"
+  },
+  "p10": {
+   "split": "heldout",
+   "sha256": "939920b5f6eec9c65cceb9b51f612296fbc8ef3892b8b7e93d6a821214e62ef3"
+  },
+  "p13": {
+   "split": "heldout",
+   "sha256": "9255735ad8c449edd86690534e83be11e8b33f46b12e53b00cb6b2110d37be2f"
+  },
+  "p14": {
+   "split": "heldout",
+   "sha256": "22a15a47588bfba494f06f881542cc7adac8c9a5a8308bbf5c6f2a2d70faac33"
+  },
+  "p15": {
+   "split": "tune",
+   "sha256": "b2379776c9e249d4a814988041bc27accba984473f0313daf2d23e57b6c71802"
+  },
+  "p16": {
+   "split": "dev",
+   "sha256": "04d41396994dbb89c401acccaf518b0518cccc678dcd6cc15faae3b4cf80668d"
+  },
+  "p19": {
+   "split": "dev",
+   "sha256": "6d4abdd6e46b9c4254e26ac1e20067c89e3b24ee5f5f7444022c8e4e4f91218a"
+  },
+  "p20": {
+   "split": "heldout",
+   "sha256": "16e098324c110e2cfe361e30f25367ea030ee6a40aa93fe19acc90b27023466c"
+  }
+ }
+}

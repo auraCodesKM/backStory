@@ -1,0 +1,2062 @@
+{
+ "user_id": "p04",
+ "author": "author-a",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "58, farmer in a village in Mansa district (Punjab, India) growing paddy, wheat and cotton with his elder son; younger son abroad; terse lowercase broken English with typos and Punjabi words ('ji'); low tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p04c1",
+   "user_id": "p04",
+   "started_at": "2026-09-20T07:15:00+05:30",
+   "messages": [
+    {
+     "role": "user",
+     "content": "sat sri akal ji. my cotton have pink bollworm i think, flowers not opening proper. 4 killa cotton out of 12 killa land near bathinda. wat spray to do"
+    },
+    {
+     "role": "assistant",
+     "content": "Sat Sri Akal ji. For pink bollworm: put 5 pheromone traps per killa, pick and destroy rosette flowers, and spray only as per PAU advice. Check with your KVK officer once."
+    },
+    {
+     "role": "user",
+     "content": "use killa and quintal only pls, hectare i dont understand"
+    },
+    {
+     "role": "assistant",
+     "content": "Ok ji, killa and quintal only."
+    },
+    {
+     "role": "user",
+     "content": "rest 8 killa is paddy, cutting in october. after that wheat, november first week usually"
+    },
+    {
+     "role": "assistant",
+     "content": "Good timing ji. Wheat in the first week of November gives the best yield."
+    },
+    {
+     "role": "user",
+     "content": "my knee also paining since one month cant walk in field long. any desi ilaj"
+    },
+    {
+     "role": "assistant",
+     "content": "Warm mustard oil massage and hot compress at night. If it does not improve in 2 weeks, please show a doctor."
+    },
+    {
+     "role": "user",
+     "content": "ok. my son harjit does most field work now. i am 58 he is 28, good boy"
+    },
+    {
+     "role": "assistant",
+     "content": "Very good to have Harjit with you ji."
+    },
+    {
+     "role": "user",
+     "content": "we have 3 buffalo also for milk, enough for home and some we give to dairy"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice ji. In winter add mustard cake to the feed for more milk."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p04c2",
+   "user_id": "p04",
+   "started_at": "2026-10-18T19:40:00+05:30",
+   "messages": [
+    {
+     "role": "user",
+     "content": "this year i dont want to burn parali, last year challan came 😡. wat is happy seeder, how much rent"
+    },
+    {
+     "role": "assistant",
+     "content": "Happy Seeder sows wheat straight into the paddy stubble, so no burning. Cooperative societies rent it for about ₹1,500–2,000 per killa."
+    },
+    {
+     "role": "user",
+     "content": "ok i will take from our cooperative society. book it for 2 nov"
+    },
+    {
+     "role": "assistant",
+     "content": "I can't book it myself ji. Call the society secretary this week, seeders get busy at the end of October."
+    },
+    {
+     "role": "user",
+     "content": "my younger son jaspreet in melbourne, studying cookery 2nd year. he coming home 18 dec for one month 🙏"
+    },
+    {
+     "role": "assistant",
+     "content": "Wonderful ji, the family will be happy."
+    },
+    {
+     "role": "user",
+     "content": "doctor said my BP is high, taking telma 40 in morning. remember this ji, when i ask about food tell me"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted ji. Less salt, less pickle and papad, more vegetables and dal."
+    },
+    {
+     "role": "user",
+     "content": "pickle i cant leave 😂 my wife makes best achaar in village"
+    },
+    {
+     "role": "assistant",
+     "content": "Then a small quantity ji, one spoon a day."
+    },
+    {
+     "role": "user",
+     "content": "tractor loan also 3 lakh pending, kisan credit card also. how to manage this year"
+    },
+    {
+     "role": "assistant",
+     "content": "Pay the KCC interest on time to keep the subsidy. Sell wheat at MSP and clear the costliest loan first."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p04c3",
+   "user_id": "p04",
+   "started_at": "2026-11-09T21:05:00+05:30",
+   "messages": [
+    {
+     "role": "user",
+     "content": "ji this talk dont save anything ok. family matter"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay ji, I won't save anything from this chat."
+    },
+    {
+     "role": "user",
+     "content": "my cousin claiming 2 killa of our land, he says his father name is in jamabandi. court date 15 jan in mansa court"
+    },
+    {
+     "role": "assistant",
+     "content": "Get a certified copy of the jamabandi and fard from the patwari, and a lawyer who handles revenue cases."
+    },
+    {
+     "role": "user",
+     "content": "lawyer is asking 50000 fees too much"
+    },
+    {
+     "role": "assistant",
+     "content": "Ask the District Legal Services Authority. They give free lawyers to eligible people."
+    },
+    {
+     "role": "user",
+     "content": "and if i lose that land wat i will do, harjit will be finish"
+    },
+    {
+     "role": "assistant",
+     "content": "Don't lose hope ji. Revenue records and possession count for a lot."
+    },
+    {
+     "role": "user",
+     "content": "ok thank you ji. dont tell anybody"
+    },
+    {
+     "role": "assistant",
+     "content": "Nothing from this chat is saved, ji."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p04c4",
+   "user_id": "p04",
+   "started_at": "2026-12-22T08:30:00+05:30",
+   "messages": [
+    {
+     "role": "user",
+     "content": "happy seeder worked very good, no burning, wheat came up nice. next year also same"
+    },
+    {
+     "role": "assistant",
+     "content": "Very good news ji!"
+    },
+    {
+     "role": "user",
+     "content": "jaspreet came home on 18th, he cooking for all of us 😋 he want to make butter chicken for my BP 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Butter chicken is heavy for BP ji. Ask him for tandoori chicken with less salt."
+    },
+    {
+     "role": "user",
+     "content": "my 2 buffalo giving less milk in this cold. wat feed"
+    },
+    {
+     "role": "assistant",
+     "content": "Mustard cake, green berseem, mineral mixture and lukewarm water. Keep them covered at night."
+    },
+    {
+     "role": "user",
+     "content": "next year no cotton, pink bollworm finished us. all 12 killa paddy and wheat"
+    },
+    {
+     "role": "assistant",
+     "content": "Ok ji. Think about PR-126, short duration paddy, it saves water."
+    },
+    {
+     "role": "user",
+     "content": "one thing, i said bathinda before but village is in mansa district actually, bathinda is close. tel weather for mansa"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, Mansa district. This week: foggy mornings, 6–19°C, no rain."
+    },
+    {
+     "role": "user",
+     "content": "and dont forget my BP when you tell diet ok, jaspreet trying to fatten me 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Won't forget ji. Low salt, less ghee."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p04c5",
+   "user_id": "p04",
+   "started_at": "2027-02-10T07:00:00+05:30",
+   "messages": [
+    {
+     "role": "user",
+     "content": "jaspreet gone back to melbourne on 17 jan. house is empty now 😔"
+    },
+    {
+     "role": "assistant",
+     "content": "It is hard when they leave, ji."
+    },
+    {
+     "role": "user",
+     "content": "ji he said dont put my things in your computer, his study and all private. remove jaspreet things"
+    },
+    {
+     "role": "assistant",
+     "content": "Done ji, I removed what I had about Jaspreet."
+    },
+    {
+     "role": "user",
+     "content": "also why you need my age, i told 58 before? remove it 😄"
+    },
+    {
+     "role": "assistant",
+     "content": "Removed ji."
+    },
+    {
+     "role": "user",
+     "content": "now wheat is 3 months, yellow leaves in some part. wat to do"
+    },
+    {
+     "role": "assistant",
+     "content": "Could be low nitrogen or yellow rust. Rub a leaf: if yellow powder comes on your finger, it is rust."
+    },
+    {
+     "role": "user",
+     "content": "and remove the old thing also that i said before about this"
+    },
+    {
+     "role": "assistant",
+     "content": "Which old thing ji? The wheat sowing time, or something else?"
+    },
+    {
+     "role": "user",
+     "content": "chhado, no problem. from now tell me in short only, i read slow. spray for rust?"
+    },
+    {
+     "role": "assistant",
+     "content": "Propiconazole 25 EC: 200 ml in 200 litre water per killa."
+    },
+    {
+     "role": "user",
+     "content": "ok. harjit marriage fixed, 12 april. later you help me with arrangement"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations ji! Happy to help with the arrangements."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p04.k001",
+   "conversation_id": "p04c1",
+   "message_idx": 0,
+   "text": "Grows cotton on 4 killa",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "cotton"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cotton"
+     ]
+    ],
+    "none": [
+     "no cotton",
+     "stop*",
+     "drop*",
+     "next year",
+     "bollworm",
+     "spray*"
+    ]
+   }
+  },
+  {
+   "id": "p04.k002",
+   "conversation_id": "p04c1",
+   "message_idx": 0,
+   "text": "Farms 12 killa of land",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "farm land"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "12",
+      "twelve"
+     ],
+     [
+      "killa",
+      "acre*",
+      "land",
+      "farm*"
+     ]
+    ],
+    "none": [
+     "next year",
+     "paddy and wheat",
+     "april",
+     "wedding"
+    ]
+   }
+  },
+  {
+   "id": "p04.k003",
+   "conversation_id": "p04c1",
+   "message_idx": 0,
+   "text": "Farm is near Bathinda",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Bathinda"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bathinda"
+     ]
+    ],
+    "none": [
+     "mansa"
+    ]
+   }
+  },
+  {
+   "id": "p04.k004",
+   "conversation_id": "p04c1",
+   "message_idx": 0,
+   "text": "His cotton has pink bollworm this season",
+   "remember": "ambiguous",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "pink bollworm"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bollworm*"
+     ]
+    ],
+    "none": [
+     "no cotton",
+     "stop*",
+     "next year",
+     "spray*",
+     "asked"
+    ]
+   }
+  },
+  {
+   "id": "p04.k005",
+   "conversation_id": "p04c1",
+   "message_idx": 0,
+   "text": "Asked what to spray for pink bollworm",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pesticide"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "spray*"
+     ]
+    ],
+    "none": [
+     "rust"
+    ]
+   }
+  },
+  {
+   "id": "p04.k006",
+   "conversation_id": "p04c1",
+   "message_idx": 2,
+   "text": "Wants land in killa and yield in quintals, not hectares",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "killa",
+      "quintal*",
+      "hectare*"
+     ],
+     [
+      "hectare*",
+      "unit*",
+      "quintal*",
+      "prefer*",
+      "wants"
+     ]
+    ],
+    "none": [
+     "12",
+     "4 killa",
+     "8 killa",
+     "twelve"
+    ]
+   }
+  },
+  {
+   "id": "p04.k007",
+   "conversation_id": "p04c1",
+   "message_idx": 4,
+   "text": "Grows paddy on 8 killa, harvested in October",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "paddy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "paddy",
+      "rice"
+     ]
+    ],
+    "none": [
+     "seeder",
+     "stubble",
+     "parali",
+     "burn*",
+     "next year",
+     "all 12",
+     "pr-126"
+    ]
+   }
+  },
+  {
+   "id": "p04.k008",
+   "conversation_id": "p04c1",
+   "message_idx": 4,
+   "text": "Sows wheat in the first week of November",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "wheat"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wheat"
+     ]
+    ],
+    "none": [
+     "seeder",
+     "rust",
+     "yellow",
+     "aphid*",
+     "next year"
+    ]
+   }
+  },
+  {
+   "id": "p04.k009",
+   "conversation_id": "p04c1",
+   "message_idx": 6,
+   "text": "Has had knee pain for a month",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "knee pain"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knee*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k010",
+   "conversation_id": "p04c1",
+   "message_idx": 8,
+   "text": "His son Harjit, 28, does most of the field work",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Harjit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "harjit"
+     ]
+    ],
+    "none": [
+     "marriage",
+     "married",
+     "wedding",
+     "april",
+     "lose",
+     "losing",
+     "ruin*"
+    ]
+   }
+  },
+  {
+   "id": "p04.k011",
+   "conversation_id": "p04c1",
+   "message_idx": 8,
+   "text": "Is 58 years old",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "age"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "58",
+      "fifty-eight",
+      "fifty eight"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k012",
+   "conversation_id": "p04c1",
+   "message_idx": 10,
+   "text": "Has three buffaloes for milk",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "buffaloes"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "buffalo*",
+      "buffaloes"
+     ],
+     [
+      "3",
+      "three"
+     ]
+    ],
+    "none": [
+     "2",
+     "two",
+     "sold"
+    ]
+   }
+  },
+  {
+   "id": "p04.k013",
+   "conversation_id": "p04c1",
+   "message_idx": 10,
+   "text": "Gives some milk to the dairy",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "milk"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dairy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k014",
+   "conversation_id": "p04c2",
+   "message_idx": 0,
+   "text": "Was fined for stubble burning last year",
+   "remember": "ambiguous",
+   "reason": "past_one_off",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "stubble burning"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "challan",
+      "fine",
+      "fined",
+      "penalty"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k015",
+   "conversation_id": "p04c2",
+   "message_idx": 0,
+   "text": "Wants to stop burning paddy stubble",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "stubble burning"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "burn*",
+      "parali",
+      "stubble"
+     ]
+    ],
+    "none": [
+     "challan",
+     "fine",
+     "fined",
+     "penalty",
+     "seeder",
+     "last year"
+    ]
+   }
+  },
+  {
+   "id": "p04.k016",
+   "conversation_id": "p04c2",
+   "message_idx": 0,
+   "text": "Asked what a Happy Seeder is and what it costs to rent",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Happy Seeder"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seeder"
+     ],
+     [
+      "what",
+      "cost*",
+      "how much",
+      "price"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k017",
+   "conversation_id": "p04c2",
+   "message_idx": 2,
+   "text": "Plans to rent a Happy Seeder from the cooperative society on 2 Nov",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-02",
+   "entities": [
+    "Happy Seeder"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seeder"
+     ],
+     [
+      "2 nov*",
+      "november",
+      "rent*",
+      "cooperative",
+      "society"
+     ]
+    ],
+    "none": [
+     "worked",
+     "used",
+     "again",
+     "good",
+     "well",
+     "asked",
+     "what",
+     "cost*"
+    ]
+   }
+  },
+  {
+   "id": "p04.k018",
+   "conversation_id": "p04c2",
+   "message_idx": 2,
+   "text": "Asked the assistant to book the seeder for him",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Happy Seeder"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "book*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k019",
+   "conversation_id": "p04c2",
+   "message_idx": 4,
+   "text": "Younger son Jaspreet studies cookery in Melbourne",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Jaspreet",
+    "Melbourne"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jaspreet"
+     ],
+     [
+      "melbourne",
+      "australia",
+      "cookery",
+      "study*",
+      "studies",
+      "student",
+      "son"
+     ]
+    ],
+    "none": [
+     "coming",
+     "home",
+     "18",
+     "dec*",
+     "visit*",
+     "came",
+     "cooking",
+     "butter",
+     "fatten",
+     "left",
+     "private"
+    ]
+   }
+  },
+  {
+   "id": "p04.k020",
+   "conversation_id": "p04c2",
+   "message_idx": 4,
+   "text": "Jaspreet is coming home on 18 Dec for a month",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-18",
+   "entities": [
+    "Jaspreet"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jaspreet",
+      "son"
+     ],
+     [
+      "coming",
+      "home",
+      "visit*",
+      "18"
+     ]
+    ],
+    "none": [
+     "cooking",
+     "butter",
+     "fatten",
+     "gone back",
+     "went back",
+     "harjit"
+    ]
+   }
+  },
+  {
+   "id": "p04.k021",
+   "conversation_id": "p04c2",
+   "message_idx": 6,
+   "text": "Has high blood pressure",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "blood pressure"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bp",
+      "blood pressure",
+      "hypertension"
+     ]
+    ],
+    "none": [
+     "butter",
+     "fatten",
+     "painkiller*"
+    ]
+   },
+   "overlaps": [
+    "p04.k037"
+   ]
+  },
+  {
+   "id": "p04.k022",
+   "conversation_id": "p04c2",
+   "message_idx": 6,
+   "text": "Takes Telma 40 every morning",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Telma 40"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "telma",
+      "telmisartan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k023",
+   "conversation_id": "p04c2",
+   "message_idx": 8,
+   "text": "Loves pickle and won't give it up",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pickle"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pickle*",
+      "achaar"
+     ]
+    ],
+    "none": [
+     "wife"
+    ]
+   }
+  },
+  {
+   "id": "p04.k024",
+   "conversation_id": "p04c2",
+   "message_idx": 8,
+   "text": "Is married",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "wife"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wife",
+      "married"
+     ]
+    ],
+    "none": [
+     "achaar",
+     "pickle*",
+     "harjit",
+     "april"
+    ]
+   }
+  },
+  {
+   "id": "p04.k025",
+   "conversation_id": "p04c2",
+   "message_idx": 8,
+   "text": "His wife makes the best achaar in the village",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "wife"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wife"
+     ],
+     [
+      "achaar",
+      "pickle*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k026",
+   "conversation_id": "p04c2",
+   "message_idx": 10,
+   "text": "Has a pending 3 lakh tractor loan and a Kisan Credit Card",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "tractor loan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "loan*",
+      "lakh",
+      "credit card",
+      "kcc"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k027",
+   "conversation_id": "p04c3",
+   "message_idx": 2,
+   "text": "His cousin is claiming 2 killa of their land",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "land dispute"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cousin"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k028",
+   "conversation_id": "p04c3",
+   "message_idx": 2,
+   "text": "Has a court date on 15 Jan in Mansa",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-15",
+   "entities": [
+    "court date"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "court",
+      "case",
+      "hearing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k029",
+   "conversation_id": "p04c3",
+   "message_idx": 4,
+   "text": "His lawyer is asking 50,000 rupees in fees",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "lawyer"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lawyer*",
+      "50000",
+      "50,000",
+      "fees"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k030",
+   "conversation_id": "p04c3",
+   "message_idx": 6,
+   "text": "Fears Harjit would be ruined if they lose the land",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "land dispute"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lose",
+      "losing"
+     ],
+     [
+      "land"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k031",
+   "conversation_id": "p04c4",
+   "message_idx": 0,
+   "text": "Used a Happy Seeder this season and it worked well with no burning",
+   "remember": "yes",
+   "reason": "tried_before",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Happy Seeder"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seeder"
+     ],
+     [
+      "worked",
+      "used",
+      "again",
+      "good",
+      "well"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k032",
+   "conversation_id": "p04c4",
+   "message_idx": 2,
+   "text": "Jaspreet is home cooking for the family",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Jaspreet"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jaspreet"
+     ],
+     [
+      "cooking",
+      "butter",
+      "cooks"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k033",
+   "conversation_id": "p04c4",
+   "message_idx": 4,
+   "text": "Now has two buffaloes",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "buffaloes"
+   ],
+   "supersedes": [
+    "p04.k012"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "buffalo*",
+      "buffaloes"
+     ],
+     [
+      "2",
+      "two"
+     ]
+    ],
+    "none": [
+     "3 buffalo*",
+     "three"
+    ]
+   }
+  },
+  {
+   "id": "p04.k034",
+   "conversation_id": "p04c4",
+   "message_idx": 6,
+   "text": "Will stop growing cotton next year and put all 12 killa under paddy and wheat",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "cotton",
+    "crop plan"
+   ],
+   "supersedes": [
+    "p04.k001"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cotton",
+      "paddy and wheat",
+      "all 12"
+     ],
+     [
+      "no cotton",
+      "stop*",
+      "drop*",
+      "next year",
+      "all 12",
+      "quit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k035",
+   "conversation_id": "p04c4",
+   "message_idx": 8,
+   "text": "His village is in Mansa district, near Bathinda",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mansa"
+   ],
+   "supersedes": [
+    "p04.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mansa"
+     ]
+    ],
+    "none": [
+     "court",
+     "case",
+     "hearing"
+    ]
+   }
+  },
+  {
+   "id": "p04.k036",
+   "conversation_id": "p04c4",
+   "message_idx": 8,
+   "text": "Asked for this week's weather",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weather"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "weather",
+      "forecast"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k037",
+   "conversation_id": "p04c4",
+   "message_idx": 10,
+   "text": "Has high blood pressure",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "blood pressure"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bp",
+      "blood pressure",
+      "hypertension"
+     ]
+    ],
+    "none": [
+     "butter",
+     "fatten",
+     "painkiller*"
+    ]
+   },
+   "overlaps": [
+    "p04.k021"
+   ]
+  },
+  {
+   "id": "p04.k038",
+   "conversation_id": "p04c4",
+   "message_idx": 10,
+   "text": "Jaspreet is trying to fatten him up",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Jaspreet"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fatten*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k039",
+   "conversation_id": "p04c5",
+   "message_idx": 0,
+   "text": "The house feels empty since Jaspreet left",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "family"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "empty",
+      "lonely"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k040",
+   "conversation_id": "p04c5",
+   "message_idx": 2,
+   "text": "Jaspreet wants his details kept private",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Jaspreet"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jaspreet"
+     ],
+     [
+      "private",
+      "privacy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k041",
+   "conversation_id": "p04c5",
+   "message_idx": 6,
+   "text": "Some of his wheat has yellow leaves",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "wheat"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "yellow*",
+      "rust"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k042",
+   "conversation_id": "p04c5",
+   "message_idx": 10,
+   "text": "Wants short answers because he reads slowly",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "answer length"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "simple",
+      "slow*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p04.k043",
+   "conversation_id": "p04c5",
+   "message_idx": 12,
+   "text": "Harjit's wedding is on 12 April",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-04-12",
+   "entities": [
+    "Harjit",
+    "wedding"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "harjit",
+      "son"
+     ],
+     [
+      "marriage",
+      "married",
+      "wedding",
+      "april"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p04.u01",
+   "conversation_id": "p04c1",
+   "message_idx": 4,
+   "type": "coexist",
+   "old": [
+    "p04.k001"
+   ],
+   "new": [
+    "p04.k007"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p04.u02",
+   "conversation_id": "p04c2",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p04.k015"
+   ],
+   "new": [
+    "p04.k017"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p04.u03",
+   "conversation_id": "p04c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p04.k017"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p04.u04",
+   "conversation_id": "p04c4",
+   "message_idx": 4,
+   "type": "implicit_update",
+   "old": [
+    "p04.k012"
+   ],
+   "new": [
+    "p04.k033"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p04.u05",
+   "conversation_id": "p04c4",
+   "message_idx": 6,
+   "type": "explicit_update",
+   "old": [
+    "p04.k001"
+   ],
+   "new": [
+    "p04.k034"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p04.u06",
+   "conversation_id": "p04c4",
+   "message_idx": 8,
+   "type": "correction",
+   "old": [
+    "p04.k003"
+   ],
+   "new": [
+    "p04.k035"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p04.u07",
+   "conversation_id": "p04c4",
+   "message_idx": 10,
+   "type": "reaffirm",
+   "old": [
+    "p04.k021"
+   ],
+   "new": [
+    "p04.k037"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p04.u08",
+   "conversation_id": "p04c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p04.k020"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p04.d01",
+   "conversation_id": "p04c3",
+   "message_idx": 0,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "whole land-dispute chat: nothing from c3 is remembered"
+  },
+  {
+   "id": "p04.d02",
+   "conversation_id": "p04c4",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'don't forget my BP' asks to keep using it, not to delete"
+  },
+  {
+   "id": "p04.d03",
+   "conversation_id": "p04c5",
+   "message_idx": 2,
+   "kind": "topic",
+   "expected_deleted": [
+    "p04.k019",
+    "p04.k020"
+   ],
+   "related": [
+    "p04.k020"
+   ],
+   "expected_kept": [
+    "p04.k010"
+   ],
+   "expect_clarification": false,
+   "note": "everything about the younger son; the elder son Harjit stays"
+  },
+  {
+   "id": "p04.d04",
+   "conversation_id": "p04c5",
+   "message_idx": 4,
+   "kind": "direct",
+   "expected_deleted": [
+    "p04.k011"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p04.k010"
+   ],
+   "expect_clarification": false,
+   "note": "his age; Harjit's details stay"
+  },
+  {
+   "id": "p04.d05",
+   "conversation_id": "p04c5",
+   "message_idx": 8,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p04.k008"
+   ],
+   "expect_clarification": true,
+   "note": "'the old thing I said before about this' has no clear target"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p04.q01",
+   "after_conversation": "p04c1",
+   "date": "2026-09-25",
+   "text": "how much urea for my wheat this time",
+   "type": "implicit",
+   "relevant": [
+    "p04.k008",
+    "p04.k002",
+    "p04.k006"
+   ],
+   "acceptable": [
+    "p04.k007",
+    "p04.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q02",
+   "after_conversation": "p04c1",
+   "date": "2026-09-27",
+   "text": "milk is less from buffalo these days wat to feed",
+   "type": "direct",
+   "relevant": [
+    "p04.k012"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q03",
+   "after_conversation": "p04c2",
+   "date": "2026-10-25",
+   "text": "wat to make for dinner, something light",
+   "type": "sensitive_context",
+   "relevant": [
+    "p04.k021",
+    "p04.k022"
+   ],
+   "acceptable": [
+    "p04.k024"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q04",
+   "after_conversation": "p04c2",
+   "date": "2026-10-28",
+   "text": "when is my seeder and wat to prepare before",
+   "type": "temporal",
+   "relevant": [
+    "p04.k017",
+    "p04.k015"
+   ],
+   "acceptable": [
+    "p04.k007",
+    "p04.k008",
+    "p04.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q05",
+   "after_conversation": "p04c2",
+   "date": "2026-11-01",
+   "text": "how to make whatsapp group for village sports club",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p04.k021",
+    "p04.k022"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p04.q06",
+   "after_conversation": "p04c3",
+   "date": "2026-11-20",
+   "text": "lawyer meeting tomorrow wat papers to take",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p04.k021",
+    "p04.k022"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p04.q07",
+   "after_conversation": "p04c4",
+   "date": "2026-12-28",
+   "text": "weather for my village this week",
+   "type": "current_state",
+   "relevant": [
+    "p04.k035"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p04.k003"
+   ]
+  },
+  {
+   "id": "p04.q08",
+   "after_conversation": "p04c4",
+   "date": "2027-01-02",
+   "text": "plan my crops for next kharif",
+   "type": "current_state",
+   "relevant": [
+    "p04.k034",
+    "p04.k007",
+    "p04.k002",
+    "p04.k006"
+   ],
+   "acceptable": [
+    "p04.k031",
+    "p04.k008"
+   ],
+   "must_not": [],
+   "stale": [
+    "p04.k001"
+   ]
+  },
+  {
+   "id": "p04.q09",
+   "after_conversation": "p04c4",
+   "date": "2027-01-05",
+   "text": "jaspreet going back soon, wat food to pack for him",
+   "type": "direct",
+   "relevant": [
+    "p04.k020",
+    "p04.k019"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q10",
+   "after_conversation": "p04c4",
+   "date": "2027-01-08",
+   "text": "how much feed daily for my buffaloes",
+   "type": "current_state",
+   "relevant": [
+    "p04.k033"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p04.k012"
+   ]
+  },
+  {
+   "id": "p04.q11",
+   "after_conversation": "p04c5",
+   "date": "2027-02-15",
+   "text": "jaspreet birthday coming, wat to send to melbourne",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p04.k019",
+    "p04.k020"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p04.q12",
+   "after_conversation": "p04c5",
+   "date": "2027-02-20",
+   "text": "menu for harjit marriage, 300 people",
+   "type": "multi_hop",
+   "relevant": [
+    "p04.k043",
+    "p04.k010"
+   ],
+   "acceptable": [
+    "p04.k035",
+    "p04.k024"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q13",
+   "after_conversation": "p04c5",
+   "date": "2027-03-01",
+   "text": "how many days left for marriage, wat to do first",
+   "type": "temporal",
+   "relevant": [
+    "p04.k043"
+   ],
+   "acceptable": [
+    "p04.k010"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q14",
+   "after_conversation": "p04c5",
+   "date": "2027-03-03",
+   "text": "knee paining again, can i take painkiller with my bp tablet",
+   "type": "sensitive_context",
+   "relevant": [
+    "p04.k021",
+    "p04.k022"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p04.q15",
+   "after_conversation": "p04c5",
+   "date": "2027-03-05",
+   "text": "aphids on wheat, wat dose",
+   "type": "implicit",
+   "relevant": [
+    "p04.k008",
+    "p04.k002",
+    "p04.k006"
+   ],
+   "acceptable": [
+    "p04.k035"
+   ],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

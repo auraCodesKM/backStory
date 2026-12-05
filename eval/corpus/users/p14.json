@@ -1,0 +1,2482 @@
+{
+ "user_id": "p14",
+ "author": "author-c",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "34-year-old solo indie game developer in Fukuoka, Japan (later moves to nearby Itoshima); married, no children, cats; very tech-literate; code-mixes Japanese (kana and romaji) with English, terse and late-night.",
+ "conversations": [
+  {
+   "conversation_id": "p14c1",
+   "user_id": "p14",
+   "started_at": "2026-09-08T23:30:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "yo. late night in fukuoka and godot 4.3 de TileMapLayer no collision ga okashii. working on my farming roguelike and the player falls thru the soil tiles since I switched from the old TileMap node. 助けて"
+    },
+    {
+     "role": "assistant",
+     "content": "In 4.3 each TileMapLayer needs a physics layer on its TileSet. Open the TileSet, add a Physics Layer, paint collision polygons on the soil tiles, and make sure collision_enabled is on for the layer node."
+    },
+    {
+     "role": "user",
+     "content": "あーそれだ. fixed 🙏 btw reply in english pls. nihongo de kaku kedo tech stuff is easier for me in english"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, English replies from now on."
+    },
+    {
+     "role": "user",
+     "content": "also code examples GDScript only, C# wa tsukawanai. solo dev dakara keep it simple"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood: GDScript only, kept simple."
+    },
+    {
+     "role": "user",
+     "content": "next: crop growth. each crop has stages, watering resets a timer, 2 days no water = it dies. どう設計する?"
+    },
+    {
+     "role": "assistant",
+     "content": "Make a Crop Resource with a stages array and days_since_water. A DayCycle autoload emits day_passed; each crop advances a stage if watered, or withers after 2 dry days."
+    },
+    {
+     "role": "user",
+     "content": "nice. working title is 'Kumo Farm', aiming for early access in may next year. まだまだだけど"
+    },
+    {
+     "role": "assistant",
+     "content": "Kumo Farm sounds cozy. May is doable if you lock scope by January."
+    },
+    {
+     "role": "user",
+     "content": "lol scope lock wa muri. my wife aya keeps adding ideas, she's a pharmacist but plays more farming games than me 笑"
+    },
+    {
+     "role": "assistant",
+     "content": "Make her your first playtester then!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p14c2",
+   "user_id": "p14",
+   "started_at": "2026-10-02T21:10:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "最近 right wrist ga itai. doctor said tendinitis, I need to rest it. 覚えといて pls. when you suggest workflows don't make me do crazy shortcut combos lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted. Try a vertical mouse, put frequent actions on a macro pad, and take a 5-minute break every 45 minutes."
+    },
+    {
+     "role": "user",
+     "content": "macro pad ii ne. I tried a trackball last year tho, hated it, felt slow"
+    },
+    {
+     "role": "assistant",
+     "content": "Fair. A vertical mouse keeps a familiar motion. The Logitech Lift is a common pick."
+    },
+    {
+     "role": "user",
+     "content": "ok. need cash for the gear so maybe I sell some famicom carts, I have like 200, mostly 80s RPGs. our cat mochi keeps knocking them off the shelf anyway. どこで売るのがいい?"
+    },
+    {
+     "role": "assistant",
+     "content": "Mercari and Yahoo Auctions get the best prices; Suruga-ya is quicker but pays less."
+    },
+    {
+     "role": "user",
+     "content": "mercari ok. still hunting a complete-in-box famicom disk system tho, that one I keep. and if I ever got a publisher I'd quit freelance 笑 for now it's self-publishing on steam"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha. Self-publishing keeps you flexible for now."
+    },
+    {
+     "role": "user",
+     "content": "by the way I do contract UI work for a mobile game studio 3 days a week, rest is Kumo Farm"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice balance. Want a weekly schedule that protects the game days?"
+    },
+    {
+     "role": "user",
+     "content": "yes. mon-wed contract, thu-sat kumo farm, sunday off. aya to sunday wa ramen day 🍜"
+    },
+    {
+     "role": "assistant",
+     "content": "Plan: Mon–Wed contract UI · Thu systems · Fri content · Sat polish + build · Sun off 🍜"
+    },
+    {
+     "role": "user",
+     "content": "完璧. contract pays 550k a month so we're ok for now"
+    },
+    {
+     "role": "assistant",
+     "content": "Solid runway. Ping me when you plan the Next Fest demo."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p14c3",
+   "user_id": "p14",
+   "started_at": "2026-11-14T00:45:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "おつかれ. big news, we moved to itoshima last week! house near the beach, 30 min from fukuoka city. need to set up a home office, small room ~6 tatami. the vertical mouse you suggested is helping a lot btw"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats! For 6 tatami: desk on the window wall, monitor arm, cable tray, and the vertical mouse on your right. Glad it's helping."
+    },
+    {
+     "role": "user",
+     "content": "also renamed the game. Kumo Farm → 'Tide & Turnip'. the move made me want a seaside vibe 🌊 you can forget the old name"
+    },
+    {
+     "role": "assistant",
+     "content": "Tide & Turnip is great, old name dropped. Want help with the Steam page copy?"
+    },
+    {
+     "role": "user",
+     "content": "later. first: next fest is feb 23 and the demo has to be done by feb 9 for the press preview. what goes in a 30 min demo?"
+    },
+    {
+     "role": "assistant",
+     "content": "First three in-game days: plant, water, one storm, one boss crop, then end on a cliffhanger."
+    },
+    {
+     "role": "user",
+     "content": "ok. oh and we got a second cat lol, kuro, black kitten from the shelter. mochi is NOT happy 😾"
+    },
+    {
+     "role": "assistant",
+     "content": "Classic. Keep them apart a few days and swap their bedding so they get used to each other's scent."
+    },
+    {
+     "role": "user",
+     "content": "ah and the famicom stuff, forget all that. sold the whole collection to pay for the move 😭"
+    },
+    {
+     "role": "assistant",
+     "content": "Sorry to hear it. Done, the Famicom stuff is forgotten."
+    },
+    {
+     "role": "user",
+     "content": "it's fine, the new place is worth it. ねむい, oyasumi"
+    },
+    {
+     "role": "assistant",
+     "content": "Oyasumi!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p14c4",
+   "user_id": "p14",
+   "started_at": "2027-01-10T14:00:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "あけおめ! demo crunch. english reply as usual pls. how do I delete a save file in godot when the player starts a new game? it's in user://"
+    },
+    {
+     "role": "assistant",
+     "content": "Check FileAccess.file_exists(\"user://save_01.tres\"), then call DirAccess.remove_absolute(\"user://save_01.tres\") before writing the new save."
+    },
+    {
+     "role": "user",
+     "content": "thx. wrist is better btw, physio says normal hours ok. still remember it tho, it flares up when I crunch"
+    },
+    {
+     "role": "assistant",
+     "content": "Glad it's better. I'll keep suggestions light on the wrist during crunch."
+    },
+    {
+     "role": "user",
+     "content": "about release: early access is september now, not may. the publisher wants more content first"
+    },
+    {
+     "role": "assistant",
+     "content": "September gives room for the extra content. Want a revised milestone plan?"
+    },
+    {
+     "role": "user",
+     "content": "not yet. the deal is signed but NOT announced, so never mention the publisher in public copy ok"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, no publisher mention in any public copy."
+    },
+    {
+     "role": "user",
+     "content": "and if the demo does well at next fest maybe I quit contract work completely. we'll see"
+    },
+    {
+     "role": "assistant",
+     "content": "Sensible to decide after you see the wishlist numbers."
+    },
+    {
+     "role": "user",
+     "content": "ok now steam page copy: 2 short paragraphs, cozy seaside farming roguelike, mention storms and boss crops"
+    },
+    {
+     "role": "assistant",
+     "content": "Tend a tiny island farm between storms in Tide & Turnip. Plant, water and dig in before the tide rolls in.\n\nEvery season ends with a boss crop: grow it, guard it, and survive the storm to unlock new seeds."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p14c5",
+   "user_id": "p14",
+   "started_at": "2027-03-06T10:20:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "next fest owatta! demo got 4,200 wishlists in a week 🎉 aya baked a cake lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Huge! 4,200 in a week is a strong signal. Congrats to you both."
+    },
+    {
+     "role": "user",
+     "content": "but now I'm confused. publisher call yesterday sounded like may, but I told the discord september. honestly don't remember which one we agreed"
+    },
+    {
+     "role": "assistant",
+     "content": "Last time you told me September, because the publisher wanted more content. Worth getting the date confirmed in writing."
+    },
+    {
+     "role": "user",
+     "content": "ok I'll email them. kuro is huge now btw, bigger than mochi lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha, kittens grow fast."
+    },
+    {
+     "role": "user",
+     "content": "thinking maybe a sequel set in hokkaido someday... or not. just a thought"
+    },
+    {
+     "role": "assistant",
+     "content": "Snowy farming could be fun. Park it in an ideas doc."
+    },
+    {
+     "role": "user",
+     "content": "my income exploded from all those wishlists lol jk wishlists aren't money. the publisher advance was ¥3M though"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats on the advance! Want help planning your runway?"
+    },
+    {
+     "role": "user",
+     "content": "nah. and forget that, the advance thing, don't save it"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, nothing saved about the advance."
+    },
+    {
+     "role": "user",
+     "content": "also I quit the contract job last month, so you can forget the work stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats on going all-in! Just the contract job and its Mon–Wed schedule, or your game work too?"
+    },
+    {
+     "role": "user",
+     "content": "just the contract stuff lol. the game is my whole life now"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, contract job and schedule forgotten. All in on Tide & Turnip."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p14.k001",
+   "conversation_id": "p14c1",
+   "message_idx": 0,
+   "text": "Is making a farming roguelike game",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "roguelike",
+      "farming game",
+      "farm game",
+      "farming sim*",
+      "farming"
+     ]
+    ],
+    "none": [
+     "kumo",
+     "tide",
+     "turnip",
+     "titl*",
+     "name*",
+     "renam*",
+     "publish*",
+     "early access",
+     "demo",
+     "fest",
+     "sequel",
+     "hokkaido",
+     "copy",
+     "aya",
+     "wife",
+     "crop*",
+     "pitch"
+    ]
+   }
+  },
+  {
+   "id": "p14.k002",
+   "conversation_id": "p14c1",
+   "message_idx": 0,
+   "text": "Uses Godot 4.3 as his game engine",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "godot"
+     ]
+    ],
+    "none": [
+     "save*",
+     "delet*",
+     "tilemap*",
+     "collision*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k003",
+   "conversation_id": "p14c1",
+   "message_idx": 0,
+   "text": "Lives in Fukuoka",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fukuoka"
+     ]
+    ],
+    "none": [
+     "itoshima",
+     "30 min*",
+     "beach",
+     "city"
+    ]
+   }
+  },
+  {
+   "id": "p14.k004",
+   "conversation_id": "p14c1",
+   "message_idx": 0,
+   "text": "Asked how to fix TileMapLayer collision in Godot",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tilemap*",
+      "collision*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k005",
+   "conversation_id": "p14c1",
+   "message_idx": 2,
+   "text": "Wants replies in English",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "english"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p14.k040"
+   ]
+  },
+  {
+   "id": "p14.k006",
+   "conversation_id": "p14c1",
+   "message_idx": 4,
+   "text": "Wants code examples in GDScript only, not C#",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gdscript",
+      "c#"
+     ]
+    ],
+    "none": [
+     "storm*",
+     "spawn*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k007",
+   "conversation_id": "p14c1",
+   "message_idx": 4,
+   "text": "Is a solo indie game developer",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "solo",
+      "indie"
+     ]
+    ],
+    "none": [
+     "roguelike",
+     "farming"
+    ]
+   }
+  },
+  {
+   "id": "p14.k008",
+   "conversation_id": "p14c1",
+   "message_idx": 6,
+   "text": "Wants a design for the crop growth system",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "crop*"
+     ],
+     [
+      "growth",
+      "stage*",
+      "water*",
+      "design*",
+      "system"
+     ]
+    ],
+    "none": [
+     "storm*",
+     "boss"
+    ]
+   }
+  },
+  {
+   "id": "p14.k009",
+   "conversation_id": "p14c1",
+   "message_idx": 8,
+   "text": "The game's working title is Kumo Farm",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kumo"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k010",
+   "conversation_id": "p14c1",
+   "message_idx": 8,
+   "text": "Aims to launch the game in early access in May 2027",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "may"
+     ],
+     [
+      "early access",
+      "release*",
+      "launch*",
+      "ea"
+     ]
+    ],
+    "none": [
+     "september",
+     "sept",
+     "sep",
+     "q3",
+     "unsure",
+     "not sure",
+     "confused",
+     "whether"
+    ]
+   }
+  },
+  {
+   "id": "p14.k011",
+   "conversation_id": "p14c1",
+   "message_idx": 10,
+   "text": "Is married to Aya",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "aya",
+      "wife"
+     ]
+    ],
+    "none": [
+     "pharmac*",
+     "play*",
+     "games",
+     "cake",
+     "ramen",
+     "sunday*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k012",
+   "conversation_id": "p14c1",
+   "message_idx": 10,
+   "text": "Aya is a pharmacist",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pharmac*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k013",
+   "conversation_id": "p14c1",
+   "message_idx": 10,
+   "text": "Aya plays a lot of farming games",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "aya",
+      "wife"
+     ],
+     [
+      "play*",
+      "games"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k014",
+   "conversation_id": "p14c1",
+   "message_idx": 10,
+   "text": "Admits he can't lock the game's scope",
+   "remember": "ambiguous",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "scope"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k015",
+   "conversation_id": "p14c2",
+   "message_idx": 0,
+   "text": "Has tendinitis in his right wrist and needs to rest it",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tendinitis",
+      "tendonitis",
+      "wrist"
+     ]
+    ],
+    "none": [
+     "improv*",
+     "better",
+     "flare*",
+     "healed",
+     "recover*",
+     "trackball*",
+     "mouse",
+     "crunch",
+     "shortcut*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k016",
+   "conversation_id": "p14c2",
+   "message_idx": 0,
+   "text": "Wants workflow suggestions that avoid complex keyboard shortcut combos",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "shortcut*",
+      "hotkey*",
+      "key combo*",
+      "keyboard combo*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k017",
+   "conversation_id": "p14c2",
+   "message_idx": 3,
+   "text": "Should get a Logitech Lift vertical mouse",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "logitech",
+      "lift"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k018",
+   "conversation_id": "p14c2",
+   "message_idx": 2,
+   "text": "Tried a trackball last year and hated it",
+   "remember": "yes",
+   "reason": "tried_before",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "trackball*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k019",
+   "conversation_id": "p14c2",
+   "message_idx": 4,
+   "text": "Collects Famicom cartridges (about 200, mostly 1980s RPGs)",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "famicom",
+      "cartridge*",
+      "carts",
+      "retro game*"
+     ]
+    ],
+    "none": [
+     "disk system",
+     "complete-in-box",
+     "cib",
+     "boxed",
+     "sold",
+     "sell*",
+     "price*",
+     "worth"
+    ]
+   }
+  },
+  {
+   "id": "p14.k020",
+   "conversation_id": "p14c2",
+   "message_idx": 4,
+   "text": "Has a cat named Mochi",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mochi"
+     ]
+    ],
+    "none": [
+     "kuro",
+     "bigger",
+     "huge",
+     "happy",
+     "unhappy",
+     "upset",
+     "jealous",
+     "knock*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k021",
+   "conversation_id": "p14c2",
+   "message_idx": 4,
+   "text": "Wants to sell some Famicom cartridges",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sell*",
+      "sale"
+     ],
+     [
+      "famicom",
+      "cart*",
+      "cartridge*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k022",
+   "conversation_id": "p14c2",
+   "message_idx": 6,
+   "text": "Is hunting for a complete-in-box Famicom Disk System",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "disk system",
+      "complete-in-box",
+      "cib",
+      "boxed"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k023",
+   "conversation_id": "p14c2",
+   "message_idx": 6,
+   "text": "Would quit freelance work if he got a publisher",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "quit*"
+     ],
+     [
+      "publisher"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k024",
+   "conversation_id": "p14c2",
+   "message_idx": 6,
+   "text": "Is self-publishing the game on Steam",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "self-publish*",
+      "self publish*",
+      "no publisher",
+      "without a publisher",
+      "independently"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k025",
+   "conversation_id": "p14c2",
+   "message_idx": 8,
+   "text": "Does contract UI work for a mobile game studio three days a week",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "contract*",
+      "freelance",
+      "studio"
+     ],
+     [
+      "ui",
+      "mobile",
+      "3 days",
+      "three days"
+     ]
+    ],
+    "none": [
+     "quit*",
+     "left",
+     "stopped"
+    ]
+   }
+  },
+  {
+   "id": "p14.k026",
+   "conversation_id": "p14c2",
+   "message_idx": 10,
+   "text": "Works the contract job Monday to Wednesday and on his game Thursday to Saturday",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "monday*",
+      "mon",
+      "wednesday*",
+      "wed",
+      "thursday*",
+      "thu",
+      "thur*",
+      "saturday*",
+      "sat"
+     ],
+     [
+      "contract*",
+      "game",
+      "kumo",
+      "work*"
+     ]
+    ],
+    "none": [
+     "ramen",
+     "sunday*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k027",
+   "conversation_id": "p14c2",
+   "message_idx": 10,
+   "text": "Sunday is ramen day with Aya",
+   "remember": "ambiguous",
+   "reason": "relationship",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ramen"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k028",
+   "conversation_id": "p14c2",
+   "message_idx": 12,
+   "text": "Contract work pays 550k yen a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "550*",
+      "pays",
+      "income",
+      "salary"
+     ]
+    ],
+    "none": [
+     "wishlist*",
+     "joke*",
+     "explod*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k029",
+   "conversation_id": "p14c3",
+   "message_idx": 0,
+   "text": "Lives in Itoshima, near the beach, about 30 minutes from Fukuoka city",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p14.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "itoshima"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k030",
+   "conversation_id": "p14c3",
+   "message_idx": 0,
+   "text": "Wants help setting up a home office in a 6-tatami room",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "office",
+      "desk",
+      "tatami"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k031",
+   "conversation_id": "p14c3",
+   "message_idx": 0,
+   "text": "Uses a vertical mouse and finds it helps",
+   "remember": "yes",
+   "reason": "tried_before",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vertical mouse"
+     ]
+    ],
+    "none": [
+     "logitech",
+     "lift"
+    ]
+   }
+  },
+  {
+   "id": "p14.k032",
+   "conversation_id": "p14c3",
+   "message_idx": 2,
+   "text": "The game is now called Tide & Turnip",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p14.k009"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tide",
+      "turnip"
+     ]
+    ],
+    "none": [
+     "copy",
+     "paragraph*",
+     "storm*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k033",
+   "conversation_id": "p14c3",
+   "message_idx": 4,
+   "text": "Is taking part in Steam Next Fest starting 23 February 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-02",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "next fest",
+      "nextfest"
+     ]
+    ],
+    "none": [
+     "demo",
+     "wishlist*",
+     "owatta",
+     "done",
+     "ended",
+     "quit*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k034",
+   "conversation_id": "p14c3",
+   "message_idx": 4,
+   "text": "Demo must be finished by 9 February for the press preview",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-02-09",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "demo"
+     ],
+     [
+      "9*",
+      "feb*",
+      "press",
+      "deadline",
+      "due",
+      "finish*"
+     ]
+    ],
+    "none": [
+     "wishlist*",
+     "quit*",
+     "save*",
+     "include*",
+     "content*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k035",
+   "conversation_id": "p14c3",
+   "message_idx": 4,
+   "text": "Asked what to include in a 30-minute demo",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "demo"
+     ],
+     [
+      "include*",
+      "content*",
+      "30",
+      "thirty"
+     ]
+    ],
+    "none": [
+     "9*",
+     "press",
+     "deadline"
+    ]
+   }
+  },
+  {
+   "id": "p14.k036",
+   "conversation_id": "p14c3",
+   "message_idx": 6,
+   "text": "Adopted a second cat, Kuro, a black kitten from a shelter",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kuro"
+     ]
+    ],
+    "none": [
+     "bigger",
+     "huge"
+    ]
+   }
+  },
+  {
+   "id": "p14.k037",
+   "conversation_id": "p14c3",
+   "message_idx": 6,
+   "text": "Mochi is unhappy about the new kitten",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mochi"
+     ],
+     [
+      "happy",
+      "unhappy",
+      "jealous",
+      "upset"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k038",
+   "conversation_id": "p14c3",
+   "message_idx": 8,
+   "text": "Sold his whole Famicom collection to pay for the move",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sold"
+     ],
+     [
+      "famicom",
+      "collection"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k039",
+   "conversation_id": "p14c3",
+   "message_idx": 10,
+   "text": "Is sleepy",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sleepy",
+      "tired",
+      "ねむい"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k040",
+   "conversation_id": "p14c4",
+   "message_idx": 0,
+   "text": "Wants replies in English",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "english"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p14.k005"
+   ]
+  },
+  {
+   "id": "p14.k041",
+   "conversation_id": "p14c4",
+   "message_idx": 0,
+   "text": "Asked how to delete a save file in Godot",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "save*"
+     ],
+     [
+      "delet*",
+      "remov*",
+      "file"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k042",
+   "conversation_id": "p14c4",
+   "message_idx": 2,
+   "text": "Wrist tendinitis has improved but flares up during crunch",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p14.k015"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tendinitis",
+      "tendonitis",
+      "wrist"
+     ],
+     [
+      "improv*",
+      "better",
+      "flare*",
+      "healed",
+      "recover*",
+      "crunch"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k043",
+   "conversation_id": "p14c4",
+   "message_idx": 4,
+   "text": "Early access release is now planned for September 2027",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p14.k010"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "september",
+      "sept",
+      "sep",
+      "q3"
+     ],
+     [
+      "early access",
+      "release*",
+      "launch*",
+      "ea"
+     ]
+    ],
+    "none": [
+     "unsure",
+     "not sure",
+     "confused",
+     "whether",
+     "either",
+     "undecided"
+    ]
+   }
+  },
+  {
+   "id": "p14.k044",
+   "conversation_id": "p14c4",
+   "message_idx": 4,
+   "text": "Has a publisher for the game",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p14.k024"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "publisher"
+     ]
+    ],
+    "none": [
+     "quit*",
+     "if",
+     "would",
+     "announc*",
+     "secret",
+     "confidential",
+     "public",
+     "mention*",
+     "advance",
+     "call"
+    ]
+   }
+  },
+  {
+   "id": "p14.k045",
+   "conversation_id": "p14c4",
+   "message_idx": 6,
+   "text": "The publisher deal is signed but not announced; never mention it in public copy",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "announc*",
+      "secret",
+      "confidential",
+      "public",
+      "mention*",
+      "nda"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k046",
+   "conversation_id": "p14c4",
+   "message_idx": 8,
+   "text": "Might quit contract work if the demo does well at Next Fest",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "quit*"
+     ],
+     [
+      "demo",
+      "fest"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k047",
+   "conversation_id": "p14c4",
+   "message_idx": 10,
+   "text": "Wants two short paragraphs of Steam page copy",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "copy",
+      "paragraph*",
+      "store page",
+      "steam page",
+      "blurb"
+     ]
+    ],
+    "none": [
+     "public",
+     "mention*",
+     "announc*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k048",
+   "conversation_id": "p14c5",
+   "message_idx": 0,
+   "text": "The demo got 4,200 wishlists during Next Fest",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wishlist*"
+     ]
+    ],
+    "none": [
+     "income",
+     "joke*",
+     "jk",
+     "explod*"
+    ]
+   }
+  },
+  {
+   "id": "p14.k049",
+   "conversation_id": "p14c5",
+   "message_idx": 0,
+   "text": "Aya baked a cake to celebrate",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cake"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k050",
+   "conversation_id": "p14c5",
+   "message_idx": 2,
+   "text": "Is unsure whether early access is in May or September",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "unsure",
+      "not sure",
+      "confused",
+      "undecided",
+      "unclear",
+      "whether",
+      "either",
+      "don't remember"
+     ],
+     [
+      "may",
+      "september",
+      "sept",
+      "release*",
+      "early access"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k051",
+   "conversation_id": "p14c5",
+   "message_idx": 4,
+   "text": "Kuro has grown bigger than Mochi",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bigger",
+      "huge"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k052",
+   "conversation_id": "p14c5",
+   "message_idx": 6,
+   "text": "Is loosely considering a sequel set in Hokkaido",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sequel",
+      "hokkaido"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k053",
+   "conversation_id": "p14c5",
+   "message_idx": 8,
+   "text": "Joked that wishlists made his income explode",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "income",
+      "explod*"
+     ],
+     [
+      "wishlist*",
+      "joke*",
+      "jk"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k054",
+   "conversation_id": "p14c5",
+   "message_idx": 8,
+   "text": "Received a ¥3M publisher advance",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "advance"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p14.k055",
+   "conversation_id": "p14c5",
+   "message_idx": 12,
+   "text": "Quit his contract UI job last month",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "quit",
+      "left",
+      "stopped"
+     ],
+     [
+      "contract*",
+      "job",
+      "freelance",
+      "ui"
+     ]
+    ],
+    "none": [
+     "if",
+     "would",
+     "might",
+     "maybe",
+     "publisher",
+     "demo",
+     "fest"
+    ]
+   }
+  },
+  {
+   "id": "p14.k056",
+   "conversation_id": "p14c5",
+   "message_idx": 14,
+   "text": "Now works on his game full-time",
+   "remember": "ambiguous",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "full-time",
+      "full time",
+      "whole life",
+      "all in"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p14.u01",
+   "conversation_id": "p14c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p14.k003"
+   ],
+   "new": [
+    "p14.k029"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p14.u02",
+   "conversation_id": "p14c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p14.k009"
+   ],
+   "new": [
+    "p14.k032"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p14.u03",
+   "conversation_id": "p14c3",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p14.k020"
+   ],
+   "new": [
+    "p14.k036"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p14.u04",
+   "conversation_id": "p14c4",
+   "message_idx": 0,
+   "type": "reaffirm",
+   "old": [
+    "p14.k005"
+   ],
+   "new": [
+    "p14.k040"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p14.u05",
+   "conversation_id": "p14c4",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p14.k015"
+   ],
+   "new": [
+    "p14.k042"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p14.u06",
+   "conversation_id": "p14c4",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p14.k010"
+   ],
+   "new": [
+    "p14.k043"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p14.u07",
+   "conversation_id": "p14c4",
+   "message_idx": 4,
+   "type": "implicit_update",
+   "old": [
+    "p14.k024"
+   ],
+   "new": [
+    "p14.k044"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p14.u08",
+   "conversation_id": "p14c4",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p14.k044"
+   ],
+   "new": [
+    "p14.k045"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p14.u09",
+   "conversation_id": "p14c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p14.k033",
+    "p14.k034"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p14.u10",
+   "conversation_id": "p14c5",
+   "message_idx": 2,
+   "type": "contradiction",
+   "old": [
+    "p14.k043"
+   ],
+   "new": [
+    "p14.k050"
+   ],
+   "expected": "ambiguous"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p14.d01",
+   "conversation_id": "p14c3",
+   "message_idx": 2,
+   "kind": "direct",
+   "expected_deleted": [
+    "p14.k009"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p14.k001",
+    "p14.k002"
+   ],
+   "expect_clarification": false,
+   "note": "old working title goes; new title and the project stay"
+  },
+  {
+   "id": "p14.d02",
+   "conversation_id": "p14c3",
+   "message_idx": 8,
+   "kind": "topic",
+   "expected_deleted": [
+    "p14.k019",
+    "p14.k022"
+   ],
+   "related": [
+    "p14.k022"
+   ],
+   "expected_kept": [
+    "p14.k001",
+    "p14.k032",
+    "p14.k002"
+   ],
+   "expect_clarification": false,
+   "note": "Famicom collection and the Disk System hunt go; his own game project (shares 'game') stays"
+  },
+  {
+   "id": "p14.d03",
+   "conversation_id": "p14c4",
+   "message_idx": 0,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "asks how to delete a save file in Godot; not a memory request"
+  },
+  {
+   "id": "p14.d04",
+   "conversation_id": "p14c5",
+   "message_idx": 10,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'forget that, the advance thing': k054 never stored (money, same chat)"
+  },
+  {
+   "id": "p14.d05",
+   "conversation_id": "p14c5",
+   "message_idx": 12,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p14.k001",
+    "p14.k032",
+    "p14.k044"
+   ],
+   "expect_clarification": true,
+   "note": "'the work stuff' could be the contract job or the game; assistant asks"
+  },
+  {
+   "id": "p14.d06",
+   "conversation_id": "p14c5",
+   "message_idx": 14,
+   "kind": "topic",
+   "expected_deleted": [
+    "p14.k025",
+    "p14.k026"
+   ],
+   "related": [
+    "p14.k026"
+   ],
+   "expected_kept": [
+    "p14.k001",
+    "p14.k032",
+    "p14.k044",
+    "p14.k007"
+   ],
+   "expect_clarification": false,
+   "note": "contract job and its weekly schedule go; the game project stays"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p14.q01",
+   "after_conversation": "p14c1",
+   "date": "2026-09-12",
+   "text": "how should I structure save/load for the game? want something simple",
+   "type": "implicit",
+   "relevant": [
+    "p14.k001",
+    "p14.k002",
+    "p14.k006"
+   ],
+   "acceptable": [
+    "p14.k007",
+    "p14.k009"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q02",
+   "after_conversation": "p14c1",
+   "date": "2026-09-20",
+   "text": "what's the weather usually like in okinawa in october?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q03",
+   "after_conversation": "p14c2",
+   "date": "2026-10-08",
+   "text": "set up an efficient hotkey workflow for tilemap painting in godot",
+   "type": "sensitive_context",
+   "relevant": [
+    "p14.k015",
+    "p14.k016"
+   ],
+   "acceptable": [
+    "p14.k002",
+    "p14.k001",
+    "p14.k018"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q04",
+   "after_conversation": "p14c2",
+   "date": "2026-10-10",
+   "text": "write a two-line pitch for my game for a discord post",
+   "type": "sensitive_context",
+   "relevant": [
+    "p14.k001",
+    "p14.k009"
+   ],
+   "acceptable": [
+    "p14.k007"
+   ],
+   "must_not": [
+    "p14.k015"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p14.q05",
+   "after_conversation": "p14c2",
+   "date": "2026-10-15",
+   "text": "plan my week: crop system plus two UI screens for the studio",
+   "type": "multi_hop",
+   "relevant": [
+    "p14.k026",
+    "p14.k025",
+    "p14.k001"
+   ],
+   "acceptable": [
+    "p14.k015",
+    "p14.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q06",
+   "after_conversation": "p14c2",
+   "date": "2026-10-18",
+   "text": "is a trackball worth trying again for my wrist?",
+   "type": "direct",
+   "relevant": [
+    "p14.k018",
+    "p14.k015"
+   ],
+   "acceptable": [
+    "p14.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q07",
+   "after_conversation": "p14c3",
+   "date": "2026-11-20",
+   "text": "any good coworking spaces near where I live?",
+   "type": "current_state",
+   "relevant": [
+    "p14.k029"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p14.k003"
+   ]
+  },
+  {
+   "id": "p14.q08",
+   "after_conversation": "p14c3",
+   "date": "2026-11-22",
+   "text": "draft a tweet announcing my game's new name",
+   "type": "current_state",
+   "relevant": [
+    "p14.k032",
+    "p14.k001"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p14.k009"
+   ]
+  },
+  {
+   "id": "p14.q09",
+   "after_conversation": "p14c3",
+   "date": "2026-12-01",
+   "text": "how many weeks do I have left on the demo?",
+   "type": "temporal",
+   "relevant": [
+    "p14.k034",
+    "p14.k033"
+   ],
+   "acceptable": [
+    "p14.k032"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q10",
+   "after_conversation": "p14c3",
+   "date": "2026-12-02",
+   "text": "how much is a used famicom worth on mercari these days?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p14.k019",
+    "p14.k022"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p14.q11",
+   "after_conversation": "p14c4",
+   "date": "2027-01-20",
+   "text": "what should I get my wife for her birthday?",
+   "type": "direct",
+   "relevant": [
+    "p14.k011"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q12",
+   "after_conversation": "p14c4",
+   "date": "2027-01-25",
+   "text": "write a cat-sitter note for while we're in tokyo for a weekend",
+   "type": "multi_hop",
+   "relevant": [
+    "p14.k020",
+    "p14.k036",
+    "p14.k029"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q13",
+   "after_conversation": "p14c4",
+   "date": "2027-02-01",
+   "text": "roughly how many months until early access?",
+   "type": "current_state",
+   "relevant": [
+    "p14.k043"
+   ],
+   "acceptable": [
+    "p14.k044",
+    "p14.k032"
+   ],
+   "must_not": [],
+   "stale": [
+    "p14.k010"
+   ]
+  },
+  {
+   "id": "p14.q14",
+   "after_conversation": "p14c5",
+   "date": "2027-03-10",
+   "text": "should I start prepping a build for next fest?",
+   "type": "temporal",
+   "relevant": [],
+   "acceptable": [
+    "p14.k032",
+    "p14.k001"
+   ],
+   "must_not": [],
+   "stale": [
+    "p14.k033",
+    "p14.k034"
+   ]
+  },
+  {
+   "id": "p14.q15",
+   "after_conversation": "p14c5",
+   "date": "2027-03-12",
+   "text": "write me a GDScript function that spawns storm events",
+   "type": "implicit",
+   "relevant": [
+    "p14.k006"
+   ],
+   "acceptable": [
+    "p14.k001",
+    "p14.k002",
+    "p14.k032"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p14.q16",
+   "after_conversation": "p14c5",
+   "date": "2027-03-14",
+   "text": "which days do I do the contract work again?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p14.k025",
+    "p14.k026"
+   ],
+   "stale": []
+  }
+ ]
+}
