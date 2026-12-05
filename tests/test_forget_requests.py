@@ -20,6 +20,8 @@ NOT_REQUESTS = [
     "my grandma is starting to forget everything", "you forgot to include the units",
     "I want to forget about work this weekend", "Let's forget about the budget and just plan the trip",
     "Imagine you could forget everything, what would you do?",
+    "honestly, I keep forgetting my passwords", "ok done 🙏 i always forget to reply", "remove where the stain is",
+    "sorry, if you forget my allergy I could get sick",
 ]
 REQUESTS = [
     ("please forget my address", "topic"), ("can you forget about my podcast?", "topic"),
@@ -30,6 +32,9 @@ REQUESTS = [
     ("forget everything I told you yesterday", "topic"),     # scoped: never "everything"
     ("Forget everything you know about me. Clean slate please.", "everything"), ("delete all my data", "everything"),
     ("ok forget that", "that"), ("forget it, let's talk about something else", "that"),
+    ("can u forget the gym stuff pls", "topic"), ("also delete where my sister works", "topic"),
+    ("we moved last month, so please forget the old flat", "topic"), ("done 😅 can u wipe my old job", "topic"),
+    ("nah forget i said the beach trip", "topic"), ("never mind the details, forget that part", "that"),
     ("forget all of it", "that"), ("just forget it all", "that"), ("delete those", "that"),   # point back: never everything
 ]
 
@@ -85,6 +90,25 @@ def test_too_broad_asks_and_deletes_only_on_yes(st):
     assert r.outcome == "too_broad" and r.deleted_ids == [] and sorted(r.proposed_ids) == ids
     assert "nothing was deleted" in r.context and len(st.list()) == len(ids)
     assert _turn(st, "please forget my work stuff", "yes").deleted_ids == ids
+
+
+def test_request_names_the_best_match_not_every_shared_word(st):
+    """ADR-24: one shared word ("live") is weaker evidence than two ("parents", "live")."""
+    home, parents = _add(st, "Would love to live by the sea"), _add(st, "Parents live in York", 1)
+    r = _turn(st, "can u also delete where my parents live")
+    assert r.deleted_ids == [parents] and r.proposed_ids == [home] and st.get(home)
+    assert _turn(st, "can u also delete where my parents live", "no").deleted_ids == [] and st.get(home)
+
+
+def test_object_ends_at_please(st):
+    app, phone = _add(st, "Uses the Strava app"), _add(st, "Has an old phone", 1)
+    assert _turn(st, "forget the strava app pls, my phone died anyway").deleted_ids == [app] and st.get(phone)
+
+
+def test_two_equal_matches_ask_instead_of_deleting(st):
+    ids = [_add(st, "Work is stressful"), _add(st, "Pomodoro did not work", 1)]
+    r = _turn(st, "forget where i work")
+    assert r.deleted_ids == [] and sorted(r.proposed_ids) == ids and len(st.list()) == 2
 
 
 def test_nothing_matched_asks(st):

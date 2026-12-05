@@ -24,16 +24,16 @@ VIEW_RE = re.compile(r"\bwhat (do|did) you (remember|know|have (saved|stored))\b
 # "I always forget my keys", "did you forget my birthday?", "if you forget my allergy...", "how do I forget my
 # ex", "my grandma forgets everything" (ADR-21). "remove the onions" is not one either: delete/remove need a
 # memory-ish object (review H3).
-_LEAD = r"(?:(?:ok(?:ay)?|so|and|also|oh|hey|hi|actually|now|then|but|just|please|pls|kindly|yes|yeah|no|wait|" \
+_LEAD = r"(?:(?:ok(?:ay)?|so|and|also|oh|hey|hi|actually|now|then|but|just|please|pls|kindly|yes|yeah|no|nah|wait|frankly|honestly|" \
         r"sorry|thanks|thank you|um+|hmm+)\b[,\s]*)*"
-_ASK = r"(?:(?:can|could|would|will) you (?:please |kindly |just )?|(?:i(?:'d| would) like|i want|i need) you to |" \
+_ASK = r"(?:(?:can|could|would|will) (?:you|u) (?:(?:please|pls|kindly|just|also) )*|(?:i(?:'d| would) like|i want|i need) (?:you|u) to |" \
        r"you (?:can|may|should|could) (?:now |just )?|go ahead and )?"
 _VERB = r"(?:forget|erase|wipe|unsave|stop remembering|no need to remember|(?:delete|remove)(?= +(?:that|it|this|them|those|these|" \
-        r"what i|everything|all|my|the (?:fact|memory|memories|note|info))\b)|olvida|borra)"
+        r"what i|where (?:my|i)|everything|all|my|the (?:fact|memory|memories|note|info))\b)|olvida|borra)"
 REQUEST_RE = re.compile(rf"^{_LEAD}{_ASK}(?:please )?{_VERB}\b[\s,:]*(.*)$", re.I | re.S)
 # The object ends where a new clause starts: "forget my job search, I'm staying at my company".
 _OBJ_END = re.compile(r"[,;]\s*(?:i|i'm|i'd|i've|i'll|we|let's|lets|can you|could you|also|but|so|thanks|it's|"
-                      r"that's|because|since|anyway)\b.*$", re.I | re.S)
+                      r"that's|because|since|anyway)\b.*$|\s+(?:pls|plz|please)\b.*$", re.I | re.S)  # "forget X pls, ..."
 EVERYTHING_RE = re.compile(r"^(?:about )?(?:everything|all (?:my |your |of my |of your )?(?:data|memories)|"
                            r"all (?:that )?you know)(?: (?:about me|you know(?: about me)?|you have(?: (?:on|about) me)?|"
                            r"you remember(?: about me)?|you(?:'ve| have) (?:saved|stored)(?: about me)?))?(?: please)?\W*$", re.I)
@@ -55,7 +55,7 @@ information details data memory memories saved stored know now anything everythi
 # A topic word in the request covers memories of that sensitivity ("forget my health stuff" -> diabetes; s15).
 TOPIC_RE = {"health": re.compile(r"\b(health\w*|medical|medic\w*|condition|illness)\b", re.I),
             "religion": re.compile(r"\b(relig\w*|faith|spiritual)\b", re.I)}
-MAX_DIRECT = 3   # more matches than this is too broad to delete on one sentence: list them and ask (ADR-21)
+MAX_DIRECT = 1   # ADR-24: one best match is deleted at once; two or more are listed and deleted on yes (was 3, ADR-21)
 
 
 @dataclass(frozen=True)
@@ -66,8 +66,11 @@ class Request:
 
 def parse_request(text: str) -> Request | None:
     """The deletion request in a user message, or None. Deterministic; no model."""
-    for clause in re.split(r"(?<=[.!?\n])\s+|\s+[—–]\s+|\s+-\s+", text.strip()):
-        m = REQUEST_RE.match(clause.strip())
+    for clause in re.split(r"(?<=[.!?\n])\s+|\s+[—–]\s+|\s+-\s+|\s*[\U0001F300-\U0001FAFF\u2600-\u27BF][^\sA-Za-z]*\s*",
+                           text.strip()):
+        # A request can also open after a comma: "I stopped running, so please forget the running".
+        starts = [0] + [c.end() for c in re.finditer(r",\s*", clause)]
+        m = next(filter(None, (REQUEST_RE.match(clause[i:].strip()) for i in starts)), None)
         if not m:
             continue
         obj = _OBJ_END.sub("", m.group(1)).strip(" .!?")
@@ -100,6 +103,16 @@ def _overlap(m: Memory | None, evidence: str) -> bool:
     if m.sensitivity in TOPIC_RE and TOPIC_RE[m.sensitivity].search(evidence):
         return True
     return bool(_stems(m.text + " " + m.tags) & _stems(evidence))
+
+
+def _best_matches(mems: list[Memory], request: str) -> list[Memory]:
+    """The memories sharing the most of the request's words: "forget where my parents live" names "Parents
+    live in York" (2 words) most clearly, not "Lives in Leeds" (1 word), which is only offered (ADR-24)."""
+    want = _stems(request)
+    scored = [(len(_stems(m.text + " " + m.tags) & want) + 0.5 * (m.sensitivity in TOPIC_RE and
+               bool(TOPIC_RE[m.sensitivity].search(request))), m) for m in mems]
+    best = max((sc for sc, _ in scored), default=0)
+    return [m for sc, m in scored if sc == best]
 
 
 @dataclass
@@ -137,14 +150,15 @@ def apply(store: Store, conversation_id: str, messages: list[dict[str, str]], re
     else:
         # ponytail: linear scan, 18 ms p95 at 3,000 memories (eval/latency.py); FTS prefilter if stores grow 10x
         hits = [m for m in store.list() if _overlap(m, req.obj)]
+        best = _best_matches(hits, req.obj)
         d.suppressed_idxs = [i for i, c in earlier if _stems(c) & _stems(req.obj)]
         if not hits:
             d.outcome = "nothing_matched"
-        elif len(hits) > MAX_DIRECT:
+        elif len(best) > MAX_DIRECT:
             d.outcome, d.ask = "too_broad", hits
-        else:
-            d.outcome, d.gone = "deleted", hits
-            d.deleted_ids = store.delete([m.id for m in hits])
+        else:   # the clearest match goes now; weaker matches ("Has a gig" after "forget my band") need a yes
+            d.outcome, d.gone, d.ask = "deleted", best, [m for m in hits if m not in best]
+            d.deleted_ids = store.delete([m.id for m in best])
     for i in d.suppressed_idxs:
         store.suppress(conversation_id, i)
     store.suppress(conversation_id, len(messages) - 1)
@@ -246,6 +260,8 @@ def handle_user_turn(conn: sqlite3.Connection, user_id: str, conversation_id: st
             res.proposed_ids = [m.id for m in d.ask]
             ask_intro = {"too_broad": "The user's deletion request matches several memories, so nothing was deleted. "
                                       "List these and ask whether to delete all of them (yes/no):",
+                         "deleted": "Tell the user what was deleted. Ask whether to also forget these related "
+                                    "memories (yes/no):",
                          "that": "The user's last message will not be saved. Ask whether these saved memories "
                                  "should be deleted too (yes/no):"}[d.outcome]
             pending = []

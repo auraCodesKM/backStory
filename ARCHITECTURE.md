@@ -17,7 +17,7 @@ Status: **as built** (updated after implementation). Decisions and evidence: `DE
                     │    else cancel; another chat's proposal is dropped; an unasked             │
                     │    suggestion is asked now                                                 │
                     │ 1. intent: view / opt-out regex; deletion = request grammar (ADR-21)       │
-                    │    clear, 1–3 matches ─► forget.apply: delete + suppress (code)            │
+                    │    clear, 1 best match ─► forget.apply: delete + suppress (code)            │
                     │    0 or > 3 matches, "forget that" ─► nothing deleted, reply asks          │
                     │    NO model call on this path; deleted rows returned to the caller         │
                     │ 2. view (list all) | opt-out (suppress this chat)                          │
@@ -128,7 +128,7 @@ CREATE TABLE pending_deletions (user_id TEXT, memory_id INTEGER, conversation_id
 
 | Rule | Drops / changes | Origin |
 |---|---|---|
-| deletion only for a request in imperative form (not negated, a question, conditional or statement); 1–3 matches, else nothing deleted | — | F-01, F-17, F-45, ADR-21 |
+| deletion only for a request in imperative form (not negated, a question, conditional or statement); 1 best match, else nothing deleted until yes (ADR-24) | — | F-01, F-17, F-45, ADR-21 |
 | delete target must share a non-generic content word with the request or the user message before it | `delete_target_mismatch` | F-04, F-12, F-18 |
 | forget-everything needs "everything / all my…" in the user's words, not scoped ("everything about X") | partial delete | F-16, F-25 |
 | conversation opt-out needs opt-out wording | whole conversation suppressed | F-05 |

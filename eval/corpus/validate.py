@@ -162,7 +162,7 @@ def check(u: dict) -> tuple[list[str], list[str], dict]:
         if q["date"] < convs[q["after_conversation"]]["started_at"][:10]:
             err.append(f"{w}: date before after_conversation")
         for f in ("relevant", "acceptable", "must_not"):
-            known(q.get(f, []), f"{w}.{f}")
+            known(q.get(f, []), f"{w}.{f}", need_yes=f != "acceptable")   # acceptable may be ambiguous
             for x in q.get(f, []):
                 if x in cands and pos(cands[x]["conversation_id"], cands[x]["message_idx"]) > at:
                     err.append(f"{w}.{f}: {x} is stated after the query")

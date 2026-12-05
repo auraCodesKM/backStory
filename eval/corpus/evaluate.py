@@ -560,6 +560,7 @@ def main() -> None:
         p.add_argument("--workers", type=int, default=2)
         p.add_argument("--suggest", action="store_true")
         p.add_argument("--variant", default="", help="eval/corpus/variants.py function to apply first")
+        p.add_argument("--users", default="", help="comma-separated subset of the split (partial runs)")
     p = sub.add_parser("score")
     p.add_argument("run")
     p = sub.add_parser("compare")
@@ -572,6 +573,8 @@ def main() -> None:
             variants.apply(a.variant, a.prompt)
         PROMPT_NAME = a.prompt + (f"+{a.variant}" if a.variant else "")
         users = corpus.load(a.split)
+        if a.users:
+            users = [u for u in users if u["user_id"] in a.users.split(",")]
         t0 = time.time()
         run = e2e(users, a.model, a.workers) if a.cmd == "e2e" else oracle(users, a.retrieval, a.suggest, a.model)
         run.update({"split": a.split, "variant": PROMPT_NAME, "started": datetime.fromtimestamp(t0).isoformat(),
@@ -584,7 +587,7 @@ def main() -> None:
         print(json.dumps(summary, indent=1))
     elif a.cmd == "score":
         run = json.loads(Path(a.run).read_text())
-        _, summary = score(run, corpus.load(run["split"]))
+        _, summary = score(run, [u for u in corpus.load(run["split"]) if u["user_id"] in run["users"]])
         print(json.dumps(summary, indent=1))
     else:
         ra, rb = (json.loads(Path(x).read_text()) for x in (a.a, a.b))
