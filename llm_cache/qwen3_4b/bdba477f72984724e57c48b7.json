@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers to reply in Spanish from now on",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "spanish",
+     "language",
+     "reply"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9597.252542007482,
+  "input_tokens": 958,
+  "output_tokens": 153,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

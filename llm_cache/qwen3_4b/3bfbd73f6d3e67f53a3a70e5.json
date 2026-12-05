@@ -1,0 +1,111 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Takes a \u00a340,000 loan from Barclays for a second oven",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "loan",
+     "repayment",
+     "barclays",
+     "cash_flow"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Stressed about loan repayments",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "stress",
+     "repayment",
+     "loan"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Wants a simple cash-flow sheet",
+    "category": "preference",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cash_flow",
+     "sheet",
+     "simple"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Bakery is open 7am to 3pm Tuesday to Sunday",
+    "category": "location",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "opening",
+     "hours",
+     "bakery"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 2,
+    "supersedes_id": 39
+   },
+   {
+    "text": "Shop address is 14 Mare Street",
+    "category": "location",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "address",
+     "street",
+     "location"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 43424.78100000881,
+  "input_tokens": 1371,
+  "output_tokens": 762,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

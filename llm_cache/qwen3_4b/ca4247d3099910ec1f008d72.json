@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers kilometers for running measurements",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "running",
+     "distance",
+     "km",
+     "metric"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 37
+   },
+   {
+    "text": "User trains for a half marathon in March",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "half marathon",
+     "training",
+     "march"
+    ],
+    "valid_until": "2026-12-31",
+    "source_message_idx": 0,
+    "supersedes_id": 2
+   },
+   {
+    "text": "User has type 2 diabetes",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "type 2",
+     "health"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 8
+   },
+   {
+    "text": "User has a daughter named Maya who is 8 years old",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "daughter",
+     "maya",
+     "child",
+     "age"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 10
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33980.032624996966,
+  "input_tokens": 1170,
+  "output_tokens": 556,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

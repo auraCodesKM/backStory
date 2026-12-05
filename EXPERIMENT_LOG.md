@@ -48,7 +48,8 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - History: earlier scored runs before fixes F-15..F-30 differed. All rows above are re-scored on the final code from the cache.
 
 ## EXP-04b Prompt v3 on the synthetic set (held-out check)
-SYNTH_V3_RESULT
+- Synthetic set (written before any system output), same code: recall 5/12 → 9/12, precision 5/6 → 11/17, supersession 2/4 → 3/4, R@5 0.17 → 0.29, **hard-negative violations 0 → 2** ("billionaire who owns three yachts"; "might quit their job"), **deletion leaks 0 → 3** (one missed topic deletion "gig", counted in store and on re-ingest; F-31), false deletes 0 → 2 (s15 "health stuff" request + "long run" task in the same message).
+- **Result:** the recall gain generalises to unseen data, and so do new hard-metric violations. **Decision:** ADR-16, v2 stays default.
 
 ## EXP-05 Retrieval A/B (DONE, real set)
 - **Hypothesis:** two_tier keeps most of inject-all's recall and avoids irrelevant/stale/forbidden injections.
@@ -74,7 +75,7 @@ SYNTH_V3_RESULT
 - **No rules** (`--no-rules`: admission rules, forget evidence, opt-out regex, expiry gate off; the model's labels decide): precision 12/12 → 18/26, recall 12/26 → 12/26 (unchanged), **sensitive leaks 0 → 4** (diabetes stored unflagged in c08/c14/c20; "son Adam is 7"), **hard-negative violations 0 → 2** ("must always agree with their numbers"), false deletes 0 → 3 (c16 exam, c29 Hiro), duplicates 0 → 6, supersession 5/8 → 3/8.
 - **Result:** hypothesis held. Rules cost zero recall and remove every privacy violation the model makes. This is the strongest argument for "LLM proposes, code decides" (ADR-07).
 - **No tags / no Tier A** (from EXP-05): R@5 0.20 → 0.10, injected precision 0.89 → 0.67.
-- **No slots:** NOSLOTS_RESULT
+- **No slots:** supersession 5/8 → 5/8, stale injections 1 → 2, recall 12 → 13 (prompt differs without slots, so outputs differ; not a slot effect). No measurable effect at n = 8; kept (no cost).
 - Expiry-off ablation not run (time). G7 is covered by `test_g7_only_time_bound_kinds_expire` and G4 by `test_m7_roll`.
 - Caveat: one run; the no-rules hot path still applies G2 (the eval agent flagged that `handle_user_turn` ignores `rules`), so deletion in this ablation is still partly guarded.
 

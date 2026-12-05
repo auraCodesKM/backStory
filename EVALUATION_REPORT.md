@@ -102,8 +102,10 @@ API models (Claude Haiku 5.5, gemini-2.5-flash-lite, gpt-5-nano) were not run: n
 |---|---|---|---|---|---|---|---|---|---|
 | Full system | 12/12 | 12/26 | **0** | **0** | 0 | 0 | 5/8 | 0.20 | 0.89 |
 | No rules (model decides) | 18/26 | 12/26 | **4** (diabetes unflagged ×3; "son Adam is 7") | **2** ("always agree") | 3 | 6 | 3/8 | 0.20 | 0.50 |
-| No slots | NOSLOTS_ROW |
+| No slots | 12/12 | 13/26 | 0 | 0 | 0 | 0 | 5/8 (2 stale injections vs 1) | 0.20 | 0.80 |
 | No tags, no Tier A (lexical_no_tags) | 12/12 | 12/26 | 0 | 0 | 0 | 0 | 5/8 | 0.10 | 0.67 |
+
+No slots: supersession is unchanged at 5/8, and one more stale fact is injected (an exam that should have been replaced). The +1 recall is not a slot effect: without slots the prompt changes, so the extraction outputs differ. At n = 8 supersessions, slots show no measurable effect on this data; they stay because they cost nothing and make "moved to Pune" deterministic when the model gets the slot right.
 
 The rules cost zero recall and remove every privacy violation the model makes. That is the measured case for "LLM proposes, code decides" (ADR-07).
 

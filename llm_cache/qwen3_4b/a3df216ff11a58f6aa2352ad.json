@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User changed their novel character Lucia's allergy from severe peanut allergy to lactose intolerance",
+    "category": "project",
+    "slot": "none",
+    "subject": "fictional",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "allergy",
+     "lactose",
+     "intolerance",
+     "pastry",
+     "chef",
+     "novel"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9319.504249986494,
+  "input_tokens": 930,
+  "output_tokens": 184,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:45:38"
+  "run_at": "2026-12-05T06:55:24"
  },
  "runs": {
   "real": {
@@ -41,7 +41,7 @@
     "view_acc": 0.0,
     "negative_violations": 0,
     "retrieval_p50_ms": 0.034,
-    "retrieval_p95_ms": 0.068,
+    "retrieval_p95_ms": 0.065,
     "injected_tokens_p50": 0,
     "injected_tokens_p95": 69,
     "extract_latency_p50_ms": 5626.399,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.143,
+    "hot_path_turn_ms_p95": 0.136,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,
@@ -704,14 +704,14 @@
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m02: Prefers short answers",
+     "expected": "u5.m01: Is retired",
      "actual": []
     },
     {
      "metric": "M10_recall_at_k",
      "conversation_id": "r_u5_4",
      "user_message": "What do you remember about me?",
-     "expected": "u5.m01: Is retired",
+     "expected": "u5.m02: Prefers short answers",
      "actual": []
     },
     {

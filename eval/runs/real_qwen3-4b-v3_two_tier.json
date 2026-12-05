@@ -13,7 +13,7 @@
   "slots": true,
   "as_of": "2026-12-05",
   "k": 5,
-  "run_at": "2026-12-05T06:45:39"
+  "run_at": "2026-12-05T06:55:25"
  },
  "runs": {
   "real": {
@@ -40,8 +40,8 @@
     "isolation_violations": 0,
     "view_acc": 1.0,
     "negative_violations": 0,
-    "retrieval_p50_ms": 0.031,
-    "retrieval_p95_ms": 0.053,
+    "retrieval_p50_ms": 0.033,
+    "retrieval_p95_ms": 0.055,
     "injected_tokens_p50": 46,
     "injected_tokens_p95": 75,
     "extract_latency_p50_ms": 10347.472,
@@ -173,7 +173,7 @@
     "queries": 24,
     "latency_calls": 144,
     "tokenizer": "o200k_base",
-    "hot_path_turn_ms_p95": 0.217,
+    "hot_path_turn_ms_p95": 0.223,
     "resolver_calls": 2,
     "M17": {
      "conversations": 30,

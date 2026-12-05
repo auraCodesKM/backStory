@@ -1,0 +1,53 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is retired",
+    "category": "profile",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "retirement",
+     "retired",
+     "age"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User lives in Portland",
+    "category": "location",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "city",
+     "portland",
+     "move"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 68
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16658.473625022452,
+  "input_tokens": 1220,
+  "output_tokens": 282,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

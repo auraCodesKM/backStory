@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Son Adam starts primary school in January",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "school",
+     "primary",
+     "nervous",
+     "child"
+    ],
+    "valid_until": "2027-01-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10258.622583001852,
+  "input_tokens": 1325,
+  "output_tokens": 171,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}
