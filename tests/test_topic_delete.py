@@ -1,6 +1,6 @@
 """F-31 topic deletion with confirmation, and the F-34 text rules. The LLM is stubbed: these test the code."""
 import memory.extract as extract
-from memory import forget
+from memory import forget, llm
 from memory.store import Store, connect
 
 
@@ -17,12 +17,10 @@ def _store():
 
 
 def _stub(monkeypatch, ids, related):
-    def fake(system, user, schema, model):
-        if system == forget.RESOLVER_SYSTEM:
-            return {"is_deletion_request": True, "forget_everything": False, "delete_ids": [ids["band"]],
-                    "suppress_message_idxs": []}, {}
+    def fake(system, user, schema, model, **k):
+        assert system == forget.RELATED_SYSTEM   # the only model call: a suggestion
         return {"memories": [{"id": ids[k], "same_topic": True} for k in related]}, {}
-    monkeypatch.setattr(extract, "llm_json", fake)
+    monkeypatch.setattr(llm, "llm_json", fake)
 
 
 def _turn(conn, msgs):
@@ -51,7 +49,7 @@ def test_no_keeps_and_other_turn_expires(monkeypatch):
     _turn(conn, ASK)
     assert _turn(conn, THEN("no, keep it")).deleted_ids == [] and st.get(ids["gig"]) is not None
     _turn(conn, ASK[:0] + [{"role": "user", "content": "forget my band"}])   # band already gone: nothing proposed
-    st.propose_deletion([ids["gig"]])
+    st.propose_deletion([ids["gig"]], "c9")
     _turn(conn, [{"role": "user", "content": "what should I cook tonight?"}])
     assert st.pending_deletion() == [] and st.get(ids["gig"]) is not None
 
@@ -59,12 +57,7 @@ def test_no_keeps_and_other_turn_expires(monkeypatch):
 def test_category_request_never_proposes_fitness(monkeypatch):
     conn, st, ids = _store()
 
-    def fake(system, user, schema, model):
-        if system == forget.RESOLVER_SYSTEM:
-            return {"is_deletion_request": True, "forget_everything": False, "delete_ids": [ids["asthma"]],
-                    "suppress_message_idxs": []}, {}
-        return {"memories": [{"id": ids["run"], "same_topic": True}]}, {}
-    monkeypatch.setattr(extract, "llm_json", fake)
+    _stub(monkeypatch, ids, ["run"])
     r = _turn(conn, [{"role": "user", "content": "please forget my health information"}])
     assert r.deleted_ids == [ids["asthma"]] and r.proposed_ids == []
 
@@ -73,12 +66,28 @@ def test_hallucinated_or_foreign_ids_are_ignored(monkeypatch):
     conn, st, ids = _store()
     other = Store(conn, "someone_else").add(text="Lives in Oslo", category="location", valid_from="2026-11-01",
                                             source_conversation_id="x", source_message_idx=0)
-    _stub(monkeypatch, ids, [])
-    monkeypatch.setattr(forget, "RELATED_SYSTEM", forget.RELATED_SYSTEM)
-    orig = extract.llm_json
-    monkeypatch.setattr(extract, "llm_json", lambda s, u, sc, m: orig(s, u, sc, m) if s == forget.RESOLVER_SYSTEM
-                        else ({"memories": [{"id": other, "same_topic": True}, {"id": 999, "same_topic": True}]}, {}))
+    monkeypatch.setattr(llm, "llm_json", lambda *a, **k: (
+        {"memories": [{"id": other, "same_topic": True}, {"id": 999, "same_topic": True}]}, {}))
     assert _turn(conn, ASK).proposed_ids == []
+
+
+def test_yes_in_another_conversation_confirms_nothing(monkeypatch):
+    conn, st, ids = _store()
+    _stub(monkeypatch, ids, ["gig"])
+    assert _turn(conn, ASK).proposed_ids == [ids["gig"]]
+    r = forget.handle_user_turn(conn, "u", "c-next-day", [{"role": "user", "content": "yes, a pasta recipe please"}],
+                                now="2026-12-06")
+    assert r.deleted_ids == [] and st.get(ids["gig"]) is not None and st.pending_deletion() == []
+
+
+def test_suggestion_failure_keeps_the_deletion(monkeypatch):
+    conn, st, ids = _store()
+
+    def slow(*a, **k):
+        raise llm.LLMError("timed out")
+    monkeypatch.setattr(llm, "llm_json", slow)
+    r = _turn(conn, ASK)
+    assert r.deleted_ids == [ids["band"]] and r.proposed_ids == [] and st.pending_deletion() == []
 
 
 def _admit(text, category="other"):

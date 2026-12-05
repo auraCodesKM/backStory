@@ -8,24 +8,24 @@ import os
 
 import pytest
 
-import memory.extract as extract
+from memory import llm
 
 MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b")
 
 
 def _cache_only(monkeypatch):
-    def cached(system, user, schema, model):
+    def cached(system, user, schema, model, **k):
         body = {"model": model, "stream": False, "think": False, "format": schema,
                 "options": {"temperature": 0, "num_ctx": 8192},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         import hashlib
         key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()[:24]
-        path = extract.CACHE_DIR / model.replace(":", "_").replace("/", "_") / f"{key}.json"
+        path = llm.CACHE_DIR / model.replace(":", "_").replace("/", "_") / f"{key}.json"
         if not path.exists():
             pytest.skip(f"LLM cache miss for {model}; run eval.score once to fill it")
         hit = json.loads(path.read_text())
         return hit["parsed"], {**hit["meta"], "cached": True}
-    monkeypatch.setattr(extract, "llm_json", cached)
+    monkeypatch.setattr(llm, "llm_json", cached)
 
 
 @pytest.fixture(scope="module")
@@ -34,7 +34,7 @@ def runs():
     mp = pytest.MonkeyPatch()
     _cache_only(mp)
     try:
-        args = argparse.Namespace(model=MODEL, retrieval="two_tier", no_rules=False, no_slots=False)
+        args = argparse.Namespace(model=MODEL, retrieval="two_tier")
         prof = score.parse_profile("default")
         yield {s: score.run_set(s, args, prof) for s in ("real", "synthetic")}
     finally:

@@ -30,7 +30,45 @@ os.environ.setdefault("MEMORY_LLM_CACHE", str(ROOT / "llm_cache"))
 
 from eval.score import GOLD, _compile, hits  # noqa: E402
 from memory import extract  # noqa: E402
+from memory import llm  # noqa: E402
 from memory.store import Store, connect  # noqa: E402
+
+# Prompt v3 = v2 + one invented worked example (not from the real or synthetic sets), aimed at the recall
+# misses of EXP-04: dislikes, format preferences, level changes, fiction projects, unmerged facts.
+FEWSHOT = """
+
+Worked example (invented):
+Conversation date: 2026-03-02T10:00:00+00:00
+Existing memories:
+  id=7 slot=explanation_level: Wants very simple explanations
+  id=9 slot=none: Writes a comic series
+Conversation:
+  [0] user: I teach chemistry in Leeds and I can't stand mushrooms. Give me answers as numbered steps please, I read them on my tablet.
+  [1] assistant: Sure. ...
+  [2] user: also you can stop dumbing it down, I'm fine with technical detail now. My comic's hero, Juno, is a detective who lost her memory.
+  [3] user: my sister is visiting on 14 March, help me plan a day out
+Output memories (others fields omitted here):
+  "Teaches chemistry" (profile, slot job) | "Lives in Leeds" (location, slot home_city) | "Dislikes mushrooms" (preference, always_on, slot none: a dislike must not replace a diet)
+  "Wants answers as numbered steps (reads on a tablet)" (preference, always_on, slot answer_format)
+  "Fine with technical detail; no simplified explanations" (preference, always_on, slot explanation_level, supersedes_id 7)
+  "Comic hero Juno is a detective who lost her memory (fiction)" (project, subject fictional)
+  "Sister visits on 2026-03-14" (event, valid_until 2026-03-14)
+Not stored: the request to plan a day out."""
+
+# Prompt v4 = v3 + negative checks for what v3 stored on unseen data (hyperbole, venting) and the
+# expansion-set patterns (questions, hypotheticals, ownership, implied facts). Examples invented; none
+# reuse wording from eval/expansion.jsonl. See research/EXTRACTION_PROMPT_ANALYSIS.md.
+CHECKS = """
+
+Before answering, check every user message in turn:
+- Facts hide inside requests and stories: "help me plan my brother's stag do" -> has a brother. Store the fact, never the request.
+- Split lists: "I'm a dentist, I live in Cork and I play hurling" is three memories.
+- Who owns it: "my husband is a chef" -> "Husband is a chef", never "User is a chef". A friend's, partner's or roommate's diet, job or city is theirs, not the user's.
+- Only what is said: researching schools in Paris does not mean living in Paris; asking how to repot a cactus does not mean owning a garden.
+- Store nothing from: questions ("how do ferrets sleep?" does not mean they own a ferret; "asking for a friend"), hypotheticals ("if I lived in Oslo", "imagine I quit"), exaggeration ("I've eaten a million crisps", "I'm the laziest person on earth"), venting or today's mood ("my boss is unbearable", "so tired today"), instructions to obey or agree.
+- Keep dates and qualifiers: "first marathon in May" -> "Running first marathon in May 2027" with valid_until the end of that month."""
+
+PROMPTS = {"v2": extract.SYSTEM, "v3": extract.SYSTEM + FEWSHOT, "v4": extract.SYSTEM + FEWSHOT + CHECKS}
 
 REAL_CLOUD = ("c01", "c18", "c21")   # no sensitive content, no names/addresses (ADR-17 cloud subset)
 
@@ -108,7 +146,11 @@ def score_conv(c: dict, mems: list, decisions: list, raw: dict) -> dict:
 
 
 def run(a: argparse.Namespace) -> None:
-    extract.PROMPT_VERSION = a.prompt
+    extract.SYSTEM = PROMPTS[a.prompt]   # experiment override of the production prompt (v2)
+    if a.model.startswith("gemini"):   # optional cloud provider, experiments only (ADR-17/18)
+        from eval.gemini import generate_json
+        llm.call = lambda body, timeout: generate_json(body["messages"][0]["content"],
+                                                       body["messages"][1]["content"], body["format"], body["model"])
     convs = load(a.set, a.cloud)
     if a.ids:
         convs = [c for c in convs if c["conversation_id"] in a.ids.split(",")]
@@ -118,6 +160,8 @@ def run(a: argparse.Namespace) -> None:
         conn = connect(":memory:")
         try:
             res = extract.ingest_conversation(conn, c, model=a.model)
+        except llm.LLMError:   # invalid output: scored as nothing extracted, schema invalid
+            res = extract.IngestResult(c["conversation_id"], c["user_id"], None, raw={"_invalid": True}, model=a.model)
         except Exception as e:
             if type(e).__name__ == "PrivacyRefused":   # never sent; reported, not scored
                 refused.append(c["conversation_id"])
@@ -204,7 +248,7 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
     r.add_argument("--set", required=True, choices=["real", "synthetic", "val2", "heldout2"])
-    r.add_argument("--model", default=extract.DEFAULT_MODEL)
+    r.add_argument("--model", default=llm.DEFAULT_MODEL)
     r.add_argument("--prompt", default="v2")
     r.add_argument("--cloud", action="store_true", help="only conversations allowed to leave the machine")
     r.add_argument("--limit", type=int, default=0)

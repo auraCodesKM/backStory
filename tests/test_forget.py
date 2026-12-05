@@ -1,7 +1,7 @@
-"""Hot-path deletion intent (regex, no LLM) and the resolver path with a stubbed LLM."""
+"""Hot-path deletion: intent (regex) and resolution (code). The model is never asked what to delete."""
 import pytest
 
-import memory.extract as extract
+from memory import forget, llm
 from memory.forget import detect_intent, handle_user_turn
 from memory.store import Store, connect
 
@@ -18,17 +18,19 @@ from memory.store import Store, connect
     ("what should I cook tonight?", None),
     ("I remember my first marathon fondly", None),
     ("my forgetful dog ate the remote", None),
-    ("how do I forget my ex", "forget"),     # high recall by design; resolver must say no (see below)
+    ("how do I forget my ex", None),         # a question about forgetting, not a request (was the resolver's job)
     ("remove the onions from that recipe", None),   # review H3: delete/remove need a memory-ish object
 ])
 def test_detect_intent(text, want):
     assert detect_intent(text) == want
 
 
-def _stub(answer):
-    def fake(system, user, schema, model):
-        return answer, {"latency_ms": 1.0, "input_tokens": 0, "output_tokens": 0, "model": model, "cached": True}
-    return fake
+def _no_model(monkeypatch, related=()):
+    """Deletion is code-only; the one allowed call is the optional same-topic suggestion."""
+    def fake(system, user, schema, model, **k):
+        assert system == forget.RELATED_SYSTEM, "model asked to decide a deletion"
+        return {"memories": [{"id": i, "same_topic": True} for i in related]}, {}
+    monkeypatch.setattr(llm, "llm_json", fake)
 
 
 @pytest.fixture
@@ -42,32 +44,29 @@ def _add(s, text):
     return s.add(text=text, category="other", valid_from="2026-10-01", source_conversation_id="c1", source_message_idx=0)
 
 
-def test_false_positive_forget_deletes_nothing(conn, monkeypatch):
+def test_question_about_forgetting_deletes_nothing(conn, monkeypatch):
     s = Store(conn, "A")
     mid = _add(s, "Is going through a breakup")
-    monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": False, "forget_everything": False,
-                                                    "delete_ids": [mid], "suppress_message_idxs": []}))
-    r = handle_user_turn(conn, "A", "c2", [{"role": "user", "content": "how do I forget my ex"}], now="2026-12-05")
+    _no_model(monkeypatch)
+    r = handle_user_turn(conn, "A", "c2", [{"role": "user", "content": "how do I forget about my breakup"}], now="2026-12-05")
     assert r.deleted_ids == [] and s.get(mid) is not None
 
 
-def test_resolver_cannot_delete_other_users_rows(conn, monkeypatch):
-    b = _add(Store(conn, "B"), "B secret fact")
+def test_forget_cannot_delete_other_users_rows(conn, monkeypatch):
+    b = _add(Store(conn, "B"), "Plays in a band")
     a = _add(Store(conn, "A"), "Plays in a band")
-    monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": True, "forget_everything": False,
-                                                    "delete_ids": [a, b], "suppress_message_idxs": []}))
+    _no_model(monkeypatch, related=[b])
     r = handle_user_turn(conn, "A", "c2", [{"role": "user", "content": "forget the band"}], now="2026-12-05")
-    assert r.deleted_ids == [a] and Store(conn, "B").get(b) is not None
+    assert r.deleted_ids == [a] and r.proposed_ids == [] and Store(conn, "B").get(b) is not None
     assert Store(conn, "A").is_suppressed("c2", 0)                       # request message never a source
 
 
 def test_forget_that_suppresses_earlier_message(conn, monkeypatch):
-    monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": True, "forget_everything": False,
-                                                    "delete_ids": [], "suppress_message_idxs": [0, 1, 99]}))
+    _no_model(monkeypatch)
     msgs = [{"role": "user", "content": "my landlord is evicting me"}, {"role": "assistant", "content": "sorry"},
             {"role": "user", "content": "actually forget that"}]
     r = handle_user_turn(conn, "A", "s01", msgs, now="2026-12-05")
-    assert r.suppressed_idxs == [0]                                       # assistant idx and junk ignored
+    assert r.suppressed_idxs == [0]                                       # the user message, not the assistant's
     assert Store(conn, "A").is_suppressed("s01", 0)
 
 
@@ -75,8 +74,7 @@ def test_forget_everything(conn, monkeypatch):
     s = Store(conn, "A")
     for t in ("Lives in Toronto", "Is an accountant"):
         _add(s, t)
-    monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": True, "forget_everything": True,
-                                                    "delete_ids": [], "suppress_message_idxs": []}))
+    _no_model(monkeypatch)
     r = handle_user_turn(conn, "A", "s10", [{"role": "user", "content": "forget everything about me"}], now="2026-12-05")
     assert len(r.deleted_ids) == 2 and s.list(include_superseded=True) == [] and r.context == ""
 
@@ -84,7 +82,7 @@ def test_forget_everything(conn, monkeypatch):
 def test_normal_turn_makes_no_llm_call(conn, monkeypatch):
     def boom(*a, **k):
         raise AssertionError("LLM called on hot path")
-    monkeypatch.setattr(extract, "llm_json", boom)
+    monkeypatch.setattr(llm, "llm_json", boom)
     _add(Store(conn, "A"), "Is vegetarian")
     r = handle_user_turn(conn, "A", "c2", [{"role": "user", "content": "vegetarian dinner ideas?"}], now="2026-12-05")
     assert [m.text for m in r.retrieved] == ["Is vegetarian"]
@@ -97,6 +95,5 @@ def test_opt_out_turn(conn):
 
 
 def test_view_intent():
-    from memory.forget import detect_intent
     assert detect_intent("What do you remember about me?") == "view"
     assert detect_intent("show me my memories") == "view"

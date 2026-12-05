@@ -80,10 +80,10 @@ def test_conversation_opt_out(db):
 
 def test_processed_flag(db):
     s = Store(db[0], "A")
-    assert not s.is_processed("c1")
-    s.mark_processed("c1")
-    s.mark_processed("c1")
-    assert s.is_processed("c1") and not Store(db[0], "B").is_processed("c1")
+    assert s.claim("c1") and not s.claim("c1")          # second claim refused: processed once
+    assert Store(db[0], "B").claim("c1")                  # per user
+    s.release("c1")
+    assert s.claim("c1")
 
 
 def test_supersession_via_slot(db):

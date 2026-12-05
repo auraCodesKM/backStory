@@ -17,7 +17,8 @@ import urllib.request
 from dataclasses import asdict
 from datetime import datetime, timezone
 
-from memory.extract import DEFAULT_MODEL, OLLAMA_URL, ingest_conversation, ingest_file
+from memory.extract import ingest_conversation, ingest_file
+from memory.llm import DEFAULT_MODEL, OLLAMA_URL
 from memory.forget import handle_user_turn
 from memory.store import Store, connect
 
@@ -62,7 +63,7 @@ def cmd_context(conn, a) -> None:  # noqa: ANN001
     r = handle_user_turn(conn, a.user, "adhoc", [{"role": "user", "content": a.message}],
                          now=_now(), model=a.model, mode=a.mode)
     print(r.context or "(no memory injected)")
-    print(f"\nmemory work: {r.memory_ms:.2f} ms" + (f" + resolver {r.resolver_ms:.0f} ms" if r.resolver_ms else ""))
+    print(f"\nmemory work: {r.memory_ms:.2f} ms" + (f" + model suggestion {r.model_ms:.0f} ms" if r.model_ms else ""))
 
 
 def _reply(model: str, context: str, messages: list[dict[str, str]]) -> str:

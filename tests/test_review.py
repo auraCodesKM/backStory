@@ -1,12 +1,13 @@
 """Regressions for the adversarial review (research/REVIEW.md). No LLM: llm_json is stubbed."""
 import memory.extract as extract
-from memory.extract import _overlap, _roll
-from memory.forget import handle_user_turn
+from memory import llm
+from memory.extract import _roll
+from memory.forget import _overlap, handle_user_turn
 from memory.store import Store, connect, format_context
 
 
 def _stub(answer):
-    return lambda *a: (answer, {"latency_ms": 1.0, "input_tokens": 0, "output_tokens": 0, "model": "x", "cached": True})
+    return lambda *a, **k: (answer, {"latency_ms": 1.0, "input_tokens": 0, "output_tokens": 0, "model": "x", "cached": True})
 
 
 def _add(s, text, **kw):
@@ -18,8 +19,7 @@ def test_h2_forget_everything_needs_user_words(tmp_path, monkeypatch):
     conn = connect(str(tmp_path / "m.db")); s = Store(conn, "u")
     ids = [s.add(text=t, category="preference", valid_from="2026-11-01", source_conversation_id=f"c{n}",
                  source_message_idx=0) for n, t in enumerate(("Hates onions", "Lives in Pune", "Is vegetarian"))]
-    monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": True, "forget_everything": True,
-                                                     "delete_ids": ids, "suppress_message_idxs": []}))
+    monkeypatch.setattr(llm, "llm_json", _stub({"memories": [{"id": i, "same_topic": False} for i in ids]}))
     r = handle_user_turn(conn, "u", "c9", [{"role": "user", "content": "forget the onions part"}], now="2026-12-05")
     assert r.deleted_ids == [ids[0]]          # not all three
 
@@ -34,8 +34,7 @@ def test_m1_generic_verbs_are_not_evidence(tmp_path):
 def test_m2_opt_out_and_forget_in_one_turn(tmp_path, monkeypatch):
     conn = connect(str(tmp_path / "m.db")); s = Store(conn, "u")
     mid = _add(s, "Home address is 14 Mare Street", category="location")
-    monkeypatch.setattr(extract, "llm_json", _stub({"is_deletion_request": True, "forget_everything": False,
-                                                     "delete_ids": [mid], "suppress_message_idxs": []}))
+    monkeypatch.setattr(llm, "llm_json", _stub({"memories": []}))
     r = handle_user_turn(conn, "u", "c9", [{"role": "user", "content": "forget my address and don't save anything"}],
                          now="2026-12-05")
     assert r.opted_out and r.deleted_ids == [mid]
@@ -91,7 +90,7 @@ def test_deleted_fact_not_relearned_from_paraphrase(tmp_path):
 
 def test_forget_everything_blocks_all_mined_conversations(tmp_path):
     s = Store(connect(str(tmp_path / "m.db")), "u")
-    s.mark_processed("c1")
+    s.claim("c1")
     s.delete_all()
     assert s.is_suppressed("c1", 5)
 
@@ -130,7 +129,8 @@ def test_different_value_not_blocked_by_deleted_one(tmp_path):
     s = Store(connect(str(tmp_path / "m.db")), "u")
     s.delete([_add(s, "Prefers short answers")])
     assert not s.is_suppressed("c2", 0, "Prefers long answers")
-    s.delete([_add(s, "Lives in Mumbai", category="location")])
+    s.delete([s.add(text="Lives in Mumbai", category="location", valid_from="2026-11-01",   # other source:
+                    source_conversation_id="c3", source_message_idx=0)])                 # (c, 0) is tombstoned
     assert not s.is_suppressed("c2", 0, "Lives in Pune")
 
 
@@ -147,7 +147,7 @@ def test_g7_only_time_bound_kinds_expire(tmp_path, monkeypatch):
                              "about_child": False, "user_asked_to_remember": False, "overrides_assistant_judgement": False,
                              "always_on": False, "tags": [], "valid_until": "2026-11-08", "source_message_idx": 0,
                              "supersedes_id": None}
-    monkeypatch.setattr(extract, "llm_json", _stub({"conversation_opt_out": False, "forget": [], "memories": [
+    monkeypatch.setattr(llm, "llm_json", _stub({"conversation_opt_out": False, "forget": [], "memories": [
         mem("Lives in Pune", "location"), mem("Dentist appointment on 8 November", "event")]}))
     extract.ingest_conversation(conn, {"conversation_id": "c19", "user_id": "u", "started_at": "2026-11-01T10:00:00+00:00",
                                        "messages": [{"role": "user", "content": "moved to Pune last week; dentist on 8 Nov"}]})

@@ -2,8 +2,10 @@
 
   python -m eval.deletion_eval [--method baseline|related|tags] [--split dev|heldout|all] [--model M]
 
-baseline = shipped behaviour before F-31: resolver + lexical check, immediate delete, nothing proposed.
-related  = baseline + proposals (resolver targets that failed the check + same-topic call), deleted on "yes".
+baseline = immediate deletion only (forget.apply: deterministic content-word match), nothing proposed.
+related  = baseline + same-topic proposals from the local model, deleted on "yes" (production default).
+Before ADR-20 the immediate step was an LLM resolver + the same lexical check; its results are in
+eval/deletion_runs/ and research/DELETION_RESOLUTION.md.
 tags     = baseline + proposals from >=2 shared text/tag stems with a deleted memory (local, no LLM).
 Per memory gold: direct (delete now), related (propose), keep (must survive).
 Reported: immediate deletes, proposals, and the final state if the user answers "yes" to every proposal.
@@ -23,7 +25,8 @@ sys.path.insert(0, str(ROOT))
 os.environ.setdefault("MEMORY_LLM_CACHE", str(ROOT / "llm_cache"))
 
 from memory import forget  # noqa: E402
-from memory.extract import DEFAULT_MODEL, GENERIC  # noqa: E402
+from memory.forget import GENERIC  # noqa: E402
+from memory.llm import DEFAULT_MODEL  # noqa: E402
 from memory.store import STOPWORDS, Store, connect  # noqa: E402
 
 NOW = "2026-12-05"
@@ -52,7 +55,7 @@ def run_case(case: dict, method: str, model: str) -> dict:
         gone = [before[i] for i in deleted_now]
         proposed = {i for i, m in before.items() if i not in deleted_now and
                     any(len(_stems(m["text"] + " " + m["tags"]) & _stems(g["text"] + " " + g["tags"])) >= 2 for g in gone)}
-        st.propose_deletion(proposed)
+        st.propose_deletion(proposed, "c-forget")
     r2 = forget.handle_user_turn(conn, "u", "c-forget", msgs + [{"role": "assistant", "content": "Done. Also forget those?"},
                                                                {"role": "user", "content": "yes"}], now=NOW, model=model)
     final = deleted_now | set(r2.deleted_ids)

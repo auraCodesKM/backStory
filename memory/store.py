@@ -42,7 +42,6 @@ CREATE TABLE IF NOT EXISTS memories (
   supersedes_id          INTEGER REFERENCES memories(id) ON DELETE SET NULL,
   source_conversation_id TEXT NOT NULL,
   source_message_idx     INTEGER NOT NULL,
-  confidence             REAL NOT NULL DEFAULT 1.0 CHECK (confidence BETWEEN 0 AND 1),
   created_at             TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
   -- NULL-safe: `consent = 'explicit'` is NULL (= pass) when consent IS NULL. Found by the eval agent's test.
   CHECK (sensitivity = 'none' OR consent IS NOT NULL),
@@ -81,12 +80,14 @@ CREATE TABLE IF NOT EXISTS child_names (
   PRIMARY KEY (user_id, name_hmac)
 );
 
--- Related memories proposed for deletion, awaiting the user's yes/no on the next turn (F-31). Ids only.
+-- Related memories proposed for deletion, awaiting the user's yes/no on the next turn of the SAME
+-- conversation (F-31). Ids only. A turn in any other conversation drops the proposal.
 CREATE TABLE IF NOT EXISTS pending_deletions (
-  user_id TEXT NOT NULL, memory_id INTEGER NOT NULL,
+  user_id TEXT NOT NULL, memory_id INTEGER NOT NULL, conversation_id TEXT,
   PRIMARY KEY (user_id, memory_id)
 );
 
+-- Conversations learned from, or being learned from: the row is the claim that makes ingest run once.
 CREATE TABLE IF NOT EXISTS processed_conversations (
   user_id TEXT NOT NULL, conversation_id TEXT NOT NULL,
   PRIMARY KEY (user_id, conversation_id)
@@ -102,6 +103,10 @@ give make tell know think help let im ive id dont cant wont ok okay yeah new goo
 _NOT_NAMES = set("""monday tuesday wednesday thursday friday saturday sunday mondays tuesdays wednesdays thursdays
 fridays saturdays sundays january february march april may june july august september october november december
 user""".split())
+
+class Suppressed(ValueError):
+    """Refused write: the fact was deleted by the user, or its source message or conversation is blocked."""
+
 
 RetrievalMode = Literal["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"]
 
@@ -123,11 +128,10 @@ class Memory:
     supersedes_id: int | None
     source_conversation_id: str
     source_message_idx: int
-    confidence: float
 
 
 _COLS = ("id, user_id, text, category, slot, sensitivity, consent, always_on, tags, status, "
-         "valid_from, valid_until, supersedes_id, source_conversation_id, source_message_idx, confidence")
+         "valid_from, valid_until, supersedes_id, source_conversation_id, source_message_idx")
 
 
 def connect(path: str = "memory.db") -> sqlite3.Connection:
@@ -136,10 +140,11 @@ def connect(path: str = "memory.db") -> sqlite3.Connection:
     conn.execute("PRAGMA secure_delete = ON")    # zero freed pages
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
     conn.executescript(SCHEMA)
-    try:   # databases created before stems_hmac existed
-        conn.execute("ALTER TABLE suppressions ADD COLUMN stems_hmac TEXT")
-    except sqlite3.OperationalError:
-        pass
+    for table, col in (("suppressions", "stems_hmac"), ("pending_deletions", "conversation_id")):
+        try:   # databases created before the column existed
+            conn.execute(f"ALTER TABLE {table} ADD COLUMN {col} TEXT")
+        except sqlite3.OperationalError:
+            pass
     # FTS5 secure-delete scrubs deleted terms from the index (SQLite >= 3.42).
     conn.execute("INSERT INTO memories_fts(memories_fts, rank) VALUES ('secure-delete', 1)")
     if conn.execute("SELECT 1 FROM meta WHERE k='hmac_key'").fetchone() is None:
@@ -174,11 +179,15 @@ class Store:
     def add(self, *, text: str, category: str, valid_from: str, source_conversation_id: str,
             source_message_idx: int, slot: str | None = None, sensitivity: str = "none",
             consent: str | None = None, consent_msg_idx: int | None = None, always_on: bool = False,
-            tags: Iterable[str] = (), valid_until: str | None = None, supersedes_id: int | None = None,
-            confidence: float = 1.0) -> int:
-        """Insert one memory. Supersedes `supersedes_id` and any active memory with the same slot."""
+            tags: Iterable[str] = (), valid_until: str | None = None, supersedes_id: int | None = None) -> int:
+        """Insert one memory. Supersedes `supersedes_id` and any active memory with the same slot.
+        Raises Suppressed for a deleted fact or a blocked source: tombstones are enforced here, for every caller."""
         text = " ".join(text.split())   # one line: a newline could forge extra context bullets (review M5)
         with self.conn:
+            # Write lock before the tombstone check: a concurrent delete cannot land between check and insert.
+            self.conn.execute("BEGIN IMMEDIATE")
+            if self.is_suppressed(source_conversation_id, source_message_idx, text):
+                raise Suppressed(text)
             targets = set()
             if supersedes_id is not None and self._active(supersedes_id):
                 targets.add(supersedes_id)
@@ -189,10 +198,10 @@ class Store:
             cur = self.conn.execute(
                 "INSERT INTO memories (user_id, text, category, slot, sensitivity, consent, consent_msg_idx,"
                 " always_on, tags, valid_from, valid_until, supersedes_id, source_conversation_id,"
-                " source_message_idx, confidence) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                " source_message_idx) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (self.user_id, text, category, slot, sensitivity, consent, consent_msg_idx, int(always_on),
                  " ".join(tags), valid_from, valid_until, min(targets) if targets else None,
-                 source_conversation_id, source_message_idx, confidence))
+                 source_conversation_id, source_message_idx))
             new_id = int(cur.lastrowid or 0)
             for old in targets:
                 self._supersede(old, valid_from)
@@ -256,19 +265,24 @@ class Store:
             f"SELECT 1 FROM child_names WHERE user_id=? AND name_hmac IN ({','.join('?' * len(names))})",
             (self.user_id, *names)).fetchone() is not None
 
-    def propose_deletion(self, ids: Iterable[int]) -> None:
+    def propose_deletion(self, ids: Iterable[int], conversation_id: str) -> None:
         with self.conn:
             self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
-            self.conn.executemany("INSERT OR IGNORE INTO pending_deletions VALUES (?,?)",
-                                  [(self.user_id, i) for i in ids if self._active(i)])
+            self.conn.executemany("INSERT OR IGNORE INTO pending_deletions VALUES (?,?,?)",
+                                  [(self.user_id, i, conversation_id) for i in ids if self._active(i)])
+
+    def take_pending(self, conversation_id: str) -> list[int]:
+        """Pop the proposal. Returns its ids only if it was made in this conversation; it never outlives one turn."""
+        with self.conn:
+            ids = [r[0] for r in self.conn.execute(
+                "SELECT memory_id FROM pending_deletions WHERE user_id=? AND conversation_id=? ORDER BY memory_id",
+                (self.user_id, conversation_id))]
+            self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
+        return ids
 
     def pending_deletion(self) -> list[int]:
         return [r[0] for r in self.conn.execute("SELECT memory_id FROM pending_deletions WHERE user_id=?"
                                                 " ORDER BY memory_id", (self.user_id,))]
-
-    def clear_pending(self) -> None:
-        with self.conn:
-            self.conn.execute("DELETE FROM pending_deletions WHERE user_id=?", (self.user_id,))
 
     def _chain(self, seeds: set[int]) -> set[int]:
         """Seeds plus the older versions they replaced. Not newer versions: forgetting an old city must not
@@ -313,13 +327,17 @@ class Store:
                 return True
         return False
 
-    def is_processed(self, conversation_id: str) -> bool:
-        return self.conn.execute("SELECT 1 FROM processed_conversations WHERE user_id=? AND conversation_id=?",
-                                 (self.user_id, conversation_id)).fetchone() is not None
-
-    def mark_processed(self, conversation_id: str) -> None:
+    def claim(self, conversation_id: str) -> bool:
+        """Atomically mark a conversation as learned from. False if it already was (duplicate or concurrent run).
+        ponytail: a worker killed mid-ingest leaves its claim; add a lease time if workers crash in practice."""
         with self.conn:
-            self.conn.execute("INSERT OR IGNORE INTO processed_conversations VALUES (?,?)",
+            return self.conn.execute("INSERT OR IGNORE INTO processed_conversations VALUES (?,?)",
+                                     (self.user_id, conversation_id)).rowcount == 1
+
+    def release(self, conversation_id: str) -> None:
+        """Undo a claim after a failed model call, so the conversation is retried."""
+        with self.conn:
+            self.conn.execute("DELETE FROM processed_conversations WHERE user_id=? AND conversation_id=?",
                               (self.user_id, conversation_id))
 
     # ---------- read ----------
@@ -385,8 +403,7 @@ def _stem_hashes(key: bytes, text: str) -> set[str]:
 
 
 def _row(r: tuple) -> Memory:
-    return Memory(r[0], r[1], r[2], r[3], r[4], r[5], r[6], bool(r[7]), r[8], r[9], r[10], r[11], r[12],
-                  r[13], r[14], r[15])
+    return Memory(*r[:7], bool(r[7]), *r[8:])
 
 
 def format_context(memories: list[Memory]) -> str:

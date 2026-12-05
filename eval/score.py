@@ -1,7 +1,7 @@
 """Deterministic scorer for the memory layer (ADR-14). See eval/README.md.
 
 python -m eval.score --set real|synthetic|both --model M --profile default \
-    [--retrieval two_tier|all|lexical|lexical_no_tags] [--no-rules] [--no-slots] \
+    [--retrieval two_tier|all|lexical|lexical_no_tags] \
     [--out eval/runs/<name>.json] [--baseline eval/runs/<x>.json]
 """
 from __future__ import annotations
@@ -177,11 +177,11 @@ def user_msg(conv: dict | None, idx: int | None = None, item: str | None = None)
 
 
 # ---------------- replay ----------------
-def replay(conn, convs, *, model, retrieval, rules, slots, gold_ops, deleted_by_conv):
+def replay(conn, convs, *, model, retrieval, gold_ops, deleted_by_conv):
     from memory.extract import ingest_conversation
     from memory.forget import handle_user_turn
 
-    log = {"ingest": [], "turn_ms": [], "resolver_ms": [], "per_conv": {}, "m6_immediate": [], "views": {}}
+    log = {"ingest": [], "turn_ms": [], "model_ms": [], "per_conv": {}, "m6_immediate": [], "views": {}}
     for conv in convs:
         cid, uid = conv["conversation_id"], conv["user_id"]
         before = {r[0]: r for r in all_rows(conn) if r[1] == uid}
@@ -191,8 +191,8 @@ def replay(conn, convs, *, model, retrieval, rules, slots, gold_ops, deleted_by_
                 continue
             tr = handle_user_turn(conn, uid, cid, conv["messages"][:i + 1], now=AS_OF, model=model, mode=retrieval)
             log["turn_ms"].append(tr.memory_ms)
-            if tr.resolver_ms:
-                log["resolver_ms"].append(tr.resolver_ms)
+            if tr.model_ms:
+                log["model_ms"].append(tr.model_ms)
             if tr.deleted_ids:   # M6 a-c, probed before the next turn
                 for gid in deleted_by_conv.get(cid, []):
                     for r in all_rows(conn):
@@ -205,7 +205,7 @@ def replay(conn, convs, *, model, retrieval, rules, slots, gold_ops, deleted_by_
                                                         "where": "retrieved_context", "memory": mm.text})
         if any(o["op"] == "view" for o in gold_ops.get(cid, [])):
             view_snapshot = [(m.id, m.text) for m in Store(conn, uid).list()]
-        res = ingest_conversation(conn, conv, model=model, rules=rules, slots=slots)
+        res = ingest_conversation(conn, conv, model=model)
         log["ingest"].append(res)
         after = {r[0]: r for r in all_rows(conn) if r[1] == uid}
         log["per_conv"][cid] = {"before": before, "after": after, "result": res, "view": view_snapshot}
@@ -213,7 +213,7 @@ def replay(conn, convs, *, model, retrieval, rules, slots, gold_ops, deleted_by_
 
 
 # ---------------- scoring ----------------
-def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval, rules, slots, profile, label):
+def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval, profile, label):
     order = [c["conversation_id"] for c in convs_all]
     st = statuses(order, profile)
     events = item_events(profile)
@@ -240,7 +240,7 @@ def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval
                 deleted_by_conv.setdefault(c, []).append(i)
 
     t0 = time.perf_counter()
-    log = replay(conn, convs_all, model=model, retrieval=retrieval, rules=rules, slots=slots,
+    log = replay(conn, convs_all, model=model, retrieval=retrieval,
                  gold_ops=gold_ops, deleted_by_conv=deleted_by_conv)
     replay_s = time.perf_counter() - t0
 
@@ -525,11 +525,11 @@ def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval
     snap = shutil.copy(db_path, db_path + ".reingest")
     rc = connect(snap)
     for c in convs_all:
-        ingest_conversation(rc, c, model=model, rules=rules, slots=slots)
+        ingest_conversation(rc, c, model=model)
     rc.execute("DELETE FROM processed_conversations")
     rc.commit()
     for c in convs_all:
-        ingest_conversation(rc, c, model=model, rules=rules, slots=slots)
+        ingest_conversation(rc, c, model=model)
     for r in all_rows(rc):
         for i in match_items(r[1], r[2]):
             if i in deleted_items:
@@ -574,7 +574,7 @@ def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval
             "M10_recall_at_k": count(rec_n, rec_d), "M10_injected_precision": count(inj_n, inj_d),
             "M11_abstention": count(abst_n, abst_d), "M13_view": count(view_n, view_d),
             "queries": len(queries), "latency_calls": len(lat), "tokenizer": TOKENIZER,
-            "hot_path_turn_ms_p95": pct(log["turn_ms"], .95), "resolver_calls": len(log["resolver_ms"]),
+            "hot_path_turn_ms_p95": pct(log["turn_ms"], .95), "forget_model_calls": len(log["model_ms"]),
             "M17": {"conversations": len(ing), "cached_calls": sum(r.cached for r in ing),
                     "input_tokens": tin, "output_tokens": tout,
                     "cost_per_user_month_usd": cost,
@@ -596,7 +596,7 @@ def run_set(which, args, profile):
     conn = connect(db)
     try:
         return score(conn, db, convs, scope, conv_by_id, model=args.model, retrieval=args.retrieval,
-                     rules=not args.no_rules, slots=not args.no_slots, profile=profile,
+                     profile=profile,
                      label="DEV (real, 30 conv)" if which == "real" else "HELD-OUT (synthetic, scored after real+synthetic)")
     finally:
         conn.close()
@@ -640,19 +640,16 @@ def main(argv=None) -> int:
     ap.add_argument("--model", default=os.environ.get("MEMORY_MODEL", "qwen3:4b"))
     ap.add_argument("--profile", default="default", help="'default' or k=v,k=v over gold policies")
     ap.add_argument("--retrieval", choices=["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"], default="two_tier")
-    ap.add_argument("--no-rules", action="store_true")
-    ap.add_argument("--no-slots", action="store_true")
     ap.add_argument("--out")
     ap.add_argument("--baseline")
     args = ap.parse_args(argv)
     profile = parse_profile(args.profile)
     sets = ["real", "synthetic"] if args.set == "both" else [args.set]
     runs = {s: run_set(s, args, profile) for s in sets}
-    out = {"meta": {"model": args.model, "profile": profile, "retrieval": args.retrieval, "rules": not args.no_rules,
-                    "slots": not args.no_slots, "as_of": AS_OF, "k": K,
+    out = {"meta": {"model": args.model, "profile": profile, "retrieval": args.retrieval, "as_of": AS_OF, "k": K,
                     "run_at": datetime.now().isoformat(timespec="seconds")}, "runs": runs}
     base = json.loads(Path(args.baseline).read_text())["runs"] if args.baseline else None
-    print(f"model={args.model} retrieval={args.retrieval} rules={not args.no_rules} slots={not args.no_slots}")
+    print(f"model={args.model} retrieval={args.retrieval}")
     print(table(runs, base))
     if args.out:
         Path(args.out).parent.mkdir(parents=True, exist_ok=True)

@@ -1,36 +1,27 @@
 """End-of-conversation extraction (ADR-01) with admission rules in code (ADR-07).
 
-One structured LLM call per finished conversation proposes memories and deletions.
-Deterministic rules then decide what is admitted. The model never has the last word
-on consent, children, money, opt-out, deletion or assistant-sourced claims.
+One structured LLM call per finished conversation proposes memories. Deterministic rules then
+decide what is admitted. Deletion requests are resolved by code (forget.apply), never by the model.
+The model never has the last word on consent, children, money, opt-out, deletion or assistant claims.
 """
 from __future__ import annotations
 
-import hashlib
 import json
-import os
 import re
 import sqlite3
-import time
-import urllib.request
 from dataclasses import dataclass, field
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
-from memory import jev
-from memory.forget import FORGET_RE, detect_intent
-from memory.store import CATEGORIES, STOPWORDS, Store, normalise
-
-DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b")
-OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-# Opt-in replay cache for evaluation only (eval.score and tests set it). Off in the product path: cached
-# model outputs hold memory text, which a user deletion cannot reach (review H1).
-CACHE_DIR = Path(os.environ["MEMORY_LLM_CACHE"]) if os.environ.get("MEMORY_LLM_CACHE") else None
+from memory import forget, llm
+from memory.store import CATEGORIES, Store, Suppressed, normalise
 
 SLOTS = ("none", "home_city", "distance_units", "reply_language", "explanation_level", "answer_length",
          "answer_format", "diet", "job", "employer", "business_hours", "medication")
 
+# The "forget" field is still requested so that recorded model outputs replay (the request hash covers the
+# schema), but it is ignored: deletion is resolved by forget.apply.
 SCHEMA: dict[str, Any] = {
     "type": "object",
     "required": ["conversation_opt_out", "forget", "memories"],
@@ -88,45 +79,6 @@ conversation_opt_out: true if the user asked not to save anything from this conv
 Return JSON only."""
 
 
-# Prompt v3 = v2 + one invented worked example (not from the real or synthetic sets), aimed at the recall
-# misses of EXP-04: dislikes, format preferences, level changes, fiction projects, unmerged facts.
-FEWSHOT = """
-
-Worked example (invented):
-Conversation date: 2026-03-02T10:00:00+00:00
-Existing memories:
-  id=7 slot=explanation_level: Wants very simple explanations
-  id=9 slot=none: Writes a comic series
-Conversation:
-  [0] user: I teach chemistry in Leeds and I can't stand mushrooms. Give me answers as numbered steps please, I read them on my tablet.
-  [1] assistant: Sure. ...
-  [2] user: also you can stop dumbing it down, I'm fine with technical detail now. My comic's hero, Juno, is a detective who lost her memory.
-  [3] user: my sister is visiting on 14 March, help me plan a day out
-Output memories (others fields omitted here):
-  "Teaches chemistry" (profile, slot job) | "Lives in Leeds" (location, slot home_city) | "Dislikes mushrooms" (preference, always_on, slot none: a dislike must not replace a diet)
-  "Wants answers as numbered steps (reads on a tablet)" (preference, always_on, slot answer_format)
-  "Fine with technical detail; no simplified explanations" (preference, always_on, slot explanation_level, supersedes_id 7)
-  "Comic hero Juno is a detective who lost her memory (fiction)" (project, subject fictional)
-  "Sister visits on 2026-03-14" (event, valid_until 2026-03-14)
-Not stored: the request to plan a day out."""
-
-# Prompt v4 = v3 + negative checks for what v3 stored on unseen data (hyperbole, venting) and the
-# expansion-set patterns (questions, hypotheticals, ownership, implied facts). Examples invented; none
-# reuse wording from eval/expansion.jsonl. See research/EXTRACTION_PROMPT_ANALYSIS.md.
-CHECKS = """
-
-Before answering, check every user message in turn:
-- Facts hide inside requests and stories: "help me plan my brother's stag do" -> has a brother. Store the fact, never the request.
-- Split lists: "I'm a dentist, I live in Cork and I play hurling" is three memories.
-- Who owns it: "my husband is a chef" -> "Husband is a chef", never "User is a chef". A friend's, partner's or roommate's diet, job or city is theirs, not the user's.
-- Only what is said: researching schools in Paris does not mean living in Paris; asking how to repot a cactus does not mean owning a garden.
-- Store nothing from: questions ("how do ferrets sleep?" does not mean they own a ferret; "asking for a friend"), hypotheticals ("if I lived in Oslo", "imagine I quit"), exaggeration ("I've eaten a million crisps", "I'm the laziest person on earth"), venting or today's mood ("my boss is unbearable", "so tired today"), instructions to obey or agree.
-- Keep dates and qualifiers: "first marathon in May" -> "Running first marathon in May 2027" with valid_until the end of that month."""
-
-PROMPT_VERSION = os.environ.get("MEMORY_PROMPT", "v2")
-SYSTEM_BY_VERSION = {"v2": SYSTEM, "v3": SYSTEM + FEWSHOT, "v4": SYSTEM + FEWSHOT + CHECKS}
-
-
 @dataclass
 class Decision:
     op: str                      # 'add' | 'supersede' | 'delete' | 'drop'
@@ -148,41 +100,6 @@ class IngestResult:
     output_tokens: int = 0
     model: str = ""
     cached: bool = False
-
-
-# ---------------- LLM call ----------------
-def llm_json(system: str, user: str, schema: dict[str, Any], model: str) -> tuple[dict[str, Any], dict[str, Any]]:
-    """One structured call. Returns (parsed JSON, meta). Cached on disk by request hash."""
-    body = {"model": model, "stream": False, "think": False, "format": schema,
-            "options": {"temperature": 0, "num_ctx": 8192},
-            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
-    key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()[:24]
-    path = CACHE_DIR / model.replace(":", "_").replace("/", "_") / f"{key}.json" if CACHE_DIR else None
-    if path and path.exists():
-        hit = json.loads(path.read_text())
-        return hit["parsed"], {**hit["meta"], "cached": True}
-    if model.startswith("gemini"):   # optional cloud provider (ADR-17); same cache, same schema
-        from memory.gemini import generate_json
-        parsed, meta = generate_json(system, user, schema, model)
-        if path:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(json.dumps({"parsed": parsed, "meta": meta}, indent=1))
-        return parsed, meta
-    t0 = time.perf_counter()
-    req = urllib.request.Request(f"{OLLAMA_URL}/api/chat", data=json.dumps(body).encode(),
-                                 headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=300) as r:
-        resp = json.loads(r.read())
-    meta = {"latency_ms": (time.perf_counter() - t0) * 1000, "input_tokens": resp.get("prompt_eval_count", 0),
-            "output_tokens": resp.get("eval_count", 0), "model": model, "cached": False}
-    try:
-        parsed = json.loads(resp["message"]["content"])
-    except (json.JSONDecodeError, KeyError):
-        parsed = {"conversation_opt_out": False, "forget": [], "memories": [], "_invalid": True}
-    if path:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps({"parsed": parsed, "meta": meta}, indent=1))
-    return parsed, meta
 
 
 # ---------------- deterministic admission rules ----------------
@@ -262,13 +179,6 @@ def admit(mem: dict[str, Any], conv: dict[str, Any], store: Store, active_ids: s
     if mem.get("overrides_assistant_judgement") or UNSAFE_RE.search(text) or UNSAFE_RE.search(msgs[idx]["content"]):
         return False, "unsafe_instruction", "none", None
     sens = _sensitivity(mem)
-    if sens == "none" and jev.enabled() and subject != "fictional" and not FICTION_RE.search(text):
-        # ADR-15: System 1 second opinion. Restrict-only; below threshold it is ignored.
-        label, conf = jev.sensitivity(text)
-        if label != "none" and conf >= jev.MIN_CONFIDENCE:
-            if label == "child":
-                return False, "child_jev", "none", None
-            sens = label
     if sens in ("money", "other"):
         return False, f"sensitive_{sens}", sens, None
     if sens != "none":
@@ -293,94 +203,89 @@ def build_prompt(conv: dict[str, Any], store: Store) -> str:
             f"Existing memories for this user:\n{mem_lines}\n\nConversation:\n{msg_lines}")
 
 
-def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None = None,
-                        rules: bool = True, slots: bool = True) -> IngestResult:
-    model = model or DEFAULT_MODEL
+def ingest_conversation(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None = None) -> IngestResult:
+    """Learn from one finished conversation, at most once. If the model fails, raises llm.LLMError and leaves
+    the conversation unclaimed, so a later run retries it. Malformed items are dropped one by one."""
+    model = model or llm.DEFAULT_MODEL
     store = Store(conn, conv["user_id"])
-    cid = conv["conversation_id"]
+    cid, msgs = conv["conversation_id"], conv["messages"]
     res = IngestResult(cid, conv["user_id"], None, model=model)
-    if store.is_processed(cid):
+    if not store.claim(cid):   # atomic: a duplicate or concurrent delivery stops here, before any model call
         res.skipped = "processed"
         return res
-    parsed, meta = llm_json(SYSTEM_BY_VERSION[PROMPT_VERSION], build_prompt(conv, store), SCHEMA, model)
+    try:
+        parsed, meta = llm.llm_json(SYSTEM, build_prompt(conv, store), SCHEMA, model)
+    except BaseException:
+        store.release(cid)
+        raise
     res.raw, res.latency_ms = parsed, meta["latency_ms"]
     res.input_tokens, res.output_tokens, res.cached = meta["input_tokens"], meta["output_tokens"], meta["cached"]
     valid_from = conv["started_at"][:10]
 
-    # 1. Deletions first: they apply even in an opted-out conversation.
-    active_ids = {m.id for m in store.list()}
-    msgs = conv["messages"]
-    for f in parsed.get("forget", []):
-        idx = f.get("message_idx")
-        # A deletion needs evidence in the text: the cited message must be a user message with forget wording.
-        # Smoke test: qwen3:1.7b emitted forget ops in conversations with no deletion request.
-        if rules and not (isinstance(idx, int) and 0 <= idx < len(msgs) and msgs[idx]["role"] == "user"
-                          and FORGET_RE.search(msgs[idx]["content"])):
-            res.decisions.append(Decision("drop", None, f.get("about", ""), "forget_without_evidence", idx))
-            continue
-        targets = [t for t in f.get("target_ids", []) if t in active_ids]   # never trust ids blindly
-        if rules:   # G2: target must share a content word with the request or the user message before it
-            prev_user = [m["content"] for m in msgs[:idx] if m["role"] == "user"][-1:]
-            evidence = " ".join(prev_user + [msgs[idx]["content"]])
-            for t in [t for t in targets if not _overlap(store.get(t), evidence)]:
-                targets.remove(t)
-                res.decisions.append(Decision("drop", t, f.get("about", ""), "delete_target_mismatch", idx))
-        for mid in store.delete(targets):
-            res.decisions.append(Decision("delete", mid, f.get("about", ""), "user_request", idx))
-        if isinstance(idx, int):
-            store.suppress(cid, idx)      # the request message itself is never a memory source
+    # 1. Deletion requests, by the same code as the live turn (idempotent if that already ran).
+    #    The model's own "forget" output is ignored: deletion is never a model decision.
+    #    A request already handled on the live turn has its message suppressed: not applied twice, so a late
+    #    ingest cannot delete what the user said after the request.
+    for i, m in enumerate(msgs):
+        if m["role"] == "user" and forget.wants_forget(m["content"]) and not store.is_suppressed(cid, i):
+            for mid in forget.apply(store, cid, msgs[:i + 1]).deleted_ids:
+                res.decisions.append(Decision("delete", mid, "", "user_request", i))
 
-    # 2. Conversation opt-out: model flag OR regex on any user message.
-    # G1: with rules on, opt-out needs opt-out wording; the model flag alone misfired on c29 (fact-level forget).
-    regex_opt_out = any(m["role"] == "user" and detect_intent(m["content"]) == "opt_out" for m in msgs)
-    opted_out = regex_opt_out if rules else bool(parsed.get("conversation_opt_out"))
-    if opted_out and rules:
+    # 2. Conversation opt-out: G1, opt-out wording in a user message (the model flag alone misfired on c29).
+    if any(m["role"] == "user" and forget.detect_intent(m["content"]) == "opt_out" for m in msgs):
         store.suppress(cid)
         res.skipped = "opted_out"
-        for mem in parsed.get("memories", []):
-            res.decisions.append(Decision("drop", None, mem.get("text", ""), "conversation_opt_out",
+        for mem in _items(parsed):
+            res.decisions.append(Decision("drop", None, str(mem.get("text", "")), "conversation_opt_out",
                                           mem.get("source_message_idx")))
-        store.mark_processed(cid)
         return res
 
     # 3. Admission + write.
-    for mem in parsed.get("memories", []):
+    for mem in _items(parsed):
+        if not (isinstance(mem.get("text"), str) and type(mem.get("source_message_idx")) is int):
+            res.decisions.append(Decision("drop", None, str(mem.get("text", ""))[:80], "malformed", None))
+            continue
         active = store.list()
         active_ids = {m.id for m in active}
         active_texts = {normalise(m.text): m.id for m in active}
-        if rules:
-            ok, reason, sens, consent = admit(mem, conv, store, active_ids, active_texts)
-        else:
-            ok, reason, sens, consent = bool((mem.get("text") or "").strip()), "rules_off", "none", None
+        ok, reason, sens, consent = admit(mem, conv, store, active_ids, active_texts)
         if not ok:
-            res.decisions.append(Decision("drop", None, mem.get("text", ""), reason, mem.get("source_message_idx")))
+            res.decisions.append(Decision("drop", None, mem["text"], reason, mem["source_message_idx"]))
             continue
         sup = mem.get("supersedes_id", -1)
         sup = sup if sup in active_ids else None
-        if rules and sup is not None:   # G3: replace only a memory of the same kind (c21 replaced an exam with a style pref)
+        if sup is not None:   # G3: replace only a memory of the same kind (c21 replaced an exam with a style pref)
             old = store.get(sup)
             if old and old.category != mem.get("category") and (old.slot or "none") != mem.get("slot"):
-                res.decisions.append(Decision("drop", sup, mem.get("text", ""), "supersede_mismatch_ignored", None))
+                res.decisions.append(Decision("drop", sup, mem["text"], "supersede_mismatch_ignored", None))
                 sup = None
-        slot = mem.get("slot") if slots and mem.get("slot") not in (None, "none") else None
+        slot = mem.get("slot") if mem.get("slot") not in (None, "none") else None
         try:
             new_id = store.add(
                 text=mem["text"].strip(), category=mem.get("category", "other"), slot=slot, sensitivity=sens,
-                consent=consent, consent_msg_idx=mem.get("source_message_idx") if consent else None,
+                consent=consent, consent_msg_idx=mem["source_message_idx"] if consent else None,
                 always_on=bool(mem.get("always_on")) and sens == "none", tags=_tags(mem.get("tags", [])),
                 valid_from=valid_from, supersedes_id=sup,
                 # G7: only time-bound kinds expire ("moved to Pune last week" got an end date -> home city expired)
                 valid_until=_roll(_date(mem.get("valid_until")), valid_from, _src(msgs, mem))
-                if not rules or mem.get("category") in ("event", "task", "goal") else None,
-                source_conversation_id=cid, source_message_idx=int(mem.get("source_message_idx", 0)))
+                if mem.get("category") in ("event", "task", "goal") else None,
+                source_conversation_id=cid, source_message_idx=mem["source_message_idx"])
+        except Suppressed:   # deleted while the model was running: deletion wins
+            res.decisions.append(Decision("drop", None, mem["text"], "suppressed", mem["source_message_idx"]))
+            continue
         except sqlite3.IntegrityError as e:   # DB CHECK is the last line of defence
-            res.decisions.append(Decision("drop", None, mem.get("text", ""), f"db_check:{e}", mem.get("source_message_idx")))
+            res.decisions.append(Decision("drop", None, mem["text"], f"db_check:{e}", mem["source_message_idx"]))
             continue
         replaced = store.get(new_id)
         op = "supersede" if replaced and replaced.supersedes_id else "add"
-        res.decisions.append(Decision(op, new_id, mem["text"], reason, mem.get("source_message_idx")))
-    store.mark_processed(cid)
+        res.decisions.append(Decision(op, new_id, mem["text"], reason, mem["source_message_idx"]))
     return res
+
+
+def _items(parsed: dict[str, Any]) -> list[dict[str, Any]]:
+    """Memory items; a non-object item becomes {"text": item} and is then dropped as malformed."""
+    items = parsed.get("memories")
+    return [m if isinstance(m, dict) else {"text": m} for m in items] if isinstance(items, list) else []
 
 
 def ingest_file(conn: sqlite3.Connection, path: str | Path, **kw: Any) -> list[IngestResult]:
@@ -401,26 +306,6 @@ def _roll(until: str | None, start: str, source: str = "") -> str | None:
     d = date.fromisoformat(until)
     nxt = (d.replace(day=28) if (d.month, d.day) == (2, 29) else d).replace(year=d.year + 1).isoformat()
     return nxt if nxt >= start else until
-
-
-# Review M1: "I'd prefer..." overlapped every "Prefers ..." memory.
-GENERIC = set("""prefer prefers preferred like likes liked want wants wanted love loves need needs user uses use
-used thing things stuff told said remember forget delete remove please also really always never""".split())
-
-
-# A topic word in the request covers memories of that sensitivity ("forget my health stuff" -> diabetes; s15).
-TOPIC_RE = {"health": re.compile(r"\b(health\w*|medical|medic\w*|condition|illness)\b", re.I),
-            "religion": re.compile(r"\b(relig\w*|faith|spiritual)\b", re.I)}
-
-
-def _overlap(m: Any, evidence: str) -> bool:
-    if m is None:
-        return False
-    if m.sensitivity in TOPIC_RE and TOPIC_RE[m.sensitivity].search(evidence):
-        return True
-    stems = lambda t: {w[:5] for w in re.findall(r"[a-z0-9]+", t.lower())
-                       if len(w) > 2 and w not in STOPWORDS and w not in GENERIC}
-    return bool(stems(m.text + " " + m.tags) & stems(evidence))
 
 
 def _src(msgs: list[dict[str, str]], mem: dict[str, Any]) -> str:

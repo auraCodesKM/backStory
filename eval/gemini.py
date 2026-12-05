@@ -1,4 +1,5 @@
-"""Optional cloud extractor: Google Gemini API (REST, structured JSON output). Off unless MEMORY_MODEL=gemini-*.
+"""Experiment-only cloud extractor (EXP-10): Google Gemini API, structured JSON. Used by eval/extract_bench.py
+for --model gemini-*; not part of the product (ADR-18, ADR-20).
 
 Guards, all enforced before a request leaves the machine:
 - privacy: refuses text that trips the local health / money / religion / child detectors (ADR-17);
