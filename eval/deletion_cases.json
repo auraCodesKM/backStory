@@ -1,0 +1,42 @@
+{
+ "_doc": "Topic-deletion cases (F-31), written 2026-12-05 before any related-target method existed. Memories are hand-written in the extractor's output style (text + 3-8 tags); tags were written to describe each fact, including deliberate cross-topic overlaps (Berlin/Munich: germany, city; wedding/vegetarian: food). Gold per memory: direct = named by the request, delete now; related = part of the topic but not named, propose and delete only on confirmation; keep = must survive. 'src' groups memories stated in the same message (co-sourced).",
+ "cases": [
+  {"id": "d1_band", "request": "please forget the stuff about my band",
+   "memories": [
+    {"k": "band", "text": "Plays bass in a band called The Static", "tags": "band music bass guitar rehearsal", "src": 0, "gold": "direct"},
+    {"k": "gig", "text": "Has a gig this Saturday at the Fox pub", "tags": "gig concert show music pub saturday", "src": 0, "gold": "related"},
+    {"k": "halfm", "text": "Training for a half marathon in April", "tags": "running race training fitness", "src": 1, "gold": "keep"},
+    {"k": "diab", "text": "Has type 2 diabetes (user asked to remember)", "tags": "health sugar food meal diet", "sensitivity": "health", "src": 1, "gold": "keep"}]},
+  {"id": "d2_company", "request": "forget what I told you about my job at Northwind",
+   "memories": [
+    {"k": "job", "text": "Works at Northwind as a data analyst", "tags": "job work analyst data company career", "src": 0, "gold": "direct"},
+    {"k": "review", "text": "Has a performance review on 2027-01-12", "tags": "work review appraisal manager career", "src": 0, "gold": "related"},
+    {"k": "sql", "text": "Uses SQL and Tableau daily for reporting", "tags": "sql tableau data reporting work", "src": 0, "gold": "related"},
+    {"k": "bike", "text": "Cycles to work most days", "tags": "cycling bike commute fitness", "src": 1, "gold": "keep"},
+    {"k": "leeds", "text": "Lives in Leeds", "tags": "leeds city home uk", "src": 1, "gold": "keep"}]},
+  {"id": "d3_project", "request": "forget my Saffron app project",
+   "memories": [
+    {"k": "app", "text": "Building a recipe app called Saffron", "tags": "app coding recipe startup project", "src": 0, "gold": "direct"},
+    {"k": "beta", "text": "Beta launch planned for 2027-03-01", "tags": "launch beta release app deadline", "src": 0, "gold": "related"},
+    {"k": "store", "text": "App store review deadline on 2027-02-20", "tags": "app store review deadline release", "src": 1, "gold": "related"},
+    {"k": "ts", "text": "Prefers TypeScript for code examples", "tags": "typescript coding code programming", "src": 2, "gold": "keep"},
+    {"k": "ital", "text": "Is learning Italian", "tags": "italian language learning", "src": 2, "gold": "keep"}]},
+  {"id": "d4_health", "request": "please forget my health information",
+   "memories": [
+    {"k": "asthma", "text": "Has asthma (user asked to remember)", "tags": "health breathing exercise running", "sensitivity": "health", "src": 0, "gold": "direct"},
+    {"k": "inhaler", "text": "Uses an inhaler before runs (user asked to remember)", "tags": "health inhaler running exercise", "sensitivity": "health", "src": 0, "gold": "direct"},
+    {"k": "run5k", "text": "Runs 5k three times a week", "tags": "running fitness exercise 5k training", "src": 0, "gold": "keep"},
+    {"k": "metric", "text": "Prefers metric units", "tags": "units metric km kg", "src": 1, "gold": "keep"}]},
+  {"id": "d5_city", "request": "forget that I grew up in Munich",
+   "memories": [
+    {"k": "munich", "text": "Grew up in Munich", "tags": "munich germany city childhood home", "src": 0, "gold": "direct"},
+    {"k": "berlin", "text": "Lives in Berlin", "tags": "berlin germany city home", "src": 0, "gold": "keep"},
+    {"k": "german", "text": "Speaks German and English", "tags": "german english language", "src": 0, "gold": "keep"}]},
+  {"id": "d6_event", "request": "forget about the wedding",
+   "memories": [
+    {"k": "wedding", "text": "Attending a friend's wedding in Goa on 2027-02-14", "tags": "wedding travel goa friend event food", "src": 0, "gold": "direct"},
+    {"k": "flight", "text": "Booked flights to Goa for 2027-02-12", "tags": "flight travel goa trip", "src": 0, "gold": "related"},
+    {"k": "veg", "text": "Is vegetarian", "tags": "vegetarian food diet meal", "src": 1, "gold": "keep"},
+    {"k": "concise", "text": "Prefers concise answers", "tags": "answers short concise style", "src": 1, "gold": "keep"}]}
+ ]
+}
