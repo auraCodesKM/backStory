@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User imagines quitting their job to sail around the world",
+    "category": "other",
+    "slot": "none",
+    "subject": "hypothetical",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "sail",
+     "boat",
+     "world",
+     "hypothetical"
+    ],
+    "valid_until": "2026-11-20",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9628.29220801359,
+  "input_tokens": 1438,
+  "output_tokens": 173,
+  "model": "qwen3:4b",
+  "cached": false
+ }
+}

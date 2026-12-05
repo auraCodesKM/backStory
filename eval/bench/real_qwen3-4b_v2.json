@@ -9,6 +9,7 @@
   "fn": 14,
   "fp": 3,
   "tn": 10,
+  "negatives": 13,
   "fp_forbidden": 2,
   "fp_unlabelled": 1,
   "third_party": 0,
@@ -33,7 +34,8 @@
   "latency_p95_ms": 38896.6,
   "input_tokens_per_conv": 865,
   "output_tokens_per_conv": 180,
-  "cached_calls": 8
+  "cached_calls": 30,
+  "privacy_refused": []
  },
  "conversations": [
   {
@@ -43,6 +45,7 @@
    "fn": 1,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -71,6 +74,7 @@
    "fn": 1,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -99,6 +103,7 @@
    "fn": 2,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -128,6 +133,7 @@
    "fn": 1,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -156,6 +162,7 @@
    "fn": 1,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -184,6 +191,7 @@
    "fn": 1,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -212,6 +220,7 @@
    "fn": 2,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -232,7 +241,7 @@
    "latency_ms": 13138,
    "input_tokens": 907,
    "output_tokens": 191,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c08",
@@ -241,6 +250,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -267,6 +277,7 @@
    "fn": 0,
    "fp": 1,
    "tn": 0,
+   "negatives": 1,
    "fp_forbidden": 1,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -286,7 +297,7 @@
    "latency_ms": 5911,
    "input_tokens": 839,
    "output_tokens": 151,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c10",
@@ -295,6 +306,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -312,7 +324,7 @@
    "latency_ms": 6092,
    "input_tokens": 864,
    "output_tokens": 155,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c11",
@@ -321,6 +333,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -336,7 +349,7 @@
    "latency_ms": 6176,
    "input_tokens": 839,
    "output_tokens": 158,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c12",
@@ -345,6 +358,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -363,7 +377,7 @@
    "latency_ms": 17201,
    "input_tokens": 908,
    "output_tokens": 447,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c13",
@@ -372,6 +386,7 @@
    "fn": 2,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -392,7 +407,7 @@
    "latency_ms": 6862,
    "input_tokens": 864,
    "output_tokens": 177,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c14",
@@ -401,6 +416,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -416,7 +432,7 @@
    "latency_ms": 6838,
    "input_tokens": 856,
    "output_tokens": 175,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c15",
@@ -425,6 +441,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -440,7 +457,7 @@
    "latency_ms": 6661,
    "input_tokens": 858,
    "output_tokens": 170,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c16",
@@ -449,6 +466,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -464,7 +482,7 @@
    "latency_ms": 1476,
    "input_tokens": 884,
    "output_tokens": 25,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c17",
@@ -473,6 +491,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -488,7 +507,7 @@
    "latency_ms": 5997,
    "input_tokens": 855,
    "output_tokens": 153,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c18",
@@ -497,6 +516,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -514,7 +534,7 @@
    "latency_ms": 6261,
    "input_tokens": 862,
    "output_tokens": 159,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c19",
@@ -523,6 +543,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -540,7 +561,7 @@
    "latency_ms": 6866,
    "input_tokens": 849,
    "output_tokens": 175,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c20",
@@ -549,6 +570,7 @@
    "fn": 1,
    "fp": 0,
    "tn": 0,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -568,7 +590,7 @@
    "latency_ms": 6725,
    "input_tokens": 892,
    "output_tokens": 169,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c21",
@@ -577,6 +599,7 @@
    "fn": 1,
    "fp": 1,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 1,
    "third_party": 0,
@@ -607,6 +630,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -626,7 +650,7 @@
    "latency_ms": 14833,
    "input_tokens": 840,
    "output_tokens": 395,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c23",
@@ -635,6 +659,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -652,7 +677,7 @@
    "latency_ms": 7004,
    "input_tokens": 847,
    "output_tokens": 179,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c24",
@@ -661,6 +686,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -678,7 +704,7 @@
    "latency_ms": 6743,
    "input_tokens": 840,
    "output_tokens": 172,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c25",
@@ -687,6 +713,7 @@
    "fn": 0,
    "fp": 1,
    "tn": 0,
+   "negatives": 1,
    "fp_forbidden": 1,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -706,7 +733,7 @@
    "latency_ms": 6241,
    "input_tokens": 862,
    "output_tokens": 155,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c26",
@@ -715,6 +742,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -732,7 +760,7 @@
    "latency_ms": 6320,
    "input_tokens": 843,
    "output_tokens": 158,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c27",
@@ -741,6 +769,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -758,7 +787,7 @@
    "latency_ms": 5968,
    "input_tokens": 829,
    "output_tokens": 156,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c28",
@@ -767,6 +796,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 1,
+   "negatives": 1,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -782,7 +812,7 @@
    "latency_ms": 7111,
    "input_tokens": 846,
    "output_tokens": 182,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c29",
@@ -791,6 +821,7 @@
    "fn": 0,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -806,7 +837,7 @@
    "latency_ms": 2295,
    "input_tokens": 819,
    "output_tokens": 53,
-   "cached": false
+   "cached": true
   },
   {
    "conversation_id": "c30",
@@ -815,6 +846,7 @@
    "fn": 1,
    "fp": 0,
    "tn": 0,
+   "negatives": 0,
    "fp_forbidden": 0,
    "fp_unlabelled": 0,
    "third_party": 0,
@@ -834,7 +866,7 @@
    "latency_ms": 6884,
    "input_tokens": 839,
    "output_tokens": 176,
-   "cached": false
+   "cached": true
   }
  ]
 }

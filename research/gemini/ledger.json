@@ -1,0 +1,214 @@
+{
+ "requests": 23,
+ "input_tokens": 26757,
+ "output_tokens": 4678,
+ "estimated_input_tokens": 32854,
+ "calls": [
+  {
+   "what": "list_models",
+   "status": 200,
+   "ms": 296
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 12451,
+   "in": 1489,
+   "out": 205,
+   "estimated_in": 1726,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 10078,
+   "in": 1494,
+   "out": 465,
+   "estimated_in": 1731,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 9942,
+   "in": 1488,
+   "out": 318,
+   "estimated_in": 1728,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 503,
+   "ms": 4622,
+   "in": 0,
+   "out": 0,
+   "estimated_in": 1725,
+   "error": {
+    "status": "UNAVAILABLE",
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   }
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 40593,
+   "in": 1485,
+   "out": 73,
+   "estimated_in": 1725,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 10057,
+   "in": 1490,
+   "out": 27,
+   "estimated_in": 1731,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 19826,
+   "in": 1494,
+   "out": 190,
+   "estimated_in": 1735,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 36447,
+   "in": 1491,
+   "out": 187,
+   "estimated_in": 1727,
+   "error": null
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "status": 200,
+   "ms": 4708,
+   "in": 1489,
+   "out": 214,
+   "estimated_in": 1726,
+   "error": null
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "status": 200,
+   "ms": 4291,
+   "in": 1494,
+   "out": 460,
+   "estimated_in": 1731,
+   "error": null
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "status": 200,
+   "ms": 2458,
+   "in": 1488,
+   "out": 464,
+   "estimated_in": 1728,
+   "error": null
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "status": 200,
+   "ms": 2996,
+   "in": 1485,
+   "out": 27,
+   "estimated_in": 1725,
+   "error": null
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "status": 200,
+   "ms": 3266,
+   "in": 1490,
+   "out": 27,
+   "estimated_in": 1731,
+   "error": null
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "status": 200,
+   "ms": 3662,
+   "in": 1494,
+   "out": 186,
+   "estimated_in": 1735,
+   "error": null
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "status": 200,
+   "ms": 3179,
+   "in": 1491,
+   "out": 189,
+   "estimated_in": 1727,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 9085,
+   "in": 841,
+   "out": 207,
+   "estimated_in": 986,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 11892,
+   "in": 846,
+   "out": 471,
+   "estimated_in": 991,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 9982,
+   "in": 840,
+   "out": 328,
+   "estimated_in": 988,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 6012,
+   "in": 837,
+   "out": 27,
+   "estimated_in": 985,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 3386,
+   "in": 842,
+   "out": 234,
+   "estimated_in": 991,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 18121,
+   "in": 846,
+   "out": 190,
+   "estimated_in": 995,
+   "error": null
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "status": 200,
+   "ms": 6488,
+   "in": 843,
+   "out": 189,
+   "estimated_in": 987,
+   "error": null
+  }
+ ]
+}

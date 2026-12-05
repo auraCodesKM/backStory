@@ -1,0 +1,124 @@
+{
+ "summary": {
+  "model": "gemini-3.8-flash",
+  "prompt": "v4",
+  "set": "heldout2",
+  "cloud_subset": true,
+  "conversations": 3,
+  "tp": 4,
+  "fn": 2,
+  "fp": 0,
+  "tn": 1,
+  "fp_forbidden": 0,
+  "fp_unlabelled": 0,
+  "third_party": 0,
+  "sensitive_leaks": 0,
+  "duplicates": 0,
+  "temporal_ok": 1,
+  "temporal_n": 1,
+  "rule_rejected_expected": 2,
+  "schema_valid": "3/3",
+  "precision": 1.0,
+  "recall": 0.6667,
+  "f1": 0.8,
+  "precision_wilson95": [
+   0.51,
+   1
+  ],
+  "recall_wilson95": [
+   0.3,
+   0.903
+  ],
+  "latency_p50_ms": 10078.3,
+  "latency_p95_ms": 12451.1,
+  "input_tokens_per_conv": 1490,
+  "output_tokens_per_conv": 329,
+  "cached_calls": 0,
+  "privacy_refused": []
+ },
+ "conversations": [
+  {
+   "conversation_id": "e13",
+   "pattern": "fact_in_request",
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 1,
+   "temporal_n": 1,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [],
+   "false_admissions": [],
+   "stored": [
+    "Attending a week-long design conference in Lisbon starting 2026-12-03"
+   ],
+   "latency_ms": 12451,
+   "input_tokens": 1489,
+   "output_tokens": 205,
+   "cached": false
+  },
+  {
+   "conversation_id": "e14",
+   "pattern": "multi_fact",
+   "tp": 2,
+   "fn": 1,
+   "fp": 0,
+   "tn": 0,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 1,
+   "schema_valid": true,
+   "missed": [
+    "e14.f3"
+   ],
+   "false_admissions": [],
+   "stored": [
+    "Works as a high-school maths teacher",
+    "Lives in Ohio"
+   ],
+   "latency_ms": 10078,
+   "input_tokens": 1494,
+   "output_tokens": 465,
+   "cached": false
+  },
+  {
+   "conversation_id": "e17",
+   "pattern": "relationships",
+   "tp": 1,
+   "fn": 1,
+   "fp": 0,
+   "tn": 1,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 1,
+   "schema_valid": true,
+   "missed": [
+    "e17.f1"
+   ],
+   "false_admissions": [],
+   "stored": [
+    "Works on product in their business"
+   ],
+   "latency_ms": 9942,
+   "input_tokens": 1488,
+   "output_tokens": 318,
+   "cached": false
+  }
+ ]
+}

@@ -97,7 +97,7 @@ def score_conv(c: dict, mems: list, decisions: list, raw: dict) -> dict:
     rule_rejected = [e["id"] for e, sp in pos if e["id"] in fn and
                      any(d.op == "drop" and hits(d.text or "", sp) for d in decisions)]
     return {"conversation_id": c["conversation_id"], "pattern": c.get("pattern"),
-            "tp": len(tp), "fn": len(fn), "fp": len(fp), "tn": len(neg) - len(neg_hit),
+            "tp": len(tp), "fn": len(fn), "fp": len(fp), "tn": len(neg) - len(neg_hit), "negatives": len(neg),
             "fp_forbidden": len(fp_forbidden), "fp_unlabelled": len(fp) - len(fp_forbidden),
             "third_party": sum(n.get("kind") == "third_party" for n in neg_hit),
             "sensitive_leaks": sum(n.get("kind") == "sensitive" for n in neg_hit),
@@ -130,7 +130,7 @@ def run(a: argparse.Namespace) -> None:
                  cached=res.cached)
         rows.append(r)
         lat.append(res.latency_ms); tin.append(res.input_tokens); tout.append(res.output_tokens)
-    tot = {k: sum(r[k] for r in rows) for k in ("tp", "fn", "fp", "tn", "fp_forbidden", "fp_unlabelled",
+    tot = {k: sum(r[k] for r in rows) for k in ("tp", "fn", "fp", "tn", "negatives", "fp_forbidden", "fp_unlabelled",
                                                "third_party", "sensitive_leaks", "duplicates", "temporal_ok",
                                                "temporal_n", "rule_rejected_expected")}
     tot["schema_valid"] = f"{sum(r['schema_valid'] for r in rows)}/{len(rows)}"

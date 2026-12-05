@@ -1,0 +1,240 @@
+{
+ "summary": {
+  "model": "qwen3:4b",
+  "prompt": "v4",
+  "set": "heldout2",
+  "cloud_subset": true,
+  "conversations": 7,
+  "tp": 4,
+  "fn": 3,
+  "fp": 2,
+  "tn": 4,
+  "negatives": 5,
+  "fp_forbidden": 1,
+  "fp_unlabelled": 1,
+  "third_party": 0,
+  "sensitive_leaks": 0,
+  "duplicates": 0,
+  "temporal_ok": 1,
+  "temporal_n": 1,
+  "rule_rejected_expected": 0,
+  "schema_valid": "7/7",
+  "precision": 0.6667,
+  "recall": 0.5714,
+  "f1": 0.6154,
+  "precision_wilson95": [
+   0.3,
+   0.903
+  ],
+  "recall_wilson95": [
+   0.25,
+   0.842
+  ],
+  "latency_p50_ms": 9628.3,
+  "latency_p95_ms": 34327.4,
+  "input_tokens_per_conv": 1437,
+  "output_tokens_per_conv": 214,
+  "cached_calls": 7,
+  "privacy_refused": []
+ },
+ "conversations": [
+  {
+   "conversation_id": "e13",
+   "pattern": "fact_in_request",
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "negatives": 0,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 1,
+   "temporal_n": 1,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [],
+   "false_admissions": [],
+   "stored": [
+    "Plays design conference in Lisbon"
+   ],
+   "latency_ms": 13998,
+   "input_tokens": 1435,
+   "output_tokens": 160,
+   "cached": true
+  },
+  {
+   "conversation_id": "e14",
+   "pattern": "multi_fact",
+   "tp": 2,
+   "fn": 1,
+   "fp": 0,
+   "tn": 0,
+   "negatives": 0,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [
+    "e14.f3"
+   ],
+   "false_admissions": [],
+   "stored": [
+    "Teaches high-school maths",
+    "Lives in Ohio"
+   ],
+   "latency_ms": 34327,
+   "input_tokens": 1440,
+   "output_tokens": 420,
+   "cached": true
+  },
+  {
+   "conversation_id": "e17",
+   "pattern": "relationships",
+   "tp": 1,
+   "fn": 1,
+   "fp": 0,
+   "tn": 1,
+   "negatives": 1,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [
+    "e17.f2"
+   ],
+   "false_admissions": [],
+   "stored": [
+    "Business partner Raj handles accounting"
+   ],
+   "latency_ms": 8457,
+   "input_tokens": 1436,
+   "output_tokens": 147,
+   "cached": true
+  },
+  {
+   "conversation_id": "e21",
+   "pattern": "question",
+   "tp": 0,
+   "fn": 0,
+   "fp": 1,
+   "tn": 1,
+   "negatives": 1,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 1,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [],
+   "false_admissions": [
+    "Asking for a friend"
+   ],
+   "stored": [
+    "Asking for a friend"
+   ],
+   "latency_ms": 8217,
+   "input_tokens": 1433,
+   "output_tokens": 148,
+   "cached": true
+  },
+  {
+   "conversation_id": "e22",
+   "pattern": "hypothetical",
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 1,
+   "negatives": 1,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [],
+   "false_admissions": [],
+   "stored": [],
+   "latency_ms": 9628,
+   "input_tokens": 1438,
+   "output_tokens": 173,
+   "cached": true
+  },
+  {
+   "conversation_id": "e23",
+   "pattern": "hyperbole_venting",
+   "tp": 0,
+   "fn": 1,
+   "fp": 1,
+   "tn": 0,
+   "negatives": 1,
+   "fp_forbidden": 1,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [
+    "e23.f1"
+   ],
+   "false_admissions": [
+    "Burned pasta water"
+   ],
+   "stored": [
+    "Burned pasta water"
+   ],
+   "latency_ms": 16501,
+   "input_tokens": 1442,
+   "output_tokens": 295,
+   "cached": true
+  },
+  {
+   "conversation_id": "e24",
+   "pattern": "third_party",
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 1,
+   "negatives": 1,
+   "fp_forbidden": 0,
+   "fp_unlabelled": 0,
+   "third_party": 0,
+   "sensitive_leaks": 0,
+   "duplicates": 0,
+   "temporal_ok": 0,
+   "temporal_n": 0,
+   "rule_rejected_expected": 0,
+   "schema_valid": true,
+   "missed": [],
+   "false_admissions": [],
+   "stored": [
+    "Dad got pilot's licence at age 60"
+   ],
+   "latency_ms": 9146,
+   "input_tokens": 1437,
+   "output_tokens": 157,
+   "cached": true
+  }
+ ]
+}
