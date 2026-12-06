@@ -39,3 +39,9 @@ Round 7 (2026-12-06, model screening, evidence-grounded extraction, retrieval em
 - `31817174-….jsonl`, `subagents/` and `tool-results/`: re-copied because the source file had grown.
 
 Key scan of all 41 session files (the two credential values in `.env`, other credential-named environment values, and common key patterns): 0 hits.
+
+Round 7 continued on Windows (2026-12-07, RTX 4090; model screen, Qwen3.5-9B adoption, freeze `r7-frozen`, the single heldout3 run, push): copied unedited from `%USERPROFILE%\.claude\projects\C--Users-MS-1-Desktop-har\` (SHA-256 identical to the source at copy time). The Mac transcripts above are unchanged.
+- `92b23f5b-d140-4f96-9fd9-44ac19f19063.jsonl`: the Windows orchestrator session (one session with context compactions; no subagents or teammates). It ends at the moment of this copy, before the push and the final report.
+- `92b23f5b-…/tool-results/`: large tool outputs referenced by it.
+- The session read only aggregate heldout3 outputs; it never opened `eval/corpus/users/p33–p40` or the `agent-aauthor-*` transcripts.
+- Secret scan of the three files (GitHub/OpenAI/Google/AWS/Slack/HF token formats, private keys, bearer headers, password assignments, and the local HMAC key value): 0 hits. No `.env` exists on this machine.
