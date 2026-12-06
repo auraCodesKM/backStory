@@ -389,6 +389,23 @@ class Store:
                               (v.astype(np.float16).tobytes(), self.user_id, mid))
         return len(vecs or [])
 
+    def similar(self, text: str, include_superseded: bool = True) -> tuple[list[tuple[Memory, float]], str]:
+        """Memories by closeness in meaning to text, best first: the multilingual retrieval embedding when every
+        memory has one and the model answers in time, else static word vectors. Used to OFFER deletions, never to
+        delete (memory.forget). Returns (ranked memories, "embedding" or "static"): the two scales differ."""
+        mems = self.list(include_superseded=include_superseded)
+        if not mems:
+            return [], "static"
+        rv = {i: np.frombuffer(b, dtype=np.float16).astype(np.float32) for i, b in self.conn.execute(
+            "SELECT id, rvec FROM memories WHERE user_id=? AND rvec IS NOT NULL", (self.user_id,))}
+        q = llm.embed([text], query=True, timeout=llm.QUERY_TIMEOUT) if all(m.id in rv for m in mems) else None
+        if q:
+            sims = {m.id: float(rv[m.id] @ q[0]) / (float(np.linalg.norm(rv[m.id])) or 1.0) for m in mems}
+        else:
+            qv, vec = embed(text), self.vectors()
+            sims = {m.id: float(vec[m.id] @ qv) for m in mems}
+        return sorted(((m, sims[m.id]) for m in mems), key=lambda x: -x[1]), "embedding" if q else "static"
+
     def retrieve(self, message: str, now: str, k: int = 3) -> list[Memory]:
         """Standing instructions, plus the top k by reciprocal-rank fusion of BM25 and embedding similarity; with
         nothing relevant, nothing is injected. With retrieval vectors (round 7): a memory matched by meaning must reach

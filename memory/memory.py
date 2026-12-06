@@ -21,6 +21,7 @@ from memory.store import Memory, Store, Suppressed, embed, format_context, stem,
 OLD_RE = re.compile(r"\b(previous|old|former|ex|past|earlier|before)\b", re.I)
 ALL_RE = re.compile(r"^(?:all|everything|anything)\b", re.I)   # "forget all the band stuff": the user's own scope
 ASK_SIMILARITY = 0.40        # a memory sharing no word with the request but this close in meaning is asked about
+ASK_SIMILARITY_EMB = 0.45    # the same on the retrieval-embedding scale (round 8; provisional until measured on dev)
 REPLACE_SIMILARITY = 0.50    # the model's "replaces" is trusted only for the same fact: a shared word or this close
 DUPLICATE_SIMILARITY = 0.90  # a new fact this close to a stored one is the same fact reworded
 MAX_ASK = 3                  # a yes/no question lists at most this many memories
@@ -145,10 +146,10 @@ def forget(store: Store, conversation_id: str, messages: list[dict[str, str]], r
             d.ask = [m for _, m in scored if store.get(m.id) and _covers(m, req.obj, want)][:MAX_ASK]
         elif scored:
             d.outcome, d.ask = "too_broad", [m for _, m in sorted(scored, key=lambda x: x[0], reverse=True)][:MAX_ASK]
-        else:
-            q, vec = embed(req.obj), store.vectors()
-            d.ask = sorted((m for m in mems if float(vec[m.id] @ q) >= ASK_SIMILARITY),
-                           key=lambda m: -float(vec[m.id] @ q))[:3]
+        else:   # no memory shares a word ("nie pamiętaj gdzie mieszkam", "my previous job" vs "Works at a mine"):
+            ranked, space = store.similar(req.obj)   # offer the closest in meaning; only a "yes" deletes them
+            floor = ASK_SIMILARITY_EMB if space == "embedding" else ASK_SIMILARITY
+            d.ask = [m for m, s in ranked if s >= floor][:MAX_ASK]
             d.outcome = "maybe" if d.ask else "nothing_matched"
     for i in block + [len(messages) - 1]:   # the request message itself is never a memory source
         store.suppress(conversation_id, i)

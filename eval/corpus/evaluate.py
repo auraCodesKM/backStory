@@ -558,7 +558,7 @@ def score(run: dict, users: list[dict]) -> tuple[list[dict], dict]:
     return counts, {"metrics": metrics(counts), "ci95": boot(counts), "system": system(run)}
 
 
-PROMPT_NAME = "r6"   # memory/extract.py SYSTEM of round 6
+PROMPT_NAME = "r8"   # memory/extract.py SYSTEM of round 8 (prompt v8 + independent risk check)
 
 
 def main() -> None:
