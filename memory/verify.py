@@ -64,7 +64,7 @@ def check(conv: dict[str, Any], facts: list[str], model: str | None = None) -> l
         ok = c is not None and c.get("subject") in ("user", "other", "group", "unclear") and \
             all(type(c.get(k)) is bool for k in ("supported", *FLAGS)) and _same_fact(str(c.get("fact", "")), f)
         # a verdict for another fact is no verdict
-        out.append({**{k: c[k] for k in strict}, "unanswered": False} if ok else {**strict, "unanswered": True})
+        out.append({**{k: c[k] for k in strict}, "unanswered": False} if ok and c else {**strict, "unanswered": True})
     return out
 
 

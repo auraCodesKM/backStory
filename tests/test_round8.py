@@ -210,3 +210,13 @@ def test_unnamed_child_without_adult_marker_is_rejected(tmp_path):
     st = Store(connect(str(tmp_path / "m.db")), "u")
     c = {"messages": _msgs("I study after 9:30 once my son is asleep")}
     assert admit(_item("Studies after 9:30 pm once son is asleep", "I study after 9:30 once my son is asleep"), c, st)[1] == "child"
+
+
+def test_store_refuses_a_connection_without_the_hmac_key():
+    import sqlite3
+
+    import pytest
+
+    from memory.store import KeyConfigError
+    with pytest.raises(KeyConfigError):
+        Store(sqlite3.connect(":memory:"), "u")

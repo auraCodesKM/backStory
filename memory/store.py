@@ -126,7 +126,7 @@ _COLS = ("id, user_id, text, topic, sensitivity, consent, always_on, status, val
 
 
 def _row(r: tuple) -> Memory:
-    return Memory(*r[:5], bool(r[5]), bool(r[6]), *r[7:14])
+    return Memory(r[0], r[1], r[2], r[3], r[4], bool(r[5]), bool(r[6]), r[7], r[8], r[9], r[10], r[11], r[12], r[13])
 
 
 # ---------------- text helpers shared by retrieval, deletion, supersession and tombstones ----------------
@@ -219,7 +219,9 @@ class Store:
         if not user_id:
             raise ValueError("user_id required")
         self.conn, self.user_id = conn, user_id
-        self.key: bytes = conn.hmac_key
+        self.key: bytes = getattr(conn, "hmac_key", b"")
+        if not self.key:   # tombstones need the key: never fall back to an empty one
+            raise KeyConfigError("open the store with store.connect(), which loads the HMAC key")
 
     @contextmanager
     def transaction(self) -> Iterator[None]:

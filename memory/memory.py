@@ -11,6 +11,7 @@ import sqlite3
 import time
 from dataclasses import dataclass, field
 from datetime import date
+from collections.abc import Set as AbstractSet
 from typing import Any
 
 from memory import extract, llm, verify
@@ -29,7 +30,7 @@ _GENERIC = {stem(w) for w in GENERIC}
 
 
 # ---------------- deletion ----------------
-def _want(text: str) -> set[str]:
+def _want(text: str) -> frozenset[str]:
     return stems(text) - _GENERIC
 
 
@@ -40,11 +41,11 @@ def _same(x: str, y: str) -> bool:
     return x == y or (len(short) >= 4 and long_.startswith(short)) or (len(short) >= 5 and short in long_)
 
 
-def _shared(a: set[str], b: set[str]) -> int:
+def _shared(a: AbstractSet[str], b: AbstractSet[str]) -> int:
     return sum(1 for x in a if any(_same(x, y) for y in b))
 
 
-def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
+def _score(m: Memory, req: str, want: AbstractSet[str]) -> tuple[float, float]:
     """(request words the memory has, share of the memory's words that are those). A word only in the topic
     label counts half. "forget where I live" names "Lives in Leeds" (1 of 2 words) more clearly than
     "Parents live in York" (1 of 3)."""
@@ -71,7 +72,7 @@ def _mentions(message: str, m: Memory) -> bool:
     return n >= 2 or (n >= 1 and n == len(have)) or bool(_names(m.text) & said)
 
 
-def _covers(m: Memory, req: str, want: set[str], topic: bool = True) -> bool:
+def _covers(m: Memory, req: str, want: AbstractSet[str], topic: bool = True) -> bool:
     """Every content word of the request is in the memory, or its topic label (a category word counts for its
     category)."""
     if m.sensitivity in TOPIC_RE:
@@ -83,8 +84,8 @@ def _chains(ms: list[Memory], every: list[Memory]) -> set[int]:
     """The supersession chains (by their oldest id) these memories belong to."""
     parent = {m.id: m.supersedes_id for m in every}
     def root(i: int) -> int:
-        while parent.get(i):
-            i = parent[i]
+        while (p := parent.get(i)) is not None:
+            i = p
         return i
     return {root(m.id) for m in ms}
 

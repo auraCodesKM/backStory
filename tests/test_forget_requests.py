@@ -216,7 +216,7 @@ def test_meaning_only_match_is_offered_never_deleted(st, monkeypatch):
     assert r.deleted_ids == [flat] and st.get(chess)
 
 
-def test_yes_in_another_conversation_deletes_nothing(st, monkeypatch):
+def test_meaning_offer_confirmed_in_another_conversation_deletes_nothing(st, monkeypatch):
     from memory import store as store_mod
     flat = _add(st, "Has a flat in Pune", topic="home")
     monkeypatch.setattr(store_mod.Store, "similar", lambda self, text, include_superseded=True:
