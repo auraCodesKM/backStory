@@ -357,8 +357,8 @@ class Store:
             f"SELECT {_COLS}, embedding FROM memories WHERE user_id=? AND status='active' AND"
             " (valid_until IS NULL OR valid_until >= ?) ORDER BY id", (self.user_id, now[:10]))]
 
-    def retrieve(self, message: str, now: str, k: int = 5) -> list[Memory]:
-        """Standing instructions, plus the top k by reciprocal-rank fusion of BM25 and embedding similarity.
+    def retrieve(self, message: str, now: str, k: int = 3) -> list[Memory]:
+        """Standing instructions, plus the top k (3: EXP-17 sweep, dev/tune oracle) by reciprocal-rank fusion of BM25 and embedding similarity.
         A memory matched by meaning only must reach SEMANTIC_MIN; with nothing relevant, nothing is injected."""
         live = self.live(now)
         if not live:
