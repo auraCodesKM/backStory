@@ -14,10 +14,25 @@ def item(text, msg=0, **kw):
             "forgotten": False, "standing": False, "replaces": -1, "until": "", **kw}
 
 
+def ground(out, prompt):
+    """Round-7 output format: fill subject, tense, change and a quote of message [msg] (as the model writes them) into
+    items written in the older test shorthand. A test that sets "quote" itself is left alone."""
+    import re
+    for m in out["memories"]:
+        if isinstance(m, dict) and "quote" not in m and type(m.get("msg")) is int:
+            said = re.search(rf"^  \[{m['msg']}\] \w+: (.*)$", prompt, re.M)
+            m["quote"] = " ".join(said.group(1).split()[:12]) if said else ""
+            m.setdefault("subject", "someone else" if m.get("about") == "other" else "user")
+            m.setdefault("tense", "uncertain" if m.get("about") == "hypothetical" else "current")
+            m.setdefault("change", "update" if m.get("replaces", -1) >= 0 else "new")
+    return out
+
+
 def fake_model(*items):
     """A stand-in for llm.llm_json that returns these items."""
-    out = {"memories": list(items)}
-    return lambda *a, **k: (out, {"latency_ms": 1.0, "input_tokens": 1, "output_tokens": 1, "cached": True})
+    return lambda *a, **k: (ground({"memories": [dict(i) if isinstance(i, dict) else i for i in items]},
+                                   a[1] if len(a) > 1 else ""),
+                            {"latency_ms": 1.0, "input_tokens": 1, "output_tokens": 1, "cached": True})
 
 
 def conv(cid, *user_texts, user="u"):

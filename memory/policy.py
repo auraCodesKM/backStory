@@ -81,6 +81,8 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     msgs, idx, text = conv["messages"], item["msg"], item["text"]
     if not 3 <= len(text) <= 300:
         return False, "bad_text", "none"
+    if item.get("about") == "ungrounded":
+        return False, "ungrounded", "none"         # its quote is in no user message: invented or the assistant's
     if not (0 <= idx < len(msgs)) or msgs[idx]["role"] != "user":
         return False, "not_user_message", "none"
     if item.get("forgotten"):

@@ -1,6 +1,8 @@
 """Corpus evaluator on a toy user with a stubbed model: scoring logic, not model quality."""
 import re
 
+from conftest import ground
+
 from eval.corpus import evaluate as ev
 from eval.corpus.validate import check
 from memory import llm
@@ -75,7 +77,7 @@ def test_e2e_with_stubbed_model(monkeypatch):
         cid = "p99c2" if "York" in prompt else "p99c1"
         leeds = re.search(r"id=(\d+): Lives in Leeds", prompt)   # the model points the move at the old city
         mems = [mem("Lives in York", 0, int(leeds.group(1)))] if cid == "p99c2" and leeds else outputs[cid]
-        return ({"memories": mems},
+        return (ground({"memories": mems}, prompt),
                 {"latency_ms": 5, "input_tokens": 10, "output_tokens": 5, "cached": False})
     monkeypatch.setattr(llm, "llm_json", fake)
     run = ev.e2e([USER], "stub", 1)

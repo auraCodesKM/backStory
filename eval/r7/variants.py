@@ -102,4 +102,4 @@ def a1_propose(conv: dict[str, Any], existing: list[Memory], model: str):
     return items, meta
 
 
-VARIANTS = {"A1": SimpleNamespace(propose=a1_propose), "A0": SimpleNamespace(propose=extract.propose), "E": SimpleNamespace(propose=e_propose)}
+VARIANTS = {"A1": SimpleNamespace(propose=a1_propose), "E": SimpleNamespace(propose=e_propose), "prod": SimpleNamespace(propose=extract.propose)}

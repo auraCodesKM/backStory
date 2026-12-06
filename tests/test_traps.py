@@ -1,6 +1,6 @@
 """Dataset-trap regressions on CACHED LLM outputs only (no network). Skipped when the cache is cold.
 
-Fill the cache once: MEMORY_LLM_CACHE=$PWD/llm_cache python -m eval.score --set both --model qwen3:4b
+Fill the cache once: MEMORY_LLM_CACHE=$PWD/llm_cache python -m eval.score --set both --model qwen3:4b-instruct
 """
 import argparse
 import json
@@ -11,7 +11,7 @@ import pytest
 
 from memory import llm
 
-MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b")
+MODEL = llm.DEFAULT_MODEL
 
 
 def _cache_only(monkeypatch):

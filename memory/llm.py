@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b")
+DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b-instruct")   # Qwen3-4B-Instruct-2507; round-7 screen
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
 # Opt-in replay cache for evaluation only (eval.score and tests set it). Off in the product path: cached
 # model outputs hold memory text, which a user deletion cannot reach (review H1).

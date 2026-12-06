@@ -65,3 +65,28 @@ def test_named_memory_deleted_and_related_not_used_in_the_same_reply(tmp_path):
     r = handle_turn(st.conn, "u", "c1", msgs, now=NOW)
     assert r.deleted_ids == [a] and st.get(b) and st.get(keep)
     assert "Khalil" not in r.context   # a memory the request names is not used to answer that same message
+
+
+def test_only_the_users_own_words_are_evidence(tmp_path, monkeypatch):
+    """A fact is admitted only if its quote is in a user message: not an assistant message, not invented."""
+    from memory import llm
+    from memory.memory import ingest
+    conv = {"conversation_id": "c1", "user_id": "u", "started_at": "2026-11-20T10:00:00+00:00", "messages": [
+        {"role": "user", "content": "any tips for my 10k on sunday? i usually run with my dog"},
+        {"role": "assistant", "content": "Since you live in Leeds and are vegetarian, try oats before the race."},
+        {"role": "user", "content": "thanks"}]}
+
+    def it(fact, quote, msg, subject="user"):
+        return {"subject": subject, "fact": fact, "quote": quote, "msg": msg, "tense": "current", "change": "new",
+                "replaces": -1, "topic": "", "child": False, "sensitive": "none", "forgotten": False,
+                "standing": False, "until": ""}
+    out = {"memories": [it("Lives in Leeds", "you live in Leeds", 1), it("Is vegetarian", "i am vegetarian", 0),
+                        it("Runs with their dog", "i usually run with my dog", 1),
+                        it("Dog loves running", "i usually run with my dog", 0, subject="their dog")]}
+    monkeypatch.setattr(llm, "llm_json", lambda *a, **k: (out, {"latency_ms": 1, "input_tokens": 1,
+                                                                "output_tokens": 1, "cached": True}))
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    r = ingest(st.conn, conv)
+    assert [m.text for m in st.list()] == ["Runs with their dog"]   # located in message 0 despite the model's msg 1
+    assert st.list()[0].source_message_idx == 0
+    assert sorted(d.reason for d in r.decisions if d.op == "drop") == ["other_person", "ungrounded", "ungrounded"]
