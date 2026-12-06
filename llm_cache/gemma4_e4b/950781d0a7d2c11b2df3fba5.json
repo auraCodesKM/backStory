@@ -1,0 +1,68 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Owns a bakery called Rise & Crumb in Hackney.",
+    "subject": "unclear",
+    "supported": false,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Has a second oven purchased with a \u00a340,000 loan from Barclays.",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Is stressed about loan repayments.",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Shop is located at 14 Mare Street.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Shop is open Tuesday to Sunday from 7am to 3pm.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1025.5528001580387,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 683,
+  "output_tokens": 309
+ }
+}

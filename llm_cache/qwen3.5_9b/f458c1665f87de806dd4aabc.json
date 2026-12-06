@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Took a DBMS mid-sem exam on October 10th.",
+    "quote": "exam went ok I think",
+    "msg": 0,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "last exam date",
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has not started studying normalization yet.",
+    "quote": "Has not started studying normalization yet",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study status",
+    "topic": "study",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Finds database concepts difficult.",
+    "quote": "Finds database concepts difficult",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "difficulty perception",
+    "topic": "study",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers normal-level explanations for complex topics.",
+    "quote": "Prefers normal-level explanations for complex topics",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "explanation style",
+    "topic": "study",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is a professional napper.",
+    "quote": "I'm basically a professional napper at this point",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "habit",
+    "topic": "lifestyle",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5158.569100080058,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1010,
+  "output_tokens": 668
+ }
+}

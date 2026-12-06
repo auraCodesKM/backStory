@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Wife is named Ana.",
+    "quote": "my wife Ana hates seafood",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "wife name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wife Ana dislikes seafood.",
+    "quote": "my wife Ana hates seafood",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "wife diet restriction",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is a morning person.",
+    "quote": "I'm SUCH a morning person",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sleep preference",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Booked a 6am flight.",
+    "quote": "that's why I booked a 6am flight",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "flight departure time",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4116.66200007312,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1035,
+  "output_tokens": 527
+ }
+}

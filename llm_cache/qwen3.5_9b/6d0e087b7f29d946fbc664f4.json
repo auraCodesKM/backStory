@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Bristol.",
+    "quote": "as of this week I'm in Bristol.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 64,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1260.3301999624819,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 992,
+  "output_tokens": 143
+ }
+}

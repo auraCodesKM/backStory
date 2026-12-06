@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a DBMS mid-sem exam on October 10th.",
+    "quote": "I have my DBMS mid-sem on 10th Oct",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "exam date",
+    "topic": "school exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-10-10"
+   },
+   {
+    "subject": "user",
+    "fact": "Has not started studying normalization yet.",
+    "quote": "I haven't started normalization at all",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study status",
+    "topic": "school exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers simple explanations for complex topics.",
+    "quote": "explain in simple words",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "explanation style",
+    "topic": "learning style",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Finds database concepts difficult.",
+    "quote": "my prof makes it sound like rocket science",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "difficulty perception",
+    "topic": "school exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4331.778299994767,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 984,
+  "output_tokens": 557
+ }
+}

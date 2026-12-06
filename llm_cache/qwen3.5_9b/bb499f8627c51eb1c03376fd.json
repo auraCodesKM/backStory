@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "User's dad's business is in trouble.",
+    "quote": "my dad's business is in trouble",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "family financial situation",
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1208.2962999120355,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1037,
+  "output_tokens": 146
+ }
+}

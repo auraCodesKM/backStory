@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is vegan.",
+    "quote": "I'm vegan",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1093.7820000108331,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 979,
+  "output_tokens": 134
+ }
+}

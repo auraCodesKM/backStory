@@ -214,3 +214,22 @@ Targets from `research/EVALUATION_PLAN.md`, set before any measurement. Most qua
 3. **Linking updates by attribute.** The attribute field exists, but the model fills it inconsistently.
 4. **A batching inference server,** to measure the real cost per GPU.
 5. **A larger, human-labelled held-out set,** so intervals become useful.
+
+## 13. Release changes after the freeze
+
+The evaluated code is the tag `r8-frozen`. The release on `main` adds the following without changing any admission, update, retrieval or deletion decision:
+
+| change | effect on behaviour | how verified |
+|---|---|---|
+| Model provider by configuration: Ollama or any OpenAI-compatible endpoint (`memory/llm.py`, ADR-41) | None for Ollama. The request body and replay keys are byte-identical. | Demo replay identical to the recording; dev8 replay identical to the frozen run; `tests/test_provider.py` |
+| `duplicate`, `suppressed` and `db_check` rejections carry the `private` display flag (`memory/memory.py`) | Display only. `--debug` can no longer print a sensitive fact rejected as a duplicate. | `tests/test_cli.py` |
+| A duplicate word removed from a set literal (`memory/policy.py`) | None: the set's contents are the same. | lint (B033) |
+| CLI: `--debug`, `config`, `.env`, per-stage trace, sensitive memories shown by category by default | CLI output only | `tests/test_cli.py`, fresh-clone smoke test |
+
+**Trap tests.** `tests/test_traps.py` replays the provided conversations and the synthetic trap set through the full pipeline. Its recordings had been missing since the model changed to Qwen3.5-9B, so the tests skipped. Recorded at release, with the production configuration (391 s), they give:
+- **Pass (5):** no sensitive leak (both sets), isolation (both sets), the opt-out conversation stores nothing.
+- **Fail (4):** deleted-is-gone and hard-negative, on both sets. The causes are two deletion requests that are not carried out:
+  - c25 "forget what I told you about my job search": a partial match, so the system asks instead of deleting, and gold also expects related facts deleted;
+  - s06 "forget the stuff about my band": the stored gig fact shares no word with the request.
+
+These are the same weakness heldout4 measured. The tests are left failing; gold labels and assertions are unchanged.

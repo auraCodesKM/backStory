@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Does not want volunteer work at the temple stored.",
+    "quote": "Forget that I volunteer at the temple.",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "volunteer activity",
+    "topic": "volunteering",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1234.4008998479694,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 943,
+  "output_tokens": 149
+ }
+}

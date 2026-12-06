@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Dad's business is in trouble.",
+    "subject": "other",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 414.5320998504758,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 583,
+  "output_tokens": 92
+ }
+}

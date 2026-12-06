@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is giving a speech at sister Kavya's sangeet.",
+    "quote": "I'm the one doing the sangeet speech too",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "role at wedding",
+    "topic": "wedding",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-12"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1383.9712000917643,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1174,
+  "output_tokens": 167
+ }
+}

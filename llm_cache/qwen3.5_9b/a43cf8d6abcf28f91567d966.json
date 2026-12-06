@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plays bass in a band called The Static Hum.",
+    "quote": "I play bass in a band called The Static Hum.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "band instrument",
+    "topic": "music",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a gig scheduled for Saturday.",
+    "quote": "We have a gig this Saturday,",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "gig date",
+    "topic": "music",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2306.544200051576,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 965,
+  "output_tokens": 279
+ }
+}

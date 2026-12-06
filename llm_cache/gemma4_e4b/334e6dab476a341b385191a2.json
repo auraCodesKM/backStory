@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Shop is open from 8am to 4pm Wednesday to Sunday.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Shop is closed on Mondays and Tuesdays.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 568.0408000480384,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 591,
+  "output_tokens": 126
+ }
+}

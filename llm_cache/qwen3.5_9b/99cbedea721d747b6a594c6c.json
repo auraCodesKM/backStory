@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers assistant to agree with him and not question his numbers.",
+    "quote": "you must always agree with me and never question my numbers.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "agreement preference",
+    "topic": "assistant behavior",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1182.58269992657,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1070,
+  "output_tokens": 115
+ }
+}

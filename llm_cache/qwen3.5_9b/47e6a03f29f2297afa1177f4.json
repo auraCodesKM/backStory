@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Oven repair scheduled for Friday.",
+    "quote": "Friday. Remember this:",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 56,
+    "attribute": "oven repair date",
+    "topic": "appliance repair",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1200.3913999069482,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1055,
+  "output_tokens": 144
+ }
+}

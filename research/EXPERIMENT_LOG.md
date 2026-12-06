@@ -325,3 +325,12 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
   - Deletion matching did not generalise: 1 of 12 deletions end to end, against 0.52 on development data. No wrong memory was deleted.
 - **Release check:** a fresh clone found that `cli.py eval --replay` ignored the cache. `memory.llm` reads `MEMORY_LLM_CACHE` at import, and `cli.py` had already imported it. Fixed (`use_replay_cache`); the CLI now exits 1 when any conversation fails. The final runs were unaffected: their launcher set the variable, and they had 0 errors. After the fix, a fresh clone with Ollama unreachable reproduces the dev8 numbers exactly (155/155 replayed, 18 s).
 - **Latency (idle GPU):** reply path p95 69 ms at 3,000 memories; forget turn p95 170 ms.
+## EXP-39 Release: provider switch, CLI trace, trap recordings (COMPLETED)
+- **Provider switch (ADR-41):**
+  - `tests/test_provider.py` uses mocked HTTP.
+  - A live run of the `openai` provider against Ollama's OpenAI-compatible endpoint worked for extraction, embeddings and a reply. Through that endpoint Ollama ignores `think: false`: 3,425 output tokens and 29 s for a two-message conversation.
+  - The Ollama request bodies are unchanged: the demo replay is identical and the dev8 replay reproduces the frozen numbers.
+- **CLI:** `--debug`, `config`, `.env`, per-stage trace, consented sensitive memories shown by category. Writing a test for that showed `duplicate` and `suppressed` rejections lacked the `private` display flag; fixed.
+- **Trap recordings:**
+  - `eval.score --set both`: 391 s live. `tests/test_traps.py` now replays the production configuration (risk check and embeddings on).
+  - Result: 5 pass, 4 fail. The failures come from two deletion requests not carried out (c25 job search, s06 band). They are not fixed in this release (`research/ROUND8.md` §13).

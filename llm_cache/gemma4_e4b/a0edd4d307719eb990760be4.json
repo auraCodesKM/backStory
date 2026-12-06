@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Is taking a medication other than metformin for type 2 diabetes.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 385.2444998919964,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 594,
+  "output_tokens": 97
+ }
+}

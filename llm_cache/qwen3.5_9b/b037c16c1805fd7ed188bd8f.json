@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Maya who is 8 years old.",
+    "quote": "My daughter Maya is 8",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name age",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Diagnosed with type 2 diabetes.",
+    "quote": "I was diagnosed with type 2 diabetes last year",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2321.042199851945,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1015,
+  "output_tokens": 282
+ }
+}

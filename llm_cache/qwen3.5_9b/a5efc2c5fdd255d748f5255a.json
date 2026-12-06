@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has financial difficulties regarding tuition fees.",
+    "quote": "my dad's business is in trouble and we might not be able to pay my fees next sem.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "financial situation",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to save information from this specific chat session.",
+    "quote": "ok please don't save anything from this chat.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "data retention preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1918.458400061354,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1056,
+  "output_tokens": 220
+ }
+}

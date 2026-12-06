@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Requested not to save anything from this chat due to financial difficulties.",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 398.41279992833734,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 588,
+  "output_tokens": 97
+ }
+}

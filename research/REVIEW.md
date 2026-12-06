@@ -52,7 +52,7 @@ Missing must-haves:
 ```python
 """Adversarial checks. No real LLM: llm_json patched (extract + forget local import)."""
 import os, sys, json, tempfile, pathlib, io, contextlib
-sys.path.insert(0, "/Users/kavinthakur/Desktop/useHarmony")
+sys.path.insert(0, "<repo>")
 TMP = pathlib.Path(tempfile.mkdtemp())
 os.environ["MEMORY_LLM_CACHE"] = str(TMP / "cache")
 import memory.extract as ex

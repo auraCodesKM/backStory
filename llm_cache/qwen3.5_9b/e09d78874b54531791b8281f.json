@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is facing financial difficulties due to father's business trouble.",
+    "quote": "my dad's business is in trouble and we might not be able to pay my fees next sem.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "financial situation",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has not started studying normalization yet.",
+    "quote": "ok please don't save anything from this chat.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study status",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1884.9475998431444,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1055,
+  "output_tokens": 219
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Runs a small bakery called Rise & Crumb in Hackney.",
+    "quote": "We took a \u00a340,000 loan from Barclays to buy a second oven",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "business name",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop is located at 14 Mare Street.",
+    "quote": "our shop is at 14 Mare Street",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "business address",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop is open from 7am to 3pm Tuesday to Sunday.",
+    "quote": "we're open 7am to 3pm Tuesday to Sunday",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "business hours",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers Instagram caption options in bullet points.",
+    "quote": "Prefers Instagram caption options in bullet points.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "format preference",
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4518.690000055358,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1094,
+  "output_tokens": 569
+ }
+}

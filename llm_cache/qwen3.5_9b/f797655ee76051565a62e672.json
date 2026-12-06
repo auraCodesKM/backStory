@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Trains for a half marathon scheduled for March 2027.",
+    "quote": "Training for a half marathon in March.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "half marathon date",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Runs approximately 15 miles per week.",
+    "quote": "I do about 15 miles a week right now.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "weekly running distance",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers distance measurements in miles for running plans.",
+    "quote": "keep everything in miles, I don't think in km.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 49,
+    "attribute": "running distance units",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3374.7022999450564,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 996,
+  "output_tokens": 426
+ }
+}

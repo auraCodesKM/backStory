@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as a data engineer.",
+    "quote": "Works as a data engineer.",
+    "msg": -1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "job",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a gig scheduled for Saturday.",
+    "quote": "Has a gig scheduled for Saturday.",
+    "msg": -1,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "gig date",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2125.734099885449,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1030,
+  "output_tokens": 268
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Went vegan last month.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 359.552200185135,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 565,
+  "output_tokens": 76
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is no longer looking for a new job.",
+    "quote": "forget what I told you about my job search, I'm staying at my current company",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 24,
+    "attribute": "job status",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1417.7749000955373,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1129,
+  "output_tokens": 156
+ }
+}

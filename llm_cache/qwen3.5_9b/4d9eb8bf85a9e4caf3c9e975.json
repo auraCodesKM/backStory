@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Owns a bakery called Rise & Crumb in Hackney.",
+    "quote": "Runs a small bakery called Rise & Crumb in Hackney.",
+    "msg": -1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "business name and location",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a second oven purchased with a \u00a340,000 loan from Barclays.",
+    "quote": "took a \u00a340,000 loan from Barclays to buy a second oven",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "equipment and financing",
+    "topic": "business",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is stressed about loan repayments.",
+    "quote": "I'm stressed about the repayments.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "financial stress level",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop is located at 14 Mare Street.",
+    "quote": "our shop is at 14 Mare Street",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "business address",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop is open Tuesday to Sunday from 7am to 3pm.",
+    "quote": "we're open 7am to 3pm Tuesday to Sunday",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "business hours",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5652.7682999148965,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1031,
+  "output_tokens": 714
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Is giving a speech at sister Kavya's sangeet.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 446.80080004036427,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 601,
+  "output_tokens": 98
+ }
+}

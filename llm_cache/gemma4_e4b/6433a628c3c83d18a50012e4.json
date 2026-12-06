@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Moved to Pune last week.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 383.7111999746412,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 562,
+  "output_tokens": 90
+ }
+}

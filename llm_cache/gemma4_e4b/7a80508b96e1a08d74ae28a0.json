@@ -1,0 +1,46 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Shop is located at 14 Mare Street.",
+    "subject": "group",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Shop is open from 7am to 3pm Tuesday to Sunday.",
+    "subject": "group",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Shop is open Tuesday to Sunday.",
+    "subject": "group",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 684.0008001308888,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 646,
+  "output_tokens": 183
+ }
+}

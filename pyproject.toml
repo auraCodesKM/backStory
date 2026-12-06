@@ -11,3 +11,11 @@ dev = ["pytest>=8", "tiktoken>=0.7"]
 [tool.pyright]
 pythonVersion = "3.12"
 extraPaths = ["."]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["research", "sessions"]   # historical experiment scripts and transcripts
+
+[tool.ruff.lint]
+select = ["E9", "F", "B"]   # syntax errors, undefined or unused names, likely bugs
+ignore = ["B905"]           # zip() without strict=: lengths are equal by construction here

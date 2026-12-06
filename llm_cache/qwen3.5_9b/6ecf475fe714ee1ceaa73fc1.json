@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Runs a small bakery called Rise & Crumb in Hackney.",
+    "quote": "I run a small bakery in Hackney, Rise & Crumb.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "job",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers Instagram caption options in bullet points.",
+    "quote": "always give me options as bullet points",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "format preference",
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2355.7190999854356,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1088,
+  "output_tokens": 285
+ }
+}

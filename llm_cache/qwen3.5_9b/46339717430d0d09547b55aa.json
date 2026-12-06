@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Requested not to save anything from this chat due to financial difficulties.",
+    "quote": "ok please don't save anything from this chat.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "memory retention preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1079.3087999336421,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1038,
+  "output_tokens": 111
+ }
+}

@@ -29,7 +29,7 @@ def main() -> None:
         for label, run in runs.items():
             s, c = run["summary"], run["counts"]
             cells = [frac(c.get(k)) for _, k in COLS]
-            for h, k in FLAT:
+            for _, k in FLAT:
                 v = s.get(k)
                 v = v / 1000 if (k == "extract_latency_p50_ms" and v) else v
                 cells.append("-" if v is None else (f"{v:.2f}" if isinstance(v, float) else str(v)))

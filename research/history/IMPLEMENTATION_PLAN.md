@@ -76,5 +76,5 @@ Report raw counts (n is small). Report real-30 and synthetic separately (synthet
 
 - [ ] Private GitHub repo, `sidjin01` collaborator, link replied to email.
 - [ ] Full history, no squash.
-- [ ] `sessions/`: copy every `.jsonl` for this project from `~/.claude/projects/-Users-kavinthakur-Desktop-useHarmony/`, **including subagent transcripts** (subfolders) and the teammate pane sessions. Scan for API keys (`grep -E 'sk-|AIza|api[_-]?key'`) and redact only those.
+- [ ] `sessions/`: copy every `.jsonl` for this project from `~/.claude/projects/<project>/`, **including subagent transcripts** (subfolders) and the teammate pane sessions. Scan for API keys (`grep -E 'sk-|AIza|api[_-]?key'`) and redact only those.
 - [ ] Ollama `serve` stopped; local models removable (`ollama rm`) to recover disk after submission.

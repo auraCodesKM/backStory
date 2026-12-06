@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is taking a medication other than metformin for type 2 diabetes.",
+    "quote": "my doctor took me off metformin and put me on a different medication",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 17,
+    "attribute": "diabetes medication",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1395.4988000914454,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1008,
+  "output_tokens": 161
+ }
+}

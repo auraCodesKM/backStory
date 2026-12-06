@@ -308,7 +308,7 @@ def _write(store: Store, conv: dict[str, Any], item: dict[str, Any], requests: l
         return Decision("drop", None, text, reason, private=private or reason.startswith(("sensitive", "child", "other")))
     v = embed(text)
     if any(float(w @ v) >= DUPLICATE_SIMILARITY for w in store.vectors().values()) and item["replaces"] < 0:
-        return Decision("drop", None, text, "duplicate")   # the same fact reworded ("User reads on breaks only")
+        return Decision("drop", None, text, "duplicate", private=private)   # the same fact reworded ("User reads on breaks only")
     old = _replaced(store, item)
     try:
         mid = store.add(text=text, topic=item["topic"], valid_from=day, source_conversation_id=conv["conversation_id"],
@@ -317,9 +317,9 @@ def _write(store: Store, conv: dict[str, Any], item: dict[str, Any], requests: l
                         if DATED_RE.search(text) else None,
                         supersedes_id=old.id if old else None, attribute=item.get("attribute", ""))
     except Suppressed:
-        return Decision("drop", None, text, "suppressed")
+        return Decision("drop", None, text, "suppressed", private=private)
     except sqlite3.IntegrityError as e:   # the schema's CHECKs are the last line of defence
-        return Decision("drop", None, text, f"db_check:{e}")
+        return Decision("drop", None, text, f"db_check:{e}", private=True)
     return Decision("supersede" if old else "add", mid, text, reason, old.id if old else None)
 
 

@@ -1,5 +1,6 @@
 .env
 .env.*
+!.env.example
 *.db
 *.db-journal
 __pycache__/
@@ -12,7 +13,6 @@ provided/JD/
 # large raw download logs
 research/bench/local_models/pull_*.log
 research/bench/local_models/serve.log
-.venv/
 
 # HMAC key for the memory store (never commit)
 .memory_key

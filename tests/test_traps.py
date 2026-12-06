@@ -7,17 +7,23 @@ from pathlib import Path
 
 import pytest
 
-from memory import llm
+from memory import llm, verify
 
 MODEL = llm.DEFAULT_MODEL
 
 
 def _cache_only(monkeypatch):
-    """Replay from the repo's llm_cache/; a miss skips instead of calling the model."""
+    """Replay from the repo's llm_cache/ with the production configuration the recordings were made with (risk check
+    and retrieval embeddings on; conftest turns both off for unit tests). A miss skips instead of calling a model."""
     monkeypatch.setattr(llm, "CACHE_DIR", Path(__file__).resolve().parent.parent / "llm_cache")
+    monkeypatch.setattr(verify, "VERIFY_MODEL", "gemma4:e4b")
+    monkeypatch.setattr(llm, "EMBED_MODEL", "qwen3-embedding:0.6b")
     def miss(body, timeout):
         pytest.skip(f"LLM cache miss for {body['model']}; run eval.score once to fill it")
+    def embed_miss(inputs, timeout):
+        pytest.skip("embedding cache miss; run eval.score once to fill it")
     monkeypatch.setattr(llm, "call", miss)
+    monkeypatch.setattr(llm, "_embed_request", embed_miss)
 
 
 @pytest.fixture(scope="module")

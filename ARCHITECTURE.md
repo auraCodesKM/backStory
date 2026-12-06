@@ -1,6 +1,10 @@
-# Architecture (round 8)
+# Architecture
 
-Six small modules, one database. Off the reply path, each finished conversation gets two model calls: one extraction call (Qwen3.5-9B) and one independent risk check by a different model (Gemma 4 E4B). On the reply path there is one small embedding call, with a 0.25 s timeout and a model-free fallback. No model decides an admission on its own, and no model decides a deletion.
+Six small modules (about 1,400 lines) and one database.
+- **Off the reply path:** each finished conversation gets two model calls, one extraction call (Qwen3.5-9B) and one independent risk check by a different model (Gemma 4 E4B).
+- **On the reply path:** one small embedding call, with a 0.25 s timeout and a model-free fallback.
+
+No model decides an admission on its own, and no model decides a deletion. Models are reached through one client, `memory/llm.py`: Ollama by default, or any OpenAI-compatible endpoint (ADR-41). The README has a diagram of the same flow; this document has the details.
 
 ```
                          OFF THE REPLY PATH (after a conversation ends)
@@ -22,7 +26,7 @@ finished conversation ──► extract.propose ──(Qwen3.5-9B via Ollama, JS
                                 ├─ Store.add (tombstone check inside the write lock) ─► SQLite
                                 └─ retrieval vector (qwen3-embedding:0.6b) stored with the row; missing ones filled later
 
-                         REPLY PATH (every user turn; p95 33 ms at 30 and 74 ms at 3,000 memories, RTX 4090 idle)
+                         REPLY PATH (every user turn; p95 32 ms at 30 and 69 ms at 3,000 memories, RTX 4090 idle)
 user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-out? ─ deletion request? (code only)
                                 └─► Store.retrieve: standing rules + top 3 by RRF of
                                        BM25 (gated: cosine ≥ 0.249) ⊕ query embedding (cosine ≥ 0.399)
@@ -33,12 +37,12 @@ user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-
 | Module | Lines | Owns |
 |---|---|---|
 | `memory/store.py` | ~400 | All SQL; the only source of truth. Every statement is scoped by `Store(conn, user_id)`. Schema CHECKs, hard delete with tombstones, supersession, retrieval, the HMAC key check. |
-| `memory/policy.py` | ~170 | What may be stored (`admit`, `sensitivity`) and what a message asks for (`parse_request`, `intent`). Pure functions, no I/O except the store's child-name lookup. |
-| `memory/verify.py` | ~75 | The independent risk check (ADR-34): one batched call per conversation to a different model; a missing or misaligned verdict counts as every flag set. Enforced answers: money, child, health, religion, other-sensitive. |
-| `memory/extract.py` | ~120 | The extraction prompt and schema; locates each fact's source from its quote; retries an empty answer once. Proposes only. |
-| `memory/memory.py` | ~280 | The lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget` (deletion rules). |
-| `memory/llm.py` | ~100 | The Ollama extraction call (JSON schema; every failure is `LLMError`) and retrieval embeddings (None when unavailable); opt-in replay cache for evaluation. Talks to `127.0.0.1`, not `localhost` (ADR-32). |
-| `cli.py`, `demo.py` | ~130, ~110 | Inspect, delete, chat; the scripted end-to-end demo. |
+| `memory/policy.py` | ~400 | What may be stored (`admit`, `sensitivity`) and what a message asks for (`parse_request`, `intent`). Pure functions, no I/O except the store's child-name lookup. |
+| `memory/verify.py` | ~60 | The independent risk check (ADR-34): one batched call per conversation to a different model; a missing or misaligned verdict counts as every flag set. Enforced answers: money, child, health, religion, other-sensitive. |
+| `memory/extract.py` | ~100 | The extraction prompt and schema; locates each fact's source from its quote; retries an empty answer once. Proposes only. |
+| `memory/memory.py` | ~320 | The lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget` (deletion rules). |
+| `memory/llm.py` | ~150 | The model client: one structured-JSON call (every failure is `LLMError`) and retrieval embeddings (None when unavailable), for Ollama or an OpenAI-compatible endpoint (ADR-41). Opt-in replay cache for evaluation. Talks to `127.0.0.1`, not `localhost` (ADR-32). |
+| `cli.py`, `demo.py` | ~340, ~100 | The evaluator CLI (chat with a trace, ingest, inspect, explain, delete, eval, bench, config) and the scripted end-to-end demo. Both call the production code only. |
 
 ## Models and runtime
 
@@ -48,6 +52,8 @@ user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-
 | Risk check (once per finished conversation) | `gemma4:e4b` (ADR-34). `MEMORY_VERIFY_MODEL` overrides; `off` disables it (then rules and the extractor's labels alone decide, as in round 7). | Ollama | Model down or malformed output → `LLMError`; the conversation stays unprocessed and is retried. A fact is never admitted unchecked. |
 | Retrieval vectors | `qwen3-embedding:0.6b` (ADR-29) | Ollama | Off (`MEMORY_EMBED_MODEL=off`), absent or slower than 0.25 s → BM25 + static vectors |
 | Static vectors | `potion-base-8M` (vendored, 30 MB) | in process | — |
+
+**Providers** (ADR-41). `MEMORY_LLM_PROVIDER=ollama` (default) uses Ollama's native API. `openai` uses any endpoint with `/chat/completions` and `/embeddings`: a hosted API, vLLM, llama.cpp, LM Studio. The provider changes only how the request is sent: the prompt, the schema, grounding, the risk check's role and every admission and deletion rule stay the same. Each model's quality must be measured with `cli.py eval` before it is trusted; only the Ollama models above have been evaluated.
 
 ## Lifecycle
 
@@ -129,4 +135,4 @@ SQLite, one file. The settings are `secure_delete=ON`, `journal_mode=DELETE` (no
 
 ## What was removed in round 6, and why
 
-See [research/ROUND6.md](research/ROUND6.md#removed). Round 7 changes and evidence: [research/ROUND7.md](research/ROUND7.md), ADR-27..33. Round 8: [research/ROUND8.md](research/ROUND8.md), ADR-34..38.
+See [research/ROUND6.md](research/ROUND6.md#removed). Round 7 changes and evidence: [research/ROUND7.md](research/ROUND7.md), ADR-27..33. Round 8: [research/ROUND8.md](research/ROUND8.md), ADR-34..40. Release: ADR-41.

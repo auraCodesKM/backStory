@@ -4,6 +4,28 @@ Status key: **Accepted** (build it), **Accepted-pending-test** (build it, a name
 Evidence labels: **[V]** verified fact with source, **[M]** measured in this repo, **[I]** engineering interpretation, **[H]** hypothesis to test.
 Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 
+## Current decisions at a glance
+
+Records are append-only: a later ADR supersedes an earlier one instead of editing it. This table lists what is in force at the final release. Each row links to the evidence.
+
+| area | decision in force | ADRs |
+|---|---|---|
+| When to learn | Once per finished conversation, off the reply path | [01](#adr-01-extraction-runs-once-per-conversation-after-it-ends-off-the-reply-path) |
+| Who decides | The model proposes facts. Code decides admission, updates, deletion and retrieval. | [07](#adr-07-admission-policy-in-code-not-only-in-the-prompt), [20](#adr-20-simpler-architecture-deletion-is-code-the-model-only-proposes), [26](#adr-26-round-6-one-simple-pipeline-supersedes-the-slot-tag-lease-suggestion-and-retrieval-mode-parts-of-adr-04-adr-20-adr-21-adr-22-adr-24-adr-25) |
+| Storage and isolation | One SQLite file. Every query is scoped by `Store(conn, user_id)`. | [03](#adr-03-storage-sqlite-stdlib-portable-sql-no-vector-store), [09](#adr-09-isolation-one-storeuser_id-object-every-query-scoped) |
+| Sensitive data | Money and children: never stored. Health and religion: only with consent scoped to that fact. | [06](#adr-06-sensitive-data-reject-by-default-store-only-with-explicit-per-fact-consent-children-always-rejected), [35](#adr-35-round-8-consent-is-scoped-to-the-fact) |
+| Independent risk check | A second model (Gemma 4 E4B) can only reject, and only on the checks it was measured to do well | [34](#adr-34-round-8-an-independent-risk-check-by-a-second-model-enforced-only-where-it-was-measured-to-help) |
+| Attribution | Other people's facts, relationship clauses and possible minors are rejected | [33](#adr-33-round-7-windows-narrower-child-flag-someone-elses-taste-more-money-and-health-words-refines-adr-30), [38](#adr-38-round-8-attribution-inside-relationship-facts-unnamed-children-refines-adr-33) |
+| Extraction | Qwen3.5-9B, evidence-grounded (every fact quotes the user), prompt v8 | [28](#adr-28-round-7-qwen3-4b-instruct-2507-evidence-grounded-single-pass-extraction-supersedes-the-extraction-part-of-adr-26), [31](#adr-31-round-7-rtx-4090-extraction-model-qwen35-9b-supersedes-the-model-choice-of-adr-28-the-evidence-grounded-format-stays), [39](#adr-39-round-8-extraction-prompt-v8-with-the-relationship-item-limited-to-who-the-person-is) |
+| Retrieval | Gated BM25 plus embedding similarity, top 3 by rank fusion; static-vector fallback | [29](#adr-29-round-7-retrieval-embeddings-from-qwen3-embedding-06b-with-a-gated-hybrid-static-fallback-supersedes-the-retrieval-part-of-adr-26) |
+| Updates | Replace only for the same attribute, checked in code | [36](#adr-36-round-8-updates-replace-by-attribute-checked-in-code) |
+| Deletion | Hard delete plus HMAC tombstones. A clear request acts at once; a vague one asks; meaning alone only offers. | [08](#adr-08-deletion-hard-delete-scrubbed-index-plaintext-free-suppression-confirm-from-db), [23](#adr-23-the-hmac-key-lives-outside-the-database), [24](#adr-24-a-deletion-request-deletes-its-single-clearest-match-at-once-weaker-matches-need-a-yes), [37](#adr-37-round-8-deletion-by-meaning-only-offers-never-deletes) |
+| Evaluation | A labelled corpus; held-out sets are frozen and run once | [14](#adr-14-evaluation-deterministic-scoring-first-llm-judge-only-if-time-remains), [27](#adr-27-round-7-development-data-redefined-fresh-held-out-heldout3) |
+| Evaluator CLI | The production code, redacted by default | [40](#adr-40-round-8-an-evaluator-cli-on-the-production-code-redacted-by-default) |
+| Model providers | Ollama, or any OpenAI-compatible endpoint, set by environment | [41](#adr-41-release-model-provider-chosen-by-configuration-ollama-or-any-openai-compatible-endpoint) |
+
+Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and retrieval choices), and the slot, tag, lease and suggestion parts of ADR-20–25.
+
 ---
 
 ## ADR-01 Extraction runs once per conversation, after it ends, off the reply path
@@ -505,3 +527,17 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - Without a configured key, the CLI uses a temporary store with a throwaway key.
   - Session summaries are labelled as live counts, not accuracy; `eval` computes metrics against labels.
 - **Found by its tests:** redaction keyed on the rejection reason printed a money fact that a later conversation rejected for another reason ("request_not_fact"). Hence the `private` flag on each decision.
+
+## ADR-41 Release: model provider chosen by configuration (Ollama or any OpenAI-compatible endpoint)
+- **Problem:** the model client spoke only Ollama's native API. Trying a hosted model, or another local server, meant editing `memory/llm.py`.
+- **Decision:**
+  - `MEMORY_LLM_PROVIDER` selects `ollama` (default, unchanged) or `openai`. `openai` means any endpoint with `/chat/completions` and `/embeddings`: a hosted API, vLLM, llama.cpp, LM Studio or Ollama's `/v1`.
+  - Endpoint, models and key come from `MEMORY_LLM_URL`, `MEMORY_MODEL`, `MEMORY_VERIFY_MODEL`, `MEMORY_EMBED_MODEL` and `MEMORY_LLM_API_KEY`. `cli.py` also reads them from `.env`; `.env.example` holds placeholders only.
+  - The key is read per request and goes only into the `Authorization` header. It is never cached, logged or printed; `cli.py config` reports only whether it is set.
+  - Both providers sit behind the same two functions, `llm_json` and `embed`. Privacy and policy code never sees which provider ran.
+- **Replay:** Ollama request bodies, and so the cache keys of every recorded output, are unchanged. The committed demo and evaluation replay byte-identically. Outputs from another provider get their own keys and never replay as Ollama's.
+- **Evidence:**
+  - `tests/test_provider.py` (mocked HTTP, no network, no paid calls).
+  - A live run of the `openai` provider against Ollama's own OpenAI-compatible endpoint: extraction, embeddings and a plain reply all worked.
+  - Through that endpoint, Ollama ignores `think: false`, so Qwen3.5 reasons before answering: 3,425 output tokens and 29 s for a two-message conversation. Use the native provider with Ollama.
+- **Not done:** no hosted model was evaluated on the labelled corpus. Results with another model are unmeasured until `cli.py eval` is run with it. A hosted provider also sends conversations to a third party (ADR-31's privacy cost).

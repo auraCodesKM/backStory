@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is staying at current company.",
+    "quote": "I'm staying at my current company",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 36,
+    "attribute": "job status",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1274.8245999682695,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1144,
+  "output_tokens": 143
+ }
+}

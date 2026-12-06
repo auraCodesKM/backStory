@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Shop is closed on Mondays and Tuesdays.",
+    "quote": "closed Mondays and Tuesdays",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 33,
+    "attribute": "opening days",
+    "topic": "shop hours",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop is open from 8am to 4pm.",
+    "quote": "open 8am to 4pm",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 33,
+    "attribute": "opening hours",
+    "topic": "shop hours",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2327.894499991089,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1013,
+  "output_tokens": 282
+ }
+}

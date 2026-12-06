@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Requests to forget health-related information.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 415.61560006812215,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 569,
+  "output_tokens": 92
+ }
+}

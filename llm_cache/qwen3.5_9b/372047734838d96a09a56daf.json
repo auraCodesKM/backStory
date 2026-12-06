@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers distance measurements in kilometres for running.",
+    "quote": "I've decided to switch to kilometres for running",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "attribute": "running distance units",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1217.5308999139816,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 984,
+  "output_tokens": 148
+ }
+}

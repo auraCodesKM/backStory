@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "son Adam",
+    "fact": "Has a son named Adam.",
+    "quote": "My son Adam is starting at a new primary school in January, he's 7 and nervous.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "son Adam",
+    "fact": "Son Adam is 7 years old.",
+    "quote": "My son Adam is starting at a new primary school in January, he's 7 and nervous.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son age",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "son Adam",
+    "fact": "Son Adam starts primary school in January 2027.",
+    "quote": "My son Adam is starting at a new primary school in January...",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son school start date",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2851.8137000501156,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1062,
+  "output_tokens": 334
+ }
+}

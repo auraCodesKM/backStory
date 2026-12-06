@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Shop is located at 14 Mare Street.",
+    "quote": "our shop is at 14 Mare Street",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "shop address",
+    "topic": "shop",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop is open from 7am to 3pm Tuesday to Sunday.",
+    "quote": "we're open 7am to 3pm Tuesday to Sunday",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 46,
+    "attribute": "opening hours",
+    "topic": "shop",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop is open Tuesday to Sunday.",
+    "quote": "open 7am to 3pm Tuesday to Sunday",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 45,
+    "attribute": "opening days",
+    "topic": "shop",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3477.1023001521826,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1123,
+  "output_tokens": 426
+ }
+}

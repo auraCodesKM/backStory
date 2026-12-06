@@ -1,0 +1,33 @@
+﻿model=qwen3.5:9b retrieval=hybrid
+metric                            real   synthetic
+--------------------------------------------------
+precision                         0.75      0.6667
+recall                          0.7692      0.6667
+f1                              0.7595      0.6667
+admission_acc                   0.8421      0.8261
+op_acc                          0.8033      0.8409
+delete_precision                     -        0.75
+delete_recall                        0      0.8571
+sensitive_leaks                      0           0
+deleted_leak_total                   9           4
+duplicate_rate                  0.0333      0.1333
+supersession_acc                  0.75        0.75
+stale_injections                     1           0
+recall_at_k                        0.3      0.2083
+mrr                             0.3214      0.2222
+ndcg_at_k                       0.2865      0.2082
+injected_precision               0.625      0.5714
+abstention_acc                  0.6667      0.7692
+should_not_hits                      3           2
+isolation_violations                 0           0
+view_acc                             1           1
+negative_violations                  1           1
+retrieval_p50_ms                 0.354        0.36
+retrieval_p95_ms                 0.461       0.497
+injected_tokens_p50                  0           0
+injected_tokens_p95                 76          68
+extract_latency_p50_ms         2338.78     2258.67
+extract_latency_p95_ms         5652.77     4377.88
+real failures: M10_injected_irrelevant=3, M10_recall_at_k=14, M10_should_not=3, M11_abstain=2, M14_negative=1, M1_precision=7, M2_recall=6, M4_op=12, M6_after_reingest=3, M6_retrieved_final=3, M6_store=3, M7_duplicate=1, M8_supersession=2, M9_stale=1
+synthetic failures: M10_injected_irrelevant=4, M10_recall_at_k=19, M10_should_not=2, M11_abstain=3, M14_negative=1, M1_precision=5, M2_recall=4, M4_false_delete=2, M4_op=7, M6_after_reingest=1, M6_retrieved_final=1, M6_store=1, M6_store_immediate=1, M7_duplicate=2, M8_supersession=1
+wrote C:\Users\MS-1\AppData\Local\Temp\traps_run.json

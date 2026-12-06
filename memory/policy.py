@@ -403,7 +403,7 @@ GENERIC = {"prefer", "prefers", "preferred", "preference", "preferences", "like"
            "wanted", "love", "loves", "need", "needs", "use", "uses", "used", "told", "said", "remember", "forget",
            "delete", "remove", "always", "never", "anymore", "details", "data", "memory", "memories", "saved",
            "stored", "now", "bits", "part", "parts", "keep", "keeping", "previous", "old", "current", "about", "instead",
-           "either", "then", "too", "again", "already", "anymore"}
+           "either", "then", "too", "again", "already"}
 # A category word in the request covers memories of that sensitivity ("forget my health stuff" -> the diabetes fact).
 TOPIC_RE = {"health": re.compile(r"\b(health\w*|medical|medic\w*|condition|illness)\b", re.I),
             "religion": re.compile(r"\b(relig\w*|faith|spiritual)\b", re.I)}

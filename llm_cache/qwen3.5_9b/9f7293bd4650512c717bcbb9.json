@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Wants to practice Spanish and prefers replies in Spanish.",
+    "quote": "Can you reply to me in Spanish from now on?",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "language preference",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1308.5678999777883,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1027,
+  "output_tokens": 150
+ }
+}
