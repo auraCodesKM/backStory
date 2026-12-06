@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Exams are completed.",
+    "quote": "Exams done!! Results come out in February.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 114,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother named Brian.",
+    "quote": "My brother Brian wants me to help him with his HELB repayment plan,",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Paid off their own HELB loan last year.",
+    "quote": "I paid mine off last year thank God.",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a wedding in Mombasa on December 19th.",
+    "quote": "And the Mombasa wedding is on the 19th of December.",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "events",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a work audit in Kisumu scheduled for January 12th to 15th.",
+    "quote": "Also the audit in Kisumu got pushed to January, 12th to 15th.",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 111,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to go on the Kisumu audit trip.",
+    "quote": "Ugh actually just forget the trip, I don't want to think about it right now.",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to go on the Mombasa wedding.",
+    "quote": "Both.",
+    "msg": 8,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Asks about the KRA returns deadline.",
+    "quote": "is the KRA returns deadline 30 June?",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8256.991300033405,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1104,
+  "output_tokens": 1051
+ }
+}

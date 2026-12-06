@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Partner Dev is moving to Launceston.",
+    "quote": "Update: Dev didn't get Melbourne, but he got a head of department job in Launceston",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-14"
+   },
+   {
+    "subject": "user",
+    "fact": "Moving to Launceston on December 12th, 2026.",
+    "quote": "Sorry, the 12th, not the 14th. The removalists can only do the Saturday.",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-12"
+   },
+   {
+    "subject": "user",
+    "fact": "Leaving university research tech job.",
+    "quote": "I'm leaving the uni job, gutted.",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Starting with a salmon farm's environmental team in January 2027.",
+    "quote": "I start with a salmon farm's environmental team in January.",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "New salary is 92k.",
+    "quote": "It's 92k, which is more than I'm on now.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Kelp project allows one day a week remote work.",
+    "quote": "The kelp project is letting me stay on one day a week remotely though",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "No longer on Thursday night futsal team.",
+    "quote": "Can you forget the Thursday thing? That's done now.",
+    "msg": 8,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 8,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7598.246000008658,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1067,
+  "output_tokens": 960
+ }
+}

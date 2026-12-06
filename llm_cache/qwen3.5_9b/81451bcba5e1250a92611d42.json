@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Sengkang.",
+    "quote": "moving to sengkang next month, 4 room flat, more space",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": 92,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-02-12"
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks kopi o kosong with no sugar.",
+    "quote": "and now i only drink kopi o kosong, no sugar",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 98,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a heart stent.",
+    "quote": "doc say heart ok now but still low salt",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Must cut salt intake due to heart condition.",
+    "quote": "doc say heart ok now but still low salt",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has savings of 15k left after downpayment.",
+    "quote": "savings left 15k only after the downpayment, scary",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5231.835399987176,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1008,
+  "output_tokens": 658
+ }
+}

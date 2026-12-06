@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moving to \u0110\u00e0 N\u1eb5ng on November 22, 2026.",
+    "quote": "the move is 22 Nov now not 15",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-22"
+   },
+   {
+    "subject": "user",
+    "fact": "Boyfriend Minh is a tour guide living in \u0110\u00e0 N\u1eb5ng.",
+    "quote": "my boyfriend Minh lives there, he's a tour guide",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works remotely for their company.",
+    "quote": "my company said I can work remote",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is Catholic and attends Mass every Sunday morning.",
+    "quote": "I'm Catholic and I go to Mass every Sunday morning",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a best friend named Th\u1ea3o who is a dentist in Saigon.",
+    "quote": "my best friend Th\u1ea3o said she might visit in December",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "friend Th\u1ea3o",
+    "fact": "Best friend Th\u1ea3o eats halal now because her husband is Muslim.",
+    "quote": "she's a dentist in Saigon and she eats halal now because her husband is Muslim",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Saves money for moving (saved about 40 million VND).",
+    "quote": "I saved about 40 million for the move",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Considers moving to Seoul as a future possibility.",
+    "quote": "if \u0110\u00e0 N\u1eb5ng doesn't work out I might move to Seoul one day",
+    "msg": 12,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8371.34369998239,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1233,
+  "output_tokens": 1064
+ }
+}

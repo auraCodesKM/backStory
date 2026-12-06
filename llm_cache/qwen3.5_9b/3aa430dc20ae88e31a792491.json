@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Partner Siobh\u00e1n is moving in with him next month.",
+    "quote": "Siobh\u00e1n is moving in with me next month",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Partner Siobh\u00e1n works at a school in Finglas.",
+    "quote": "she got a transfer to a school in Finglas",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Partner Siobh\u00e1n previously lived in Navan.",
+    "quote": "so no more Navan",
+    "msg": 0,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User has a mother named Mam who lives in Cork.",
+    "quote": "Mam's still flying it at 84",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User requested to delete all stored memories.",
+    "quote": "Delete all my memories, the whole lot",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5004.502699943259,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1095,
+  "output_tokens": 646
+ }
+}

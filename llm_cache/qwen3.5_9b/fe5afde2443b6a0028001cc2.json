@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Nairobi and is moving to Westlands next month.",
+    "quote": "Moving to Westlands next month, the flat in Kilimani is too far now",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Rent for the new Westlands flat is 45,000 KES.",
+    "quote": "Rent there is 45,000 bob, up from 32 in Kilimani.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a sister named Wanjiru who is a nurse in Leeds.",
+    "quote": "My sister Wanjiru says I'm crazy, she's a nurse in Leeds",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Grew up in Mombasa and used to live in Nyali.",
+    "quote": "I grew up in Mombasa actually, used to live in Nyali till uni.",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is going to Kisumu for a work audit from October 14th to 16th.",
+    "quote": "Also work is sending me to Kisumu for an audit, 14th to 16th October.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-10-16"
+   },
+   {
+    "subject": "user",
+    "fact": "Does bookkeeping on Sundays for two small shops in Kawangware.",
+    "quote": "And I've started doing bookkeeping on weekends for two small shops in Kawangware, extra cash. Sundays only obviously.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6890.540400054306,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1079,
+  "output_tokens": 874
+ }
+}

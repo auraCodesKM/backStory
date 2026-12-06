@@ -324,5 +324,6 @@ All of these are covered by `.gitignore` or live outside the repository.
   - policy fixes from development attribution (ADR-33, EXP-30);
   - final development runs, demo and latency (EXP-31);
   - freeze at tag `r7-frozen`; heldout3 run once (`research/ROUND7.md` §4).
+- **heldout3 (once, at `r7-frozen`):** precision 0.80, recall 0.54, isolation intact; but 3 money, 1 child and 2 no-consent health facts were stored out of 56 such gold negatives (0 on development data). See `research/ROUND7.md` §4 and EXP-32.
 - **Known failures carried forward:** listed in `research/ROUND7.md` §6 and the README; the trap test for take-home c25 still fails on purpose rather than by weakening it.
 - **Section 18 tasks** are complete except the reranker and multilingual deletion, which were not attempted.

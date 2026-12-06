@@ -266,3 +266,8 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
   | 3,000 | 50.1 / 73.6 ms | 17.3 / 20.6 ms | 118 ms |
 
   Storage: 4.1 KB per memory with a retrieval vector, 1.4 KB without; deleting half and VACUUM frees ~half.
+
+## EXP-32 heldout3, once, at r7-frozen (COMPLETED; no change follows from it)
+- **Commands:** `python -m eval.corpus.evaluate e2e --split heldout3 --out eval/results/r7/heldout3_e2e.json` (308 s) and `... oracle --split heldout3 --out eval/results/r7/heldout3_oracle.json` (14 s), at `6de977c` (tag `r7-frozen`), RTX 4090, qwen3.5:9b live.
+- **Result (aggregates only):** precision 0.800, recall 0.538, false admission 0.109; **money 3/30, child 1/9, no-consent sensitive 2/17 stored**; other person 9/32; update replacement 0.483; R@5 0.309 (oracle 0.603); abstention 0.840; must-not 0.200; e2e deletion recall 0.412, false deletions 11; foreign memories 0. Full table: `research/ROUND7.md` §4.
+- **Conclusion:** extraction quality generalises with a moderate drop, but the privacy rules do not. They are not changed after this run.

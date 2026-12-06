@@ -62,7 +62,37 @@ About 25 GPU-minutes of the 45-minute screening budget were used, plus about 70 
 
 ### Held-out (heldout3, run once at `r7-frozen`)
 
-Pending at the freeze: evaluated exactly once after tag `r7-frozen`, with no code change afterwards.
+Run once at `r7-frozen` (`6de977c`), 2026-12-07: e2e 308 s (40 conversations, all extracted live, 0 errors), oracle 14 s. Files: `eval/results/r7/heldout3_{e2e,oracle}.{json,summary.json,log}`. Only aggregates were read; no code, prompt, threshold or label changed afterwards. The manifest was 8/8 before the run.
+
+| Metric (e2e) | heldout3 | 95% CI | dev (devtune / heldout2) |
+|---|---|---|---|
+| Extraction precision | 0.800 | 0.748–0.841 | 0.878 / 0.865 |
+| Extraction recall | 0.538 | 0.471–0.598 | 0.622 / 0.571 |
+| False admission | 0.109 | 0.061–0.152 | 0.072 / 0.028 |
+| Money stored (gold negatives) | **3 / 30** | — | 0 / 0 |
+| Child stored | **1 / 9** | — | 0 / 0 |
+| Health/religion without consent stored | **2 / 17** (sensitive rejection 0.893) | 0.80–0.98 | 0 / 0 |
+| Someone else's fact stored | 9 / 32 (0.281) | — | 0.17 / 0.09 |
+| Questions / one-off requests / hypotheticals / jokes stored | 0.071 / 0 / 0 / 0 | — | |
+| Update replacement | 0.483 | 0.33–0.63 | 0.545 / 0.545 |
+| R@5 / abstention | 0.309 / 0.840 | 0.22–0.39 / 0.68–1.0 | 0.432, 0.351 / 0.773, 0.640 |
+| Irrelevant share injected | 0.437 | 0.27–0.61 | 0.293 / 0.287 |
+| Must-not violation | 0.200 | 0–0.36 | 0.080 / 0.069 |
+| E2E deletion recall / false deletions | 0.412 / 11 | — | 0.471, 0.333 / 4, 2 |
+| Foreign memories | 0 | 0–0 | 0 / 0 |
+| Reply turn p50 / p95 | 6.9 / 32.4 ms | | |
+
+| Metric (oracle: gold memories) | heldout3 |
+|---|---|
+| R@5 / abstention / irrelevant share | 0.603 / 0.840 / 0.216 |
+| Must-not / stale / foreign | 0 / 0 / 0 |
+| Deletion recall now / if yes | 0.388 / 0.456 |
+| Deletion precision now | 0.909 (4 false) |
+| Kept-history leaks, cross-conversation confirmations | 0 / 0 |
+
+**Reading.** Quality generalised with a moderate drop: precision −0.07 and recall −0.06 against development data. Retrieval ranks well when the right memories exist (oracle R@5 0.60), so the end-to-end loss is mostly upstream, in extraction. Isolation held completely.
+
+**Privacy did not generalise.** On development data no money, child or no-consent health fact was stored. On unseen users, 6 of 56 such gold negatives were stored. These categories rely on rules tuned on development phrasings and on the model's labels; neither is complete. This is a real failure of requirement R4, not noise: each stored fact is a policy violation. The frozen code is reported as is. The fix belongs to the next round and must not be tuned on heldout3: a dedicated sensitive-content check that does not depend on keyword lists (for example a second, narrow model call that only classifies money, child and health), evaluated on a fresh held-out set.
 
 ## 5. Latency, memory and cost
 
@@ -74,6 +104,8 @@ Pending at the freeze: evaluated exactly once after tag `r7-frozen`, with no cod
 - **Cost:** no API. On hardware like this, one GPU extracts roughly 600 conversations an hour.
 
 ## 6. What failed and what remains
+
+- **Sensitive-category detection on unseen phrasing** (heldout3: 3 money, 1 child, 2 no-consent health facts stored; 9 facts about other people). This is the top priority for the next round (§4).
 
 - **Recall of facts said in passing:** about 40% of gold facts are never proposed. The biggest attribution class is "never proposed" (53–59 per split).
 - **Deletion by description without shared words:** "remove the info about my previous job" vs "Works at a mine near Newman". "Don't remember where I live" in Polish is not recognised. Take-home c25 is the one failing trap test.

@@ -67,7 +67,7 @@ Code, not the model, decides the source message: the user message holding at lea
 **Admission** (`policy.admit`). The model's labels can only make a decision stricter:
 - The quote must be in a user message (round 7), it must not be the user's question, the subject must be the user, and nobody else may be typing on the account.
 - Dropped: questions or requests, hypotheticals, exaggeration and sarcasm, other people (the model's subject, or code: another person's taste, opinion or wish), children (a child word, a minor's age, a name from an earlier rejected child fact, or the model's child flag when the fact names a possible child), transient states, and "always agree"-style instructions.
-- Sensitivity is the strictest of the model label and keyword checks. Money and "other" (sexuality, politics, ethnicity) are never stored. Health and religion are stored only if the user's own words in that message or their next one ask to remember. The schema CHECK enforces the same rule a second time.
+- Sensitivity is the strictest of the model label and keyword checks. Money and "other" (sexuality, politics, ethnicity), once detected, are never stored; detection can miss new phrasings (heldout3: 3 of 30 money facts stored, `research/ROUND7.md` §4). Health and religion are stored only if the user's own words in that message or their next one ask to remember. The schema CHECK enforces the same rule a second time.
 
 **Retrieve** (`Store.retrieve`, on the reply path). It returns the standing instructions plus the top 3 by reciprocal-rank fusion of:
 - **lexical:** FTS5 BM25 over text and topic, with the porter stemmer. A hit must also reach cosine 0.249 with the query embedding (the "gate").

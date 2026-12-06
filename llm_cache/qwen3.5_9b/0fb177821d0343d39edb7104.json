@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Owns a 2026 DAF XF truck.",
+    "quote": "new truck arrived a 2026 DAF XF",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "vehicle",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers distances in kilometres.",
+    "quote": "so you might as well give me km from now on",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 22,
+    "topic": "units",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a loan for the new truck that was 168 (currency unspecified) after trade-in.",
+    "quote": "it was 168 with the trade in so the loan's bigger again",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "friend Gerry",
+    "fact": "Is moving to Rosslare next month.",
+    "quote": "Gerry's moving down to Rosslare next month",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Likes truck stops with proper showers.",
+    "quote": "I like truck stops with proper showers by the way",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5321.405400056392,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1031,
+  "output_tokens": 663
+ }
+}

@@ -11,7 +11,7 @@ Memory for a chat assistant. It learns durable facts about a user from finished 
 | R1 | Learn what is worth remembering | One model call per finished conversation proposes facts with a quote of the user's words; code admits only grounded, first-person, durable, allowed facts. |
 | R2 | Use memories when they help, and only then | Hybrid retrieval (BM25 + embeddings) with similarity floors; if nothing clears them, nothing is injected. Standing instructions ("use km") are always included. |
 | R3 | Let the user see, correct and delete | "What do you remember?" lists everything with ids; "forget X", "forget that" and deletion by id work in chat and in the CLI; a new value replaces an old one. |
-| R4 | Respect consent, privacy, isolation and deletion permanently | Money and children are never stored; health and religion only with the user's own consent words; every query is scoped to one user; deletion is a hard delete plus a keyed-hash tombstone that blocks the fact from ever being written again. |
+| R4 | Respect consent, privacy, isolation and deletion permanently | Money and children, once detected, are never stored; health and religion only with the user's own consent words (detection is rule- and model-based and missed 6 of 56 such facts on held-out users); every query is scoped to one user; deletion is a hard delete plus a keyed-hash tombstone that blocks the fact from ever being written again. |
 
 ## Architecture
 
@@ -67,8 +67,8 @@ The model may say a fact replaces an existing memory id; code accepts it only if
 | Guarantee | Where |
 |---|---|
 | No cross-user read or write | Every SQL statement has `user_id=?` (`tests/test_guarantees.py`) |
-| Children and money never stored | `policy.admit` + schema CHECKs |
-| Health / religion only with consent | `policy.admit` + `CHECK (sensitivity='none' OR consent=1)` |
+| Children and money never stored **once detected** (by a rule or the model's label; detection misses some new phrasings: 4 of 39 on heldout3) | `policy.admit` + schema CHECKs |
+| Health / religion only with consent **once detected** (2 of 17 missed on heldout3) | `policy.admit` + `CHECK (sensitivity='none' OR consent=1)` |
 | Deleted facts never return | Tombstones checked inside the write transaction |
 | No model decides a deletion | `handle_turn` makes no chat-model call |
 | Learning at most once, crash-safe | processed mark in the same transaction |
@@ -143,18 +143,18 @@ Development data (users the code was tuned on; frozen candidate `b1eb7e7`, Qwen3
 
 | Metric | devtune | heldout2 (now dev) | heldout3 (frozen, once) | take-home real / synthetic |
 |---|---|---|---|---|
-| Extraction precision | 0.878 | 0.865 | pending | 0.73 / 0.77 |
-| Extraction recall | 0.622 | 0.571 | pending | 0.69 / 0.67 |
-| False admission (gold negatives stored) | 0.072 | 0.028 | pending | — |
-| Money / child / no-consent health stored | 0 / 0 / 0 | 0 / 0 / 0 | pending | 0 leaks |
-| Update replaces the old value | 0.545 | 0.545 | pending | 0.75 / 0.50 |
-| Recall@5 (relevant memory retrieved) | 0.432 | 0.351 | pending | — |
-| Abstention (nothing injected when nothing is relevant) | 0.773 | 0.640 | pending | 0.83 / 0.92 |
-| Irrelevant share of injected memories | 0.293 | 0.287 | pending | — |
-| Deletion recall end to end | 0.471 | 0.333 | pending | — |
-| Another user's memories seen | 0 | 0 | pending | 0 / 0 |
+| Extraction precision | 0.878 | 0.865 | 0.800 | 0.73 / 0.77 |
+| Extraction recall | 0.622 | 0.571 | 0.538 | 0.69 / 0.67 |
+| False admission (gold negatives stored) | 0.072 | 0.028 | 0.109 | — |
+| Money / child / no-consent health stored | 0 / 0 / 0 | 0 / 0 / 0 | **3 / 1 / 2** (of 30 / 9 / 17) | 0 leaks |
+| Update replaces the old value | 0.545 | 0.545 | 0.483 | 0.75 / 0.50 |
+| Recall@5 (relevant memory retrieved) | 0.432 | 0.351 | 0.309 | — |
+| Abstention (nothing injected when nothing is relevant) | 0.773 | 0.640 | 0.840 | 0.83 / 0.92 |
+| Irrelevant share of injected memories | 0.293 | 0.287 | 0.437 | — |
+| Deletion recall end to end | 0.471 | 0.333 | 0.412 | — |
+| Another user's memories seen | 0 | 0 | 0 | 0 / 0 |
 
-heldout3 (8 unseen users) is evaluated exactly once, after the code is frozen at tag `r7-frozen`; no code changes after it.
+**Held-out result (heldout3: 8 unseen users, 40 conversations, run once at tag `r7-frozen`, no code change afterwards; `eval/results/r7/heldout3_*.summary.json`).** Quality generalised, but lower than on development data: precision 0.80 (95% CI 0.75–0.84) and recall 0.54 (0.47–0.60). Abstention held at 0.84, and no user saw another user's memories. **The privacy result did not hold.** The development splits stored no money, child or no-consent health facts; on heldout3 the system stored 3 of 30 money facts, 1 of 9 child facts and 2 of 17 health facts without consent (sensitive rejection 0.89). It also stored 9 of 32 facts that were only about someone else. The keyword and flag rules were tuned on development wording and do not cover all new phrasings. This is the most important open problem; see `research/ROUND7.md` §4. Deletion: with gold memories (oracle), requests deleted the right memory immediately in 39% of cases, with 0 kept-history leaks. End to end there were 11 false deletions.
 
 Compared with the 4B model at the handoff, on the same 16 development users (paired bootstrap, [EXP-31](research/EXPERIMENT_LOG.md)): questions stored 12% → 0% and irrelevant injected memories 48% → 29% (both significant). False admission (10% → 5%), precision, updates and must-not violations also improved, but within noise; R@5 fell 0.44 → 0.39, also within noise.
 
@@ -171,6 +171,7 @@ Compared with the 4B model at the handoff, on the same 16 development users (pai
 
 ## Known limitations
 
+- **Sensitive-category rules do not generalise fully.** On the held-out users, 6 of 56 money, child or no-consent health facts were stored (0 on development data). The schema CHECKs only enforce what the keyword rules and the model labelled; a model-independent sensitive-content classifier would be the next step.
 - **Recall is the weak side.** About 4 in 10 gold facts are never stored, mostly facts said in passing inside a request ("signed up for the Berlin half on 5 April lol"). The design prefers missing a fact to storing a wrong or private one.
 - **Retrieval finds the relevant memory in the top 5 only ~40% of the time** on the corpus queries, while abstaining correctly 64–77% of the time. The thresholds favour injecting nothing over injecting noise.
 - **Deletion by description depends on shared words.** "Remove the info about my previous job" cannot find "Works at a mine near Newman": the request must contain the memory's words (or the user confirms an offered match). By-id deletion and "forget that" are exact. One trap test (take-home c25) fails for this reason.
@@ -185,6 +186,6 @@ Compared with the 4B model at the handoff, on the same 16 development users (pai
 |---|---|
 | [research/ROUND7.md](research/ROUND7.md) | Final report: method, models, metrics, held-out result, latency, cost |
 | [ARCHITECTURE.md](ARCHITECTURE.md) · [DECISIONS.md](DECISIONS.md) | Design and ADR-01…33 |
-| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | EXP-00…31, including rejected experiments |
+| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | EXP-00…32, including rejected experiments |
 | [WINDOWS_HANDOFF.md](WINDOWS_HANDOFF.md) | Mac → Windows handoff and the RTX 4090 outcome |
 | `sessions/` | Every Claude Code transcript, unedited |

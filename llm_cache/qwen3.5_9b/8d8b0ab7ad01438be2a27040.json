@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is Catholic and attends Mass on Sunday mornings.",
+    "quote": "actually you can remember the Mass thing now Sunday mornings I'd rather you plan around it",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns an old Scania R450 truck.",
+    "quote": "forget the old truck stuff",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 25,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Used to drive tippers for a company in Galway.",
+    "quote": "and the old job",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 24,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Siobhan",
+    "fact": "Is starting in a hospital pharmacy in Tullamore next month.",
+    "quote": "Siobhan's starting in the hospital pharmacy in Tullamore next month",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers answers that plan around Sunday Mass.",
+    "quote": "I'd rather you plan around it",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want memories about truck stops with showers.",
+    "quote": "remove the thing about the stops",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6144.396000076085,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1036,
+  "output_tokens": 778
+ }
+}
