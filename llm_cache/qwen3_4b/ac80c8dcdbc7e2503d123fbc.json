@@ -1,0 +1,157 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Kilimani",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as a freelance editor",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses Premiere for editing",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has photosensitive epilepsy",
+    "topic": "health",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Client is a coffee roaster",
+    "topic": "client",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Deadline for the promo is Friday",
+    "topic": "deadline",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-09-10"
+   },
+   {
+    "fact": "Wants the promo to have Ethiopian vibes",
+    "topic": "vibes",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers royalty-free music that is not cheesy",
+    "topic": "music",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants replies to be short and in bullet points",
+    "topic": "format",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a flatmate",
+    "topic": "flatmate",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Will run a 5k park run on Saturday",
+    "topic": "running",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-09-11"
+   },
+   {
+    "fact": "Will edit all weekend after Saturday park run",
+    "topic": "editing",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 64749.19775000308,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 883,
+  "output_tokens": 970
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User has ADHD",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User lives in Toronto",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User works as an accountant",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants small steps for task breakdown",
+    "topic": "process",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User asked for help planning month-end close",
+    "topic": "work",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15819.760165992193,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 614,
+  "output_tokens": 393
+ }
+}

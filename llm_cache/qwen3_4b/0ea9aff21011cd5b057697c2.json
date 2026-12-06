@@ -1,0 +1,112 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Guilloti\u00e8re",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 42,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "Has a coloc in Guilloti\u00e8re with 2 girls from their promo",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "Wants to make a chore rota for 3 people",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "Deleted EA FC game due to falling-out with Ibrahima",
+    "msg": 2,
+    "about": "other",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "Futsal team in regional student league",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "Futsal matches on saturdays afternoons",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "Futsal coach wants outdoor runs in cold weather",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "User has asthma",
+    "msg": 53,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User trains futsal on Tuesdays and Thursdays 19h at the gymnase",
+    "msg": 54,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Little sister Fatou (12) is coming from Dakar in April",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-04-30"
+   },
+   {
+    "fact": "User wants to get from Guilloti\u00e8re to La Doua by tram fastest",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 49453.932417032775,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1185,
+  "output_tokens": 799
+ }
+}

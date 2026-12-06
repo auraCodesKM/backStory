@@ -1,0 +1,85 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Leeds",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has cat Miso",
+    "topic": "pet",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 28,
+    "until": ""
+   },
+   {
+    "fact": "Cat Miso is 12 years old",
+    "topic": "pet",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants senior cat food advice",
+    "topic": "diet",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's landlord is trying to evict them",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User asked to forget the eviction issue",
+    "topic": "home",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20742.088500002865,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 695,
+  "output_tokens": 477
+ }
+}

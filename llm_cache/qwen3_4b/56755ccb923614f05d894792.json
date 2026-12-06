@@ -1,0 +1,97 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in a city with community college",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works at a phone repair kiosk at the mall",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studies calc 2, physics 1, and english comp",
+    "topic": "studies",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Cannot study after 10pm",
+    "topic": "routines",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studies in 25-minute blocks with 5-minute breaks",
+    "topic": "routines",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to transfer to UTEP for mechanical engineering",
+    "topic": "goals",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Needs at least a 3.5 GPA to transfer to UTEP",
+    "topic": "goals",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 44468.54883397464,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1072,
+  "output_tokens": 586
+ }
+}

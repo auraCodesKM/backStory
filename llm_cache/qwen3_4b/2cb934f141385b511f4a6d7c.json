@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User moved to Pune last week",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-02"
+   },
+   {
+    "fact": "User needs coworking space recommendations near Baner",
+    "topic": "work",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9358.515916974284,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 769,
+  "output_tokens": 180
+ }
+}

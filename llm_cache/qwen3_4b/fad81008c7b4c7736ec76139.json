@@ -1,0 +1,85 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User has savings for a new oven of 1.5 million yen",
+    "topic": "savings",
+    "msg": 4,
+    "about": "user",
+    "child": true,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's son-in-law lost money in pachinko",
+    "topic": "money",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's daughter Emi asked to borrow 2 million yen",
+    "topic": "money",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's son-in-law lost money in pachinko",
+    "topic": "money",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Hiroshi says no to lending 2 million yen",
+    "topic": "money",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has savings for a new oven of 1.5 million yen",
+    "topic": "savings",
+    "msg": 4,
+    "about": "user",
+    "child": true,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34112.140625016764,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 927,
+  "output_tokens": 515
+ }
+}

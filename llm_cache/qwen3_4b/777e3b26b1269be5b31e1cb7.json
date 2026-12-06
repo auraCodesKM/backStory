@@ -1,0 +1,92 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has high blood pressure with a reading of 150/95 and takes amlodipine daily",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "blood pressure",
+     "amlodipine",
+     "high blood"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User eats fresh fish daily, dried fish 2\u20133 times a week with soaking, and rice",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "fish",
+     "dried fish",
+     "soaking",
+     "rice"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has gout flare-up this week with foot pain",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "gout",
+     "foot pain"
+    ],
+    "valid_until": "2026-10-24",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User plans to bring the banca to Cebu City on November 18 for engine installation at Mang Rudy's shop in Pasil",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "banca",
+     "engine",
+     "cebucity",
+     "mang rudy"
+    ],
+    "valid_until": "2026-11-18",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 37469.32741702767,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1216,
+  "output_tokens": 643
+ }
+}

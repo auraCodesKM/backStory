@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User is tired",
+    "topic": "mood",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers simple explanations",
+    "topic": "style",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6607.472125033382,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 617,
+  "output_tokens": 161
+ }
+}

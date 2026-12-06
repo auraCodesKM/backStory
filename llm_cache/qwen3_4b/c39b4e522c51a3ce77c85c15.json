@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Neuk\u00f6lln",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works at a climate tech startup",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 41,
+    "until": ""
+   },
+   {
+    "fact": "Uses Python",
+    "topic": "skills",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Ditched IntelliJ when left Java",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to get pyright + ruff working with lazy.nvim",
+    "topic": "projects",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Signed up for Berlin half marathon on 2027-04-05",
+    "topic": "schedules",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Might start lifting again",
+    "topic": "habits",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Team lead is useless",
+    "topic": "work",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Broke up with Ola",
+    "topic": "relationships",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 45,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 57846.354457957204,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1189,
+  "output_tokens": 724
+ }
+}

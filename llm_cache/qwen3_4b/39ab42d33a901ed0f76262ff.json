@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Sister Kavya is getting married on 12 December",
+    "topic": "marriage",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   },
+   {
+    "fact": "User is planning to pack for 4 days in Udaipur",
+    "topic": "packing",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is doing the sangeet speech",
+    "topic": "speech",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to start writing the sangeet speech two weeks before the wedding",
+    "topic": "deadline",
+    "msg": 3,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-12"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 24540.315042017028,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 700,
+  "output_tokens": 367
+ }
+}

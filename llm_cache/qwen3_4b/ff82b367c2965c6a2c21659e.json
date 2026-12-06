@@ -1,0 +1,149 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Farouk travels to Toronto from 15 December to 20 January 2026",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "travel",
+     "toronto",
+     "date",
+     "flight"
+    ],
+    "valid_until": "2026-01-20",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Farouk's wife Huda stays in Amman with their daughter Rania",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "family",
+     "daughter",
+     "rania"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Farouk's daughter Rania is a pharmacist",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "pharmacist",
+     "daughter",
+     "rania"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Farouk takes metformin for diabetes",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "metformin",
+     "diabetes",
+     "medication"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Farouk has a budget of 100 dinars for gifts for grandchildren",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "gifts",
+     "grandchildren",
+     "budget"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Farouk's grandchildren Sami likes football and Lina likes drawing",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "football",
+     "drawing",
+     "grandchildren"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "Farouk plans to send gifts with a neighbour's son who studies in Toronto if visa is delayed",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "gifts",
+     "neighbour",
+     "visa"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 49727.772084006574,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1188,
+  "output_tokens": 1023
+ }
+}

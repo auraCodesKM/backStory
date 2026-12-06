@@ -1,0 +1,112 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Bantayan Island",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as a fisherman",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses 16hp engine for small banca",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Fishes for squid (pusit) from 7pm to 4am",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wife's name is Lorna",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wife sells catch at Santa Fe Port in the morning",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Youngest child's name is Paolo",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Youngest child (Paolo) is 15 years old",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Youngest child helps wife on Saturdays",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers simple explanations in English or Tagalog",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses Windy app for weather",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 38946.89187500626,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 825,
+  "output_tokens": 670
+ }
+}

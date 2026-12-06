@@ -1,0 +1,241 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Sharjah",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as ICU nurse doing day shifts 7pm to 7am, 3 days a week",
+    "topic": "job",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 2,
+    "until": ""
+   },
+   {
+    "fact": "Thyroid condition is sensitive but user wants it forgotten",
+    "topic": "health",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Parents live in a location user wants forgotten",
+    "topic": "family",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "MIL is with user now",
+    "topic": "family",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "MIL helps with Anna",
+    "topic": "family",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "OSCE exam in Nottingham on 2026-03-18",
+    "topic": "exam",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-03-18"
+   },
+   {
+    "fact": "User has to fly to UK for OSCE",
+    "topic": "travel",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers bullet points for meal plans",
+    "topic": "diet",
+    "msg": 9,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 9,
+    "until": ""
+   },
+   {
+    "fact": "User reads on breaks only, long paragraphs are too long",
+    "topic": "reading",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 10,
+    "until": ""
+   },
+   {
+    "fact": "User studies 1.5 hours on working days",
+    "topic": "study",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User studies 4 hours on off days",
+    "topic": "study",
+    "msg": 13,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User studies before shift",
+    "topic": "study",
+    "msg": 15,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants free resources for UK nursing registration",
+    "topic": "resources",
+    "msg": 16,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User thinks about giving up on UK nursing if fails first time",
+    "topic": "goals",
+    "msg": 17,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Fridays: 30 minutes of flashcards only",
+    "topic": "study",
+    "msg": 18,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Husband Joseph works in accounts firm in Deira",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 6,
+    "until": ""
+   },
+   {
+    "fact": "Joseph's job: accounts firm",
+    "topic": "job",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 7,
+    "until": ""
+   },
+   {
+    "fact": "Joseph works 9 to 6",
+    "topic": "job",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 8,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 67321.18262501899,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1139,
+  "output_tokens": 1557
+ }
+}

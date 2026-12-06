@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User changes bakery hours to open 8am to 4pm, closed Mondays and Tuesdays",
+    "topic": "hours",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-10"
+   },
+   {
+    "fact": "User wants 3 names for a sourdough loaf with seeds",
+    "topic": "loaf",
+    "msg": 44,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9053.133582987357,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 732,
+  "output_tokens": 199
+ }
+}

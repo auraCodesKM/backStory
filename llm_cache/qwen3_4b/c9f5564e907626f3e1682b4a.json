@@ -1,0 +1,67 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User is 11 weeks pregnant",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is withdrawing from the April 30K trail race",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's weekly running volume is 20 to 25 km",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 182,
+    "until": ""
+   },
+   {
+    "fact": "User will be in Lima from 10 to 13 November",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-13"
+   },
+   {
+    "fact": "User needs a stroller that handles uneven pavements",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's husband Andr\u00e9s reads over their shoulder",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25422.741082962602,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1122,
+  "output_tokens": 397
+ }
+}

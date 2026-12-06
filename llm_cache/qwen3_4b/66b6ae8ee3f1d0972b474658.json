@@ -1,0 +1,131 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is planning to move to Kyoto in March to be near their daughter Yumi",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "move",
+     "kyoto",
+     "daughter",
+     "yumi"
+    ],
+    "valid_until": "2026-03-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers Japanese over English for communication",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "language",
+     "japanese",
+     "english",
+     "study"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": 40
+   },
+   {
+    "text": "User has a black pine bonsai that has been with them for twenty years, with needles turning yellow at the bottom",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bonsai",
+     "black pine",
+     "yellow needles",
+     "twenty years"
+    ],
+    "valid_until": "",
+    "source_message_idx": 1,
+    "supersedes_id": 41
+   },
+   {
+    "text": "User waters their bonsai every morning",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bonsai",
+     "watering",
+     "morning"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": 42
+   },
+   {
+    "text": "User takes amlodipine 5 mg for blood pressure",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "amlodipine",
+     "blood pressure",
+     "medication"
+    ],
+    "valid_until": "",
+    "source_message_idx": 3,
+    "supersedes_id": 43
+   },
+   {
+    "text": "User's wife is named Keiko",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "wife",
+     "keiko"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": 44
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 56287.783375009894,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1240,
+  "output_tokens": 841
+ }
+}

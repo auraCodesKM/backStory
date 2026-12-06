@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User has a brother-in-law Sandro who wants to sell his land share to a company from Milano",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's brother-in-law Sandro's land share is not sold to a company from Milano",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's brother-in-law Sandro's land share is not sold to a company from Milano",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22082.70387502853,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1054,
+  "output_tokens": 281
+ }
+}

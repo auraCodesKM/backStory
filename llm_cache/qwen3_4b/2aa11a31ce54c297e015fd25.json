@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User changes bakery hours to open 8am to 4pm, closed Mondays and Tuesdays",
+    "topic": "hours",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-10"
+   },
+   {
+    "fact": "User runs a small bakery",
+    "topic": "job",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 17,
+    "until": ""
+   },
+   {
+    "fact": "Bakery name is Rise & Crumb",
+    "topic": "business",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 18,
+    "until": ""
+   },
+   {
+    "fact": "User wants Instagram captions in bullet points",
+    "topic": "social",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User scans captions on phone between bakes",
+    "topic": "routine",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 28,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21402.705707994755,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 676,
+  "output_tokens": 429
+ }
+}

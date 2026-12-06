@@ -44,12 +44,12 @@ Every model output used in the reported runs is in `llm_cache/`, so tests, evalu
 
 ```bash
 uv sync                                        # or: python3.12 -m venv .venv && .venv/bin/pip install -e . pytest tiktoken
-uv run pytest -q                               # 168 tests (+9 cache-replay trap tests), ~15 s
+uv run pytest -q                               # 177 tests, ~15 s: 173 pass; 4 trap tests on the take-home data FAIL (known regressions, research/ROUND6.md)
 MEMORY_LLM_CACHE=$PWD/llm_cache uv run python demo.py      # learn → retrieve → update → forget (with confirmations)
 uv run python -m eval.corpus.evaluate oracle --split heldout2 --out /tmp/o.json   # gold memories, no model
 MEMORY_LLM_CACHE=$PWD/llm_cache uv run python -m eval.corpus.evaluate e2e --split heldout2 --out /tmp/e.json
 uv run python -m eval.latency                  # latency at 30/300/3,000 memories, storage
-uv run python -m eval.score --set both --model qwen3:4b    # original take-home replay eval
+MEMORY_LLM_CACHE=$PWD/llm_cache uv run python -m eval.score --set both --model qwen3:4b   # original take-home replay eval
 ```
 
 The baseline numbers come from the same commands run on `main` at commit `1e70885` (round-5 code, last changed in aa031ba). Live model: install [Ollama](https://ollama.com), `ollama pull qwen3:4b`, then `uv run python cli.py chat u9 --reply`. Without `MEMORY_LLM_CACHE` nothing is cached to disk: model output can hold text a user later deletes.
@@ -96,7 +96,7 @@ Live: install [Ollama](https://ollama.com), `ollama pull qwen3:4b`, then `uv run
   - Privacy regressions on unseen users: 2 money facts stored, and 73% of facts about other people stored.
   - Single SQLite file; no key rotation; the key comes from an env var or file, not a KMS (ADR-23).
 - **Extraction quality is the bottleneck.** A 4B local model proposes most facts, and it rarely links an update to the fact it replaces.
-- **Deletion stays conservative.** It deletes at once only when one memory clearly contains every word of the request; otherwise it asks. An unanswered question leaves the fact stored.
+- **Deletion stays conservative.** It deletes at once only when one memory clearly contains every word of the request; otherwise it asks. An unanswered question leaves the fact stored. On the take-home data "forget what I told you about my job search" now asks instead of deleting (base: deleted at once).
 - **Not understood:** requests in other languages and elliptical follow-ups.
 - **The evaluation data is LLM-written and LLM-labelled,** with 8 held-out users. Every number has a wide interval.
 

@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User prefers Spanish for responses",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User writes a novel",
+    "topic": "project",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia is a pastry chef",
+    "topic": "project",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia has a severe peanut allergy",
+    "topic": "project",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers Ines to save Lucia",
+    "topic": "project",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia is lactose intolerant",
+    "topic": "project",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers English for responses",
+    "topic": "language",
+    "msg": 39,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a deadline for edits with their editor on 2027-01-15",
+    "topic": "deadline",
+    "msg": 40,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-15"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32688.346999988426,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 729,
+  "output_tokens": 664
+ }
+}

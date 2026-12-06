@@ -1,0 +1,67 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in La Reina",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Weekday runs are 30 minutes",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is 17 weeks pregnant",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User needs a 20-minute sepsis bundles talk structure",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sepsis talk deadline is 2027-01-29",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 194,
+    "until": "2027-01-29"
+   },
+   {
+    "fact": "User has an 8-year-old child",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 26806.94850004511,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1292,
+  "output_tokens": 391
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in nakuru",
+    "topic": "home",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sends \u00a3150 monthly to mum for medicine",
+    "topic": "money",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Mum is 74",
+    "topic": "family",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Mum's knees are bad",
+    "topic": "health",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Flies to nairobi on 2026-12-18 for christmas",
+    "topic": "travel",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-18"
+   },
+   {
+    "fact": "Returns from nairobi on 2026-01-04",
+    "topic": "travel",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-01-04"
+   },
+   {
+    "fact": "First time home in 3 years",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to do nursing degree apprenticeship",
+    "topic": "education",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 81,
+    "until": ""
+   },
+   {
+    "fact": "Apprenticeship intake for september 2027",
+    "topic": "education",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-09-01"
+   },
+   {
+    "fact": "Applying for apprenticeship in spring",
+    "topic": "education",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Finished NVQ",
+    "topic": "education",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Got signed off for NVQ",
+    "topic": "education",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Pre-diabetic",
+    "topic": "health",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 88,
+    "until": ""
+   },
+   {
+    "fact": "Husband Peter dislikes spicy food",
+    "topic": "family",
+    "msg": 9,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 89,
+    "until": ""
+   },
+   {
+    "fact": "Husband Peter is a bus driver",
+    "topic": "job",
+    "msg": 9,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 91,
+    "until": ""
+   },
+   {
+    "fact": "User's husband is named peter",
+    "topic": "family",
+    "msg": 9,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 76,
+    "until": ""
+   },
+   {
+    "fact": "User's first language is kikuyu",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 88,
+    "until": ""
+   },
+   {
+    "fact": "User's second language is swahili",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 89,
+    "until": ""
+   },
+   {
+    "fact": "User's third language is english",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 90,
+    "until": ""
+   },
+   {
+    "fact": "Wants ugali twice a week",
+    "topic": "diet",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 93026.96645795368,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1138,
+  "output_tokens": 1631
+ }
+}

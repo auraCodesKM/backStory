@@ -1,0 +1,85 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User is looking for a senior product designer role",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has 6 years of experience in product design",
+    "topic": "job",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has worked in fintech and health sectors",
+    "topic": "job",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's portfolio intro states they design calm software for messy problems",
+    "topic": "portfolio",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to add a metric showing a result they moved",
+    "topic": "portfolio",
+    "msg": 3,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User plans to write a sangeet speech for their sister's wedding",
+    "topic": "wedding",
+    "msg": 29,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19642.685791943222,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 680,
+  "output_tokens": 505
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "Pina owns an agriturismo near Spole: six rooms, produces olive oil, writes in English for foreign guests",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "agriturismo",
+     "umbria",
+     "olive oil",
+     "english"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15809.736416034866,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1244,
+  "output_tokens": 183
+ }
+}

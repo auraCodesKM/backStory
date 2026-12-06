@@ -1,0 +1,181 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Yokohama",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a small bakery with husband Hiroshi for 25 years",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 24,
+    "until": ""
+   },
+   {
+    "fact": "Wants to make new autumn bread with sweet potato",
+    "topic": "food",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses grams for measurements",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 26,
+    "until": ""
+   },
+   {
+    "fact": "Husband Hiroshi does not like very sweet things",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 28,
+    "until": ""
+   },
+   {
+    "fact": "Has atrial fibrillation and takes warfarin daily",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 29,
+    "until": ""
+   },
+   {
+    "fact": "Cannot eat natto due to atrial fibrillation",
+    "topic": "food",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 30,
+    "until": ""
+   },
+   {
+    "fact": "Attends English conversation class on Monday evenings at community center",
+    "topic": "education",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 31,
+    "until": ""
+   },
+   {
+    "fact": "Wants to open bakery in London but it is a dream",
+    "topic": "dreams",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 33,
+    "until": ""
+   },
+   {
+    "fact": "Bakery shop closed on Tuesday from December",
+    "topic": "schedules",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 35,
+    "until": ""
+   },
+   {
+    "fact": "Has a new part-time helper, Jake, an exchange student from Ohio",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 36,
+    "until": ""
+   },
+   {
+    "fact": "Jake works Saturday mornings",
+    "topic": "schedules",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 37,
+    "until": ""
+   },
+   {
+    "fact": "Wants to check English sentences for presentation about job on 10 December",
+    "topic": "education",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 38,
+    "until": ""
+   },
+   {
+    "fact": "Bakery sold all 400 sweet potato breads in 2 days for about 120,000 yen",
+    "topic": "sales",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 39,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 91674.09691697685,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1134,
+  "output_tokens": 1177
+ }
+}

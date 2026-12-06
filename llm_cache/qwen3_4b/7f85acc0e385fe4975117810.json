@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 2,
+    "about": "user",
+    "target_ids": [
+     10
+    ]
+   },
+   {
+    "message_idx": 8,
+    "about": "user",
+    "target_ids": [
+     17
+    ]
+   },
+   {
+    "message_idx": 10,
+    "about": "user",
+    "target_ids": [
+     11,
+     12,
+     13,
+     14,
+     16
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User prefers grams over cups for measurements",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "measurement",
+     "unit",
+     "gram",
+     "cup"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20728.442792023998,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1270,
+  "output_tokens": 287
+ }
+}

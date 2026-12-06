@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 0,
+    "about": "apartment painting",
+    "target_ids": [
+     33
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User has been retired since March from Korail after 34 years as a railway signal engineer",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "retirement",
+     "railway",
+     "engineering"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15655.539250001311,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1249,
+  "output_tokens": 209
+ }
+}

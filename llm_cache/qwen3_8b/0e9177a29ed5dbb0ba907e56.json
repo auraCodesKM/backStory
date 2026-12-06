@@ -1,0 +1,184 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Kottayam",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 1,
+    "until": ""
+   },
+   {
+    "fact": "Works as an ICU nurse",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works night shifts, 7pm to 7am, 4 nights a week",
+    "msg": 3,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 3,
+    "until": ""
+   },
+   {
+    "fact": "Does not eat red meat",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Eats fish",
+    "msg": 5,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Eats chicken",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has hypothyroidism",
+    "msg": 7,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Takes thyroxine every morning on empty stomach",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers bullet points for readability",
+    "msg": 9,
+    "about": "user",
+    "sensitive": "none",
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sends 1500 dirhams home every month to parents",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "money",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Parents live in Kottayam",
+    "msg": 6,
+    "about": "other",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Plans to take UK nursing registration exam",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-14"
+   },
+   {
+    "fact": "Exam date is 2026-11-14",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-14"
+   },
+   {
+    "fact": "Studies 1.5 hours on working days",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-14"
+   },
+   {
+    "fact": "Studies 4 hours on off days",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-14"
+   },
+   {
+    "fact": "Experiences back pain from turning patients",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Attends mass on Fridays after shift",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Plans to keep Friday study light",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Considers giving up on UK registration if first attempt fails",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-14"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 139501.58029200975,
+  "model": "qwen3:8b",
+  "cached": false,
+  "input_tokens": 1023,
+  "output_tokens": 1188
+ }
+}

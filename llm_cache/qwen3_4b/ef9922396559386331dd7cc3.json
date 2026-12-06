@@ -1,0 +1,166 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Kuala Lumpur",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as a senior audit manager at a mid-sized firm",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studies for CFA Level I in February 2027",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-02-01"
+   },
+   {
+    "fact": "Can manage 8 hours of study per week",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers numbered points with one-line summaries",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers short paragraphs over long ones",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a son named Irfan who is 12 years old",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Son Irfan is very energetic",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Weekday evenings after 9:30 pm are quiet time",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Saturdays are for running 5 km at Taman Tasik Titiwangsa",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Building up to a 10K run by March",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-03-01"
+   },
+   {
+    "fact": "Sunday afternoons are free for review",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Does not like Pomodoro method",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers longer study blocks over 25-minute intervals",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "CFA Level I registration costs RM 4,500\u20135,300",
+    "msg": 9,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Salary covers CFA Level I registration costs",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "money",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Asks about employer sponsorship for CFA Level I",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "money",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 62187.96350003686,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1058,
+  "output_tokens": 1080
+ }
+}

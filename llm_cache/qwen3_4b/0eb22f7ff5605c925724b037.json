@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User cleared their memory of previous interactions",
+    "topic": "memory",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4085.8600410283543,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 570,
+  "output_tokens": 90
+ }
+}

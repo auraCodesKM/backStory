@@ -1,0 +1,301 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Texas",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studies calculus 2, physics 1, and English composition",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 144,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Cannot study after 10 PM",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 145,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Studies in 25-minute blocks with 5-minute breaks",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 146,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Wants to transfer to UTEP for mechanical engineering next fall",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 147,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Needs at least a 3.5 GPA to transfer to UTEP",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 148,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Brother barges into user's room when user is studying",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 149,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Wants to take bass fishing at Elephant Butte",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 151,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Has never been fishing",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 152,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "T\u00edo has a fishing license",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 153,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "T\u00edo is a relative",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 155,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "T\u00edo wants to take user bass fishing at Elephant Butte",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 156,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User plays bass in Los Primos del Valle",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 157,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Los Primos del Valle is a cumbia band",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 158,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User is a cumbia band member",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 159,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band has a quincea\u00f1era gig this Saturday",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 160,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band plays at a quincea\u00f1era in Socorro",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 161,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band is called Los Primos del Valle",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 162,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band plays cumbia",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 163,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band has a gig this Saturday",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 164,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band plays cumbia at a quincea\u00f1era",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 165,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band plays cumbia at a quincea\u00f1era in Socorro",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 166,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User's band is a cumbia band",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 167,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "User plays bass",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 169,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Dropped physics 1",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 170,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Retaking physics 1 in spring",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 171,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Kiosk shifts now Monday, Wednesday, Friday 4 to 9",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 172,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Fishing trip with T\u00edo pushed to November 8",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 173,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Calc homework due every Sunday at midnight",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 174,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Band got booked for 2 more gigs after quincea\u00f1era",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 175,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Wants to start lifting at school gym",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 176,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Has asthma",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": 177,
+    "until": "2027-01-20"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 161759.99962497735,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1572,
+  "output_tokens": 2344
+ }
+}

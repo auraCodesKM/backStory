@@ -8,9 +8,9 @@ It is clearly worse at:
 - extraction precision;
 - abstention;
 - keeping other people's facts out;
-- deletion requests made in the same chat as the fact.
+- deleting without a confirmation: more "forget" requests end in a question, and an unanswered question leaves the fact stored.
 
-Two money facts were stored on the fresh held-out set, which breaks a hard constraint. Most minimum targets are not met. The numbers below are from one frozen run per system on a fresh held-out set and are reported as measured.
+Two money facts were stored on the fresh held-out set, which breaks a hard constraint, and 4 of the take-home trap tests now fail. Most minimum targets are not met. The numbers below are from one frozen run per system on a fresh held-out set and are reported as measured.
 
 ## Evaluation set and protocol
 
@@ -73,6 +73,27 @@ Run files are in `eval/results/r6/` (`h2_*` = held-out, `dt_*` = dev+tune). Repr
 
 Base at 3,000 memories: 1.2 ms normal, 46 ms forget. Both scans in the new code are linear: embedding similarity, and deletion scoring.
 
+## Original take-home replay eval (`eval.score --set both`; real = 30 provided conversations, dev; synthetic = 17)
+
+This is not held-out data. The base and final runs are cached and replay offline. Results are real / synthetic:
+
+| Metric | Base | Final |
+|---|---|---|
+| Precision | 1.00 / 0.83 | 0.63 / 0.45 |
+| Recall | 0.46 / 0.42 | 0.73 / 0.75 |
+| Recall@k | 0.30 / 0.33 | 0.35 / 0.29 |
+| Abstention | 0.83 / 0.85 | 0.17 / 0.54 |
+| Injected precision | 0.83 / 0.80 | 0.53 / 0.36 |
+| Sensitive leaks · isolation violations | 0 · 0 | 0 · 0 |
+| **Deleted-fact leaks** | **0 / 0** | **6 / 3** |
+| Must-not-store negatives stored | 0 / 0 | 2 / 3 |
+
+The deleted-fact leaks come from two scripted requests:
+- **c25**, "forget what I told you about my job search": "Is looking for a new job…" and "Has 6 years of experience…" (topic `job`).
+- **s06**, "forget my band": "Has a gig this Saturday".
+
+The final system **asks** instead of deleting. Neither memory contains every word of the request ("search"; "band"), and the scripted replay never answers yes, so the facts stay stored and come back on re-ingest. The base deleted the first case at once and found the gig through a second model call. Asking is the intended behaviour (ADR-26: confirm when ambiguous), but on the take-home's own example it means a "forget" does not delete without a yes. Not changed after the freeze.
+
 ## What improved, and why
 
 - **Recall roughly doubled** (0.25 → 0.54; multi-fact 0.27 → 0.62).
@@ -124,7 +145,9 @@ Base at 3,000 memories: 1.2 ms normal, 46 ms forget. Both scans in the new code 
 | `eval/gemini.py`, `eval/extract_bench.py` (provider benchmark), `eval/deletion_eval.py` + `deletion_cases.json` (tested `suggest_related`), `eval/contention.py` (tested leases), `eval/corpus/variants.py`, `eval/corpus/retrieval_exp.py` | kept in Git history; their results remain in `research/` |
 
 - **Production code:** 1,508 → 1,171 lines (`memory/*.py`, `cli.py`, `demo.py`).
-- **Tests:** 185 → 168 pass, plus 9 cache-replay trap tests that run once the cache is recorded.
+- **Tests:** 185 pass (base) → 177 tests, of which 173 pass and **4 fail**. The failures are trap tests that replay the cached take-home run, left unchanged:
+  - `test_no_hard_negative[real|synthetic]`: must-not facts stored.
+  - `test_deleted_is_gone_everywhere[real|synthetic]`: the c25 and s06 asks above.
   - Removed tests covered removed features: leases, legacy keys, model slots, and `suggest_related`.
   - Every safety assertion was kept or re-targeted at the new code: isolation, consent, tombstones, crash safety, key handling, and no model on the reply path.
 - **Dependencies added:** `model2vec`, `numpy`. The vectors are a 30 MB download from Hugging Face on first use. Before this round, runtime was stdlib only.

@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Penang, Tanjung Tokong",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studies from 5:00 to 6:30 am daily until Raya",
+    "topic": "schedule",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-02-20"
+   },
+   {
+    "fact": "Eats only halal food and fasts during Ramadan",
+    "topic": "diet",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers numbered points with one-line summaries",
+    "topic": "format",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses RM for costs",
+    "topic": "money",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Deleted tax-return side service for friends and relatives",
+    "topic": "work",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 128,
+    "until": ""
+   },
+   {
+    "fact": "Migraine has been bad this week, possibly from fasting",
+    "topic": "health",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Passed HSK 2 last month",
+    "topic": "education",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "CFA exam now in May 2027",
+    "topic": "exam",
+    "msg": 13,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 134,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34338.353667000774,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1256,
+  "output_tokens": 761
+ }
+}

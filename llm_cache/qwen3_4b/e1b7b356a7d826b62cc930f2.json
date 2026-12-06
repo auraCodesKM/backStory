@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User is back on normal rotation with night shifts",
+    "topic": "work",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User finds night shifts at 26 weeks harder than expected",
+    "topic": "work",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers a snack before midnight on night shifts",
+    "topic": "diet",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has stopped doing long runs",
+    "topic": "running",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 172,
+    "until": ""
+   },
+   {
+    "fact": "User and Andr\u00e9s are considering moving to Valdivia",
+    "topic": "home",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's husband Andr\u00e9s has family in Valdivia",
+    "topic": "home",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to know about ER jobs in Valdivia",
+    "topic": "work",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User deleted the original race training plan",
+    "topic": "running",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 177,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39587.54316699924,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1273,
+  "output_tokens": 660
+ }
+}

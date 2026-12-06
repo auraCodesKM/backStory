@@ -1,0 +1,94 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User works as a backend developer in Berlin, Germany",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "backend",
+     "developer",
+     "logistics",
+     "software"
+    ],
+    "valid_until": "2027-01-04",
+    "source_message_idx": 0,
+    "supersedes_id": 18
+   },
+   {
+    "text": "User requires gluten-free food due to coeliac disease",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "coeliac",
+     "gluten-free",
+     "diet",
+     "food"
+    ],
+    "valid_until": "",
+    "source_message_idx": 19,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a flat in Neuk\u00f6lln, Berlin starting 15 December",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "neuk\u00f6lln",
+     "berlin",
+     "flat",
+     "rent"
+    ],
+    "valid_until": "2027-03-31",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User plans to switch to metric units for measurements",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "metric",
+     "units",
+     "measurements"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 42171.97191697778,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1091,
+  "output_tokens": 594
+ }
+}

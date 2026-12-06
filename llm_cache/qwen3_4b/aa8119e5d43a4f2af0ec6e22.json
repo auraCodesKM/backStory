@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User prefers English for responses",
+    "topic": "language",
+    "msg": 39,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User went vegan last month",
+    "topic": "diet",
+    "msg": 45,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia is lactose intolerant",
+    "topic": "health",
+    "msg": 35,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers Spanish for responses",
+    "topic": "language",
+    "msg": 42,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": 39,
+    "until": ""
+   },
+   {
+    "fact": "User has a deadline for edits with their editor on 2027-01-15",
+    "topic": "deadline",
+    "msg": 40,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-15"
+   },
+   {
+    "fact": "User writes a novel",
+    "topic": "writing",
+    "msg": 11,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia is a pastry chef",
+    "topic": "job",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia has a severe peanut allergy",
+    "topic": "health",
+    "msg": 13,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers Ines to save Lucia",
+    "topic": "person",
+    "msg": 14,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32232.622875017114,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 729,
+  "output_tokens": 748
+ }
+}

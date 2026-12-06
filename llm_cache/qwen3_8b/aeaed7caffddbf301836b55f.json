@@ -1,0 +1,220 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Kottayam",
+    "msg": 11,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as an ICU nurse",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 2,
+    "until": ""
+   },
+   {
+    "fact": "Does not eat red meat",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 4,
+    "until": ""
+   },
+   {
+    "fact": "Eats fish",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 5,
+    "until": ""
+   },
+   {
+    "fact": "Eats chicken",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 6,
+    "until": ""
+   },
+   {
+    "fact": "Has hypothyroidism",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": 7,
+    "until": "2026-12-14"
+   },
+   {
+    "fact": "Prefers bullet points for readability",
+    "msg": 1,
+    "about": "user",
+    "sensitive": "none",
+    "standing": true,
+    "replaces": 9,
+    "until": ""
+   },
+   {
+    "fact": "Hospital is 20 mins away from home",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 10,
+    "until": ""
+   },
+   {
+    "fact": "Plans to take UK nursing registration exam",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 12,
+    "until": ""
+   },
+   {
+    "fact": "Studies 1.5 hours on working days",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 14,
+    "until": ""
+   },
+   {
+    "fact": "Studies 4 hours on off days",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 15,
+    "until": ""
+   },
+   {
+    "fact": "Plans to keep Friday study light",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 16,
+    "until": ""
+   },
+   {
+    "fact": "Considers giving up on UK registration if first attempt fails",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 17,
+    "until": ""
+   },
+   {
+    "fact": "Works day shifts, 7am to 7pm, starting from 1st Dec",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 18,
+    "until": ""
+   },
+   {
+    "fact": "CBT is on 2026-11-14",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 19,
+    "until": ""
+   },
+   {
+    "fact": "Mother-in-law is coming from Kerala to stay with them from 2026-12-10 to 2027-02-05",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 20,
+    "until": "2027-02-05"
+   },
+   {
+    "fact": "OSCE is on 2027-03-18 in Nottingham",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Plans to fly to UK for OSCE",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Shift study to 30 minutes after dinner",
+    "msg": 5,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses weekend mornings for full stations",
+    "msg": 5,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Day shift is now 7 to 7 but only 3 days a week",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 18,
+    "until": ""
+   },
+   {
+    "fact": "3 long days leaves 4 free days",
+    "msg": 11,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Put 2-hour OSCE blocks on two of them",
+    "msg": 11,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 185495.96183397807,
+  "model": "qwen3:8b",
+  "cached": false,
+  "input_tokens": 1133,
+  "output_tokens": 1447
+ }
+}

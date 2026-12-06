@@ -1,0 +1,204 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "user",
+    "target_ids": [
+     10
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User is a student in L1 informatique at Lyon 1, having moved from Dakar 3 weeks ago",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "student",
+     "university",
+     "lyon",
+     "informatique"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User trains futsal twice weekly on Tuesdays and Thursdays at 19:00 at the gymnase",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "futsal",
+     "training",
+     "gymnase",
+     "tuesday",
+     "thursday"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has asthma and needs to be cautious with sports",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "asthma",
+     "sports",
+     "caution"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User wants a cardio plan limited to 3 days per week due to time constraints with TPs",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cardio",
+     "exercise",
+     "week"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a stage for June-July 2027 in web development for French companies",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "stage",
+     "web",
+     "june",
+     "july",
+     "2027"
+    ],
+    "valid_until": "2027-07-31",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers French for admin paperwork and English for code and technical work",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "language",
+     "french",
+     "english",
+     "admin",
+     "technical"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a pr\u00e9fecture appointment for titre de s\u00e9jour renewal on 2027-03-03 at 09:00",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "pr\u00e9fecture",
+     "titre de s\u00e9jour",
+     "renewal",
+     "appointment",
+     "march"
+    ],
+    "valid_until": "2027-03-03",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User is fasting this week and feels tired during training",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "fasting",
+     "tired",
+     "training"
+    ],
+    "valid_until": "2027-02-14",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a bourse (stipend) of 310 euros",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "money",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bourse",
+     "stipend",
+     "euro",
+     "310"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 72473.52079098346,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1307,
+  "output_tokens": 1459
+ }
+}
