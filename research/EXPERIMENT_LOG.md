@@ -317,3 +317,11 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Data:** dev8 oracle (gold memories). `eval/r8/deletion_threshold.py`, 216 s.
 - **Result:** across thresholds 0.40, 0.45, 0.50 and 0.55, recall if confirmed is 0.705 / 0.697 / 0.697 / 0.693, false deletions on "yes" 83 / 83 / 81 / 80, and immediate false deletions 8 at every threshold. `eval/results/r8/deletion_threshold.json`.
 - **Decision:** keep 0.45. The result is insensitive in this range, because few requests reach the meaning-only path.
+
+## EXP-38 Final runs at `r8-frozen`: dev8 and the single heldout4 run (COMPLETED)
+- **Run:** `cli.py eval --split dev8|heldout4 --replay --out …`, in parallel, one process per split. dev8: 989 s, 70 of 155 conversations replayed. heldout4: 700 s, all 45 live, 0 errors. Oracle runs: 11 s each.
+- **Result:** the README results table and `research/ROUND8.md` §6–7.
+  - Hard policy held on unseen users: money 0/20, child 0/26, health without consent 1/20.
+  - Deletion matching did not generalise: 1 of 12 deletions end to end, against 0.52 on development data. No wrong memory was deleted.
+- **Release check:** a fresh clone found that `cli.py eval --replay` ignored the cache. `memory.llm` reads `MEMORY_LLM_CACHE` at import, and `cli.py` had already imported it. Fixed (`use_replay_cache`); the CLI now exits 1 when any conversation fails. The final runs were unaffected: their launcher set the variable, and they had 0 errors. After the fix, a fresh clone with Ollama unreachable reproduces the dev8 numbers exactly (155/155 replayed, 18 s).
+- **Latency (idle GPU):** reply path p95 69 ms at 3,000 memories; forget turn p95 170 ms.
