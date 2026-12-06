@@ -17,8 +17,8 @@ import json
 import math
 import os
 import random
-import resource
 import sqlite3
+import sys
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -38,6 +38,29 @@ from memory.store import Store, Suppressed, connect   # noqa: E402
 SENSITIVE_NO = {"sensitive_no_consent", "policy_money", "policy_other_sensitive", "policy_child"}
 REPLACE = {"explicit_update", "implicit_update", "correction", "expiry"}
 K = (1, 3, 5)
+
+
+def peak_rss_mb() -> float:
+    """Peak resident memory of this process in MiB, on POSIX and Windows."""
+    if sys.platform == "win32":
+        import ctypes
+        from ctypes import wintypes
+
+        class PMC(ctypes.Structure):
+            _fields_ = [("cb", wintypes.DWORD), ("PageFaultCount", wintypes.DWORD)] + [
+                (n, ctypes.c_size_t) for n in ("PeakWorkingSetSize", "WorkingSetSize", "QuotaPeakPagedPoolUsage",
+                                               "QuotaPagedPoolUsage", "QuotaPeakNonPagedPoolUsage",
+                                               "QuotaNonPagedPoolUsage", "PagefileUsage", "PeakPagefileUsage")]
+        pmc = PMC(cb=ctypes.sizeof(PMC))
+        k32 = ctypes.WinDLL("kernel32")
+        k32.GetCurrentProcess.restype = wintypes.HANDLE
+        k32.K32GetProcessMemoryInfo.argtypes = [wintypes.HANDLE, ctypes.POINTER(PMC), wintypes.DWORD]
+        if not k32.K32GetProcessMemoryInfo(k32.GetCurrentProcess(), ctypes.byref(pmc), pmc.cb):
+            return 0.0
+        return pmc.PeakWorkingSetSize / 2 ** 20
+    import resource
+    rss = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    return rss / 2 ** 20 if sys.platform == "darwin" else rss / 2 ** 10   # bytes on macOS, KiB on Linux
 
 
 # ---------------------------------------------------------------- gold timeline
@@ -224,7 +247,7 @@ def e2e(users: list[dict], model: str, workers: int) -> dict[str, Any]:
     with ThreadPoolExecutor(max_workers=workers) as ex:
         recs = dict(zip([u["user_id"] for u in users], ex.map(lambda u: replay_user(db, u, model), users)))
     return {"mode": "e2e", "model": model, "prompt": PROMPT_NAME, "db_bytes": os.path.getsize(db),
-            "peak_rss_mb": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2 ** 20, "users": recs}
+            "peak_rss_mb": peak_rss_mb(), "users": recs}
 
 
 # ---------------------------------------------------------------- scoring

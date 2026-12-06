@@ -21,6 +21,7 @@ import numpy as np
 
 from eval.corpus import corpus
 from eval.corpus.evaluate import build_store, positions, score_query
+from memory.llm import OLLAMA_URL
 from memory.store import STOPWORDS, Store, connect, embed
 
 CACHE = Path(__file__).parent / "emb_cache"
@@ -41,7 +42,7 @@ def ollama_embed(model: str, texts: list[str], kind: str) -> dict[str, np.ndarra
     for i in range(0, len(todo), 64):
         batch = todo[i:i + 64]
         body = json.dumps({"model": model, "input": [pre + t for t in batch]}).encode()
-        req = urllib.request.Request("http://localhost:11434/api/embed", data=body, headers={"Content-Type": "application/json"})
+        req = urllib.request.Request(f"{OLLAMA_URL}/api/embed", data=body, headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=600) as r:
             for t, v in zip(batch, json.loads(r.read())["embeddings"]):
                 cache[key(t)] = v

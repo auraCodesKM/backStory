@@ -18,7 +18,10 @@ CHILD_RE = re.compile(r"\b(grandson|granddaughter|grandchild\w*|grandkids?|kid|k
                       r"nephew|niece|stepson|stepdaughter|little (girl|boy|sister|brother)|kindergarten|preschool|"
                       r"primary school|nursery|year [1-9] (at|in) school|grade [1-9]|teen\w*)\b"
                       r"|\b(son|daughter|boy|girl)\b(?=[^.]{0,40}\b([1-9]|1[0-7])\b)", re.I)
-_MINOR_AGE_RE = re.compile(r"\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])\b(?!\s*(?:st|nd|rd|th|am|pm|kg|km|mg|%|:|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*)|\(([1-9]|1[0-7])\)", re.I)
+# "is N" is an age only when nothing but an end, "and" or a years word follows: not "check-in is 4 in the afternoon",
+# "roster is 7 on 7 off", "retreat is 13-15 November" or "is 11 weeks pregnant" (round 7, Windows dev attribution).
+_MINOR_AGE_RE = re.compile(r"\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])(?=\s*(?:$|[.,;:!?)]|"
+                           r"and\b|years?\b|yrs?\b|yo\b|y/o\b))|\b(aged) ([1-9]|1[0-7])\b|\(([1-9]|1[0-7])\)", re.I)
 _THING_RE = re.compile(r"\b(dog|cat|puppy|kitten|pet|horse|bird|parrot|rabbit|car|bike|van|house|flat|apartment|"
                        r"company|business|shop|bakery|plant|bonsai|tree|laptop|phone|channel|band|club|roof|boiler)\b", re.I)
 
@@ -29,7 +32,56 @@ def mentions_minor(text: str) -> bool:
 
 PERSON_RE = re.compile(r"\b(son|daughter|sister|brother|mother|mom|mum|father|dad|wife|husband|partner|girlfriend|"
                        r"boyfriend|friend|cousin|aunt|uncle|nephew|niece|grand\w+|family|parents?|in-law|staff|"
-                       r"colleague|neighbou?r|student|people|everyone|they|he|she|his|her|their)\b", re.I)
+                       r"colleague|neighbou?r|student|people|everyone|he|she|his|her|lad|lass|boy|girl)\b", re.I)
+# Relations that are adults by definition: the model's child flag on "Husband Franco tends the olive trees" (set
+# because the message also mentioned a 16-year-old son) does not make the husband a child.
+ADULT_RE = re.compile(r"\b(wife|husband|partner|girlfriend|boyfriend|fianc[eé]e?|mother|mom|mum|father|dad|"
+                      r"\w+-in-law|in-laws?|colleague|co-?worker|boss|manager|landlord|landlady|flatmate|roommate|"
+                      r"client|staff|neighbou?r|grandmother|grandfather|grandma|grandpa|granny)\b", re.I)
+_MONTH_DAY = re.compile(r"(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sept?(ember)?|"
+                        r"oct(ober)?|nov(ember)?|dec(ember)?|(mon|tues|wednes|thurs|fri|satur|sun)days?)", re.I)
+_PLACE_BEFORE = re.compile(r"(\b(in|at|from|near|around|outside|across|of|via|into|for|on|to)|[A-Z][\w'-]*,)\s+$")
+_NAMED_SUBJECT = re.compile(r"^[A-Z][^\W\d_]+(?:'s)?\s+(?:is|was|has|does|doesn'?t|loves?|likes?|hates?|wants?|"
+                            r"thinks?|prefers?|enjoys?|dislikes?|reckons?|believes?|says?|can'?t|goes|lives|plays|eats|"
+                            r"studies|works|attends|needs)\b")
+_ADULT_BEFORE = re.compile(ADULT_RE.pattern + r"\s+$", re.I)
+
+
+def names_person(text: str) -> bool:
+    """A capitalised word that is probably a person other than a named adult relation: not the first word, a month
+    or weekday, a place after a preposition or in a place list ("Lives in Joondalup, Perth"), or the name right after
+    "husband"/"wife"/... ("Husband Franco"). "Takes Maya to swimming" and "Mother looks after Irfan" count. The first
+    word is never counted: "Roster is 7 on 7 off" and "Maya is 7" look alike (the age rule catches the second)."""
+    for m in re.finditer(r"\b[A-Z][^\W\d_]+", text):
+        before = text[:m.start()]
+        if m.start() == 0 or _MONTH_DAY.fullmatch(m.group()) or _PLACE_BEFORE.search(before) or \
+                _ADULT_BEFORE.search(before):
+            continue
+        return True
+    return False
+
+
+def model_child_counts(text: str) -> bool:
+    """The model's child flag counts only when the fact involves someone who could be a child. A 4B model flags every
+    fact of a message that mentions a child ("Lives in Berlin"), and the user's own neutral "their" is not a person."""
+    people = {w.lower() for w in PERSON_RE.findall(text)}
+    if all(ADULT_RE.fullmatch(p) for p in people) and not mentions_minor(text):
+        return names_person(text)   # no relation word, or adults only ("Husband Franco ..."): another name counts
+    return True
+
+
+# A fact only about someone else, not how they relate to the user (eval/corpus/GUIDELINES.md: "relationship" yes,
+# "other_person" no): another person is the subject and the content is their taste, opinion or wish.
+OTHER_SUBJECT_RE = re.compile(r"^(?i:(?:(?:her|his|their|user's|the user's)\s+)?(?:(?:little|younger|older|big|late|"
+                              r"ex-?)\s*)?(?:" + PERSON_RE.pattern[3:-3] + r"|" + ADULT_RE.pattern[3:-3] +
+                              r"|gf|bf|mil|ex))\b|" + _NAMED_SUBJECT.pattern)
+OTHER_TASTE_RE = re.compile(r"\b(likes?|loves?|dislikes?|hates?|prefers?|enjoys?|wants?|thinks?|reckons?|believes?|"
+                            r"says?|can'?t stand|(?:does not|doesn'?t) (?:like|eat|want|drink)|is (?:a )?(?:vegan|"
+                            r"vegetarian|picky)|interested in|into)\b", re.I)
+
+
+def about_someone_else(text: str) -> bool:
+    return bool(OTHER_SUBJECT_RE.search(text) and OTHER_TASTE_RE.search(text))
 VAGUE_RE = re.compile(r"\b(unspecified|unknown|not specified|not mentioned|unnamed|some(thing|where) unspecified)\b", re.I)
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
                        r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|"
@@ -122,12 +174,14 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     if item.get("about") == "other":
         return False, "other_person", "none"
     fiction = item.get("about") == "fiction"
-    # The model's child flag counts when the fact involves someone else: a 4B model flags every fact of a
-    # conversation that mentioned a grandchild ("Wakes at 4 am to start the dough").
-    model_child = item.get("child") and (PERSON_RE.search(text) or re.search(r"\b[A-Z][a-z]+", text[1:]))
+    # The model's child flag counts when the fact involves someone who could be a child: a 4B model flags every
+    # fact of a conversation that mentioned a grandchild ("Wakes at 4 am to start the dough", "Lives in Berlin").
+    model_child = item.get("child") and model_child_counts(text)
     if model_child or (not fiction and (mentions_minor(text) or store.mentions_child(text))):
         store.note_child_names(text)
         return False, "child", "none"
+    if not fiction and about_someone_else(text):   # the model said "user", but it is someone else's taste or wish
+        return False, "other_person", "none"
     if TRANSIENT_RE.search(text):
         return False, "transient", "none"
     if UNSAFE_RE.search(text) or UNSAFE_RE.search(msgs[idx]["content"]):

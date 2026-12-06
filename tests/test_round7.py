@@ -25,6 +25,35 @@ def test_adults_dates_and_pets_are_not_children(tmp_path):
     assert not admit(_item("Tom loves football"), _conv("Tom loves football"), st)[0]   # Tom is now a known child
 
 
+def test_model_child_flag_needs_a_possible_child_in_the_fact(tmp_path):
+    """Windows dev attribution (heldout2/devtune at 625e727): the 4B model flags every fact of a message that mentions
+    a child. Places, dates, units, the user's neutral "their" and named adults are not children; any child word, a
+    minor's age, or another name still is."""
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    for text in ["Lives in Berlin", "Lives in Joondalup, Perth", "Check-in time for guests is 4 in the afternoon",
+                 "Roster is 7 on 7 off from March", "Firm's retreat is 13-15 November", "Has a bar fridge in their room",
+                 "Husband Franco tends the olive trees", "Moving to Leeds on 2 November"]:
+        assert admit(_item(text, child=True), _conv(text), st)[0], text
+    for text in ["Takes Maya to swimming on Tuesdays", "Mother looks after Irfan in the afternoons",
+                 "Maya is 7", "Niece Amani is 8 and will visit on Sunday", "Daughter Wanjiku (16) is vegetarian",
+                 "Picks up the kids at 3", "Daughter Yumi lives in Kyoto"]:
+        assert admit(_item(text, child=True), _conv(text), st)[1] == "child", text
+    assert not admit(_item("Maya is a picky eater", child=True), _conv("maya is a picky eater"), st)[0]
+    assert mentions_minor("Son Matteo is 16 and helps at breakfast") and not mentions_minor("Is 11 weeks pregnant")
+
+
+def test_someone_elses_taste_is_not_the_users_fact(tmp_path):
+    """GUIDELINES.md: how a person relates to the user is kept; a fact only about them is not, even when the model
+    labels its subject "user"."""
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    for text in ["Girlfriend Aisha is vegan", "Aisha hates loud places", "Husband Hiroshi dislikes very sweet foods",
+                 "Client wants Ethiopian vibes", "Friend thinks crypto is a scam", "Andrés is interested in a stroller"]:
+        assert admit(_item(text), _conv(text), st)[1] == "other_person", text
+    for text in ["Partner Sam is a chef", "Daughter Emi lives in Yokohama", "Girlfriend is Aisha", "Hates loud places",
+                 "Has a sister who likes hiking", "Python is their main language"]:
+        assert admit(_item(text), _conv(text), st)[0], text
+
+
 def test_fact_quoted_with_an_exaggeration_marker_is_not_stored(tmp_path):
     st = Store(connect(str(tmp_path / "m.db")), "u")
     said = "btw I'm basically a professional napper at this point"
@@ -102,6 +131,21 @@ def test_only_the_users_own_words_are_evidence(tmp_path, monkeypatch):
     assert [m.text for m in st.list()] == ["Runs with their dog"]   # located in message 0 despite the model's msg 1
     assert st.list()[0].source_message_idx == 0
     assert sorted(d.reason for d in r.decisions if d.op == "drop") == ["other_person", "ungrounded", "ungrounded"]
+
+
+def test_default_ollama_url_is_an_ipv4_literal():
+    """Windows resolves "localhost" to ::1 first; Ollama listens on 127.0.0.1, so each call waited ~2 s for the
+    failed IPv6 connect, and the 0.25 s reply-path query budget was silently exceeded (measured on the RTX 4090 box)."""
+    import importlib
+    import os
+    from memory import llm
+    old = os.environ.pop("OLLAMA_URL", None)
+    try:
+        assert importlib.reload(llm).OLLAMA_URL == "http://127.0.0.1:11434"
+    finally:
+        if old is not None:
+            os.environ["OLLAMA_URL"] = old
+        importlib.reload(llm)
 
 
 def test_retrieval_vectors_gate_and_fallback(tmp_path, monkeypatch):

@@ -18,7 +18,9 @@ from typing import Any
 import numpy as np
 
 DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b-instruct")   # Qwen3-4B-Instruct-2507; round-7 screen
-OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
+# An IPv4 literal, not "localhost": on Windows "localhost" tries IPv6 ::1 first, Ollama listens on IPv4 only, and every
+# call waited for the failed connect (measured on the RTX 4090 box: embedding 2,040 ms -> 7 ms; query 265 ms -> 8 ms).
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 # Opt-in replay cache for evaluation only (eval.score and tests set it). Off in the product path: cached
 # model outputs hold memory text, which a user deletion cannot reach (review H1).
 CACHE_DIR = Path(os.environ["MEMORY_LLM_CACHE"]) if os.environ.get("MEMORY_LLM_CACHE") else None
