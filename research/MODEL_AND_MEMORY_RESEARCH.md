@@ -1,0 +1,88 @@
+# Round 7 research: models, memory benchmarks, and what applies here
+
+Date: 2026-12-06. Hardware for every measurement: Apple M3, 8 cores, 16 GB unified memory, Ollama 0.40.21 (upgraded from 0.11.11 because Gemma 4 and Qwen 3.5 need it). Sources are primary model cards, papers and repositories; where only a secondary source was found that is stated.
+
+## 1. Extraction model candidates
+
+| Model | Params (active) | License | Ollama tag (size on disk) | Published instruction-following | Notes |
+|---|---|---|---|---|---|
+| Qwen3-4B (incumbent) | 4.0B dense | Apache 2.0 | `qwen3:4b` (2.5 GB) | IFEval 81.2 (non-thinking, from the 2507 card's comparison column) | hybrid thinking; we run `think: false` |
+| Qwen3-4B-Instruct-2507 | 4.0B dense | Apache 2.0 | `qwen3:4b-instruct` (2.5 GB) | IFEval 83.4 [1] | non-thinking successor of the incumbent; same size |
+| Qwen3.5-4B | 4B dense | Apache 2.0 | `qwen3.5:4b` (3.3–4.0 GB) | IFEval 89.8, IFBench 59.2 (model card, via search snippets) [2] | released 2026-03; thinks by default (we disable) |
+| Qwen3.5-9B | 9B dense | Apache 2.0 | `qwen3.5:9b` (6.6 GB) | IFEval 91.5 [2] | not screened: 2× the 4B's compute on a 16 GB machine; see §5 |
+| Gemma 4 E4B | 4.5B effective, 8B with per-layer embeddings | Apache 2.0 [3] | `gemma4:e4b` (≈9.5 GB default tag) | no IFEval in the card snippets found | multimodal; 128K context. **Could not be screened: the download filled the disk (14 GB free at start), see §5.** |
+| Gemma 4 E2B | ≈2B effective | Apache 2.0 | `gemma4:e2b` (4.6–7.5 GB) | — | weaker sibling; not screened |
+| Granite 4.1 3B | 3B dense | Apache 2.0 [4] | `granite4.1:3b` (2.1 GB) | an IFEval row appears on mirrors but the column/model mapping is unclear [4] | smallest and fastest candidate |
+| Phi-4-mini-instruct | 3.8B | MIT | `phi4-mini` | — | Feb 2025; superseded by the above on the vendors' own tables; not screened |
+| Nemotron 3.5 Bolt E4B | Gemma 4 E4B base + NVIDIA post-training | OpenMDW-1.1 (+ Gemma terms) [5] | `nemotron-3.5-bolt:e4b` (7.2 GB) | NVIDIA reports small gains over Gemma 4 E4B on its own conversational benchmarks [5] | same size class as Gemma 4 E4B; same disk constraint |
+
+What the published numbers do and do not say:
+- **What they cover.** IFEval and IFBench measure verifiable format constraints. That is the closest public proxy for "return this JSON schema and follow these rules".
+- **What they miss.** They do not measure:
+  - attribution: who a fact is about;
+  - grounding: whether a stated fact is actually in the text;
+  - recall of facts mentioned in passing.
+
+  Those three are our bottlenecks (§4).
+- **One relevant extraction study.** A 2026 study of small-model extraction found Qwen 3.5 4B the strongest sub-8B model on one financial extraction task, close to an 8B baseline [6]. It is a single narrow domain.
+
+**Conclusion:** no public benchmark ranks these models for memory extraction. They have to be screened on our own labelled conversations (§5).
+
+## 2. Memory benchmarks and systems
+
+| Work | What it evaluates | Techniques that helped | Judge / answer model | Applicable here |
+|---|---|---|---|---|
+| LongMemEval (ICLR 2025) [7] | 5 abilities over long chat histories: extraction, multi-session reasoning, temporal reasoning, knowledge updates, abstention | **Fact-augmented key expansion:** index each value with extracted user facts; +9.4% recall@k and +5.4% QA on average. Session-to-round decomposition. Time-aware query expansion: +11.3% recall on temporal questions, but weak models hallucinate time ranges. | GPT-4o judge for QA; retrieval metrics need no judge | **Yes:** index on extracted atomic facts, which is what we do, and expand the index keys. Abstention is scored, as we do. Time-range extraction with a 4B model: the paper itself warns weak models get it wrong. |
+| LongMemEval-V2 (ICML 2026) [8] | Agent memory for web-agent "experience": workflows, environment gotchas; 25M–115M-token histories | — | — | No: agent trajectories, not personal facts |
+| LoCoMo (ACL 2024) [9] | Very long multi-session dialogues; QA, event summarisation | — | LLM judge or F1 | Partly: same task family, but QA over raw dialogue, not a privacy-filtered fact store |
+| MemoryAgentBench (ICLR 2026) [10] | Accurate retrieval, test-time learning, long-range understanding, conflict resolution (later renamed selective forgetting) | Larger top-k helps retrieval (BM25 49.5% → 61% at k = 2 → 10). Conflict resolution is hard: GPT-4o-based agents reach about 60% on single-hop. | LLM judge | **Warning that updates/conflicts are the hard part** even for frontier models. A larger k trades against our must-not and irrelevant-injection constraints. |
+| Mem0 paper [11] and repository [12] | LoCoMo, LongMemEval, BEAM | **2025 paper:** LLM extraction, then an LLM update step choosing ADD/UPDATE/DELETE/NOOP against similar memories. **2026 OSS:** single-pass ADD-only extraction (one call). | GPT-5 answerer and judge; Qwen 600M embedder; Qdrant | Their own move from a two-call update step to one-pass extraction matches our design. Scores are self-reported, judge-based and, by Mem0's own docs, sensitive to retrieval budget. |
+| A-Mem (NeurIPS 2025) [13] | LoCoMo | Zettelkasten notes: LLM-written keywords, tags and context per memory; links between notes | LLM | **The keywords/context idea is write-time key expansion** (§6). Graph links and memory "evolution" add model calls per write. No independent reproduction found. |
+| BEAM (via Mem0's harness) | 100K–10M-token conversations | — | LLM judge | No: scale far beyond one user's chat memory here |
+
+**Common finding.** Retrieval improves by indexing memories with extra keys written at ingest time, not by adding model calls when replying. Conflict and update handling remains weak across systems.
+
+**Not adopted:**
+- graph databases (Mem0g's gain was about 2%, self-reported);
+- agentic "memory evolution";
+- LLM judges for our own metrics.
+
+Our evaluator stays deterministic, so results are reproducible without an API.
+
+## 3. Embeddings and rerankers
+
+| Model | Size | Notes |
+|---|---|---|
+| potion-base-8M (model2vec, current) | 8M, static | ~0.01 ms per query, no context |
+| all-MiniLM-L6-v2 (`all-minilm`) | 23M | contextual; Apache 2.0 |
+| nomic-embed-text v1 | 137M | contextual; needs `search_query:`/`search_document:` prefixes |
+| bge-small-en-v1.5 | 33M, 384-d, 512 tokens | MTEB-en retrieval 53.9 (aggregator) [14] |
+| EmbeddingGemma | 308M | top sub-500M model on MMTEB at release (self-reported) [15] |
+| Qwen3-Embedding-0.6B | 0.6B | MTEB-en v2 ≈ 71.7 (aggregator) [14] |
+| Qwen3-Reranker-0.6B | 0.6B causal LM | ≈ 71 ms per query on an RTX 4090 vs 3.7 ms for MiniLM-L6 cross-encoder [16]; no CPU/M-series figures found |
+
+Measured on our task: §6.
+
+## 4. Diagnosis on development data (round-6 system; details in `research/R7_FAILURES.md`)
+
+## 5. Extraction screening (this machine)
+
+## 6. Retrieval experiments (gold memories)
+
+## References
+1. Qwen3-4B-Instruct-2507 model card. https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+2. Qwen3.5-4B model card. https://huggingface.co/Qwen/Qwen3.5-4B ; summary of the small-model release: https://rits.shanghai.nyu.edu/ai/qwen-3-5-small-models-9b-parameters-that-beat-120b/
+3. Gemma 4 model card. https://ai.google.dev/gemma/docs/core/model_card_4 ; https://huggingface.co/google/gemma-4-E4B-it
+4. Granite 4.1 3B. https://huggingface.co/ibm-granite/granite-4.1-3b ; https://www.ibm.com/granite/docs/models/granite4-1
+5. NVIDIA Nemotron 3.5 Bolt E4B. https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/
+6. How Small Can You Go? LoRA fine-tuning 270M–8B models for merchant information extraction. https://arxiv.org/html/2606.08051v1
+7. Wu et al., LongMemEval, ICLR 2025. https://arxiv.org/abs/2410.10813 ; https://github.com/xiaowu0162/LongMemEval
+8. LongMemEval-V2. https://xiaowu0162.github.io/longmemeval-v2/ ; https://arxiv.org/pdf/2605.12493
+9. Maharana et al., LoCoMo, ACL 2024. https://aclanthology.org/2024.acl-long.747/
+10. Hu, Wang, McAuley, MemoryAgentBench. https://arxiv.org/abs/2507.05257
+11. Chhikara et al., Mem0. https://arxiv.org/abs/2504.19413
+12. Mem0 memory benchmarks. https://github.com/mem0ai/memory-benchmarks ; https://mem0.ai/research
+13. Xu et al., A-Mem, NeurIPS 2025. https://arxiv.org/abs/2502.12110
+14. Embedding comparisons (aggregators; not same-hardware). https://supermemory.ai/blog/best-open-source-embedding-models-benchmarked-and-ranked/ ; https://research.aimultiple.com/open-source-embedding-models
+15. EmbeddingGemma. https://arxiv.org/abs/2509.20354
+16. DualView (reranker latency table). https://arxiv.org/pdf/2605.18767

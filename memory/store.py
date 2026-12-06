@@ -121,6 +121,7 @@ def _row(r: tuple) -> Memory:
 
 
 # ---------------- text helpers shared by retrieval, deletion, supersession and tombstones ----------------
+@functools.lru_cache(maxsize=1 << 16)
 def stem(w: str) -> str:
     """Tiny suffix stripper: works/working/worked -> work, lives/lived/living -> liv, runs/running -> run."""
     for suf in ("ing", "ed", "es", "s"):
@@ -131,9 +132,10 @@ def stem(w: str) -> str:
     return w[:-1] if len(w) > 3 and w[-1] == w[-2] else w
 
 
-def stems(text: str) -> set[str]:
+@functools.lru_cache(maxsize=1 << 14)   # forget scores every memory each time: 3,000 memories cost 100 ms uncached
+def stems(text: str) -> frozenset[str]:
     """Content-word stems; stopwords and words of 2 letters or fewer ignored."""
-    return {stem(w) for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 2 and w not in STOPWORDS}
+    return frozenset(stem(w) for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 2 and w not in STOPWORDS)
 
 
 def normalise(text: str) -> str:
