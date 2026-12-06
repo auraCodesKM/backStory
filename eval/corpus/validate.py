@@ -200,7 +200,7 @@ def main() -> None:
         err, warn, counts = check(json.loads(path(uid).read_text()))
         for k, v in counts.items():
             total[k] = total.get(k, 0) + v
-        if a.user or not split_of(uid).startswith("heldout"):
+        if a.user or split_of(uid) != "heldout3":
             print(f"{uid} [{split_of(uid)}] {counts} errors={len(err)} warnings={len(warn)}")
             for e in err:
                 print("  ERROR", e)

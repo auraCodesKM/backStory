@@ -41,6 +41,16 @@
    "p30",
    "p31",
    "p32"
+  ],
+  "heldout3": [
+   "p33",
+   "p34",
+   "p35",
+   "p36",
+   "p37",
+   "p38",
+   "p39",
+   "p40"
   ]
  },
  "authors": {
@@ -52,7 +62,9 @@
    "p05",
    "p06",
    "p25",
-   "p26"
+   "p26",
+   "p33",
+   "p34"
   ],
   "author-b": [
    "p07",
@@ -62,7 +74,9 @@
    "p11",
    "p12",
    "p27",
-   "p28"
+   "p28",
+   "p35",
+   "p36"
   ],
   "author-c": [
    "p13",
@@ -72,7 +86,9 @@
    "p17",
    "p18",
    "p29",
-   "p30"
+   "p30",
+   "p37",
+   "p38"
   ],
   "author-d": [
    "p19",
@@ -82,8 +98,11 @@
    "p23",
    "p24",
    "p31",
-   "p32"
+   "p32",
+   "p39",
+   "p40"
   ]
  },
- "_doc_heldout2": "2026-12-06: fresh held-out for round 6, registered before any p25-p32 file existed. The round-5 held-out (p01..p20 held-out ids) was used once and is not used for tuning or as round-6 test data."
+ "_doc_heldout2": "2026-12-06: fresh held-out for round 6, registered before any p25-p32 file existed. The round-5 held-out (p01..p20 held-out ids) was used once and is not used for tuning or as round-6 test data.",
+ "_doc_heldout3": "2026-12-06: fresh held-out for round 7, registered before any p33-p40 file existed. heldout (v1) and heldout2 were each used once as a test set; from round 7 they are development data (opened for failure analysis) and are never again reported as unseen."
 }
