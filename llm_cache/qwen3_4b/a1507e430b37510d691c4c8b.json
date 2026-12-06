@@ -1,0 +1,176 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has a small bakery in Osaka with husband Hiroshi for 25 years",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "osaka",
+     "husband",
+     "sweet potato",
+     "bread"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers grams over cups for measurements",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "units",
+     "grams",
+     "cups",
+     "measurement"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has atrial fibrillation and takes warfarin daily",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "atrial fibrillation",
+     "warfarin",
+     "vitamin k",
+     "natto"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User cannot eat natto due to atrial fibrillation treatment",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "natto",
+     "vitamin k",
+     "atrial fibrillation",
+     "warfarin"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's husband Hiroshi dislikes sweet foods",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "husband",
+     "sweet",
+     "melon pan",
+     "sugar"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has tendonitis in right wrist from kneading",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "tendonitis",
+     "wrist",
+     "kneading",
+     "baker"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User attends English conversation class on Monday evening at community center",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "english",
+     "community center",
+     "monday",
+     "class"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User wants to open a bakery in London but it is only a dream",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "london",
+     "bakery",
+     "dream",
+     "english"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 80494.05075004324,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1267,
+  "output_tokens": 1122
+ }
+}

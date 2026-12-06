@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User volunteers at Buddhist temple on Saturdays",
+    "topic": "volunteer",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers short answers",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8088.824457954615,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 600,
+  "output_tokens": 166
+ }
+}

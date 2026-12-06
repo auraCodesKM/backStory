@@ -1,0 +1,145 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Starts job in Berlin on 2027-01-04",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Lives in Neuk\u00f6lln",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sublets flat until 2027-03-31",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-03-31"
+   },
+   {
+    "fact": "Uses Python and FastAPI",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 42,
+    "until": ""
+   },
+   {
+    "fact": "No longer uses Java 17 and Spring",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 42,
+    "until": ""
+   },
+   {
+    "fact": "Wants short answers",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Answers in Polish for non-code stuff",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Answers in English for code stuff",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Lives in Berlin",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 49,
+    "until": ""
+   },
+   {
+    "fact": "Works at a climate tech startup",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 50,
+    "until": ""
+   },
+   {
+    "fact": "Resignation email sent",
+    "topic": "job",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 57899.158250016626,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1035,
+  "output_tokens": 893
+ }
+}

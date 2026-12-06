@@ -1,7 +1,6 @@
 """The one model call: local Ollama, JSON constrained by a schema. Every failure is an LLMError.
 
-Callers decide what a failure means: ingest leaves the conversation unprocessed (retried later); the
-hot path skips its optional suggestion. Nothing in the policy layer depends on a model answer.
+A failure leaves the conversation unprocessed, so it is retried later. The reply path never calls a model.
 """
 from __future__ import annotations
 
@@ -24,16 +23,13 @@ class LLMError(RuntimeError):
     """Model unreachable, timed out, or returned something that is not a JSON object."""
 
 
-def _ollama(body: dict[str, Any], timeout: float) -> tuple[Any, dict[str, Any]]:
+def call(body: dict[str, Any], timeout: float) -> tuple[Any, dict[str, Any]]:
     req = urllib.request.Request(f"{OLLAMA_URL}/api/chat", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         resp = json.loads(r.read())
     return json.loads(resp["message"]["content"]), {"input_tokens": resp.get("prompt_eval_count", 0),
                                                     "output_tokens": resp.get("eval_count", 0)}
-
-
-call = _ollama   # eval/extract_bench.py swaps in the Gemini adapter for experiments; nothing else does
 
 
 def llm_json(system: str, user: str, schema: dict[str, Any], model: str,

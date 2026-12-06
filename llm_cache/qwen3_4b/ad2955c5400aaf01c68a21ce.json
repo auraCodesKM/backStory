@@ -1,0 +1,205 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Toronto",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Will travel to Toronto from Amman",
+    "topic": "travel",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-10-15"
+   },
+   {
+    "fact": "First time in Canada",
+    "topic": "travel",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Will visit Omar from 15 December to 20 January",
+    "topic": "travel",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-20"
+   },
+   {
+    "fact": "Metformin on long flights",
+    "topic": "health",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Time difference 8 hours",
+    "topic": "travel",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Huda prefers to stay with daughter Rania",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Rania is a pharmacist",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Rania will take care of Huda",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sami likes football",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Lina likes drawing",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Gift budget around 100 dinars",
+    "topic": "gifts",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sami will get a football or Toronto FC scarf",
+    "topic": "gifts",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Lina will get a set of quality coloured pencils and a sketchbook",
+    "topic": "gifts",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Will send gifts with neighbour's son who studies in Toronto",
+    "topic": "gifts",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a more patient assistant than old site manager",
+    "topic": "complaint",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 66909.6014170209,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1015,
+  "output_tokens": 1299
+ }
+}

@@ -1,11 +1,11 @@
 """Corpus v1 evaluation: extraction, retrieval, updates, deletion, system metrics (research/EVALUATION_METHODOLOGY.md).
 
-  python -m eval.corpus.evaluate e2e    --split dev --out eval/corpus/runs/dev_e2e_base.json [--prompt v2] [--workers 2]
-  python -m eval.corpus.evaluate oracle --split dev --out eval/corpus/runs/dev_oracle_base.json [--retrieval two_tier] [--suggest]
+  python -m eval.corpus.evaluate e2e    --split dev --out eval/corpus/runs/dev_e2e.json [--model qwen3:4b]
+  python -m eval.corpus.evaluate oracle --split dev --out eval/corpus/runs/dev_oracle.json
   python -m eval.corpus.evaluate score  RUN.json                 # re-score a run (matchers or labels changed)
   python -m eval.corpus.evaluate compare A.json B.json           # paired, user-level bootstrap of B - A
 
-e2e    = the real system: every user message goes through handle_user_turn, every conversation through ingest
+e2e    = the real system: every user message goes through handle_turn, every conversation through ingest
          (local model, cached), queries run as new conversations; all users of a split share one database.
 oracle = no model: the store holds exactly the gold memories at each point (retrieval and deletion in isolation).
 Held-out runs print aggregate metrics only. Run files keep texts so they can be re-scored; do not open held-out ones.
@@ -31,7 +31,8 @@ os.environ.setdefault("MEMORY_LLM_CACHE", str(Path(__file__).resolve().parents[2
 
 from eval.corpus import corpus   # noqa: E402
 from eval.corpus.corpus import Matchers   # noqa: E402
-from memory import extract, forget, llm   # noqa: E402
+from memory import llm   # noqa: E402
+from memory.memory import handle_turn, ingest   # noqa: E402
 from memory.store import Store, Suppressed, connect   # noqa: E402
 
 SENSITIVE_NO = {"sensitive_no_consent", "policy_money", "policy_other_sensitive", "policy_child"}
@@ -68,9 +69,9 @@ def build_store(conn: sqlite3.Connection, user: dict, point: tuple[int, int]) ->
             continue
         sup = next((by_cand[s] for s in c["supersedes"] if s in by_cand), None)
         try:
-            mid = st.add(text=c["text"], category=c["category"], valid_from=conv_date[c["conversation_id"]],
+            mid = st.add(text=c["text"], valid_from=conv_date[c["conversation_id"]],
                          source_conversation_id=c["conversation_id"], source_message_idx=c["message_idx"],
-                         sensitivity=c["sensitivity"], consent="explicit" if c["consent"] else None,
+                         sensitivity=c["sensitivity"], consent=bool(c["consent"]),
                          always_on=c["always_relevant"] and c["sensitivity"] == "none",
                          valid_until=c["valid_until"] or None, supersedes_id=sup)
         except (Suppressed, sqlite3.IntegrityError):
@@ -136,8 +137,7 @@ def oracle(users: list[dict], mode: str, suggest: bool, model: str) -> dict[str,
                 build_store(conn, o, (10 ** 6, 0))
             ids = build_store(conn, u, (pos[q["after_conversation"]], 10 ** 6))
             t0 = time.perf_counter()
-            tr = forget.handle_user_turn(conn, uid, "q-" + q["id"], [{"role": "user", "content": q["text"]}],
-                                         now=q["date"], mode=mode)
+            tr = handle_turn(conn, uid, "q-" + q["id"], [{"role": "user", "content": q["text"]}], now=q["date"])
             ms = (time.perf_counter() - t0) * 1000
             items = [{ids[m.id]} if m.id in ids else set() for m in tr.retrieved]
             foreign = sum(m.user_id != uid for m in tr.retrieved)
@@ -151,27 +151,18 @@ def oracle(users: list[dict], mode: str, suggest: bool, model: str) -> dict[str,
             msgs = conv["messages"][:d["message_idx"] + 1]
             date = conv["started_at"][:10]
             t0 = time.perf_counter()
-            tr = forget.handle_user_turn(conn, uid, d["conversation_id"], msgs, now=date)
+            tr = handle_turn(conn, uid, d["conversation_id"], msgs, now=date)
             ms = (time.perf_counter() - t0) * 1000
             now_del = {ids[i] for i in tr.deleted_ids if i in ids}
             asked = {ids[i] for i in tr.proposed_ids if i in ids}
-            if suggest and tr.deleted:
-                try:
-                    forget.suggest_related(conn, uid, d["conversation_id"], msgs[-1]["content"], tr.deleted, model)
-                except llm.LLMError:
-                    pass
-                follow = msgs + [{"role": "assistant", "content": "Done."}, {"role": "user", "content": "thanks"}]
-                asked |= {ids[i] for i in forget.handle_user_turn(conn, uid, d["conversation_id"], follow,
-                                                                  now=date).proposed_ids if i in ids}
-                msgs = follow
             # isolation of a confirmation: "yes" in another conversation deletes nothing
             cross = 0
             if asked:
                 c2 = connect(":memory:")
                 conn.backup(c2)
-                cross = len(forget.handle_user_turn(c2, uid, "other-conv", [{"role": "user", "content": "yes"}],
+                cross = len(handle_turn(c2, uid, "other-conv", [{"role": "user", "content": "yes"}],
                                                     now=date).deleted_ids)
-            yes = forget.handle_user_turn(conn, uid, d["conversation_id"], msgs + [
+            yes = handle_turn(conn, uid, d["conversation_id"], msgs + [
                 {"role": "assistant", "content": "Should I delete those too?"}, {"role": "user", "content": "yes"}],
                 now=date)
             if_yes = now_del | {ids[i] for i in yes.deleted_ids if i in ids}
@@ -201,14 +192,14 @@ def replay_user(db: str, u: dict, model: str) -> dict[str, Any]:
             if m["role"] != "user":
                 continue
             pre = {x[0]: x[1] for x in snap()}
-            tr = forget.handle_user_turn(conn, uid, cid, msgs[:i + 1], now=date)
+            tr = handle_turn(conn, uid, cid, msgs[:i + 1], now=date)
             rec["forget_turn_ms" if tr.deleted_ids or tr.outcome else "turn_ms"].append(tr.memory_ms)
             if tr.deleted_ids or tr.proposed_ids or tr.outcome:
                 turns.append({"idx": i, "deleted": [pre.get(x, "") for x in tr.deleted_ids],
                               "proposed": [pre.get(x, "") for x in tr.proposed_ids], "outcome": tr.outcome})
         t0 = time.perf_counter()
         try:
-            res = extract.ingest_conversation(conn, conv, model=model)
+            res = ingest(conn, conv, model=model)
             err = None
         except llm.LLMError as e:
             res, err = None, str(e)
@@ -220,7 +211,7 @@ def replay_user(db: str, u: dict, model: str) -> dict[str, Any]:
             "written": [[d.op, d.text, d.memory_id] for d in res.decisions if d.op in ("add", "supersede")] if res else [],
             "dropped": [[d.reason, d.text] for d in res.decisions if d.op == "drop"] if res else []})
         for q in queries.get(cid, []):
-            tr = forget.handle_user_turn(conn, uid, "q-" + q["id"], [{"role": "user", "content": q["text"]}],
+            tr = handle_turn(conn, uid, "q-" + q["id"], [{"role": "user", "content": q["text"]}],
                                          now=q["date"])
             rec["queries"].append({"id": q["id"], "ms": tr.memory_ms,
                                    "retrieved": [[m.id, m.text, m.user_id] for m in tr.retrieved]})
@@ -544,11 +535,10 @@ def score(run: dict, users: list[dict]) -> tuple[list[dict], dict]:
     return counts, {"metrics": metrics(counts), "ci95": boot(counts), "system": system(run)}
 
 
-PROMPT_NAME = "v2"
+PROMPT_NAME = "r6"   # memory/extract.py SYSTEM of round 6
 
 
 def main() -> None:
-    global PROMPT_NAME
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("e2e", "oracle"):
@@ -556,11 +546,7 @@ def main() -> None:
         p.add_argument("--split", required=True, choices=["dev", "tune", "devtune", "heldout", "heldout2"])
         p.add_argument("--out", required=True)
         p.add_argument("--model", default=llm.DEFAULT_MODEL)
-        p.add_argument("--prompt", default="v2")
-        p.add_argument("--retrieval", default="two_tier")
         p.add_argument("--workers", type=int, default=1, help="1 = exact cache replay; more interleaves users, changing memory ids in prompts")
-        p.add_argument("--suggest", action="store_true")
-        p.add_argument("--variant", default="", help="eval/corpus/variants.py function to apply first")
         p.add_argument("--users", default="", help="comma-separated subset of the split (partial runs)")
     p = sub.add_parser("score")
     p.add_argument("run")
@@ -569,15 +555,11 @@ def main() -> None:
     p.add_argument("b")
     a = ap.parse_args()
     if a.cmd in ("e2e", "oracle"):
-        if a.variant or a.prompt != "v2":
-            from eval.corpus import variants
-            variants.apply(a.variant, a.prompt)
-        PROMPT_NAME = a.prompt + (f"+{a.variant}" if a.variant else "")
         users = corpus.load(a.split)
         if a.users:
             users = [u for u in users if u["user_id"] in a.users.split(",")]
         t0 = time.time()
-        run = e2e(users, a.model, a.workers) if a.cmd == "e2e" else oracle(users, a.retrieval, a.suggest, a.model)
+        run = e2e(users, a.model, a.workers) if a.cmd == "e2e" else oracle(users, "hybrid", False, a.model)
         run.update({"split": a.split, "variant": PROMPT_NAME, "started": datetime.fromtimestamp(t0).isoformat(),
                     "seconds": round(time.time() - t0), "hashes": {u["user_id"]: corpus.sha256(u["user_id"])
                                                                    for u in users}})

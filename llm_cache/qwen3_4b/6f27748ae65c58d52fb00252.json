@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User prefers short answers",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is retired",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User lives in Seattle",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10132.243291009218,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 640,
+  "output_tokens": 236
+ }
+}

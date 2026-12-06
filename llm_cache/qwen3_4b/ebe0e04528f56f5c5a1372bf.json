@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User has a son named Adam",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Adam is 7 years old",
+    "topic": "age",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Adam starts primary school in January",
+    "topic": "school",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is nervous about Adam starting school",
+    "topic": "mood",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15862.761500000488,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 701,
+  "output_tokens": 322
+ }
+}

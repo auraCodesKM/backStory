@@ -1,0 +1,157 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in \u00d1u\u00f1oa",
+    "topic": "home",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as an emergency physician",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Registered for a 30K trail race in Caj\u00f3n del Maipo on 2026-04-18",
+    "topic": "race",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Current weekly running volume is about 35 km",
+    "topic": "running",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Shifts rotate, 12 hours, roughly two nights a week",
+    "topic": "shifts",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Long runs must never fall on the day after a night shift",
+    "topic": "running",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has migraines after night shifts",
+    "topic": "health",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Husband's name is Andr\u00e9s",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Husband Andr\u00e9s will do Sunday long runs with user",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Kids are at husband's mother's",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Weekdays are street runs from \u00d1u\u00f1oa",
+    "topic": "running",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Weekends are trail runs",
+    "topic": "running",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 49608.15762501443,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 929,
+  "output_tokens": 987
+ }
+}

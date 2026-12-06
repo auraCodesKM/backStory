@@ -1,0 +1,193 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Yokohama",
+    "topic": "home",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a small bakery with husband Hiroshi for 25 years",
+    "topic": "job",
+    "msg": 24,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to make new autumn bread with sweet potato",
+    "topic": "project",
+    "msg": 25,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses grams for measurements",
+    "topic": "tools",
+    "msg": 26,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Bakery shop closed on Tuesday from December",
+    "topic": "schedule",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 27,
+    "until": "2026-12-01"
+   },
+   {
+    "fact": "Has a new part-time helper, Jake, an exchange student from Ohio",
+    "topic": "people",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Jake works Saturday mornings",
+    "topic": "schedule",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to open bakery in London but it is a dream",
+    "topic": "project",
+    "msg": 33,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Husband Hiroshi does not like very sweet things",
+    "topic": "people",
+    "msg": 28,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has atrial fibrillation and takes warfarin daily",
+    "topic": "health",
+    "msg": 29,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Cannot eat natto due to atrial fibrillation",
+    "topic": "diet",
+    "msg": 30,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Attends English conversation class on Monday evenings at community center",
+    "topic": "schedule",
+    "msg": 31,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Teacher at English class is from Canada, kind",
+    "topic": "people",
+    "msg": 32,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to check English sentences for presentation about job on 10 December",
+    "topic": "project",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-10"
+   },
+   {
+    "fact": "Bakery sold all 400 sweet potato breads in 2 days for about 120,000 yen",
+    "topic": "project",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 86712.1877919999,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1030,
+  "output_tokens": 1274
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User has a younger brother",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to sell parents' old house in Gimhae",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to keep parents' house for daughter",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User and brother argued badly last week",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "House value is maybe 300 million won",
+    "topic": "money",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's pension is enough for user",
+    "topic": "money",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's brother has high blood pressure",
+    "topic": "health",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to talk with brother without fighting",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User plans to meet brother at temple on Sunday",
+    "topic": "schedules",
+    "msg": 8,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39777.642708970234,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 928,
+  "output_tokens": 726
+ }
+}

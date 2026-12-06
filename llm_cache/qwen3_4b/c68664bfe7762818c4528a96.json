@@ -1,0 +1,91 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User prefers vegetarian food on the 1st and 15th days of the lunar month",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "lunar",
+     "vegetarian",
+     "diet"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User dislikes spicy food, as their stomach is not strong",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "spicy",
+     "stomach",
+     "diet"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a cataract in the left eye, with surgery possibly in November",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cataract",
+     "surgery",
+     "eye"
+    ],
+    "valid_until": "2026-11-30",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers short answers, three or four sentences",
+    "category": "other",
+    "slot": "answer_format",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "short",
+     "answer",
+     "format"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 38354.646207997575,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1203,
+  "output_tokens": 599
+ }
+}

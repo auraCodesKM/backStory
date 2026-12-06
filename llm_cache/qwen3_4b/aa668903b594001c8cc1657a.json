@@ -1,0 +1,193 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Bunbury",
+    "topic": "home",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Roster changes to 7 on 7 off from March",
+    "topic": "work",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-03-31"
+   },
+   {
+    "fact": "City to surf is 30 August 2027",
+    "topic": "event",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-08-30"
+   },
+   {
+    "fact": "User prefers distances in miles",
+    "topic": "unit",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers text messages over PDFs",
+    "topic": "format",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to do the Perth Marathon in October",
+    "topic": "goal",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-10-31"
+   },
+   {
+    "fact": "User has a bar fridge",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 92,
+    "until": ""
+   },
+   {
+    "fact": "User does not run on Tuesdays",
+    "topic": "habit",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 105,
+    "until": ""
+   },
+   {
+    "fact": "User runs on Mondays, Thursdays, Saturdays",
+    "topic": "habit",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 102,
+    "until": ""
+   },
+   {
+    "fact": "User plays 5-a-side soccer on Tuesdays in Bunbury",
+    "topic": "habit",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 103,
+    "until": ""
+   },
+   {
+    "fact": "User has type 2 diabetes and follows low-carb diet",
+    "topic": "health",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 94,
+    "until": ""
+   },
+   {
+    "fact": "User signed up for city to surf in Perth",
+    "topic": "event",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 100,
+    "until": "2027-08-30"
+   },
+   {
+    "fact": "User runs no more than 5k",
+    "topic": "habit",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 101,
+    "until": ""
+   },
+   {
+    "fact": "User wants low-carb pizza that doesn't taste like cardboard",
+    "topic": "diet",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 97,
+    "until": ""
+   },
+   {
+    "fact": "User does not eat seafood",
+    "topic": "diet",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 114,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 73194.09241696121,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1157,
+  "output_tokens": 1271
+ }
+}

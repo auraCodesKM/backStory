@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Bristol",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 44,
+    "until": ""
+   },
+   {
+    "fact": "Miso hates trains",
+    "topic": "pet",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7413.881334010512,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 628,
+  "output_tokens": 162
+ }
+}

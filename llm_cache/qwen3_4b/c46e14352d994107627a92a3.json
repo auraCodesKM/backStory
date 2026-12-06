@@ -1,0 +1,181 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Guilloti\u00e8re",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 48,
+    "until": ""
+   },
+   {
+    "fact": "Has a coloc in Guilloti\u00e8re with 2 girls from their promo",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Room size is 3x bigger than Crous room",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a futsal team",
+    "topic": "team",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 64,
+    "until": ""
+   },
+   {
+    "fact": "Futsal team is in the regional student league",
+    "topic": "team",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Futsal matches are on saturday afternoons",
+    "topic": "schedule",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Little sister fatou is 12",
+    "topic": "family",
+    "msg": 8,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Little sister fatou is coming from dakar in april",
+    "topic": "family",
+    "msg": 8,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-04-30"
+   },
+   {
+    "fact": "User has asthma",
+    "topic": "health",
+    "msg": 59,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User trains futsal on tuesdays and thursdays 19h",
+    "topic": "schedule",
+    "msg": 60,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants a cardio plan for futsal training",
+    "topic": "health",
+    "msg": 61,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers cardio plan 3 days a week",
+    "topic": "health",
+    "msg": 63,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User was exhausted after 10 minutes of exercise",
+    "topic": "health",
+    "msg": 62,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a futsal team",
+    "topic": "team",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 64,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 62470.58633295819,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1213,
+  "output_tokens": 1158
+ }
+}

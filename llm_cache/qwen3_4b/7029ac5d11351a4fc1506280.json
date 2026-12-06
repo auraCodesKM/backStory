@@ -1,0 +1,75 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User studies from 5:00 to 6:30 am daily during Ramadan",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "ramadan",
+     "study",
+     "evening",
+     "sahur"
+    ],
+    "valid_until": "2027-02-16",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a migraine that may be caused by fasting during Ramadan",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "migraine",
+     "headache",
+     "fasting",
+     "ramadan"
+    ],
+    "valid_until": "2027-02-16",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User passed HSK 2 last month",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "hsk",
+     "language",
+     "pass",
+     "level"
+    ],
+    "valid_until": "2027-02-16",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 31489.72812498687,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1278,
+  "output_tokens": 496
+ }
+}

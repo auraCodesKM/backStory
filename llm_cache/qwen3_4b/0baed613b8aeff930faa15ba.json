@@ -1,0 +1,220 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Kuala Lumpur",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as a senior audit manager at a mid-sized firm",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studies for CFA Level I in February 2027",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Can manage 8 hours of study per week",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers numbered points with one-line summaries",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers short paragraphs over long ones",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Weekday evenings after 9:30 pm are quiet time",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Saturdays are for running 5 km at Taman Tasik Titiwangsa",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Building up to a 10K run by March",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sunday afternoons are free for review",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Does not like Pomodoro method",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers longer study blocks over 25-minute intervals",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Eats only halal food and fasts during Ramadan",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "religion",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Ramadan overlaps with CFA exam in February 2027",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Mother lives with them and looks after Irfan in the afternoons",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Can study at lunch on Fridays",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Speaks Malay and English at home",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has been taking Mandarin classes on Tuesday evenings since July",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Many of their clients are Chinese-speaking",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Runs a small side service preparing personal tax returns for friends and relatives in filing season, March to May",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "E-Filing deadline for individuals without business income is 30 April",
+    "msg": 7,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Firm's retreat in Langkawi is 13\u201315 November",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "CFA progress carries over if moving to Singapore for work",
+    "msg": 13,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 83751.72929203836,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1189,
+  "output_tokens": 1437
+ }
+}

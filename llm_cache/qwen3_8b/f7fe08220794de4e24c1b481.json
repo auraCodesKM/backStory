@@ -1,0 +1,202 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Amman",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 25,
+    "until": ""
+   },
+   {
+    "fact": "Retired civil engineer",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 26,
+    "until": ""
+   },
+   {
+    "fact": "Wife named Huda",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 27,
+    "until": ""
+   },
+   {
+    "fact": "Wife cooks very well",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 28,
+    "until": ""
+   },
+   {
+    "fact": "Wife uses a lot of sugar in sweets",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 29,
+    "until": ""
+   },
+   {
+    "fact": "Wife does not walk much",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 30,
+    "until": ""
+   },
+   {
+    "fact": "Plays backgammon every Thursday afternoon",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 31,
+    "until": ""
+   },
+   {
+    "fact": "Plays backgammon at a caf\u00e9 near Rainbow Street",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 32,
+    "until": ""
+   },
+   {
+    "fact": "Has played backgammon for fifty years",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 33,
+    "until": ""
+   },
+   {
+    "fact": "Believes strategy games keep the mind sharp",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 34,
+    "until": ""
+   },
+   {
+    "fact": "Prefers short sentences in answers",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": true,
+    "replaces": 35,
+    "until": ""
+   },
+   {
+    "fact": "Eyes get tired reading long text on small screen",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 36,
+    "until": ""
+   },
+   {
+    "fact": "First time in Canada",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 37,
+    "until": ""
+   },
+   {
+    "fact": "Budget for gifts is around 100 dinars",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 38,
+    "until": ""
+   },
+   {
+    "fact": "Thanked the assistant for being patient",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 39,
+    "until": ""
+   },
+   {
+    "fact": "Called the assistant more patient than old site manager",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 40,
+    "until": ""
+   },
+   {
+    "fact": "Started playing chess online with old colleague Khalil every Tuesday evening",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Loses chess games every time",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to improve chess skills",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Reads books every night before sleeping",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Forgets things easily, including chess moves",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 119613.4912080015,
+  "model": "qwen3:8b",
+  "cached": false,
+  "input_tokens": 1141,
+  "output_tokens": 1254
+ }
+}

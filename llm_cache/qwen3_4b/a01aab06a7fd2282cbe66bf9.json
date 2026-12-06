@@ -1,0 +1,205 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is an emergency physician with night shifts rotating 12 hours, two nights per week",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "shift",
+     "nights",
+     "rotation"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has registered for a 30K trail race in Caj\u00f3n del Maipo on 18 April",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "race",
+     "trail",
+     "cajon"
+    ],
+    "valid_until": "2026-04-18",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's current weekly running volume is 35 km",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "volume",
+     "km",
+     "running"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers metric units and bullet points for responses",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "metric",
+     "units",
+     "bullet"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's shifts rotate 12 hours, two nights per week",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "shift",
+     "nights",
+     "rotation"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has migraines after night shifts",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "migraine",
+     "night",
+     "shift"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's husband Andr\u00e9s will do the Sunday long runs with them while the kids are at his mother's",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "husband",
+     "andres",
+     "long"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User lives in \u00d1u\u00f1oa",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "\u00f1u\u00f1oa",
+     "city",
+     "location"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User runs weekdays from \u00d1u\u00f1oa on streets",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "street",
+     "weekday",
+     "\u00f1u\u00f1oa"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User runs weekends on trails",
+    "category": "other",
+    "slot": "reply_language",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "trail",
+     "weekend",
+     "run"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 86409.20858300524,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1175,
+  "output_tokens": 1488
+ }
+}

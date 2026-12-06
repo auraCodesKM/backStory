@@ -1,0 +1,136 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User is a student in L1 informatique at Lyon 1, having moved from Dakar 3 weeks ago",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "university",
+     "student",
+     "lyon",
+     "dakar"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User trains futsal twice weekly on Tuesdays and Thursdays at 19:00 at the gymnase",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "futsal",
+     "training",
+     "tuesday",
+     "thursday",
+     "gymnase"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has asthma and needs to be cautious with sports",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "asthma",
+     "health",
+     "sport",
+     "inhaler"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User plays EA FC with cousin Ibrahima (24, lives in Paris) on Sundays",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "ea fc",
+     "cousin",
+     "sunday",
+     "paris"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User is concerned about fasting during Ramadan affecting their sports training",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "ramadan",
+     "fasting",
+     "sport",
+     "training"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User wants a cardio plan limited to 3 days per week due to time constraints with TPs",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cardio",
+     "training",
+     "tp",
+     "time"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 41436.16987502901,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1213,
+  "output_tokens": 930
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Partials start 6 January",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-06"
+   },
+   {
+    "fact": "User has 5 modules: algo, maths discr\u00e8tes, archi, anglais, PPP",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User works at a bubble tea place near bellecour",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 47,
+    "until": ""
+   },
+   {
+    "fact": "User works at a bubble tea place on Mondays and Wednesdays 18h-22h",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 48,
+    "until": ""
+   },
+   {
+    "fact": "User has asthma",
+    "msg": 53,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User trains futsal on Tuesdays and Thursdays 19h at the gymnase",
+    "msg": 54,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User tried pomodoro for 25 minutes but loses flow",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a Crous room in Villeurbanne",
+    "msg": 45,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Crous room size is 9m\u00b2",
+    "msg": 46,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User studies at L1 informatique at lyon 1",
+    "msg": 43,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User arrived in Lyon 3 weeks ago",
+    "msg": 44,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a TP (assignment) due Friday",
+    "msg": 50,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "TP is counting vowels in a word",
+    "msg": 51,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to progress in English for later",
+    "msg": 52,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User survived on baguettes from work",
+    "msg": 49,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User works at a boulangerie on weekends",
+    "msg": 47,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has asthma",
+    "msg": 53,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User trains futsal on Tuesdays and Thursdays 19h at the gymnase",
+    "msg": 54,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 71667.51691699028,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1202,
+  "output_tokens": 1150
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User prefers trains over flights for travel",
+    "topic": "travel",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User plans to travel to Lisbon in March",
+    "topic": "trip",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers to take the train from Madrid to Badajoz and connect for travel to Lisbon",
+    "topic": "travel",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11507.172792044003,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 601,
+  "output_tokens": 258
+ }
+}

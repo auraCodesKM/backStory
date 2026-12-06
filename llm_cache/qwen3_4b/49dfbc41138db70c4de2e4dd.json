@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User's next journal club session is 15 October",
+    "category": "event",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "journal",
+     "club",
+     "session"
+    ],
+    "valid_until": "2026-10-15",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10931.142167013604,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1292,
+  "output_tokens": 165
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User has ADHD",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is an accountant in Toronto",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers small steps for task completion",
+    "topic": "routines",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User plans to travel to Lisbon in March",
+    "topic": "travel",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-03-31"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13737.83070902573,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 639,
+  "output_tokens": 332
+ }
+}

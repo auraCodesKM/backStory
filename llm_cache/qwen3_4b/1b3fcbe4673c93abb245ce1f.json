@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User's bakery in Osaka closes on Tuesdays from December",
+    "category": "other",
+    "slot": "business_hours",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bakery",
+     "closing",
+     "tuesday"
+    ],
+    "valid_until": "2026-12-31",
+    "source_message_idx": 2,
+    "supersedes_id": 9
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13121.901042002719,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1275,
+  "output_tokens": 175
+ }
+}

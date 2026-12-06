@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User trains for a half marathon in March",
+    "topic": "running",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-03-31"
+   },
+   {
+    "fact": "User runs about 15 miles a week",
+    "topic": "running",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants a weekly running plan in miles",
+    "topic": "running",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User was diagnosed with type 2 diabetes last year",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2025-11-04"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18513.170375023037,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 702,
+  "output_tokens": 353
+ }
+}

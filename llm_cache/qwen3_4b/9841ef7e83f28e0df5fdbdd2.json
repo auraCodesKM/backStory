@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Wife hates seafood",
+    "topic": "diet",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wife's name is Ana",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is a morning person",
+    "topic": "habits",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User booked a 6am flight",
+    "topic": "schedules",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13684.330708987545,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 689,
+  "output_tokens": 319
+ }
+}

@@ -73,7 +73,7 @@ Held-out, final, 95% CIs: precision 0.83–0.97, recall 0.12–0.20, R@5 0.07–
 | Tokens per conversation (in / out) | 1,204 / 347 | measured |
 | Database per user (5 conversations) | 14 KB | measured |
 | Model calls per conversation | 1 | measured |
-| Cost per user per month | ≈ $0.0003 local; $0.004–0.006 via API | estimated ([EVALUATION_REPORT §9](../EVALUATION_REPORT.md)) |
+| Cost per user per month | ≈ $0.0003 local; $0.004–0.006 via API | estimated ([EVALUATION_REPORT §9](history/EVALUATION_REPORT.md)) |
 
 These are memory-layer times, not assistant reply latency.
 

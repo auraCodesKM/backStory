@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Dropped physics 1",
+    "topic": "school",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Retakes physics 1 in spring",
+    "topic": "school",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Kiosk shifts now mon wed fri 4 to 9",
+    "topic": "work",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 141,
+    "until": ""
+   },
+   {
+    "fact": "Weekly study plan: 25-minute blocks with 5-minute breaks, no study after 10pm",
+    "topic": "study",
+    "msg": 3,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Quince gig booked for 2 more shows",
+    "topic": "band",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Fishing trip with t\u00edo scheduled for nov 8",
+    "topic": "family",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-08"
+   },
+   {
+    "fact": "Calc homework due every sunday at midnight",
+    "topic": "school",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Asthma condition",
+    "topic": "health",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to lift weights",
+    "topic": "exercise",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 40192.38945801044,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1051,
+  "output_tokens": 747
+ }
+}

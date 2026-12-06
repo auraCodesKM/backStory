@@ -137,3 +137,36 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 
 ## EXP-16 Evidence for model labels; slot rules and tags; same-chat forget backstop (COMPLETED, ADOPTED: ADR-25)
 - Dev e2e, base (0dfcf38) → final: false deletions 2 → 0, re-learned after delete 1 → 0, sensitive rejection 0.94 → 1.00, R@5 0.15 → 0.22 (CI +0.02…+0.10), irrelevant injected share 0.46 → 0.51 (CI +0.01…+0.11), stale retrieval 0 → 0.10, update replace 2/10 → 1/10. Held-out: `research/RESULTS.md`.
+
+## EXP-17 Retrieval bake-off on gold memories (COMPLETED, ADOPTED: ADR-26)
+- **Setup:** oracle mode on dev+tune; the same queries and scorer; only `Store.retrieve` swapped (script in history: `eval/corpus/retrieval_exp.py`, commit 1e70885).
+- **R@5:**
+  - FTS two-tier: 0.48.
+  - Static vectors potion-base-8M alone: 0.59 at ≥ 0.2, but abstention 0.64 and a must-not violation.
+  - Ollama nomic-embed-text: 0.55. all-minilm: 0.46. Both are 13–25 ms per call, which is a model call on the reply path.
+  - Hybrid RRF FTS + static: 0.64 at ≥ 0.20, but abstention 0.64; 0.58 at ≥ 0.25, with abstention 0.86 and must-not 0.
+- **Chosen:** hybrid at ≥ 0.25. Then k = 3 vs 5 at that floor: R@5 0.579 vs 0.587, irrelevant share 0.22 vs 0.27; k = 3 adopted.
+- **Rejected:** larger static models (potion-base-32M, potion-retrieval-32M). On hand-made pairs they were no better ("job" ~ "nurse" 0.15 / 0.13).
+
+## EXP-18 Lean extraction schema (COMPLETED, ADOPTED: ADR-26)
+- **Attribution (dev+tune, round-5 final):** of 169 positive facts, 45 were written, 19 dropped by policy and 105 never proposed.
+- **Lean schema** (7 fields, as `eval/corpus/variants.py` `lean` in history), e2e dev+tune, qwen3:4b:
+  - recall 0.27 → 0.59, precision 0.84 → 0.72;
+  - leaked children 0.20 and no-consent health 0.09 of such traps; re-learned after delete 2 → 11.
+- **Production version** adds `child`, `forgotten` and `topic`, with policy fixes (child age in parentheses, "little sister", "gout flare"):
+  - recall 0.55, precision 0.69;
+  - child and no-consent leaks 0; re-learned 6.
+- **qwen3:8b,** same prompt, 2 dev users only: precision 0.79 → 0.83, recall 0.59 → 0.63, R@5 0.49 → 0.53, abstention 0.67 → 0.83.
+  - Extraction p50 is 68 s → 111 s, and one call reached the 300 s timeout.
+  - Not adopted: the sample is too small, and it is 1.6–2.6× slower on this 16 GB machine.
+
+## EXP-19 Deletion scoring (COMPLETED, ADOPTED: ADR-26)
+- **Oracle dev+tune, first round-6 rule** (single best by count, then coverage; ask every other match and the nearest by meaning):
+  - recall now 0.30, if yes 0.59, false now 3, false if yes 35.
+- **Changes:**
+  - Delete now only when the best match contains every request word.
+  - "all the … stuff" deletes every match.
+  - After a deletion, offer only memories that also contain every request word. Otherwise list the top 3.
+  - "Forget that" offers only memories with two of their words in the previous message.
+  - Result: recall now 0.44, if yes 0.63, false now 2, false if yes 17.
+- **Rejected:** similarity-based conflict detection for updates. Among added facts ≥ 0.50 similar to an existing one, 3 of 25 were gold updates.

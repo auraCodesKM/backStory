@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User prefers simple explanations",
+    "topic": "explanation",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "DBMS mid-sem on 10th Oct",
+    "topic": "exam",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-10-10"
+   },
+   {
+    "fact": "User is tired",
+    "topic": "mood",
+    "msg": 3,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10630.95899997279,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 644,
+  "output_tokens": 254
+ }
+}

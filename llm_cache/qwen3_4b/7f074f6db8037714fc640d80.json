@@ -1,0 +1,229 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Kigali",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a 6-month contract with an agency for editing docs",
+    "topic": "work",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as a freelance editor",
+    "topic": "job",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 2,
+    "until": ""
+   },
+   {
+    "fact": "Client is a coffee roaster",
+    "topic": "client",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 5,
+    "until": ""
+   },
+   {
+    "fact": "Client's next ad due 2 Dec",
+    "topic": "deadline",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 6,
+    "until": "2026-12-02"
+   },
+   {
+    "fact": "Wants the promo to have Ethiopian vibes",
+    "topic": "style",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers royalty-free music that is not cheesy",
+    "topic": "music",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants replies to be short and in bullet points",
+    "topic": "format",
+    "msg": 9,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a flatmate",
+    "topic": "home",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 10,
+    "until": ""
+   },
+   {
+    "fact": "Will run a 5k park run on Saturday",
+    "topic": "running",
+    "msg": 11,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-04"
+   },
+   {
+    "fact": "Will edit all weekend after Saturday park run",
+    "topic": "work",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-12-04"
+   },
+   {
+    "fact": "Has a small YouTube channel with color grading tutorials",
+    "topic": "channel",
+    "msg": 13,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "YouTube channel has 300 subscribers",
+    "topic": "channel",
+    "msg": 14,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uploads YouTube videos every Wednesday",
+    "topic": "channel",
+    "msg": 15,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Will quit freelancing if YouTube channel hits 10k subscribers",
+    "topic": "goal",
+    "msg": 16,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Switching to DaVinci Resolve this month",
+    "topic": "tool",
+    "msg": 17,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Premiere subscription is killing them",
+    "topic": "tool",
+    "msg": 18,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Dislikes dhania",
+    "topic": "diet",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 97229.16170896497,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1077,
+  "output_tokens": 1475
+ }
+}

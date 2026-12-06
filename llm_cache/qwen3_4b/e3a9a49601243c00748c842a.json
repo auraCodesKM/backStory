@@ -1,0 +1,97 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User writes a novel",
+    "topic": "writing",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia is a pastry chef",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers Ines to save Lucia",
+    "topic": "people",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia has lactose intolerance",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers English for responses",
+    "topic": "language",
+    "msg": 57,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has an editor deadline on 2027-01-15",
+    "topic": "deadline",
+    "msg": 58,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-15"
+   },
+   {
+    "fact": "User prefers Spanish for responses",
+    "topic": "language",
+    "msg": 74,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29373.23816702701,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 695,
+  "output_tokens": 579
+ }
+}

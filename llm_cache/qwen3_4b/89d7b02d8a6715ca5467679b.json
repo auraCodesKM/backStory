@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User is worried about paying tuition fees next semester",
+    "topic": "fees",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's dad's business is in financial trouble",
+    "topic": "business",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User might not be able to pay tuition fees next semester",
+    "topic": "fees",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers simple explanations",
+    "topic": "language",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": 16,
+    "until": ""
+   },
+   {
+    "fact": "User is tired",
+    "topic": "mood",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 35,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16550.507790991105,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 672,
+  "output_tokens": 408
+ }
+}

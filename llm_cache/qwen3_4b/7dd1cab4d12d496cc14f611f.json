@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in London",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 36,
+    "until": ""
+   },
+   {
+    "fact": "Does not drive",
+    "topic": "transport",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 37,
+    "until": ""
+   },
+   {
+    "fact": "Needs meeting places near tube stop",
+    "topic": "meeting",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 38,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11546.76187504083,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 718,
+  "output_tokens": 241
+ }
+}

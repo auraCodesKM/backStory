@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User converts 180\u00b0C to 356\u00b0F for American cooking class",
+    "topic": "temperature",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User writes bookings in a red notebook",
+    "topic": "tools",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers paper over computer for bookings",
+    "topic": "tools",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's husband Franco prefers international transfers to be avoided",
+    "topic": "money",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has high blood pressure, doctor says 150",
+    "topic": "health",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User eats saltless Umbrian bread",
+    "topic": "diet",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's daughter Chiara, 24, studies architecture in Bologna",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's daughter Chiara visits home for olive harvest first weekend of November",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User pays 900 euro monthly mortgage for barn converted to rooms",
+    "topic": "money",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User writes short English message for Americans with check-in time",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 60661.89795802347,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1173,
+  "output_tokens": 835
+ }
+}

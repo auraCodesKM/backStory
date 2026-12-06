@@ -16,9 +16,8 @@ os.environ.setdefault("MEMORY_LLM_CACHE", str(Path(__file__).parent / "llm_cache
 os.environ["MEMORY_HMAC_KEY"] = "de" * 32          # throwaway: demo database only, deleted at exit
 os.environ.pop("MEMORY_HMAC_KEY_FILE", None)
 
-from memory.extract import ingest_conversation   # noqa: E402
-from memory.forget import handle_user_turn       # noqa: E402
-from memory.store import Store, connect          # noqa: E402
+from memory.memory import handle_turn, ingest   # noqa: E402
+from memory.store import Store, connect         # noqa: E402
 
 USER = "demo"
 
@@ -36,7 +35,7 @@ def chat(conn, cid: str, date: str, script: list[tuple[str, str]]) -> None:  # n
     msgs: list[dict[str, str]] = []
     for user, reply in script:
         msgs.append({"role": "user", "content": user})
-        r = handle_user_turn(conn, USER, cid, msgs, now=date)
+        r = handle_turn(conn, USER, cid, msgs, now=date)
         print(f"  user: {user}")
         if r.retrieved:
             print(f"    memory in context ({r.memory_ms:.2f} ms): " + "; ".join(m.text for m in r.retrieved))
@@ -44,11 +43,9 @@ def chat(conn, cid: str, date: str, script: list[tuple[str, str]]) -> None:  # n
             print(f"    DELETED now: {r.deleted_ids}")
         if r.proposed_ids:
             print(f"    asks the user to confirm deleting: {r.proposed_ids}")
-        if r.suppressed_idxs:
-            print(f"    never learned from: message(s) {r.suppressed_idxs}")
         msgs.append({"role": "assistant", "content": reply})
         print(f"  assistant: {reply}")
-    res = ingest_conversation(conn, {"conversation_id": cid, "user_id": USER, "started_at": date, "messages": msgs})
+    res = ingest(conn, {"conversation_id": cid, "user_id": USER, "started_at": date, "messages": msgs})
     print("  -- conversation ended; extraction decisions:")
     for d in res.decisions:
         print(f"    {d.op:9} {d.reason:24} {d.text}")
@@ -74,15 +71,17 @@ def main() -> None:
             ("By the way, I moved to Pune last week.", "Congrats on the move! Pune has good running routes."),
         ])
 
-        print("\n3. UPDATE (the move superseded the old city; history kept, not shown to the assistant)")
+        print("\n3. UPDATE (a fact the model links to an older one supersedes it; history kept, not shown)")
         show(conn, "all rows, including superseded:", all_rows=True)
 
         print("\n4. INSPECT AND FORGET")
         chat(conn, "demo-c3", "2026-12-05", [
-            ("Any weekend trip ideas near home?", "Since you live in Pune, Lonavala is an easy day trip."),
-            ("forget that", "Should I delete this memory: 'Lives in Pune'? (yes/no)"),
+            ("Any weekend trip ideas near home?", "Since you live in Bengaluru, Nandi Hills is an easy day trip."),
+            ("forget that", "Should I delete this memory: 'Lives in Bengaluru'? (yes/no)"),
             ("yes", "Done, deleted."),
             ("please forget my half marathon", "Done."),
+            ("I don't want you keeping my dietary preferences", "Should I delete 'Is vegetarian'? (yes/no)"),
+            ("yes", "Done."),
             ("what do you remember about me?", "Here is everything I have saved."),
         ])
         show(conn, "remembered now:")

@@ -1,0 +1,85 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User trains for a half marathon in March",
+    "topic": "running",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-03-31"
+   },
+   {
+    "fact": "User runs about 15 miles a week",
+    "topic": "running",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants a weekly running plan in miles",
+    "topic": "running",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User was diagnosed with type 2 diabetes last year",
+    "topic": "health",
+    "msg": 24,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-10-03"
+   },
+   {
+    "fact": "User switches to kilometres for running",
+    "topic": "running",
+    "msg": 37,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's new watch is set to kilometres",
+    "topic": "tools",
+    "msg": 38,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25329.826417029835,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 732,
+  "output_tokens": 511
+ }
+}

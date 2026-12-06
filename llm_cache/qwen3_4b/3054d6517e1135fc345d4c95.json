@@ -1,0 +1,97 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User writes a novel",
+    "topic": "writing",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia is a pastry chef",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia has a severe peanut allergy",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers Ines to save Lucia",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 14,
+    "until": ""
+   },
+   {
+    "fact": "User's main character Lucia is lactose intolerant",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 35,
+    "until": ""
+   },
+   {
+    "fact": "User prefers English for responses",
+    "topic": "language",
+    "msg": 39,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a deadline for edits with their editor on 2027-01-15",
+    "topic": "deadline",
+    "msg": 40,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-15"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28248.747707984876,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 754,
+  "output_tokens": 590
+ }
+}

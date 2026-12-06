@@ -1,0 +1,181 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User says they love the bonsai more than their wife",
+    "topic": "family",
+    "msg": 168,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wife's name is Keiko",
+    "topic": "family",
+    "msg": 167,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a black pine bonsai for twenty years",
+    "topic": "plants",
+    "msg": 163,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Black pine needles turn yellow at the bottom",
+    "topic": "plants",
+    "msg": 164,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Waters bonsai every morning",
+    "topic": "routines",
+    "msg": 165,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Worries that watering might be too much",
+    "topic": "routines",
+    "msg": 166,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Retired pharmacist",
+    "topic": "job",
+    "msg": 159,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Worked 35 years in a small pharmacy in Namba",
+    "topic": "job",
+    "msg": 160,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studying English by talking with the assistant",
+    "topic": "studies",
+    "msg": 161,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants simple English with difficult words in Japanese brackets",
+    "topic": "language",
+    "msg": 162,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Takes amlodipine 5 mg for blood pressure",
+    "topic": "health",
+    "msg": 169,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to ask about supplements but must be careful",
+    "topic": "health",
+    "msg": 170,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Old colleague from pharmacy named Mr. Ito",
+    "topic": "people",
+    "msg": 171,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Mr. Ito is very careful",
+    "topic": "people",
+    "msg": 172,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 55685.87279203348,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 969,
+  "output_tokens": 1161
+ }
+}

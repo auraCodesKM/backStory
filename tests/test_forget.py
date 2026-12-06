@@ -1,8 +1,9 @@
 """Hot-path deletion: intent (regex) and resolution (code). The model is never asked what to delete."""
 import pytest
 
-from memory import forget, llm
-from memory.forget import detect_intent, handle_user_turn
+from memory import llm
+from memory.memory import handle_turn as handle_user_turn
+from memory.policy import intent as detect_intent
 from memory.store import Store, connect
 
 
@@ -25,11 +26,10 @@ def test_detect_intent(text, want):
     assert detect_intent(text) == want
 
 
-def _no_model(monkeypatch, related=()):
-    """Deletion is code-only; the one allowed call is the optional same-topic suggestion."""
-    def fake(system, user, schema, model, **k):
-        assert system == forget.RELATED_SYSTEM, "model asked to decide a deletion"
-        return {"memories": [{"id": i, "same_topic": True} for i in related]}, {}
+def _no_model(monkeypatch):
+    """Deletion is code-only: the reply path never calls the model."""
+    def fake(*a, **k):
+        raise AssertionError("model called on the reply path")
     monkeypatch.setattr(llm, "llm_json", fake)
 
 
@@ -41,7 +41,7 @@ def conn(tmp_path):
 
 
 def _add(s, text):
-    return s.add(text=text, category="other", valid_from="2026-10-01", source_conversation_id="c1", source_message_idx=0)
+    return s.add(text=text, valid_from="2026-10-01", source_conversation_id="c1", source_message_idx=0)
 
 
 def test_question_about_forgetting_deletes_nothing(conn, monkeypatch):
@@ -55,7 +55,7 @@ def test_question_about_forgetting_deletes_nothing(conn, monkeypatch):
 def test_forget_cannot_delete_other_users_rows(conn, monkeypatch):
     b = _add(Store(conn, "B"), "Plays in a band")
     a = _add(Store(conn, "A"), "Plays in a band")
-    _no_model(monkeypatch, related=[b])
+    _no_model(monkeypatch)
     r = handle_user_turn(conn, "A", "c2", [{"role": "user", "content": "forget the band"}], now="2026-12-05")
     assert r.deleted_ids == [a] and r.proposed_ids == [] and Store(conn, "B").get(b) is not None
     assert Store(conn, "A").is_suppressed("c2", 0)                       # request message never a source
@@ -66,8 +66,7 @@ def test_forget_that_suppresses_earlier_message(conn, monkeypatch):
     msgs = [{"role": "user", "content": "my landlord is evicting me"}, {"role": "assistant", "content": "sorry"},
             {"role": "user", "content": "actually forget that"}]
     r = handle_user_turn(conn, "A", "s01", msgs, now="2026-12-05")
-    assert r.suppressed_idxs == [0]                                       # the user message, not the assistant's
-    assert Store(conn, "A").is_suppressed("s01", 0)
+    assert Store(conn, "A").is_suppressed("s01", 0) and not Store(conn, "A").is_suppressed("s01", 1)
 
 
 def test_forget_everything(conn, monkeypatch):

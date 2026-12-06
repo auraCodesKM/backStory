@@ -1,0 +1,157 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Paris",
+    "msg": 4,
+    "about": "other",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Cousin Ibrahima (24) plays EA FC with user on Sundays",
+    "msg": 4,
+    "about": "other",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has asthma",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User trains futsal on Tuesdays and Thursdays 19h at the gymnase",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's TP (assignment) is due Friday",
+    "msg": 50,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 50,
+    "until": "2026-10-08"
+   },
+   {
+    "fact": "User's TP is counting vowels in a word",
+    "msg": 51,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to progress in English for later",
+    "msg": 52,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a Crous room in Villeurbanne",
+    "msg": 45,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Crous room size is 9m\u00b2",
+    "msg": 46,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User arrived in Lyon 3 weeks ago",
+    "msg": 44,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User studies at L1 informatique at lyon 1",
+    "msg": 43,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User works at a boulangerie on weekends",
+    "msg": 47,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's weekend work schedule is 6h-13h",
+    "msg": 48,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User survives on baguettes from work",
+    "msg": 49,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's cardio plan is 3 days a week max",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is worried about training during Ramadan",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 61227.70774998935,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1068,
+  "output_tokens": 1006
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "back problems",
+    "target_ids": [
+     17
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User has lived in the UK for 6 years",
+    "category": "other",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "uk",
+     "migration",
+     "residence"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11768.307082995307,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1225,
+  "output_tokens": 200
+ }
+}

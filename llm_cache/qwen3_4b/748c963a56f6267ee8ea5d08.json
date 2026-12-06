@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User prefers English for responses",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a deadline for edits with their editor on 2027-01-15",
+    "topic": "deadline",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-15"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9721.265458036214,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 664,
+  "output_tokens": 191
+ }
+}

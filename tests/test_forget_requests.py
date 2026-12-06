@@ -5,8 +5,9 @@ import time
 
 import pytest
 
-from memory import forget, llm
-from memory.forget import handle_user_turn, parse_request
+from memory import llm
+from memory.memory import handle_turn as handle_user_turn
+from memory.policy import parse_request
 from memory.store import Store, connect
 
 NOW = "2026-12-05"
@@ -60,7 +61,7 @@ def st(tmp_path, monkeypatch):
 
 
 def _add(s, text, n=0, **kw):
-    return s.add(text=text, category=kw.pop("category", "other"), valid_from="2026-11-01",
+    return s.add(text=text, valid_from="2026-11-01",
                  source_conversation_id=f"c{n}", source_message_idx=0, **kw)
 
 
@@ -72,7 +73,7 @@ def _turn(s, *texts, cid="c9"):
 
 
 def test_negated_request_keeps_the_memory(st):
-    veg = _add(st, "Is vegetarian", category="preference")
+    veg = _add(st, "Is vegetarian")
     r = _turn(st, "never forget that I'm vegetarian")
     assert r.deleted_ids == [] and st.get(veg)
 
@@ -85,7 +86,7 @@ def test_misreading_everything_cannot_wipe_the_store(st):
 
 
 def test_too_broad_asks_and_deletes_only_on_yes(st):
-    ids = [_add(st, f"Work fact {n} about the office", n) for n in range(forget.MAX_DIRECT + 1)]
+    ids = [_add(st, f"Work fact {n} about the office", n) for n in range(3)]
     r = _turn(st, "please forget my work stuff")
     assert r.outcome == "too_broad" and r.deleted_ids == [] and sorted(r.proposed_ids) == ids
     assert "nothing was deleted" in r.context and len(st.list()) == len(ids)
@@ -93,11 +94,11 @@ def test_too_broad_asks_and_deletes_only_on_yes(st):
 
 
 def test_request_names_the_best_match_not_every_shared_word(st):
-    """ADR-24: one shared word ("live") is weaker evidence than two ("parents", "live")."""
+    """ADR-24: one shared word ("live") is weaker evidence than two ("parents", "live"); round 6: a memory that does
+    not contain every word of the request is not even offered."""
     home, parents = _add(st, "Would love to live by the sea"), _add(st, "Parents live in York", 1)
     r = _turn(st, "can u also delete where my parents live")
-    assert r.deleted_ids == [parents] and r.proposed_ids == [home] and st.get(home)
-    assert _turn(st, "can u also delete where my parents live", "no").deleted_ids == [] and st.get(home)
+    assert r.deleted_ids == [parents] and r.proposed_ids == [] and st.get(home)   # "parents" not in it: not offered
 
 
 def test_object_ends_at_please(st):
@@ -120,12 +121,12 @@ def test_nothing_matched_asks(st):
 def test_forget_that_blocks_the_message_and_only_asks_about_saved_memories(st):
     leeds = _add(st, "Lives in Leeds")
     r = _turn(st, "I live in Leeds now", "actually forget that")
-    assert r.suppressed_idxs == [0] and r.deleted_ids == [] and r.proposed_ids == [leeds] and st.get(leeds)
+    assert st.is_suppressed("c9", 0) and r.deleted_ids == [] and r.proposed_ids == [leeds] and st.get(leeds)
 
 
 def test_forget_that_after_a_reply_offers_the_memory_the_reply_used(st):
     """The take-home case: the assistant uses a memory, the user says "forget that"; asked, deleted on yes."""
-    pune, other = _add(st, "Lives in Pune", tags=["home", "city"]), _add(st, "Plays chess", 1)
+    pune, other = _add(st, "Lives in Pune", topic="home city"), _add(st, "Plays chess", 1)
     msgs = [{"role": "user", "content": "any weekend plans near home?"},
             {"role": "assistant", "content": "Since you live in Pune, try a day trip to Lonavala."},
             {"role": "user", "content": "forget that"}]
@@ -149,18 +150,28 @@ def test_deletion_with_model_offline_is_within_budget(tmp_path, monkeypatch):
     wall_ms = (time.perf_counter() - t0) * 1000
     assert r.deleted_ids == [band] and s.get(band) is None and band not in {m.id for m in s.retrieve("band", NOW)}
     assert wall_ms < 300 and r.memory_ms < 300
-    assert forget.suggest_related(s.conn, "u", "c9", "please forget my band", r.deleted) == []   # offline: none
 
 
-def test_suggestion_cannot_reverse_or_override(st, monkeypatch):
-    band, gig = _add(st, "Plays bass in a band"), _add(st, "Has a gig on Saturday", 1)
-    r = _turn(st, "forget my band")
-    monkeypatch.setattr(llm, "llm_json", lambda *a, **k: (
-        {"memories": [{"id": band, "same_topic": True}, {"id": gig, "same_topic": True}]}, {}))
-    assert forget.suggest_related(st.conn, "u", "c9", "forget my band", r.deleted) == [gig]   # deleted id ignored
-    assert st.get(band) is None
-    st.propose_deletion([gig], "c9", asked=True)          # a question already pending is never replaced
-    assert forget.suggest_related(st.conn, "u", "c9", "forget my band", r.deleted) == []
+def test_yes_in_another_conversation_deletes_nothing(st):
+    gig = _add(st, "Has a gig on Saturday")
+    st.propose_deletion([gig], "c9")
+    assert _turn(st, "yes", cid="c10").deleted_ids == [] and st.get(gig)   # the question belonged to c9
+    assert _turn(st, "yes", cid="c9").deleted_ids == []                      # and was consumed
+
+
+def test_the_four_required_phrasings(st):
+    """Realistic requests: two name a stored fact, two only describe it (asked about, deleted on yes)."""
+    home, job = _add(st, "Lives in Pune", 0, topic="home"), _add(st, "Works as a nurse at City Hospital", 1, topic="job")
+    veg, run = _add(st, "Is vegetarian", 2, topic="diet"), _add(st, "Runs 30 km a week", 3, topic="running")
+    assert _turn(st, "Don't remember where I live.").deleted_ids == [home]
+    assert _turn(st, "Remove the information about my previous job.", cid="c2").deleted_ids == [job]
+    assert _turn(st, "I don't want you keeping my dietary preferences.", cid="c3").deleted_ids == [veg]
+    msgs = [{"role": "user", "content": "I run 30 km a week"}, {"role": "assistant", "content": "nice"},
+            {"role": "user", "content": "Forget that."}]
+    r = handle_user_turn(st.conn, "u", "c4", msgs, now=NOW)
+    assert r.proposed_ids == [run] and st.get(run)
+    assert handle_user_turn(st.conn, "u", "c4", msgs + [{"role": "assistant", "content": "delete it?"},
+                                                         {"role": "user", "content": "yes"}], now=NOW).deleted_ids == [run]
 
 
 def test_repeated_and_concurrent_forget_are_idempotent(tmp_path, monkeypatch):
@@ -185,9 +196,9 @@ def test_repeated_and_concurrent_forget_are_idempotent(tmp_path, monkeypatch):
 
 def test_answer_plus_new_request_does_both_and_pronoun_answer_never_wipes(st):
     band, gig, pod = _add(st, "Plays bass in a band"), _add(st, "Has a gig on Saturday", 1), _add(st, "Hosts a podcast", 2)
-    st.propose_deletion([gig], "c9", asked=True)
+    st.propose_deletion([gig], "c9")
     r = _turn(st, "forget my band", "no, forget my podcast instead")
     assert r.deleted_ids == [pod] and st.get(gig) and st.get(band) and "kept" in r.context
-    st.propose_deletion([gig], "c9", asked=True)
+    st.propose_deletion([gig], "c9")
     r = _turn(st, "forget my band", "yes, delete all of it")
     assert r.deleted_ids == [gig] and st.get(band)                   # the proposal only, not the whole store

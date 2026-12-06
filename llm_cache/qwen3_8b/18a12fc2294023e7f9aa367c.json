@@ -1,0 +1,238 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Amman",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 25,
+    "until": ""
+   },
+   {
+    "fact": "Retired civil engineer",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 26,
+    "until": ""
+   },
+   {
+    "fact": "Wife named Huda",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 27,
+    "until": ""
+   },
+   {
+    "fact": "Wife cooks very well",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 28,
+    "until": ""
+   },
+   {
+    "fact": "Wife uses a lot of sugar in sweets",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 29,
+    "until": ""
+   },
+   {
+    "fact": "Wife does not walk much",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 30,
+    "until": ""
+   },
+   {
+    "fact": "Plays backgammon every Thursday afternoon",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 31,
+    "until": ""
+   },
+   {
+    "fact": "Plays backgammon at a caf\u00e9 near Rainbow Street",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 32,
+    "until": ""
+   },
+   {
+    "fact": "Has played backgammon for fifty years",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 33,
+    "until": ""
+   },
+   {
+    "fact": "Believes strategy games keep the mind sharp",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 34,
+    "until": ""
+   },
+   {
+    "fact": "Prefers short sentences in answers",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": true,
+    "replaces": 35,
+    "until": ""
+   },
+   {
+    "fact": "Eyes get tired reading long text on small screen",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 36,
+    "until": ""
+   },
+   {
+    "fact": "Going to Toronto to visit Omar from 15 December to 20 January",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "First time in Canada",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-20"
+   },
+   {
+    "fact": "Wife will not come, she prefers to stay here with their daughter Rania",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Rania is a pharmacist",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Rania will take care of their mother",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Taking metformin on a long flight with an 8-hour time difference",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to buy gifts for grandchildren",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Grandson Sami likes football",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Granddaughter Lina likes drawing",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Budget for gifts is around 100 dinars",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "If the visa does not come in time, will send gifts with neighbour's son who studies in Toronto",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Thanked the assistant for being patient",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Called the assistant more patient than old site manager",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 145637.16066704364,
+  "model": "qwen3:8b",
+  "cached": false,
+  "input_tokens": 1018,
+  "output_tokens": 1541
+ }
+}

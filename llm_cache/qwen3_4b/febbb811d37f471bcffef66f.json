@@ -1,0 +1,94 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Has high blood pressure with reading 150/95",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Takes amlodipine every morning",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Eats fish daily, including dried fish and rice",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Eats bulad 2\u20133 times a week",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has gout flare-up this week",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Foot pain due to gout",
+    "msg": 4,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Plans to bring banca to Cebu City on 2026-11-18 for engine installation at Mang Rudy's shop in Pasil",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-18"
+   },
+   {
+    "fact": "Ferry from Santa Fe at 5am on 2026-11-18",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-18"
+   },
+   {
+    "fact": "Compadre boy is often drunk at the port",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34680.97541696625,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1090,
+  "output_tokens": 614
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Exam on 2026-11-14",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-14"
+   },
+   {
+    "fact": "Studies 1.5 hours on working days",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Studies 4 hours on off days",
+    "msg": 0,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as ICU nurse doing night shifts, 7pm to 7am, 4 nights a week",
+    "msg": 2,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 2,
+    "until": ""
+   },
+   {
+    "fact": "Does not eat red meat",
+    "msg": 3,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 3,
+    "until": ""
+   },
+   {
+    "fact": "Eats fish and chicken",
+    "msg": 3,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 4,
+    "until": ""
+   },
+   {
+    "fact": "Has hypothyroidism and takes thyroxine every morning on empty stomach",
+    "msg": 5,
+    "about": "user",
+    "sensitive": "health",
+    "standing": false,
+    "replaces": 5,
+    "until": ""
+   },
+   {
+    "fact": "Prefers bullet points for reading",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 6,
+    "until": ""
+   },
+   {
+    "fact": "Reads on breaks only, long paragraphs are not manageable",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": 7,
+    "until": ""
+   },
+   {
+    "fact": "Sends 1500 dirhams home every month to parents in Kottayam",
+    "msg": 6,
+    "about": "user",
+    "sensitive": "money",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to stay in UK after failing first CBT exam",
+    "msg": 8,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Attends mass on Friday morning after shift",
+    "msg": 10,
+    "about": "user",
+    "sensitive": "none",
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 42391.277500020806,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 990,
+  "output_tokens": 767
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "User went vegan last month",
+    "topic": "diet",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-10-27"
+   },
+   {
+    "fact": "User prefers English for responses",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User prefers Spanish for responses",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": 39,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14050.881666946225,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 739,
+  "output_tokens": 252
+ }
+}
