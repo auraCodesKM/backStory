@@ -553,7 +553,7 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("e2e", "oracle"):
         p = sub.add_parser(name)
-        p.add_argument("--split", required=True, choices=["dev", "tune", "devtune", "heldout"])
+        p.add_argument("--split", required=True, choices=["dev", "tune", "devtune", "heldout", "heldout2"])
         p.add_argument("--out", required=True)
         p.add_argument("--model", default=llm.DEFAULT_MODEL)
         p.add_argument("--prompt", default="v2")

@@ -31,6 +31,16 @@
    "p14",
    "p18",
    "p20"
+  ],
+  "heldout2": [
+   "p25",
+   "p26",
+   "p27",
+   "p28",
+   "p29",
+   "p30",
+   "p31",
+   "p32"
   ]
  },
  "authors": {
@@ -40,7 +50,9 @@
    "p03",
    "p04",
    "p05",
-   "p06"
+   "p06",
+   "p25",
+   "p26"
   ],
   "author-b": [
    "p07",
@@ -48,7 +60,9 @@
    "p09",
    "p10",
    "p11",
-   "p12"
+   "p12",
+   "p27",
+   "p28"
   ],
   "author-c": [
    "p13",
@@ -56,7 +70,9 @@
    "p15",
    "p16",
    "p17",
-   "p18"
+   "p18",
+   "p29",
+   "p30"
   ],
   "author-d": [
    "p19",
@@ -64,7 +80,10 @@
    "p21",
    "p22",
    "p23",
-   "p24"
+   "p24",
+   "p31",
+   "p32"
   ]
- }
+ },
+ "_doc_heldout2": "2026-12-06: fresh held-out for round 6, registered before any p25-p32 file existed. The round-5 held-out (p01..p20 held-out ids) was used once and is not used for tuning or as round-6 test data."
 }
