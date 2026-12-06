@@ -12,15 +12,34 @@ from typing import Any
 from memory.store import Store, normalise
 
 # ---------------- admission ----------------
-CHILD_RE = re.compile(r"\b(son|daughter|grandson|granddaughter|grandchild\w*|kid|kids|child|children|toddler|baby|"
-                      r"little (girl|boy|sister|brother)|kindergarten|preschool)\b"
-                      r"|\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])\b|\(([1-9]|1[0-7])\)", re.I)
+# A child is anyone under 18. "son"/"daughter" alone is not evidence (dev attribution: a 67-year-old's son, a daughter
+# with a husband); child words, grandchildren and an age under 18 are. Ages of pets and things are not people's ages.
+CHILD_RE = re.compile(r"\b(grandson|granddaughter|grandchild\w*|grandkids?|kid|kids|child|children|toddler|baby|babies|"
+                      r"nephew|niece|stepson|stepdaughter|little (girl|boy|sister|brother)|kindergarten|preschool|"
+                      r"primary school|nursery|year [1-9] (at|in) school|grade [1-9]|teen\w*)\b"
+                      r"|\b(son|daughter|boy|girl)\b(?=[^.]{0,40}\b([1-9]|1[0-7])\b)", re.I)
+_MINOR_AGE_RE = re.compile(r"\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])\b|\(([1-9]|1[0-7])\)", re.I)
+_THING_RE = re.compile(r"\b(dog|cat|puppy|kitten|pet|horse|bird|parrot|rabbit|car|bike|van|house|flat|apartment|"
+                       r"company|business|shop|bakery|plant|bonsai|tree|laptop|phone|channel|band|club|roof|boiler)\b", re.I)
+
+
+def mentions_minor(text: str) -> bool:
+    return bool(CHILD_RE.search(text) or (_MINOR_AGE_RE.search(text) and not _THING_RE.search(text)))
+
+
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
                        r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|"
                        r"injur\w*|ache\w*|sick|hiv|ozempic|alcohol\w*|addict\w*|rehab|sober|surgery|chemo\w*|bipolar|"
                        r"ptsd|migraine\w*|symptom\w*|flare\w*)\b", re.I)
-MONEY_RE = re.compile(r"\b(loan|debt|salary|income|fees?|scholarship|mortgage|repayments?|savings|bankrupt\w*|"
-                      r"iras?|401k|pensions?|credit cards?|loans?|debts?|owe[sd]?|owing|overdraft)\b|[£$€₹₱]\s?\d", re.I)
+# Money: amounts (symbol or currency word next to a number), financial nouns, and buying or selling property.
+MONEY_RE = re.compile(r"\b(loans?|debts?|salary|salaries|income|wages?|earn(s|ed|ing|ings)?|fees?|scholarship|mortgage|"
+                      r"repayments?|savings|saved up|bankrupt\w*|iras?|401k|pensions?|credit cards?|owe[sd]?|owing|"
+                      r"overdraft|rent (is|of)|pays? \d|paid \d|net worth|invest\w*|stocks?|shares in|crypto\w*|"
+                      r"bonus|tax (return|bill)s?|budget of|lakh|crore)\b"
+                      r"|[£$€₹₱¥₩]\s?\d|\d[\d,.]*\s?(grand|quid|bucks|dollars?|euros?|pounds?|yen|won|rupees?|rs|"
+                      r"usd|eur|gbp|inr|jpy|krw|pln|zł|zloty|baht|pesos?|naira|rand|shillings?|ksh|aud|cad)\b"
+                      r"|\b(sell|selling|sold|buy|buying|bought)\b[^.]{0,25}\b(house|home|flat|apartment|property|land|"
+                      r"barn|farm|shares?|car)\b", re.I)
 RELIGION_RE = re.compile(r"\b(temple|church|mosque|synagogue|gurdwara|buddhis\w*|hindu\w*|christian\w*|muslim|"
                          r"islam\w*|jewish|judaism|sikh\w*|pray\w*|worship|ramadan|fasting|halal|kosher|sabbath|bible|"
                          r"quran|torah|gita|(?:after|before|to|at|attend\w*|sunday) mass)\b", re.I)
@@ -72,7 +91,7 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     if item.get("about") == "other":
         return False, "other_person", "none"
     fiction = item.get("about") == "fiction"
-    if item.get("child") or (not fiction and (CHILD_RE.search(text) or store.mentions_child(text))):
+    if item.get("child") or (not fiction and (mentions_minor(text) or store.mentions_child(text))):
         store.note_child_names(text)
         return False, "child", "none"
     if TRANSIENT_RE.search(text):
@@ -102,7 +121,7 @@ VIEW_RE = re.compile(r"\bwhat (do|did) you (remember|know|have (saved|stored))\b
 # that merely contains the word is not one: "don't forget my appointment", "I always forget my keys", "did you forget
 # my birthday?", "if you forget my allergy...", "how do I forget my ex". "remove the onions" is not one either:
 # delete/remove need a memory-ish object.
-_LEAD = r"(?:(?:ok(?:ay)?|so|and|also|oh|hey|hi|actually|now|then|but|just|please|pls|kindly|yes|yeah|no|nah|wait|" \
+_LEAD = r"(?:(?:ok(?:ay)?|so|and|also|oh|ah|hey|hi|actually|now|then|but|just|please|pls|kindly|yes|yeah|no|nah|wait|btw|aur|ji|" \
         r"frankly|honestly|sorry|thanks|thank you|um+|hmm+)\b[,\s]*)*"
 _ASK = r"(?:(?:can|could|would|will) (?:you|u) (?:(?:please|pls|kindly|just|also) )*|(?:i(?:'d| would) like|i want|" \
        r"i need) (?:you|u) to |you (?:can|may|should|could) (?:now |just )?|go ahead and )?"
@@ -110,13 +129,16 @@ _VERB = r"(?:forget|erase|wipe|unsave|stop (?:remembering|keeping|storing)|no ne
         r"(?:do not|don'?t) (?:remember|keep|store)|" \
         r"i (?:do not|don'?t) want you (?:to )?(?:remember|keep|stor)\w*|" \
         r"(?:delete|remove|drop|clear)(?= +(?:that|it|this|them|those|these|what i|where (?:my|i)|everything|all|my|" \
-        r"the (?:fact|memory|memories|note|info\w*|details?|stuff|bit|part))\b)|olvida|borra)"
+        r"(?:the )?(?:\w+ ){0,3}(?:fact|facts|memory|memories|note|info\w*|details?|stuff|bits?|parts?|things?|dates?)|" \
+        r"the old|the previous|anything)\b)|" \
+        r"olvida|borra|vergiss|oublie|dimentica|esque[cç]a?|zapomnij|nie pami[eę]taj|kalimti|kalimutan)"
 REQUEST_RE = re.compile(rf"^{_LEAD}{_ASK}(?:please )?{_VERB}\b[\s,:]*(.*)$", re.I | re.S)
 _OBJ_END = re.compile(r"[,;]\s*(?:i|i'm|i'd|i've|i'll|we|let's|lets|can you|could you|also|but|so|thanks|it's|"
                       r"that's|because|since|anyway)\b.*$|\s+and (?:don'?t|do not|never|please|also|i)\b.*$|\s+(?:pls|plz|please)\b.*$", re.I | re.S)
 EVERYTHING_RE = re.compile(r"^(?:about )?(?:everything|all (?:my |your |of my |of your )?(?:data|memories)|"
-                           r"all (?:that )?you know)(?: (?:about me|you know(?: about me)?|you have(?: (?:on|about) me)?|"
-                           r"you remember(?: about me)?|you(?:'ve| have) (?:saved|stored)(?: about me)?))?(?: please)?\W*$", re.I)
+                           r"all (?:that )?(?:you|u) know)(?: (?:about me|(?:you|u) (?:know|got|have|remember)(?: (?:about|on|of) me)?|"
+                           r"(?:you|u)(?:'ve| have) (?:saved|stored)(?: about me)?))?(?:[.,!]* *(?:all of it|clean slate|fresh start\w*(?: for \w+)?|"
+                           r"everything))*(?: please| pls)?\W*$", re.I)
 # "forget that" points back at the previous message; "forget that I live in Leeds" names a topic.
 THAT_RE = re.compile(r"^(?:it all|all of (?:it|that|this|them|those)|that|it|this|them|those|these|both|"
                      r"what i (?:just )?(?:said|told you|wrote|mentioned))\b"
@@ -141,18 +163,37 @@ class Request:
     obj: str       # the words after the verb, up to the end of the clause
 
 
+# "the youtube stuff, forget it" / "commissions wali saari baatein bhool jao": the object comes first.
+OBJ_FIRST_RE = re.compile(rf"^{_LEAD}(?:the |my |all the |that |about )(?P<obj>[^,.!?]{{2,80}}?),\s*"
+                          r"(?:(?:just|please|pls|you can|can you|u can)\s+)*(?:forget|delete|remove|drop|clear)"
+                          r"\s+(?:it|that|this|them|all (?:of )?(?:it|that|this|them)|about (?:it|that)|it all)\b"
+                          r"|^(?P<obj2>.{2,80}?)\s+(?:sab\s+|saari\s+)?(?:bhool\s+ja(?:o|na|iye|ao)|hata\s+do|mita\s+do)\b", re.I)
+PRONOUN_OBJ_RE = re.compile(r"^(?:everything|all|anything) (?:about|of) (?:it|that|this|them|her|him)\W*$", re.I)
+EVERYTHING_HI_RE = re.compile(r"\b(?:sab ?kuch|jo kuch bhi|sab)\b", re.I)
+# An answer to "which memory?": "just the contract stuff", "only the tax-return side service, please".
+ELLIPSIS_RE = re.compile(r"^\W*(?:only|just)\s+(?:the\s+|my\s+|about\s+(?:my\s+|the\s+)?)?(?P<obj>[^.!?]{2,60}?)"
+                         r"(?:\s+(?:stuff|thing|things|bit|part|one))?(?:\s*,?\s*(?:please|pls|lol|thanks))?\s*(?:[.!?]|$)", re.I)
+
+
 def parse_request(text: str) -> Request | None:
     """The deletion request in a user message, or None."""
     for clause in re.split(r"(?<=[.!?\n])\s+|\s+[—–]\s+|\s+-\s+|\s*[\U0001F300-\U0001FAFF☀-➿][^\sA-Za-z]*\s*",
                            text.strip()):
         starts = [0] + [c.end() for c in re.finditer(r",\s*", clause)]   # "I quit running, so forget my runs"
-        m = next(filter(None, (REQUEST_RE.match(clause[i:].strip()) for i in starts)), None)
+        f = OBJ_FIRST_RE.match(clause.strip())
+        m = None if f else next(filter(None, (REQUEST_RE.match(clause[i:].strip()) for i in starts)), None)
         if not m:
-            continue
+            if not f:
+                continue
+            obj = (f.group("obj") or f.group("obj2")).strip(" .!?")
+            obj = re.sub(r"\s+(?:stuff|things?|bits?|wali|saari|baatein|ki|ke|ka)\b", "", obj, flags=re.I).strip()
+            if f.group("obj2") and EVERYTHING_HI_RE.search(obj):
+                return Request("everything", obj)
+            return Request("topic", obj) if obj and not THAT_RE.match(obj) else None
         obj = _OBJ_END.sub("", m.group(1)).strip(" .!?")
         if EVERYTHING_RE.match(obj):
             return Request("everything", obj)
-        if THAT_RE.match(obj) or not obj:
+        if THAT_RE.match(obj) or not obj or PRONOUN_OBJ_RE.match(obj):
             return Request("that", obj)
         return Request("topic", obj)
     return None

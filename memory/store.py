@@ -302,7 +302,10 @@ class Store:
         return {_hmac(self.key, s)[:12] for s in stems(text)}
 
     def note_child_names(self, text: str) -> None:
-        names = [w for w in re.findall(r"\b[A-Z][a-z]{2,}\b", text)[1:] if w.lower() not in _NOT_NAMES]
+        """Remember (keyed hashes of) the names of children in a rejected fact, so later facts naming them are rejected
+        too. Only a name next to a child word or a minor's age counts: not every capitalised word (a city once
+        became a 'child name' and blocked every fact mentioning it)."""
+        names = [w for w in _CHILD_NAME_RE.findall(text) for w in w if w and w.lower() not in _NOT_NAMES]
         with self.transaction():
             self.conn.executemany("INSERT OR IGNORE INTO child_names VALUES (?,?)",
                                   [(self.user_id, _hmac(self.key, n)) for n in names])
@@ -383,6 +386,9 @@ class Store:
         return [by_id[i] for i in always + top]
 
 
+_CHILD_NAME_RE = re.compile(r"\b(?i:son|daughter|grandson|granddaughter|grandchild|kid|child|nephew|niece|boy|girl|baby|"
+                            r"toddler|stepson|stepdaughter|sister|brother)\s+([A-Z][a-z]{2,})"
+                            r"|\b([A-Z][a-z]{2,})\s*(?:\(|,\s*|\s+is\s+|\s+aged\s+)(?:[1-9]|1[0-7])\b")
 _NOT_NAMES = set("""monday tuesday wednesday thursday friday saturday sunday january february march april may june
 july august september october november december user""".split())
 

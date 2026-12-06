@@ -14,9 +14,11 @@ from datetime import date
 from typing import Any
 
 from memory import extract, llm
-from memory.policy import (CONFIRM_RE, DATED_RE, DENY_RE, GENERIC, TOPIC_RE, Request, admit, intent, parse_request)
+from memory.policy import (CONFIRM_RE, DATED_RE, DENY_RE, ELLIPSIS_RE, GENERIC, TOPIC_RE, Request, admit, intent,
+                           parse_request)
 from memory.store import Memory, Store, Suppressed, embed, format_context, stem, stems
 
+OLD_RE = re.compile(r"\b(previous|old|former|ex|past|earlier|before)\b", re.I)
 ALL_RE = re.compile(r"^(?:all|everything|anything)\b", re.I)   # "forget all the band stuff": the user's own scope
 ASK_SIMILARITY = 0.40   # a memory that shares no word with the request but is this close in meaning is asked about
 REPLACE_SIMILARITY = 0.50
@@ -51,18 +53,35 @@ def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
     return n, n / max(len(stems(m.text)), 1)
 
 
+def _names(text: str) -> set[str]:
+    """Capitalised words after the first: people, places, products."""
+    return {stem(w.lower()) for w in re.findall(r"\b[A-Z][\w'-]+", text)[1:]}
+
+
 def _mentions(message: str, m: Memory) -> bool:
-    """The message states this memory: at least two of its content words, or all of a shorter one."""
+    """The message states this memory: two of its content words, all of a shorter one, or a name in it."""
     have = _want(m.text)
-    n = _shared(have, _want(message))
-    return n >= 2 or (n >= 1 and n == len(have))
+    said = _want(message)
+    n = _shared(have, said)
+    return n >= 2 or (n >= 1 and n == len(have)) or bool(_names(m.text) & said)
 
 
-def _covers(m: Memory, req: str, want: set[str]) -> bool:
-    """Every content word of the request is in the memory (a category word counts for its category)."""
+def _covers(m: Memory, req: str, want: set[str], topic: bool = True) -> bool:
+    """Every content word of the request is in the memory, or its topic label (a category word counts for its
+    category)."""
     if m.sensitivity in TOPIC_RE:
         want = want - {stem(w.lower()) for w in TOPIC_RE[m.sensitivity].findall(req)}
-    return _shared(want, stems(m.text + " " + m.topic)) == len(want)
+    return _shared(want, stems(m.text + " " + m.topic * topic)) == len(want)
+
+
+def _chains(ms: list[Memory], every: list[Memory]) -> set[int]:
+    """The supersession chains (by their oldest id) these memories belong to."""
+    parent = {m.id: m.supersedes_id for m in every}
+    def root(i: int) -> int:
+        while parent.get(i):
+            i = parent[i]
+        return i
+    return {root(m.id) for m in ms}
 
 
 @dataclass
@@ -93,9 +112,10 @@ def forget(store: Store, conversation_id: str, messages: list[dict[str, str]], r
     elif req.kind == "that":
         d.outcome = "that"
         mems = store.list()
+        said = messages[-1]["content"] + " " + (earlier[-1][1] if earlier else "")   # "X is over, forget everything about it"
         if earlier:
             block = [earlier[-1][0]]
-            d.ask = [m for m in mems if _mentions(earlier[-1][1], m)]
+        d.ask = [m for m in mems if _mentions(said, m)][:MAX_ASK]
         if len(messages) > 2 and messages[-2]["role"] == "assistant":   # "Since you live in Pune..." -> that
             used = store.retrieve(messages[-3]["content"], now)
             d.ask += [m for m in used if _mentions(messages[-2]["content"], m) and m not in d.ask]
@@ -105,11 +125,20 @@ def forget(store: Store, conversation_id: str, messages: list[dict[str, str]], r
         scored = [(s, m) for m in mems if (s := _score(m, req.obj, want))[0] > 0]
         best = [m for s, m in scored if s == max(s for s, _ in scored)]
         block = [i for i, c in earlier if _shared(_want(c), want)]
+        named = [m for _, m in scored if _covers(m, req.obj, want, topic=False)]   # every request word in the text
+        old = [m for _, m in scored if m.status == "superseded" and _covers(m, req.obj, want)]
+        if OLD_RE.search(req.obj) and old:
+            named = old                        # "my previous job": the replaced value, not the current one
+        elif OLD_RE.search(req.obj) or not named:
+            named = best if len(best) == 1 and _covers(best[0], req.obj, want) else []   # the single clearest match
         if scored and ALL_RE.match(req.obj):
             d.outcome, d.deleted_ids = "deleted", store.delete([m.id for _, m in scored])
-        elif len(best) == 1 and _covers(best[0], req.obj, want):
-            d.outcome, d.deleted_ids = "deleted", store.delete([best[0].id])
-            d.ask = [m for _, m in scored if store.get(m.id) and _covers(m, req.obj, want)]
+        elif named and (len(want) >= 2 or len(_chains(named, mems)) == 1):
+            # What the user named: every memory containing every word of a specific request, or one fact and its
+            # older versions ("where I live" -> the new and the old city). One common word naming unrelated
+            # memories ("where I work": "Work is stressful", "Pomodoro did not work") is asked about instead.
+            d.outcome, d.deleted_ids = "deleted", store.delete([m.id for m in named])
+            d.ask = [m for _, m in scored if store.get(m.id) and _covers(m, req.obj, want)][:MAX_ASK]
         elif scored:
             d.outcome, d.ask = "too_broad", [m for _, m in sorted(scored, key=lambda x: x[0], reverse=True)][:MAX_ASK]
         else:
@@ -152,6 +181,9 @@ def handle_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, me
     store, text, res, notes = Store(conn, user_id), messages[-1]["content"], TurnResult(), []
     pending = store.take_pending(conversation_id)
     req = parse_request(text)
+    asked_before = pending or any(parse_request(m["content"]) for m in messages[-3:-2] if m["role"] == "user")
+    if req is None and asked_before and (e := ELLIPSIS_RE.match(text)):
+        req = Request("topic", e.group("obj"))     # "just the contract stuff" answers "which memory?"
     if pending:   # the previous reply asked about these; anything but yes keeps them
         if CONFIRM_RE.search(text):
             res.deleted_ids = store.delete(pending)
