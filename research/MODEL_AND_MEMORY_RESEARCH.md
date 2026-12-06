@@ -135,6 +135,35 @@ D (changes as events) is folded into E: `change` = new / update / ended, plus `r
 
 ## 6. Retrieval experiments (gold memories)
 
+**Setup** (`eval/r7/retrieval.py`):
+- dev7: 23 users, 351 queries (70 of them should inject nothing).
+- Gold memories at each query's point in time, with deletions and supersession applied, and every other user's memories in the same database.
+- Injected = standing instructions + the method's top k.
+- Scored by the corpus evaluator (`score_query`). R@1 is low for every method because standing instructions are placed first.
+
+**Best R@5 per method at matched abstention:**
+
+| Method | k | Threshold | R@5 | R@3 | MRR | Abstention | Irrelevant share | Must-not |
+|---|---|---|---|---|---|---|---|---|
+| BM25 | 3 | — | 0.499 | 0.430 | 0.321 | **0.857** | 0.151 | 0.013 |
+| Round 6: BM25 ⊕ static, ≥ 0.25 | 3 | — | 0.584 | 0.488 | 0.357 | 0.729 | 0.195 | 0.013 |
+| BM25 ⊕ all-minilm (gated) | 5 | ≥ 0.372 | 0.549 | 0.474 | 0.342 | 0.871 | 0.168 | 0.013 |
+| BM25 ⊕ nomic-embed-text | 5 | ≥ 0.582 | 0.551 | 0.476 | 0.347 | 0.857 | 0.185 | 0.013 |
+| BM25 ⊕ qwen3-embedding:0.6b (gated) | 5 | ≥ 0.363 | **0.686** | 0.564 | 0.406 | 0.786 | 0.252 | 0.025 |
+| **BM25 ⊕ qwen3-embedding:0.6b (gated), adopted** | 3 | ≥ 0.399 | 0.623 | 0.523 | 0.375 | 0.814 | **0.168** | 0.025 |
+| Same, with write-time keys | 5 | ≥ 0.487 | 0.607 | 0.504 | 0.371 | 0.800 | 0.204 | 0.000 |
+
+- **Calibration across users:** thresholds are global percentiles of query–memory similarity over all dev7 users, not per user. The standard deviation of per-user R@5 for the adopted method is 0.13, vs 0.127 for round 6.
+- **Latency:**
+  - Static vectors: about 0.01 ms per query.
+  - qwen3-embedding:0.6b: 15 ms p50, 21 ms p95 idle; 59 / 80 ms while an extraction call runs on the same machine.
+  - Cold load: about 1 s.
+- **Storage:** 2 KB per memory as float16 (1,024 dimensions), plus the 1 KB static vector. 6 MB at 3,000 memories in the end-to-end benchmark.
+- **Negative results:**
+  - EmbeddingGemma fails to load in Ollama 0.40.21.
+  - Write-time keys trade abstention for recall (EXP-22).
+  - No reranker was tested: Ollama serves none. The main loss here is abstention, which reordering does not fix.
+
 ## References
 1. Qwen3-4B-Instruct-2507 model card. https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
 2. Qwen3.5-4B model card. https://huggingface.co/Qwen/Qwen3.5-4B ; summary of the small-model release: https://rits.shanghai.nyu.edu/ai/qwen-3-5-small-models-9b-parameters-that-beat-120b/
