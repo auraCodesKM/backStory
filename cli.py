@@ -232,7 +232,7 @@ def cmd_eval(a) -> None:  # noqa: ANN001
     """Run (or score) the end-to-end evaluation on labelled users and print the headline metrics with 95% CIs."""
     from eval.corpus import corpus, evaluate
     if a.replay:
-        os.environ.setdefault("MEMORY_LLM_CACHE", str(ROOT / "llm_cache"))
+        use_replay_cache()
     users = corpus.load(a.split)
     if a.run:
         run = json.loads(Path(a.run).read_text(encoding="utf-8"))
@@ -244,6 +244,11 @@ def cmd_eval(a) -> None:  # noqa: ANN001
         run.update({"split": a.split, "seconds": round(time.time() - t)})
         if a.out:
             Path(a.out).write_text(json.dumps(run), encoding="utf-8")
+    n, cached, errors = run_health(run)
+    print(f"  conversations: {n}; replayed from llm_cache/: {cached}; run live: {n - cached - errors}; failed: {errors}")
+    if errors:
+        print(f"error: {errors} conversation(s) could not be processed (model unreachable or not in the replay cache); "
+              "metrics below are not valid", file=sys.stderr)
     _, s = evaluate.score(run, users)
     m, ci = s["metrics"], s["ci95"]
     p, r = m.get("extraction_precision"), m.get("extraction_recall")
@@ -262,6 +267,21 @@ def cmd_eval(a) -> None:  # noqa: ANN001
         print(f"  {'extraction F1 (from P and R)':52} {round(2 * p * r / (p + r), 4)!s:>7}")
     for name, k in rows[2:]:
         print(f"  {name:52} {m.get(k)!s:>7}  {ci.get(k, '')}")
+    if errors:
+        sys.exit(1)
+
+
+def use_replay_cache() -> None:
+    """Point the model client at the recorded outputs. memory.llm reads MEMORY_LLM_CACHE once, at import, and this
+    module has already imported it, so setting the variable here would be too late."""
+    from memory import llm
+    llm.CACHE_DIR = Path(os.environ.get("MEMORY_LLM_CACHE") or ROOT / "llm_cache")
+
+
+def run_health(run: dict) -> tuple[int, int, int]:
+    """(conversations, replayed from cache, failed) for an end-to-end run."""
+    cs = [c for u in run["users"].values() for c in u["convs"]]
+    return len(cs), sum(bool(c.get("cached")) and not c.get("error") for c in cs), sum(bool(c.get("error")) for c in cs)
 
 
 def cmd_bench(a) -> None:  # noqa: ANN001

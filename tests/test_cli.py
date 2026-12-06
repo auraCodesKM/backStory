@@ -41,3 +41,16 @@ def test_temporary_store_without_a_key_keeps_nothing(monkeypatch, capsys):
     monkeypatch.setattr(sys, "argv", ["cli.py", "list", "alice"])
     cli.main()
     assert "alice: 0 memories" in capsys.readouterr().out
+
+def test_replay_points_the_already_imported_model_client_at_the_recorded_outputs(monkeypatch):
+    # memory.llm reads MEMORY_LLM_CACHE at import; cli imports it first, so --replay must set the client directly
+    monkeypatch.delenv("MEMORY_LLM_CACHE", raising=False)
+    monkeypatch.setattr(llm, "CACHE_DIR", None)
+    cli.use_replay_cache()
+    assert llm.CACHE_DIR == cli.ROOT / "llm_cache"
+
+
+def test_eval_counts_failed_conversations_so_invalid_metrics_are_flagged():
+    run = {"users": {"u": {"convs": [{"cached": True, "error": None}, {"cached": False, "error": None},
+                                     {"cached": False, "error": "unreachable"}]}}}
+    assert cli.run_health(run) == (3, 1, 1)
