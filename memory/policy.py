@@ -113,7 +113,7 @@ _VERB = r"(?:forget|erase|wipe|unsave|stop (?:remembering|keeping|storing)|no ne
         r"the (?:fact|memory|memories|note|info\w*|details?|stuff|bit|part))\b)|olvida|borra)"
 REQUEST_RE = re.compile(rf"^{_LEAD}{_ASK}(?:please )?{_VERB}\b[\s,:]*(.*)$", re.I | re.S)
 _OBJ_END = re.compile(r"[,;]\s*(?:i|i'm|i'd|i've|i'll|we|let's|lets|can you|could you|also|but|so|thanks|it's|"
-                      r"that's|because|since|anyway)\b.*$|\s+(?:pls|plz|please)\b.*$", re.I | re.S)
+                      r"that's|because|since|anyway)\b.*$|\s+and (?:don'?t|do not|never|please|also|i)\b.*$|\s+(?:pls|plz|please)\b.*$", re.I | re.S)
 EVERYTHING_RE = re.compile(r"^(?:about )?(?:everything|all (?:my |your |of my |of your )?(?:data|memories)|"
                            r"all (?:that )?you know)(?: (?:about me|you know(?: about me)?|you have(?: (?:on|about) me)?|"
                            r"you remember(?: about me)?|you(?:'ve| have) (?:saved|stored)(?: about me)?))?(?: please)?\W*$", re.I)
@@ -128,7 +128,8 @@ DENY_RE = re.compile(r"^\W*(no|nope|nah|don'?t|keep (them|those|it))\b", re.I)
 GENERIC = {"prefer", "prefers", "preferred", "preference", "preferences", "like", "likes", "liked", "want", "wants",
            "wanted", "love", "loves", "need", "needs", "use", "uses", "used", "told", "said", "remember", "forget",
            "delete", "remove", "always", "never", "anymore", "details", "data", "memory", "memories", "saved",
-           "stored", "now", "bits", "part", "parts", "keep", "keeping", "previous", "old", "current", "about"}
+           "stored", "now", "bits", "part", "parts", "keep", "keeping", "previous", "old", "current", "about", "instead",
+           "either", "then", "too", "again", "already", "anymore"}
 # A category word in the request covers memories of that sensitivity ("forget my health stuff" -> the diabetes fact).
 TOPIC_RE = {"health": re.compile(r"\b(health\w*|medical|medic\w*|condition|illness)\b", re.I),
             "religion": re.compile(r"\b(relig\w*|faith|spiritual)\b", re.I)}

@@ -94,11 +94,11 @@ def test_too_broad_asks_and_deletes_only_on_yes(st):
 
 
 def test_request_names_the_best_match_not_every_shared_word(st):
-    """ADR-24: one shared word ("live") is weaker evidence than two ("parents", "live")."""
+    """ADR-24: one shared word ("live") is weaker evidence than two ("parents", "live"); round 6: a memory that does
+    not contain every word of the request is not even offered."""
     home, parents = _add(st, "Would love to live by the sea"), _add(st, "Parents live in York", 1)
     r = _turn(st, "can u also delete where my parents live")
-    assert r.deleted_ids == [parents] and r.proposed_ids == [home] and st.get(home)
-    assert _turn(st, "can u also delete where my parents live", "no").deleted_ids == [] and st.get(home)
+    assert r.deleted_ids == [parents] and r.proposed_ids == [] and st.get(home)   # "parents" not in it: not offered
 
 
 def test_object_ends_at_please(st):

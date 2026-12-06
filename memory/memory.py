@@ -17,8 +17,11 @@ from memory import extract, llm
 from memory.policy import (CONFIRM_RE, DATED_RE, DENY_RE, GENERIC, TOPIC_RE, Request, admit, intent, parse_request)
 from memory.store import Memory, Store, Suppressed, embed, format_context, stem, stems
 
+ALL_RE = re.compile(r"^(?:all|everything|anything)\b", re.I)   # "forget all the band stuff": the user's own scope
 ASK_SIMILARITY = 0.40   # a memory that shares no word with the request but is this close in meaning is asked about
-REPLACE_SIMILARITY = 0.50   # the model's "replaces" is trusted only for the same fact: a shared word or this close
+REPLACE_SIMILARITY = 0.50
+DUPLICATE_SIMILARITY = 0.90
+MAX_ASK = 3   # a yes/no question lists at most this many memories   # the model's "replaces" is trusted only for the same fact: a shared word or this close
 _GENERIC = {stem(w) for w in GENERIC}
 
 
@@ -27,10 +30,15 @@ def _want(text: str) -> set[str]:
     return stems(text) - _GENERIC
 
 
+def _same(x: str, y: str) -> bool:
+    """Same stem, or a 4+ letter stem starting a longer one ("diet" ~ "dietary"), or a 5+ letter stem inside one
+    ("thyroid" ~ "hypothyroidism")."""
+    short, long_ = sorted((x, y), key=len)
+    return x == y or (len(short) >= 4 and long_.startswith(short)) or (len(short) >= 5 and short in long_)
+
+
 def _shared(a: set[str], b: set[str]) -> int:
-    """Shared stems; a 4+ letter stem also matches a longer one it starts ("diet" ~ "dietary")."""
-    return sum(1 for x in a if any(x == y or (min(len(x), len(y)) >= 4 and (x.startswith(y) or y.startswith(x)))
-                                   for y in b))
+    return sum(1 for x in a if any(_same(x, y) for y in b))
 
 
 def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
@@ -41,6 +49,20 @@ def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
     n = in_text + 0.5 * (_shared(want, stems(m.text + " " + m.topic)) - in_text) + \
         0.5 * (m.sensitivity in TOPIC_RE and bool(TOPIC_RE[m.sensitivity].search(req)))   # topic word: half weight
     return n, n / max(len(stems(m.text)), 1)
+
+
+def _mentions(message: str, m: Memory) -> bool:
+    """The message states this memory: at least two of its content words, or all of a shorter one."""
+    have = _want(m.text)
+    n = _shared(have, _want(message))
+    return n >= 2 or (n >= 1 and n == len(have))
+
+
+def _covers(m: Memory, req: str, want: set[str]) -> bool:
+    """Every content word of the request is in the memory (a category word counts for its category)."""
+    if m.sensitivity in TOPIC_RE:
+        want = want - {stem(w.lower()) for w in TOPIC_RE[m.sensitivity].findall(req)}
+    return _shared(want, stems(m.text + " " + m.topic)) == len(want)
 
 
 @dataclass
@@ -54,8 +76,10 @@ def forget(store: Store, conversation_id: str, messages: list[dict[str, str]], r
     """Execute the deletion request in messages[-1]. Deterministic and idempotent.
 
     everything: every memory and every conversation already learned from, and earlier messages of this chat.
-    topic:      the one memory the request names most clearly is deleted now; others sharing a word, or close in
-                meaning, are listed for a yes. Two equally clear matches: nothing is deleted until the user confirms. Earlier messages of this chat on the topic are
+    topic:      the one memory the request names most clearly, and covering every word of it, is deleted now;
+                "all the band stuff" deletes every memory naming the band. Other memories sharing a word are listed
+                for a yes; so are two equally clear matches, a partial match ("where my parents live" against
+                "Lives in Leeds"), or, when no memory shares a word, the ones closest in meaning. Earlier messages of this chat on the topic are
                 never learned from. Superseded versions count: "forget my previous job" reaches the old job.
     that:       the previous user message is never learned from; saved memories it or the last reply mentioned
                 are listed for a yes.
@@ -71,27 +95,28 @@ def forget(store: Store, conversation_id: str, messages: list[dict[str, str]], r
         mems = store.list()
         if earlier:
             block = [earlier[-1][0]]
-            d.ask = [m for m in mems if _shared(_want(m.text), _want(earlier[-1][1]))]
+            d.ask = [m for m in mems if _mentions(earlier[-1][1], m)]
         if len(messages) > 2 and messages[-2]["role"] == "assistant":   # "Since you live in Pune..." -> that
             used = store.retrieve(messages[-3]["content"], now)
-            d.ask += [m for m in used if _shared(_want(m.text), _want(messages[-2]["content"])) and m not in d.ask]
+            d.ask += [m for m in used if _mentions(messages[-2]["content"], m) and m not in d.ask]
     else:
         want = _want(req.obj)
         mems = store.list(include_superseded=True)
         scored = [(s, m) for m in mems if (s := _score(m, req.obj, want))[0] > 0]
         best = [m for s, m in scored if s == max(s for s, _ in scored)]
-        q, vec, named = embed(req.obj), store.vectors(), {m.id for _, m in scored}
-        near = [m for m in mems if m.id not in named and float(vec[m.id] @ q) >= ASK_SIMILARITY]
         block = [i for i, c in earlier if _shared(_want(c), want)]
-        if len(best) == 1:
+        if scored and ALL_RE.match(req.obj):
+            d.outcome, d.deleted_ids = "deleted", store.delete([m.id for _, m in scored])
+        elif len(best) == 1 and _covers(best[0], req.obj, want):
             d.outcome, d.deleted_ids = "deleted", store.delete([best[0].id])
-            d.ask = [m for _, m in scored if store.get(m.id)] + near
-        elif best:
-            d.outcome, d.ask = "too_broad", [m for _, m in scored]
-        elif near:
-            d.outcome, d.ask = "maybe", near
+            d.ask = [m for _, m in scored if store.get(m.id) and _covers(m, req.obj, want)]
+        elif scored:
+            d.outcome, d.ask = "too_broad", [m for _, m in sorted(scored, key=lambda x: x[0], reverse=True)][:MAX_ASK]
         else:
-            d.outcome = "nothing_matched"
+            q, vec = embed(req.obj), store.vectors()
+            d.ask = sorted((m for m in mems if float(vec[m.id] @ q) >= ASK_SIMILARITY),
+                           key=lambda m: -float(vec[m.id] @ q))[:3]
+            d.outcome = "maybe" if d.ask else "nothing_matched"
     for i in block + [len(messages) - 1]:   # the request message itself is never a memory source
         store.suppress(conversation_id, i)
     return d
@@ -111,7 +136,7 @@ class TurnResult:
 
 ASK_INTRO = {
     "deleted": "Tell the user what was deleted. Ask whether to also forget these related memories (yes/no):",
-    "too_broad": "The user's deletion request matches several memories, so nothing was deleted yet. List these and "
+    "too_broad": "The user's deletion request may mean several memories, so nothing was deleted yet. List these and "
                  "ask whether to delete all of them (yes/no):",
     "maybe": "No memory names what the user asked to forget, so nothing was deleted. Ask whether they meant these "
              "(yes/no):",
@@ -221,6 +246,9 @@ def _write(store: Store, conv: dict[str, Any], item: dict[str, Any], requests: l
     ok, reason, sens = admit(item, conv, store)
     if not ok:
         return Decision("drop", None, text, reason)
+    v = embed(text)
+    if any(float(w @ v) >= DUPLICATE_SIMILARITY for w in store.vectors().values()) and item["replaces"] < 0:
+        return Decision("drop", None, text, "duplicate")   # the same fact reworded ("User reads on breaks only")
     old = store.get(item["replaces"]) if item["replaces"] >= 0 else None
     if old and not (old.status == "active" and (_want(old.text) & _want(text) or float(embed(old.text) @ embed(text)) >= REPLACE_SIMILARITY)):
         old = None   # "replaces" pointing at an unrelated fact is ignored: never hide a fact on a model guess
