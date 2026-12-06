@@ -285,3 +285,86 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - E2E abstention fell (0.86 → 0.45 on dev): more memories means more weak matches.
   - Two new runtime dependencies: `model2vec` and `numpy`. The vectors are a 30 MB download on first use.
   - The forget turn is 107 ms p95 at 3,000 memories, 7.7 ms at 300.
+
+## ADR-27 Round 7: development data redefined; fresh held-out heldout3
+- **Problem:**
+  - Round 6 scored `heldout` (v1) and `heldout2`, so neither is unseen any more.
+  - The mission asks for one fresh, registered held-out set, never tuned on.
+- **Decision:**
+  - `heldout` and `heldout2` are reclassified as development data: split `dev7` = dev + tune + heldout + heldout2, 23 users.
+  - Four LLM author agents wrote 8 new users, p33–p40 (split `heldout3`, two users each, from `eval/corpus/GUIDELINES.md`).
+  - They were committed unopened, with a sha256 manifest (`eval/corpus/MANIFEST_heldout3.json`), before the round-7 system was frozen.
+  - `validate.py` shows only aggregate counts for heldout3.
+  - The system was frozen at tag `r7-frozen` and run once on heldout3; nothing changed after.
+- **Disclosed:** labels are LLM-written and not human-checked. Development decisions used dev7, which includes users that round-6 reports called "held-out".
+
+## ADR-28 Round 7: Qwen3-4B-Instruct-2507, evidence-grounded single-pass extraction (supersedes the extraction part of ADR-26)
+- **Problem:** round-6 failure attribution on development data (`research/R7_FAILURES.md`) found three issues:
+  - About 60% of failures are model errors: facts never proposed; questions, one-off requests and other people's facts stored; updates not linked.
+  - Admission trusted the model's message index. 23 good facts in one 20-conversation screen cited an assistant message, so consent and user-evidence checks looked at the wrong message.
+  - Nothing proved a stored fact came from the user's words.
+- **Decision:**
+  - **Model:** `qwen3:4b-instruct` (Qwen3-4B-Instruct-2507, Apache 2.0, 2.5 GB), chosen over qwen3:4b, granite4.1:3b and qwen3.5:4b on a screen of identical dev conversations (`research/MODEL_AND_MEMORY_RESEARCH.md` §5).
+  - **Output per fact:** subject, fact, quote (3–12 exact user words), msg, tense, change (new/update/ended), replaces, topic, child, sensitive, forgotten, standing, until.
+  - **Grounding in code:**
+    - The source message is the user message holding at least 80% of the quote's words; the model's index only breaks ties.
+    - A quote in no user message gives about = "ungrounded"; admit() rejects it. Assistant statements and invented facts cannot be stored.
+    - A subject other than the user gives "other"; tense "uncertain" gives "hypothetical". Both are rejected.
+    - A quote that is the user's question is rejected ("Any tips for writing a cover letter?" once grounded "Skilled in writing cover letters").
+  - **Empty output:** the model sometimes returns `[]` at once for a conversation full of facts. One retry, whose schema requires at least one item, runs when the user wrote first-person statements. Its items face the same checks.
+- **Evidence:**
+  - Screen on 10 dev conversations: same F1 as A0 with the source located by code (0.749–0.753 vs 0.755); wrong-fact share 0.13–0.14 vs 0.16; 12% fewer output tokens.
+  - The baseline qwen3:4b had candidate recall 0.742 and 4/17 update links on 20 conversations. The new model had 0.809 and 10/17.
+- **Costs:**
+  - Extraction takes about 63 s per conversation on a 16 GB M3, vs about 50 s.
+  - The test stubs had to emit the new format.
+  - Two drop reasons changed name (not_user_message → ungrounded); the facts are still dropped.
+- **Rejected:**
+  - granite4.1:3b: recall 0.58, 0/10 update links.
+  - qwen3.5:4b: most precise (wrong-fact share 0.02–0.05), but recall 0.56–0.62 and 1–3/10 update links.
+  - Two-call designs (discover then verify; bounded decomposition): not run, judged from the screen (§5).
+
+## ADR-29 Round 7: retrieval embeddings from Qwen3-Embedding-0.6B with a gated hybrid; static fallback (supersedes the retrieval part of ADR-26)
+- **Problem:** with gold memories, round-6 retrieval found the relevant memory in the top 5 for 58% of queries, and injected something for 27% of queries that needed nothing.
+- **Decision:**
+  - Each memory gets a retrieval vector from `qwen3-embedding:0.6b` (Ollama; float16, 2 KB) at write time. Missing ones are filled after ingest.
+  - The reply embeds the query with the model's instruction prefix and a 0.25 s timeout.
+  - A memory matched by meaning needs cosine ≥ 0.399 (the 90th percentile of query–memory similarity on dev7). A BM25 hit also needs ≥ 0.249 (the 50th).
+  - The top 3 are taken by reciprocal-rank fusion, after the standing instructions.
+  - If the embedding model is off, absent or slow, or any live memory lacks a vector, the round-6 path runs: BM25 + static vectors, ≥ 0.25.
+  - Static vectors still drive the duplicate, replace and "did you mean" thresholds, which were calibrated on them.
+- **Evidence (dev7 gold memories, 351 queries):**
+  - R@5 0.584 → 0.623; abstention 0.729 → 0.814; irrelevant share 0.195 → 0.170.
+  - Must-not 0.013 → 0.025 (one more query); stale 0 → 0.011 (one query).
+  - Query embedding p50 15 ms, p95 21 ms on an idle machine.
+- **Costs:**
+  - A second model (0.6B, about 640 MB) must be served next to the extraction model, with keep_alive 30 m.
+  - Cold start is about 1 s; until then, replies use the fallback.
+- **Rejected:**
+  - nomic-embed-text and all-minilm: smaller gains at the same abstention.
+  - embeddinggemma: does not load in Ollama 0.40.21 ("wrong number of tensors").
+  - Write-time "useful-when" keys: EXP-22.
+  - A cross-encoder reranker: EXP-23.
+
+## ADR-30 Round 7: policy and deletion fixes found by failure attribution
+- **Children:**
+  - "son" or "daughter" alone is not a minor. An age next to a pet or thing, or a date ("is 8 January"), is not a child's age.
+  - Child names are recorded only next to a child word or a minor's age; "Melbourne is 8 January" had made Melbourne a child's name.
+  - The model's child flag counts only when the fact involves someone else. The 4B model flagged every fact of a conversation that mentioned a grandchild.
+- **Money:** currency words and codes; amounts in yen, won and other currencies; buying or selling property; "invest", "bonus", "tax return".
+- **Health:** "does not drink alcohol" is not health (alcoholism still is). Consent carries to an update of a fact the user already consented to ("my warfarin dose is now 3 mg").
+- **Deletion grammar:**
+  - Object before the verb ("the youtube stuff, forget it"); verb-final Hindi/Urdu ("… bhool jao"); a few non-English verbs.
+  - "everything u know/got on me"; "remove the things/info/dates about"; pronoun objects ("forget everything about her") resolved like "that".
+  - An elliptical answer to a deletion question ("just the contract stuff").
+- **Deletion scope:**
+  - Every memory containing every word of a specific request is deleted at once; so are one fact and its older versions.
+  - "previous/old" reaches only replaced values when there are any.
+  - A memory a request names is not used to answer that same message.
+  - The reply is told to confirm the deletion.
+- **Stems are cached:** the forget turn at 3,000 memories does a quarter of the work.
+- **Evidence (oracle dev7, 148 deletion targets):**
+  - Deletion recall now 0.17 → 0.62; if yes 0.27 → 0.86.
+  - False deletions now 5 → 4; requests that deleted a wrong memory 0.035 → 0.018.
+  - Kept violations 11 → 14; false if yes 39 → 51. More is listed for a yes.
+- **Rejected:** asking about memories that only share a name with the request. It gained no recall and increased kept violations (14 → 17).

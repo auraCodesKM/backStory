@@ -170,3 +170,45 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
   - "Forget that" offers only memories with two of their words in the previous message.
   - Result: recall now 0.44, if yes 0.63, false now 2, false if yes 17.
 - **Rejected:** similarity-based conflict detection for updates. Among added facts ≥ 0.50 similar to an existing one, 3 of 25 were gold updates.
+
+## EXP-20 Round-7 failure attribution (COMPLETED)
+- **Method:** `eval/r7/attribute.py` on the round-6 e2e runs (heldout2 and devtune, now development data). Details and 43 examples: `research/R7_FAILURES.md`.
+- **Result:** about 60% of failures are the model's (not proposed, wrong statement type or subject, unlinked update) and about 20% are deterministic policy. The architecture trusted the model's message index.
+
+## EXP-21 Extraction screen: 4 models, 3 variants (COMPLETED, ADOPTED: ADR-28)
+- **Method:** `eval/r7/screen.py`. Existing memories are gold, so errors do not cascade; deterministic decoding; cache by model, prompt and conversation; all runs re-scored from cache with the final policy.
+- **Result:** table in `research/MODEL_AND_MEMORY_RESEARCH.md` §5. Winner: Qwen3-4B-Instruct-2507, variant E.
+- **Models not screened:** Gemma 4 E4B (the download filled the disk), Nemotron 3.5 Bolt E4B and Qwen3.5-9B (size, time budget).
+- **Compute:** about 77 of 90 budgeted minutes.
+
+## EXP-22 Write-time key expansion (COMPLETED, NOT ADOPTED)
+- **Method:** `eval/r7/keys.py`, one Qwen3-4B-Instruct-2507 call per dev7 user (617 memories, 874 s), asking for situations where each memory matters. Keys were indexed in FTS and appended to the text before embedding.
+- **Result:**
+  - BM25 R@5 0.505 → 0.575, but abstention 0.857 → 0.757.
+  - Qwen3-Embedding at abstention ≥ 0.8: R@5 0.637 without keys, 0.607 with.
+  - Some keys were attached to the wrong memory (index drift in a batched list).
+
+## EXP-23 Embeddings and reranking (COMPLETED, ADOPTED: ADR-29)
+- **Method:** `eval/r7/retrieval.py`, dev7 gold memories, 351 queries; thresholds at the 50/75/85/90/95th similarity percentiles; k 3 and 5; dense, hybrid and gated hybrid.
+- **Best R@5 at abstention ≥ 0.8:**
+
+  | Method | R@5 |
+  |---|---|
+  | Qwen3-Embedding-0.6B | 0.637 (dense) / 0.629 (gated hybrid, k5) |
+  | nomic-embed-text | 0.551 |
+  | all-minilm | 0.549 |
+  | static | 0.532 |
+  | BM25 | 0.505 (at abstention 0.857) |
+
+- **Not tested:**
+  - **EmbeddingGemma:** load error in Ollama 0.40.21.
+  - **bge-small and multilingual-e5-small:** not in the Ollama library as pulled; skipped for time.
+  - **A reranker:** Ollama serves none; it would mean a new Python dependency and a model download. The published latency is about 4 ms (MiniLM cross-encoder) to 71 ms (Qwen3-Reranker-0.6B) per query on a GPU. The main loss here is abstention, which reordering does not fix.
+
+## EXP-24 Deletion on dev7 gold memories (COMPLETED, ADOPTED: ADR-30)
+- **Method:** `python -m eval.corpus.evaluate oracle --split dev7`, round-6 code vs round 7.
+- **Result:**
+  - Recall now 0.169 → 0.622; if yes 0.27 → 0.865.
+  - False now 5 → 4; negatives deleting anything 0.035 → 0.018.
+  - Cross-conversation confirmations 0 → 0.
+  - Kept violations 11 → 14; false if yes 39 → 51.
