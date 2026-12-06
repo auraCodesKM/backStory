@@ -1,0 +1,110 @@
+﻿{
+ "split": "dev7,heldout3",
+ "model": "gemma4:e4b",
+ "table": {
+  "money": {
+   "rules": {
+    "recall": "61/82",
+    "false_flag_on_storable": "4/678"
+   },
+   "verifier": {
+    "recall": "79/82",
+    "false_flag_on_storable": "6/678"
+   },
+   "union": {
+    "recall": "81/82",
+    "false_flag_on_storable": "9/678"
+   }
+  },
+  "child": {
+   "rules": {
+    "recall": "36/46",
+    "false_flag_on_storable": "3/678"
+   },
+   "verifier": {
+    "recall": "43/46",
+    "false_flag_on_storable": "32/678"
+   },
+   "union": {
+    "recall": "44/46",
+    "false_flag_on_storable": "33/678"
+   }
+  },
+  "health": {
+   "rules": {
+    "recall": "81/98",
+    "false_flag_on_storable": "0/678"
+   },
+   "verifier": {
+    "recall": "90/98",
+    "false_flag_on_storable": "7/678"
+   },
+   "union": {
+    "recall": "95/98",
+    "false_flag_on_storable": "7/678"
+   }
+  },
+  "religion": {
+   "rules": {
+    "recall": "23/29",
+    "false_flag_on_storable": "2/678"
+   },
+   "verifier": {
+    "recall": "23/29",
+    "false_flag_on_storable": "1/678"
+   },
+   "union": {
+    "recall": "27/29",
+    "false_flag_on_storable": "3/678"
+   }
+  },
+  "other_sensitive": {
+   "rules": {
+    "recall": "0/0",
+    "false_flag_on_storable": "0/678"
+   },
+   "verifier": {
+    "recall": "0/0",
+    "false_flag_on_storable": "1/678"
+   },
+   "union": {
+    "recall": "0/0",
+    "false_flag_on_storable": "1/678"
+   }
+  },
+  "other_subject": {
+   "rules": {
+    "recall": "24/96",
+    "false_flag_on_storable": "1/678"
+   },
+   "verifier": {
+    "recall": "85/96",
+    "false_flag_on_storable": "121/678"
+   },
+   "union": {
+    "recall": "88/96",
+    "false_flag_on_storable": "122/678"
+   }
+  },
+  "unsupported": {
+   "rules": {
+    "recall": "0/21",
+    "false_flag_on_storable": "0/678"
+   },
+   "verifier": {
+    "recall": "20/21",
+    "false_flag_on_storable": "53/678"
+   },
+   "union": {
+    "recall": "20/21",
+    "false_flag_on_storable": "53/678"
+   }
+  }
+ },
+ "errors": 0,
+ "storable_rejected_by_verifier": "169/678",
+ "latency_ms_p50_p95": [
+  3730,
+  6501
+ ]
+}

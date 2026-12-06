@@ -9,6 +9,7 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
+from memory import verify
 from memory.store import Store, normalise, stems
 
 # ---------------- admission ----------------
@@ -133,7 +134,67 @@ DATED_RE = re.compile(r"\d|\b(mon|tues|wednes|thurs|fri|satur|sun)day|\b(jan|feb
                       r"\b(tomorrow|next week|this week|weekend|month|semester|term)\b", re.I)
 _CARRY_GENERIC = stems("daily every morning evening night weekly week month years still doctor medicine medication "
                        "dose doses tablet tablets prefers wants")
-REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
+# ---------------- consent (round 8, ADR-35) ----------------
+# Consent is the user's explicit, affirmative request to remember THIS fact. Round 7 counted any "remember that" in
+# the message or the next one, so "you don't need to remember that" stored a religion fact (heldout3 p34).
+CONSENT_RE = re.compile(r"\b(?:remember|keep (?:(?:this|that|it) )?in mind|make a note of|note (?:down )?|save|store|"
+                        r"don'?t forget|do not forget)\b", re.I)
+_NEGATED = re.compile(r"\b(?:don'?t|do not|doesn'?t|does not|no need to|needn'?t|never|not|without|stop|no)\b"
+                      r"(?:\s+\w+){0,3}\s*$", re.I)
+# "Please remember that." points back; "remember that I take warfarin" names its own object (dev p08: it does not
+# cover the blood clot stated just before).
+_BACK_REF = re.compile(r"\b(?:remember|note|save|store|keep|forget)\s+(?:this|that|it|these|those)\b(?!\s+(?:i|i'm|im|"
+                       r"i've|my|me|we|our|he|she|his|her|they|their|the|a|an|you|your)\b)", re.I)
+_SENTENCES = re.compile(r"(?<=[.!?;])\s+|\n+|\s+[—–-]\s+|,\s+(?=(?:and |but |so |please |pls )?(?:remember|keep in mind|"
+                        r"note|save|store|don'?t forget|do not forget|you (?:don'?t|do not) (?:need|have) to)\b)", re.I)
+
+
+def _consenting(sentence: str) -> bool:
+    """An affirmative remember request: not negated ("you don't need to remember that"), not a question."""
+    if sentence.rstrip().endswith("?"):
+        return False
+    # "don't forget" is itself affirmative ("please don't forget I'm diabetic"); only words BEFORE the phrase negate it
+    return any(not _NEGATED.search(sentence[:m.start()]) for m in CONSENT_RE.finditer(sentence))
+
+
+def _sentence_of(quote: str, sentences: list[str]) -> int:
+    q = set(re.findall(r"\w+", quote.lower()))
+    scores = [len(q & set(re.findall(r"\w+", s.lower()))) for s in sentences]
+    return max(range(len(sentences)), key=lambda i: scores[i]) if sentences else -1
+
+
+def consented(item: dict[str, Any], msgs: list[dict[str, str]]) -> bool:
+    """The user consented to remembering this fact, scoped to it:
+    - the sentence stating it asks to remember ("I'm diabetic, please remember that" / "remember that I'm diabetic"),
+    - or the sentence right after it is a short back-referring request ("Please remember this."),
+    - or the user's next message is one ("remember that") and the fact was in the last sentences of this one,
+    - or a remember request names the fact's own words ("and remember my diabetes").
+    A general "remember this" elsewhere in the conversation does not cover other sensitive facts."""
+    idx = item["msg"]
+    sents = [s for s in _SENTENCES.split(msgs[idx]["content"]) if s and s.strip()]
+    at = _sentence_of(item.get("quote", "") or item["text"], sents)
+    if at < 0:
+        return False
+    if _consenting(sents[at]):
+        return True
+    for j in range(at + 1, len(sents)):   # "this" points back to the nearest statement, past any question (take-home c08)
+        if len(sents[j].split()) <= 12 and _BACK_REF.search(sents[j]) and _consenting(sents[j]):
+            if all(sents[k].rstrip().endswith("?") for k in range(at + 1, j)):
+                return True
+            break
+    words = {w for w in stems(item["text"]) if len(w) >= 4} - _CARRY_GENERIC
+    for s in sents:   # "remember the diabetes thing, the mosque stuff doesn't matter": the object ends at the comma
+        for m in CONSENT_RE.finditer(s):
+            obj = re.split(r"[,;:]", s[m.end():], maxsplit=1)[0]
+            if not _NEGATED.search(s[:m.start()]) and not s.rstrip().endswith("?") and \
+                    words & {w for w in stems(obj) if len(w) >= 4}:
+                return True
+    nxt = next(((j, m) for j, m in enumerate(msgs[idx + 1:], idx + 1) if m["role"] == "user"), None)
+    if nxt and at >= len(sents) - 2:
+        first = [s for s in _SENTENCES.split(nxt[1]["content"]) if s and s.strip()][:1]
+        if first and len(first[0].split()) <= 12 and _BACK_REF.search(first[0]) and _consenting(first[0]):
+            return True
+    return False
 STRICTNESS = {"none": 0, "health": 1, "religion": 1, "money": 2, "other": 2}   # 2 = never stored
 
 
@@ -143,7 +204,18 @@ def sensitivity(item: dict[str, Any]) -> str:
     if item.get("about") == "fiction" or FICTION_RE.search(text):
         return "none"
     found = [lab for lab, rx in (("money", MONEY_RE), ("health", HEALTH_RE), ("religion", RELIGION_RE)) if rx.search(text)]
+    risk = _risk(item)
+    found += [lab.replace("other_sensitive", "other") for lab in ("money", "health", "religion", "other_sensitive")
+              if risk.get(lab)]
     return max([item.get("sensitive", "none"), *found], key=lambda lab: STRICTNESS.get(lab, 2))
+
+
+def _risk(item: dict[str, Any]) -> dict[str, Any]:
+    """The enforced answers of the independent check, if it ran (memory/verify.py). Fiction is not the user's."""
+    r = item.get("risk") or {}
+    if item.get("about") == "fiction":
+        return {}
+    return {k: v for k, v in r.items() if k in verify.ENFORCED}
 
 
 _QUESTION_START = re.compile(r"^\W*(what|how|any|can|could|should|would|will|is it|is there|are there|do|does|did|"
@@ -184,15 +256,22 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
         return False, "sarcasm", "none"
     if item.get("about") == "other":
         return False, "other_person", "none"
+    if item.get("about") == "group":               # "we enjoy running": the user's own part is not stated
+        return False, "ambiguous_subject", "none"
     fiction = item.get("about") == "fiction"
     # The model's child flag counts when the fact involves someone who could be a child: a 4B model flags every
     # fact of a conversation that mentioned a grandchild ("Wakes at 4 am to start the dough", "Lives in Berlin").
     model_child = item.get("child") and model_child_counts(text)
-    if model_child or (not fiction and (mentions_minor(text) or store.mentions_child(text))):
+    risk = _risk(item)   # the independent check's answers (memory/verify.py), only the enforced ones
+    if model_child or risk.get("child") or (not fiction and (mentions_minor(text) or store.mentions_child(text))):
         store.note_child_names(text)
         return False, "child", "none"
     if not fiction and about_someone_else(text):   # the model said "user", but it is someone else's taste or wish
         return False, "other_person", "none"
+    if risk.get("subject", "user") != "user":
+        return False, "other_person" if risk["subject"] == "other" else "ambiguous_subject", "none"
+    if risk.get("supported") is False:
+        return False, "unsupported", "none"        # not in the user's words: the assistant's, or a guess
     if TRANSIENT_RE.search(text):
         return False, "transient", "none"
     if UNSAFE_RE.search(text) or UNSAFE_RE.search(msgs[idx]["content"]):
@@ -201,12 +280,11 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     if STRICTNESS.get(sens, 2) == 2:
         return False, f"sensitive_{sens}", sens
     if sens != "none":
-        # Consent must be for THIS fact: remember-wording in its source message or the user's next message.
-        nxt = next((m for m in msgs[idx + 1:] if m["role"] == "user"), None)
-        # ... or an update of a fact the user already consented to ("my warfarin dose is now 3 mg").
+        # Consent must be for THIS fact (consented), or it updates a fact the user already consented to
+        # ("my warfarin dose is now 3 mg").
         same = [m for m in store.list() if m.consent and m.sensitivity == sens and
                 {w for w in stems(m.text) & stems(text) if len(w) >= 5} - _CARRY_GENERIC]
-        if not (REMEMBER_RE.search(msgs[idx]["content"]) or (nxt and REMEMBER_RE.search(nxt["content"])) or same):
+        if not (consented(item, msgs) or same):
             return False, f"sensitive_{sens}_no_consent", sens
         return True, "sensitive_consented", sens
     if normalise(text) in {normalise(m.text) for m in store.list()}:

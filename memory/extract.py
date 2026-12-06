@@ -15,19 +15,21 @@ from memory.store import Memory
 
 SYSTEM = """You maintain long-term memory about ONE person: the user who wrote the [user] messages. Extract facts about that user that will still help in a conversation weeks from now.
 
-Read the user messages one at a time. A message often holds several facts; give each its own item. Facts mentioned in passing inside a request count ("i'm a nurse so nights are hard - plan my meals" -> works as a nurse).
+Go through the user messages one at a time, sentence by sentence. A single message often holds several facts ("retired in 2023, the boat is a 6-metre kaiki with an old outboard I service myself" -> retired in 2023; owns a 6-metre kaiki; services its outboard himself); give each its own item. Facts mentioned in passing inside a request count ("i'm a nurse so nights are hard - plan my meals" -> works as a nurse). Dated plans count ("moving day is the 24th"). A correction ("sorry, the 12th, not the 14th") is an update: write the full corrected fact.
 
-Keep: home, work, studies, skills and tools, relationships (who the people in their life are to them), routines, schedules, likes, dislikes, diet, goals, plans with dates, how they want answers (language, units, length, format), and any change to these.
-Skip: what they ask the assistant to do, questions, hypotheticals and maybes, jokes and exaggeration, moods or one-off states, and anything only the assistant said.
+Keep: home, work, studies, skills and tools, what they own and use, routines, schedules, likes, dislikes, diet, goals, plans with dates, how they want answers (language, units, length, format), and any change to these.
+People in the user's life: one item per person saying only who they are to the user ("Has a boyfriend, Minh", "Has a sister, Wanjiru"). Anything else about that person (their job, home, tastes, health, plans) is about them, not the user: its subject is that person.
+Skip: what they ask the assistant to do, questions, hypotheticals and maybes, jokes and exaggeration, moods or one-off states, and anything only the assistant said. Returning no items is correct when the conversation holds no lasting fact about the user.
 
 For each item:
-- subject: "user" if the fact is about the user; otherwise who it is about ("girlfriend Aisha", "son Kenji").
+- subject: "user" if the fact is about the user (including who someone is to them); otherwise who it is about ("girlfriend Aisha", "son Kenji"); "we" if it is about a group including the user whose own part is not clear.
 - fact: short third-person sentence with the subject left out for the user ("Lives in Pune", "Dislikes cilantro"); for others, name them ("Son Kenji lives in Vancouver"). Resolve relative dates with the conversation date.
 - quote: the user's exact words that state it (copy 3 to 12 words from that message).
 - msg: index of that user message.
 - tense: "current", "past" (no longer true), "future" (a plan or scheduled event), or "uncertain" (maybe, might, if, joking).
 - change: "new"; "update" if it replaces an existing memory (moved, new job, switched tool, corrected value); "ended" if it says an existing memory is no longer true without a new value.
 - replaces: for update or ended, the id of the existing memory; else -1.
+- attribute: what the fact is the value of, in two to four lowercase words ("home city", "distance units", "job", "diet", "half marathon date"); two facts with the same attribute cannot both be true at once.
 - topic: one or two lowercase words someone would use to ask about it (job, home, diet, family, band, exam, running, language).
 - child: true if it concerns anyone under 18.
 - sensitive: "health", "religion", "money", "other" (sexuality, politics, ethnicity) or "none".
@@ -39,13 +41,14 @@ Return JSON only."""
 SCHEMA: dict[str, Any] = {"type": "object", "required": ["memories"], "properties": {"memories": {
     "type": "array", "items": {
         "type": "object",
-        "required": ["subject", "fact", "quote", "msg", "tense", "change", "replaces", "topic", "child", "sensitive",
-                     "forgotten", "standing", "until"],
+        "required": ["subject", "fact", "quote", "msg", "tense", "change", "replaces", "attribute", "topic", "child",
+                     "sensitive", "forgotten", "standing", "until"],
         "properties": {"subject": {"type": "string"}, "fact": {"type": "string"}, "quote": {"type": "string"},
                        "msg": {"type": "integer"},
                        "tense": {"type": "string", "enum": ["current", "past", "future", "uncertain"]},
                        "change": {"type": "string", "enum": ["new", "update", "ended"]},
-                       "replaces": {"type": "integer"}, "topic": {"type": "string"}, "child": {"type": "boolean"},
+                       "replaces": {"type": "integer"}, "attribute": {"type": "string"},
+                       "topic": {"type": "string"}, "child": {"type": "boolean"},
                        "sensitive": {"type": "string", "enum": ["none", "health", "religion", "money", "other"]},
                        "forgotten": {"type": "boolean"}, "standing": {"type": "boolean"},
                        "until": {"type": "string"}}}}}}
@@ -54,10 +57,12 @@ AT_LEAST_ONE: dict[str, Any] = {**SCHEMA, "properties": {"memories": {**SCHEMA["
 FIRST_PERSON_RE = re.compile(r"\b(i|i'm|im|i've|ive|i'd|my|me|mine)\b", re.I)
 _W = re.compile(r"\w+", re.U)
 USER = {"user", "me", "i", "myself", "the user", "self"}
+GROUP = {"we", "us", "our", "group", "the family", "family", "we (the user and others)"}
 
 
 def prompt(conv: dict[str, Any], existing: list[Memory]) -> str:
-    mems = "\n".join(f"  id={m.id}: {m.text}" for m in existing) or "  (none)"
+    mems = "\n".join(f"  id={m.id}" + (f" ({m.attribute})" if m.attribute else "") + f": {m.text}"
+                     for m in existing) or "  (none)"
     msgs = "\n".join(f"  [{i}] {m['role']}: {m['content']}" for i, m in enumerate(conv["messages"]))
     return f"Conversation date: {conv['started_at']}\nExisting memories for this user:\n{mems}\n\nConversation:\n{msgs}"
 
@@ -90,7 +95,8 @@ def propose(conv: dict[str, Any], existing: list[Memory], model: str) -> tuple[l
             continue
         quote = str(m.get("quote") or "")
         idx = locate(quote, conv["messages"], m["msg"])
-        about = "user" if str(m.get("subject", "")).strip().lower() in USER else "other"
+        subject = str(m.get("subject", "")).strip().lower()
+        about = "user" if subject in USER else "group" if subject in GROUP else "other"
         about = "hypothetical" if m.get("tense") == "uncertain" else about
         text = re.sub(r"^(the )?user('s)?\s+", "", m["fact"].strip(), flags=re.I)   # "User is vegetarian"
         items.append({"text": text[:1].upper() + text[1:], "topic": str(m.get("topic") or ""), "msg": idx,
@@ -98,5 +104,7 @@ def propose(conv: dict[str, Any], existing: list[Memory], model: str) -> tuple[l
                       "child": m.get("child") is True, "sensitive": m.get("sensitive", "none"),
                       "forgotten": m.get("forgotten") is True, "standing": m.get("standing") is True,
                       "replaces": m["replaces"] if type(m.get("replaces")) is int and m.get("change") != "new" else -1,
+                      "change": str(m.get("change") or "new"),
+                      "attribute": " ".join(str(m.get("attribute") or "").lower().split())[:60],
                       "until": str(m.get("until") or "")})
     return items, meta

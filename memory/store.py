@@ -118,14 +118,15 @@ class Memory:
     supersedes_id: int | None
     source_conversation_id: str
     source_message_idx: int
+    attribute: str = ""
 
 
 _COLS = ("id, user_id, text, topic, sensitivity, consent, always_on, status, valid_from, valid_until, supersedes_id, "
-         "source_conversation_id, source_message_idx")
+         "source_conversation_id, source_message_idx, attribute")
 
 
 def _row(r: tuple) -> Memory:
-    return Memory(*r[:5], bool(r[5]), bool(r[6]), *r[7:13])
+    return Memory(*r[:5], bool(r[5]), bool(r[6]), *r[7:14])
 
 
 # ---------------- text helpers shared by retrieval, deletion, supersession and tombstones ----------------
@@ -191,10 +192,12 @@ def connect(path: str = "memory.db", key: bytes | None = None) -> sqlite3.Connec
     conn.execute("PRAGMA secure_delete = ON")     # zero freed pages
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
     conn.executescript(SCHEMA)
-    try:   # round 7: retrieval vector (float16, from llm.embed); NULL until computed
-        conn.execute("ALTER TABLE memories ADD COLUMN rvec BLOB")
-    except sqlite3.OperationalError:
-        pass   # already there
+    for col in ("rvec BLOB",                               # round 7: retrieval vector (float16); NULL until computed
+                "attribute TEXT NOT NULL DEFAULT ''"):     # round 8: what the fact is the value of ("home city")
+        try:
+            conn.execute(f"ALTER TABLE memories ADD COLUMN {col}")
+        except sqlite3.OperationalError:
+            pass   # already there
     conn.execute("INSERT INTO memories_fts(memories_fts, rank) VALUES ('secure-delete', 1)")  # scrub FTS terms
     check = hmac.new(key, b"harmony-memory key check v1", hashlib.sha256).hexdigest()
     conn.execute("INSERT OR IGNORE INTO meta VALUES ('key_check', ?)", (check,))
@@ -242,9 +245,10 @@ class Store:
     # ---------- write ----------
     def add(self, *, text: str, topic: str = "", valid_from: str, source_conversation_id: str, source_message_idx: int,
             sensitivity: str = "none", consent: bool = False, always_on: bool = False,
-            valid_until: str | None = None, supersedes_id: int | None = None) -> int:
+            valid_until: str | None = None, supersedes_id: int | None = None, attribute: str = "") -> int:
         """Insert one memory, replacing `supersedes_id`. Raises Suppressed for a deleted fact or blocked source."""
         text, topic = " ".join(text.split()), " ".join(topic.lower().split())[:40]   # one line each
+        attribute = " ".join(attribute.lower().split())[:60]
         rv = llm.embed([text])          # off the reply path, before the write lock; None: filled in later
         with self.transaction():        # write lock first: no deletion can land between check and insert
             if self.is_suppressed(source_conversation_id, source_message_idx, text):
@@ -253,11 +257,11 @@ class Store:
             old = old if old and old.status == "active" else None
             cur = self.conn.execute(
                 "INSERT INTO memories (user_id, text, topic, sensitivity, consent, always_on, valid_from, valid_until,"
-                " supersedes_id, source_conversation_id, source_message_idx, embedding, rvec)"
-                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                " supersedes_id, source_conversation_id, source_message_idx, embedding, rvec, attribute)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (self.user_id, text, topic, sensitivity, int(consent), int(always_on), valid_from, valid_until, old and old.id,
                  source_conversation_id, source_message_idx, embed(f"{topic}: {text}").tobytes(),
-                 rv[0].astype(np.float16).tobytes() if rv else None))
+                 rv[0].astype(np.float16).tobytes() if rv else None, attribute))
             if old and old.sensitivity != "none":   # data minimisation: no history of sensitive values
                 self.conn.execute("DELETE FROM memories WHERE user_id=? AND id=?", (self.user_id, old.id))
             elif old:

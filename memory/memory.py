@@ -13,7 +13,7 @@ from dataclasses import dataclass, field
 from datetime import date
 from typing import Any
 
-from memory import extract, llm
+from memory import extract, llm, verify
 from memory.policy import (CONFIRM_RE, DATED_RE, DENY_RE, ELLIPSIS_RE, GENERIC, TOPIC_RE, Request, admit, intent,
                            parse_request)
 from memory.store import Memory, Store, Suppressed, embed, format_context, stem, stems
@@ -258,6 +258,9 @@ def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None 
         res.skipped = "processed"
         return res
     items, meta = extract.propose(conv, store.list(), model or llm.DEFAULT_MODEL)
+    if verify.VERIFY_MODEL:   # independent risk check (ADR-34); a failure leaves the conversation for a retry
+        for item, v in zip(items, verify.check(conv, [i["text"] for i in items])):
+            item["risk"] = v
     res.latency_ms, res.cached = meta["latency_ms"], meta["cached"]
     res.input_tokens, res.output_tokens = meta["input_tokens"], meta["output_tokens"]
     day = conv["started_at"][:10]
@@ -292,20 +295,44 @@ def _write(store: Store, conv: dict[str, Any], item: dict[str, Any], requests: l
     v = embed(text)
     if any(float(w @ v) >= DUPLICATE_SIMILARITY for w in store.vectors().values()) and item["replaces"] < 0:
         return Decision("drop", None, text, "duplicate")   # the same fact reworded ("User reads on breaks only")
-    old = store.get(item["replaces"]) if item["replaces"] >= 0 else None
-    if old and not (old.status == "active" and (_want(old.text) & _want(text) or float(embed(old.text) @ embed(text)) >= REPLACE_SIMILARITY)):
-        old = None   # "replaces" pointing at an unrelated fact is ignored: never hide a fact on a model guess
+    old = _replaced(store, item)
     try:
         mid = store.add(text=text, topic=item["topic"], valid_from=day, source_conversation_id=conv["conversation_id"],
                         source_message_idx=item["msg"], sensitivity=sens, consent=sens != "none",
                         always_on=item["standing"] and sens == "none", valid_until=_until(item["until"], day, conv["messages"][item["msg"]]["content"])
                         if DATED_RE.search(text) else None,
-                        supersedes_id=old.id if old else None)
+                        supersedes_id=old.id if old else None, attribute=item.get("attribute", ""))
     except Suppressed:
         return Decision("drop", None, text, "suppressed")
     except sqlite3.IntegrityError as e:   # the schema's CHECKs are the last line of defence
         return Decision("drop", None, text, f"db_check:{e}")
     return Decision("supersede" if old else "add", mid, text, reason)
+
+
+def _same_attribute(a: str, b: str) -> bool:
+    """'home city' = 'home city'; 'city' vs 'home city' also counts (one names the other); '' never matches."""
+    wa, wb = set(a.split()) - {"the", "of", "user", "user's"}, set(b.split()) - {"the", "of", "user", "user's"}
+    return bool(wa and wb) and (wa <= wb or wb <= wa)
+
+
+def _replaced(store: Store, item: dict[str, Any]) -> Memory | None:
+    """The memory this fact replaces, or None. Code decides, on the model's proposal (ADR-36):
+    - the model's "replaces" id counts only for the same attribute ("home city" -> "home city"); for memories stored
+      before attributes existed, a shared content word or close meaning, as in round 7;
+    - a fact the model calls an update but links to nothing replaces the one active memory with the same attribute
+      (several: none, it is ambiguous). "Likes Python" never replaces "Learning Rust": different attributes."""
+    attr, text = item.get("attribute", ""), item["text"]
+    old = store.get(item["replaces"]) if item["replaces"] >= 0 else None
+    if old and old.status == "active":
+        if old.attribute and attr:
+            return old if _same_attribute(old.attribute, attr) else None
+        if _want(old.text) & _want(text) or float(embed(old.text) @ embed(text)) >= REPLACE_SIMILARITY:
+            return old
+        return None
+    if item.get("change") == "update" and attr:
+        same = [m for m in store.list() if _same_attribute(m.attribute, attr)]
+        return same[0] if len(same) == 1 else None
+    return None
 
 
 def _until(s: str, day: str, source: str) -> str | None:
