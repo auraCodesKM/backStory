@@ -65,7 +65,73 @@ Measured on our task: §6.
 
 ## 4. Diagnosis on development data (round-6 system; details in `research/R7_FAILURES.md`)
 
+About 60% of end-to-end failures were the model's:
+- facts never proposed;
+- questions, one-off requests or other people's facts proposed as the user's;
+- updates not linked.
+
+About 20% were deterministic policy:
+- the child rule dropped adults, pets and dates;
+- money words were missing;
+- the deletion grammar was narrow.
+
+The architecture lost good facts by trusting the model's message index: 23 good facts in one 20-conversation screen cited an assistant message.
+
 ## 5. Extraction screening (this machine)
+
+**Protocol** (`eval/r7/screen.py`):
+- Each conversation is scored with the gold memories from earlier conversations as "existing memories". Errors therefore don't cascade, and every model sees identical inputs.
+- Deterministic decoding (temperature 0, `think: false`); one call per conversation; cache keyed by model, prompt and conversation.
+- Wall-clock time is the original call's, also on a cache replay.
+- Data: 10 conversations of dev users p26 and p27 (45 gold-yes facts, 10 updates), the same for every model. The baseline and Qwen3-4B-Instruct-2507 were also run on 20 (p26, p27, p30, p32).
+- All runs were re-scored from cache with the final admission policy (`eval/results/r7/screen10_*.json`).
+
+**Metrics:**
+- *cand R:* gold facts proposed;
+- *final R:* gold facts admitted, or already stored;
+- *P:* admitted items matching any gold-yes or ambiguous fact;
+- *neg:* admitted items matching a gold "no";
+- *upd link:* the update points at the replaced memory.
+
+| Model | Variant | cand R | final R | P | neg | upd link | s/conv | out tok |
+|---|---|---|---|---|---|---|---|---|
+| qwen3:4b (round 6) | A0 | 0.733 | 0.711 | 0.771 | 0.108 | 2/10 | 50 | 914 |
+| **Qwen3-4B-Instruct-2507** | A0 | 0.778 | 0.689 | 0.785 | 0.138 | **6/10** | 82* | 1241 |
+| Qwen3-4B-Instruct-2507 | A1 (A0 + source located by code) | 0.778 | 0.733 | 0.779 | 0.156 | 6/10 | 82* | 1241 |
+| **Qwen3-4B-Instruct-2507** | **E (evidence-grounded)** | 0.778 | 0.711 | **0.800** | 0.133 | 5/10 | **63** | 1095 |
+| Granite 4.1 3B | A0 | 0.600 | 0.533 | 0.717 | 0.094 | 0/10 | 50 | 758 |
+| Qwen3.5-4B | A0 | 0.667 | 0.622 | **0.898** | 0.051 | 3/10 | 56 | 1008 |
+| Qwen3.5-4B | E | 0.578 | 0.556 | 0.894 | **0.021** | 1/10 | 48 | 956 |
+
+\* Measured while another model call shared the machine (16 GB M3, swapping); the token count is the comparable cost figure.
+
+**On 20 conversations (A0):**
+- qwen3:4b: candidate recall 0.742, update links 4/17.
+- Qwen3-4B-Instruct-2507: candidate recall 0.809, update links 10/17.
+
+**Decision: Qwen3-4B-Instruct-2507 with variant E.**
+- **Instruct over qwen3:4b:** more candidate recall, and the most update links. Same size, licence and download as the incumbent.
+- **E over A0/A1:** same F1 (0.753 vs 0.755) with fewer wrong facts admitted and fewer output tokens. Above all, admission no longer depends on the model's message index: a fact is admitted only if its quote is in a user message, checked by code.
+- **Qwen3.5-4B:** the most conservative model; it stores the fewest wrong facts. It loses on recall and updates, and thinks by default (`think: false` required). It is the fallback if precision must dominate.
+
+**Not screened:**
+- **Gemma 4 E4B and Nemotron 3.5 Bolt E4B:** the 9.5 GB download filled the disk (14 GB free at start) and was removed. They are a 4.5B-effective / 8B-total family, roughly 2× the memory of the 4B models on a 16 GB machine.
+- **Qwen3.5-9B:** 6.6 GB; with the measured ~15 tokens/s at 4B, about 2× slower per conversation. Out of the 90-minute budget.
+- **phi4-mini:** older than every screened model, and no instruction-following advantage on the vendors' own tables.
+
+**Architectures B (discover then verify) and C (bounded decomposition) were not run.** Each adds at least one model call per conversation, roughly 60 s more on this machine.
+- E's code-side grounding removes the failure B targets: wrong source and unsupported facts.
+- Candidate recall (0.78) is already well above final recall, so a second recall-oriented call (C) would mostly add more items for admission to reject.
+- This is a judgement from the screen numbers, not a measured negative result.
+
+D (changes as events) is folded into E: `change` = new / update / ended, plus `replaces`.
+
+**Compute used:** about 77 minutes of model time within the 90-minute budget:
+- qwen3:4b, 20 conversations: about 18 minutes;
+- Qwen3-4B-Instruct-2507, 20 conversations: 28 minutes;
+- Granite 4.1 3B: 8 minutes;
+- Qwen3.5-4B: 9 minutes;
+- variant E on both advanced models: 19 minutes.
 
 ## 6. Retrieval experiments (gold memories)
 

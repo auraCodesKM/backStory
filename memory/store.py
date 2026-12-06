@@ -19,6 +19,8 @@ from typing import Iterable, Iterator
 
 import numpy as np
 
+from memory import llm
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);
 
@@ -83,6 +85,9 @@ good user they them their stuff thing things info information anything everythin
 
 EMBED_MODEL = "minishlab/potion-base-8M"   # static word vectors: a table lookup, no inference server, ~0.01 ms
 SEMANTIC_MIN = 0.25    # cosine floor for a memory matched by meaning only (oracle bake-off, dev/tune; EXP-17)
+# Round 7, retrieval embeddings (qwen3-embedding:0.6b), dev7 gold-memory bake-off: a memory matched by meaning must
+# reach the 90th percentile of query-memory similarity; a word match must also reach the 50th (EXP-21).
+RETRIEVE_MIN, LEXICAL_GATE = 0.399, 0.249
 RRF_K = 60
 
 
@@ -183,6 +188,10 @@ def connect(path: str = "memory.db", key: bytes | None = None) -> sqlite3.Connec
     conn.execute("PRAGMA secure_delete = ON")     # zero freed pages
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
     conn.executescript(SCHEMA)
+    try:   # round 7: retrieval vector (float16, from llm.embed); NULL until computed
+        conn.execute("ALTER TABLE memories ADD COLUMN rvec BLOB")
+    except sqlite3.OperationalError:
+        pass   # already there
     conn.execute("INSERT INTO memories_fts(memories_fts, rank) VALUES ('secure-delete', 1)")  # scrub FTS terms
     check = hmac.new(key, b"harmony-memory key check v1", hashlib.sha256).hexdigest()
     conn.execute("INSERT OR IGNORE INTO meta VALUES ('key_check', ?)", (check,))
@@ -233,6 +242,7 @@ class Store:
             valid_until: str | None = None, supersedes_id: int | None = None) -> int:
         """Insert one memory, replacing `supersedes_id`. Raises Suppressed for a deleted fact or blocked source."""
         text, topic = " ".join(text.split()), " ".join(topic.lower().split())[:40]   # one line each
+        rv = llm.embed([text])          # off the reply path, before the write lock; None: filled in later
         with self.transaction():        # write lock first: no deletion can land between check and insert
             if self.is_suppressed(source_conversation_id, source_message_idx, text):
                 raise Suppressed(text)
@@ -240,10 +250,11 @@ class Store:
             old = old if old and old.status == "active" else None
             cur = self.conn.execute(
                 "INSERT INTO memories (user_id, text, topic, sensitivity, consent, always_on, valid_from, valid_until,"
-                " supersedes_id, source_conversation_id, source_message_idx, embedding)"
-                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                " supersedes_id, source_conversation_id, source_message_idx, embedding, rvec)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (self.user_id, text, topic, sensitivity, int(consent), int(always_on), valid_from, valid_until, old and old.id,
-                 source_conversation_id, source_message_idx, embed(f"{topic}: {text}").tobytes()))
+                 source_conversation_id, source_message_idx, embed(f"{topic}: {text}").tobytes(),
+                 rv[0].astype(np.float16).tobytes() if rv else None))
             if old and old.sensitivity != "none":   # data minimisation: no history of sensitive values
                 self.conn.execute("DELETE FROM memories WHERE user_id=? AND id=?", (self.user_id, old.id))
             elif old:
@@ -362,9 +373,20 @@ class Store:
             f"SELECT {_COLS}, embedding FROM memories WHERE user_id=? AND status='active' AND"
             " (valid_until IS NULL OR valid_until >= ?) ORDER BY id", (self.user_id, now[:10]))]
 
+    def fill_rvecs(self) -> int:
+        """Compute missing retrieval vectors (the embedding model was down when they were written). Off the reply path."""
+        rows = self.conn.execute("SELECT id, text FROM memories WHERE user_id=? AND rvec IS NULL", (self.user_id,)).fetchall()
+        vecs = llm.embed([t for _, t in rows]) if rows else None
+        for (mid, _), v in zip(rows, vecs or []):
+            self.conn.execute("UPDATE memories SET rvec=? WHERE user_id=? AND id=?",
+                              (v.astype(np.float16).tobytes(), self.user_id, mid))
+        return len(vecs or [])
+
     def retrieve(self, message: str, now: str, k: int = 3) -> list[Memory]:
-        """Standing instructions, plus the top k (3: EXP-17 sweep, dev/tune oracle) by reciprocal-rank fusion of BM25 and embedding similarity.
-        A memory matched by meaning only must reach SEMANTIC_MIN; with nothing relevant, nothing is injected."""
+        """Standing instructions, plus the top k by reciprocal-rank fusion of BM25 and embedding similarity; with
+        nothing relevant, nothing is injected. With retrieval vectors (round 7): a memory matched by meaning must reach
+        RETRIEVE_MIN, one matched by words must also reach LEXICAL_GATE. Without them (embedding model off or slow):
+        static vectors, SEMANTIC_MIN, no gate (round 6)."""
         live = self.live(now)
         if not live:
             return []
@@ -376,9 +398,16 @@ class Store:
                 "SELECT f.rowid FROM memories_fts f JOIN memories m ON m.id = f.rowid WHERE memories_fts MATCH ?"
                 " AND m.user_id=? ORDER BY bm25(memories_fts)",
                 (" OR ".join(f'"{w}"' for w in dict.fromkeys(words)), self.user_id)) if r[0] in by_id]
-        q = embed(message)
-        sims = {m.id: float(v @ q) for m, v in live}
-        semantic = sorted((i for i in sims if sims[i] >= SEMANTIC_MIN), key=lambda i: -sims[i])[:k]
+        rvecs = {i: np.frombuffer(b, dtype=np.float16).astype(np.float32) for i, b in self.conn.execute(
+            "SELECT id, rvec FROM memories WHERE user_id=? AND rvec IS NOT NULL", (self.user_id,)) if i in by_id}
+        q = llm.embed([message], query=True, timeout=llm.QUERY_TIMEOUT) if len(rvecs) == len(by_id) else None
+        if q:
+            sims = {i: float(v @ q[0]) / (float(np.linalg.norm(v)) or 1.0) for i, v in rvecs.items()}
+            floor, lexical = RETRIEVE_MIN, [i for i in lexical if sims[i] >= LEXICAL_GATE]
+        else:
+            qv = embed(message)
+            sims, floor = {m.id: float(v @ qv) for m, v in live}, SEMANTIC_MIN
+        semantic = sorted((i for i in sims if sims[i] >= floor), key=lambda i: -sims[i])[:k]
         score: dict[int, float] = {}
         for ranked in (lexical[:k], semantic):
             for r, i in enumerate(ranked):

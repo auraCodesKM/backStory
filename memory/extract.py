@@ -28,7 +28,7 @@ For each item:
 - tense: "current", "past" (no longer true), "future" (a plan or scheduled event), or "uncertain" (maybe, might, if, joking).
 - change: "new"; "update" if it replaces an existing memory (moved, new job, switched tool, corrected value); "ended" if it says an existing memory is no longer true without a new value.
 - replaces: for update or ended, the id of the existing memory; else -1.
-- topic: 2 to 5 lowercase words for the situations where this fact matters, not only its own words ("Has type 2 diabetes" -> "health, food, dessert, restaurant"; "Squat is 100 kg" -> "gym, leg day, strength").
+- topic: one or two lowercase words someone would use to ask about it (job, home, diet, family, band, exam, running, language).
 - child: true if it concerns anyone under 18.
 - sensitive: "health", "religion", "money", "other" (sexuality, politics, ethnicity) or "none".
 - forgotten: true if the user later in this conversation asked not to keep it.

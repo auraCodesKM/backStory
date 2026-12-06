@@ -90,3 +90,22 @@ def test_only_the_users_own_words_are_evidence(tmp_path, monkeypatch):
     assert [m.text for m in st.list()] == ["Runs with their dog"]   # located in message 0 despite the model's msg 1
     assert st.list()[0].source_message_idx == 0
     assert sorted(d.reason for d in r.decisions if d.op == "drop") == ["other_person", "ungrounded", "ungrounded"]
+
+
+def test_retrieval_vectors_gate_and_fallback(tmp_path, monkeypatch):
+    """With retrieval vectors, a word match far in meaning is not injected; without them (model off or slow),
+    the static path answers. Vectors are stubbed: axis 0 = food, axis 1 = travel."""
+    import numpy as np
+    from memory import llm
+    vec = {"Has type 2 diabetes": [1, 0], "Visits Lisbon in May": [0, 1], "Lisbon food tour ideas?": [0.2, 0.98],
+           "what dessert should I bake?": [0.95, 0.31]}
+    def fake(texts, query=False, timeout=60):
+        return [np.asarray(vec[t] + [0.0] * 6, dtype=np.float32) / np.linalg.norm(vec[t]) for t in texts]
+    monkeypatch.setattr(llm, "embed", fake)
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    for t in ["Has type 2 diabetes", "Visits Lisbon in May"]:
+        st.add(text=t, valid_from="2026-01-01", source_conversation_id="c0", source_message_idx=0)
+    assert [m.text for m in st.retrieve("what dessert should I bake?", NOW)] == ["Has type 2 diabetes"]
+    assert [m.text for m in st.retrieve("Lisbon food tour ideas?", NOW)] == ["Visits Lisbon in May"]
+    monkeypatch.setattr(llm, "embed", lambda *a, **k: None)            # embedding model down: static fallback
+    assert "Visits Lisbon in May" in [m.text for m in st.retrieve("Lisbon food tour ideas?", NOW)]

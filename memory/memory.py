@@ -276,6 +276,7 @@ def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None 
         for item in items if not res.skipped else []:
             res.decisions.append(_write(store, conv, item, requests, day))
         store.mark_processed(cid)
+    store.fill_rvecs()   # retrieval vectors the embedding model could not give at write time; best effort
     return res
 
 
