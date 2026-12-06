@@ -32,3 +32,10 @@ Round 4 (2026-12-05, crash-safe ingest, external HMAC key, deletion off the mode
 `*.meta.json` and `tool-results/` are copied as Claude Code stored them (large tool outputs referenced by the transcripts). The orchestrator transcript keeps growing after each copy; the last copy is the one in the final commit. Secret scan before each commit (environment token values, `.env` values, common key patterns): 0 hits.
 
 Round 6 (2026-12-06, rebuild for simplicity; fresh held-out `heldout2`): the orchestrator file `d70e6d34-….jsonl` and its `subagents/` were re-copied unedited (byte-identical to the source at copy time). The four `agent-aauthor-*` transcripts now also contain the round-6 work, in which the same LLM authors wrote the fresh held-out users p25–p32. They hold held-out content; the orchestrator never opened them. The orchestrator worked in a git worktree (branch `r6-simplify`, merged into `main`). The orchestrator file ends at the moment of this copy; the final report message is not in it. Key scan of all 39 files (the two credential values in `.env` plus common key patterns): 0 hits.
+
+Round 7 (2026-12-06, model screening, evidence-grounded extraction, retrieval embeddings; stopped for the Windows handoff): copied unedited from `~/.claude/projects/-Users-kavinthakur-Desktop-useHarmony/` at the moment of the handoff.
+- `d70e6d34-….jsonl` (orchestrator, rounds 4–7) and its `subagents/` and `tool-results/`. The `agent-aauthor-{a,b,c,d}` files now also hold the round-7 authoring of heldout3 (p33–p40); **they contain held-out text, do not open them**.
+- `a245bddd-87d8-4d5e-9cec-7edeaf005301.jsonl`: a continuation of the same round-7 work after a context compaction.
+- `31817174-….jsonl`, `subagents/` and `tool-results/`: re-copied because the source file had grown.
+
+Key scan of all 41 session files (the two credential values in `.env`, other credential-named environment values, and common key patterns): 0 hits.
