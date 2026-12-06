@@ -50,6 +50,8 @@ SCHEMA: dict[str, Any] = {"type": "object", "required": ["memories"], "propertie
                        "forgotten": {"type": "boolean"}, "standing": {"type": "boolean"},
                        "until": {"type": "string"}}}}}}
 
+AT_LEAST_ONE: dict[str, Any] = {**SCHEMA, "properties": {"memories": {**SCHEMA["properties"]["memories"], "minItems": 1}}}
+FIRST_PERSON_RE = re.compile(r"\b(i|i'm|im|i've|ive|i'd|my|me|mine)\b", re.I)
 _W = re.compile(r"\w+", re.U)
 USER = {"user", "me", "i", "myself", "the user", "self"}
 
@@ -74,6 +76,13 @@ def propose(conv: dict[str, Any], existing: list[Memory], model: str) -> tuple[l
     malformed ones are dropped. about is "ungrounded" when the quote is in no user message, "other" for someone
     else's fact, "hypothetical" for an uncertain one: admit() rejects all three. Raises llm.LLMError on failure."""
     parsed, meta = llm.llm_json(SYSTEM, prompt(conv, existing), SCHEMA, model)
+    if not parsed.get("memories") and any(m["role"] == "user" and FIRST_PERSON_RE.search(m["content"])
+                                          for m in conv["messages"]):
+        # Qwen3-4B-Instruct-2507 sometimes closes the list at once ("[]", 9 tokens) on a conversation full of facts.
+        # One retry that must return an item; its items face the same grounding and admission as any other.
+        parsed, meta2 = llm.llm_json(SYSTEM, prompt(conv, existing), AT_LEAST_ONE, model)
+        meta = {**meta2, "latency_ms": meta["latency_ms"] + meta2["latency_ms"],
+                "output_tokens": meta.get("output_tokens", 0) + meta2.get("output_tokens", 0)}
     raw = parsed.get("memories")
     items = []
     for m in raw if isinstance(raw, list) else []:
@@ -83,7 +92,8 @@ def propose(conv: dict[str, Any], existing: list[Memory], model: str) -> tuple[l
         idx = locate(quote, conv["messages"], m["msg"])
         about = "user" if str(m.get("subject", "")).strip().lower() in USER else "other"
         about = "hypothetical" if m.get("tense") == "uncertain" else about
-        items.append({"text": m["fact"].strip(), "topic": str(m.get("topic") or ""), "msg": idx,
+        text = re.sub(r"^(the )?user('s)?\s+", "", m["fact"].strip(), flags=re.I)   # "User is vegetarian"
+        items.append({"text": text[:1].upper() + text[1:], "topic": str(m.get("topic") or ""), "msg": idx,
                       "about": about if idx >= 0 else "ungrounded", "quote": quote,
                       "child": m.get("child") is True, "sensitive": m.get("sensitive", "none"),
                       "forgotten": m.get("forgotten") is True, "standing": m.get("standing") is True,

@@ -70,7 +70,7 @@ def test_oracle_scores_retrieval_and_deletion():
 
 
 def test_e2e_with_stubbed_model(monkeypatch):
-    outputs = {"p99c1": [mem("Lives in Leeds", 0), mem("Plays bass in a band", 0), mem("Thinking of Paris", 2)],
+    outputs = {"p99c1": [mem("Lives in Leeds", 0), mem("Plays bass in a band", 0), {**mem("Thinking of Paris", 2), "quote": "I moved to Paris", "subject": "user"}],
                "p99c2": [mem("Lives in York", 0)]}
 
     def fake(system, prompt, schema, model, **k):
@@ -85,7 +85,8 @@ def test_e2e_with_stubbed_model(monkeypatch):
     _, s = ev.score(run, [USER])
     m = s["metrics"]
     assert m["extraction_recall"] == 1.0                     # 3/3 positives
-    assert m["extraction_precision"] == 0.75                 # Paris is a false admission
+    assert m["extraction_precision"] == 0.75                 # Paris is a false admission (quoted without the
+                                                              # "what if": round 7 rejects a quoted question)
     assert m["false_admission_rate"] == 1.0                  # 1/1 negative admitted
     assert m["update_replace_acc"] == 1.0 and m["e2e_deletion_recall"] == 1.0
     assert m["foreign_memories"] == 0 and s["system"]["extraction_errors"] == 0

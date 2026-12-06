@@ -76,6 +76,21 @@ def sensitivity(item: dict[str, Any]) -> str:
     return max([item.get("sensitive", "none"), *found], key=lambda lab: STRICTNESS.get(lab, 2))
 
 
+_QUESTION_START = re.compile(r"^\W*(what|how|any|can|could|should|would|will|is it|is there|are there|do|does|did|"
+                             r"which|where|when|why|who|whats|what's)\b", re.I)
+
+
+def is_question(quote: str, message: str) -> bool:
+    """The quoted words are the user's question ("Any tips for writing a cover letter?"), not a statement."""
+    q = quote.strip()
+    if not q:
+        return False
+    at = message.lower().find(q.lower().rstrip("?.! "))
+    rest = message[at:] if at >= 0 else q
+    sentence_end = re.search(r"[.?!]", rest)
+    return q.endswith("?") or bool(_QUESTION_START.match(q) and sentence_end and sentence_end.group() == "?")
+
+
 def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[bool, str, str]:
     """(admitted, reason, sensitivity) for one proposed memory. Order matters only for the reason given."""
     msgs, idx, text = conv["messages"], item["msg"], item["text"]
@@ -89,7 +104,7 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
         return False, "user_asked_to_forget", "none"
     if any(OTHER_SPEAKER_RE.search(m["content"]) for m in msgs[:idx + 1] if m["role"] == "user"):
         return False, "other_speaker", "none"      # someone else typing on the owner's account
-    if ASKED_RE.search(text):
+    if ASKED_RE.search(text) or is_question(item.get("quote", ""), msgs[idx]["content"]):
         return False, "request_not_fact", "none"   # what the user asked for is not a fact about them
     if HYPOTHETICAL_RE.search(text) or item.get("about") == "hypothetical":
         return False, "hypothetical", "none"

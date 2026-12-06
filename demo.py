@@ -3,8 +3,9 @@
     python demo.py            # replays recorded model output from llm_cache/; no model or key needed
 
 Scripted user messages and assistant replies (no reply model), a throwaway database and a throwaway HMAC key.
-Every memory decision is made by the production code in memory/; the only model call is extraction at the end
-of each conversation (recorded in llm_cache/, so the replay is identical; delete the cache files to rerun live).
+Every memory decision is made by the production code in memory/; the model calls are extraction at the end of
+each conversation and retrieval embeddings (both recorded in llm_cache/, so the replay is identical; delete the cache
+files to rerun live).
 """
 from __future__ import annotations
 
@@ -76,12 +77,11 @@ def main() -> None:
 
         print("\n4. INSPECT AND FORGET")
         chat(conn, "demo-c3", "2026-12-05", [
-            ("Any weekend trip ideas near home?", "Since you live in Bengaluru, Nandi Hills is an easy day trip."),
-            ("forget that", "Should I delete this memory: 'Lives in Bengaluru'? (yes/no)"),
+            ("Any weekend trip ideas near home?", "Since you live in Pune, Lonavala is an easy day trip."),
+            ("forget that", "Should I delete this memory: 'Lives in Pune'? (yes/no)"),
             ("yes", "Done, deleted."),
             ("please forget my half marathon", "Done."),
-            ("I don't want you keeping my dietary preferences", "Should I delete 'Is vegetarian'? (yes/no)"),
-            ("yes", "Done."),
+            ("I don't want you keeping my dietary preferences", "Done, I deleted your diet preference."),
             ("what do you remember about me?", "Here is everything I have saved."),
         ])
         show(conn, "remembered now:")
