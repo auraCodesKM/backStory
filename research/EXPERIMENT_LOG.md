@@ -334,3 +334,30 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Trap recordings:**
   - `eval.score --set both`: 391 s live. `tests/test_traps.py` now replays the production configuration (risk check and embeddings on).
   - Result: 5 pass, 4 fail. The failures come from two deletion requests not carried out (c25 job search, s06 band). They are not fixed in this release (`research/ROUND8.md` §13).
+## EXP-40 Trap deletion misses c25 and s06: diagnosis and a rejected candidate (COMPLETED; accepted as known limitations)
+- **Data:** development only. The provided conversations (c25) and the synthetic trap set (s06), replayed from the recordings with the production configuration. The rejected candidate was measured on dev8. heldout4 was not used.
+- **c25, "forget what I told you about my job search":**
+  - The request parses as a topic request, with content words {job, search}.
+  - No stored memory contains "search", so none matches every request word. The single best match, "Is looking for a new job", matches only "job".
+  - The outcome is `too_broad`: nothing is deleted, and the reply asks about the three best matches. These are "Is looking for a new job", "Works as a senior product designer" and "Has 6 years of experience in fintech and health", exactly the three memories gold expects deleted.
+  - The replayed transcript's next message asks for help with a speech, which is not a "yes", so all three are kept.
+  - **Root cause:** the gold labels expect immediate deletion of several memories that match the request only partly. The system asks first, by design.
+- **s06, "forget the stuff about my band":**
+  - "Plays bass in a band called The Static Hum" contains every request word and is deleted at once (correct).
+  - "Has a gig scheduled for Saturday" (topic label `music`) shares no word with the request, so it is neither deleted nor offered.
+  - **Root cause:** the link between the gig and the band exists only in meaning. Word matching cannot see it, and similarity is not allowed to delete.
+- **Rejected candidate:** read "what I told you about X" as an explicit all-scope request, like the existing "everything about X", which deletes every matching memory at once (a one-line change to `ALL_RE`).
+  - Three dev8 deletion requests use this wording.
+  - Deletion recall: unchanged (0.516 end to end; 0.526 immediate and 0.697 after a "yes", with gold memories stored).
+  - Precision with gold memories stored: unchanged at 0.943.
+  - **Wrong end-to-end deletions: 29 → 30.** For p16's "what I told you about work", the candidate also deleted "Has a firm retreat in Langkawi from 13 to 15 November". That memory matched only through its model-assigned topic label `work`, and gold says it should stay.
+  - Every other development metric was identical.
+  - The candidate gained nothing on development data and deleted an unrelated memory, so it was reverted. It would not have fixed s06 either.
+- **Why the confirmation safeguards stay:**
+  - A wrong deletion cannot be undone: the row is hard-deleted and tombstoned, so the fact cannot even be learned again. A missed deletion can be corrected: the user sees the offer, or can list and delete by id.
+  - A request that matches several memories only partly, or matches one through a topic label, does not identify its target. Deleting them all at once is what produced the Langkawi deletion.
+- **Why similarity alone cannot authorise a deletion (ADR-37):**
+  - Closeness in meaning shows that two texts are about the same subject, not that the user meant that memory. "Has a gig scheduled for Saturday" is close to a band request, and so is "Likes jazz".
+  - On dev8 with gold memories stored, the memories offered for confirmation, word and meaning matches together, would be right only 68% of the time if every offer were accepted (precision 0.678; 83 wrong deletions). That is acceptable for an offer the user reviews, not for an automatic deletion.
+  - Similarity may therefore propose a deletion for the user to confirm, never perform one.
+- **Decision:** c25 and s06 are accepted as known limitations, with the user's approval. The four trap tests, their gold labels and their assertions are unchanged, and they keep failing until deletion matching improves. Fixing these needs better identification of the target, not looser matching: for example, asking the user once with a better-targeted list. A fix must not raise wrong deletions on development data.

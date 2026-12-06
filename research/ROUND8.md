@@ -233,3 +233,13 @@ The evaluated code is the tag `r8-frozen`. The release on `main` adds the follow
   - s06 "forget the stuff about my band": the stored gig fact shares no word with the request.
 
 These are the same weakness heldout4 measured. The tests are left failing; gold labels and assertions are unchanged.
+
+**Follow-up (EXP-40).** Both misses were diagnosed and accepted as known limitations, with the user's approval:
+- **c25:** the system asks for confirmation about exactly the memories gold expects deleted, and the replayed user never confirms.
+- **s06:** the gig fact relates to the band only in meaning.
+
+One candidate fix, reading "what I told you about X" as an all-scope request, was measured on dev8 and rejected:
+- recall unchanged; precision with gold memories stored unchanged at 0.943;
+- wrong end-to-end deletions 29 → 30: "Has a firm retreat in Langkawi" was deleted for "what I told you about work", matched only through its topic label.
+
+The confirmation safeguards stay. A wrong deletion is permanent, and similarity shows shared subject matter, not which memory the user meant.

@@ -392,7 +392,9 @@ Full report, with the methodology, every interval, targets and cost estimate: [r
   - "forget what I told you about my job search" (a provided conversation, c25): the stored fact matches only partly, so the system asks instead of deleting;
   - "forget the stuff about my band" (synthetic, s06): the stored gig fact never says "band".
 
-  They are left failing, not skipped or relabelled, until deletion matching is fixed.
+  Both are accepted as known limitations. In c25 the system asks for confirmation, as designed, and the replayed user never says yes. In s06 the link between the gig and the band exists only in meaning, and similarity may offer a deletion but never perform one.
+
+  A narrow fix, treating "what I told you about X" like "everything about X", was measured and rejected. It gained no recall on development data and deleted an unrelated memory (29 → 30 wrong deletions). The tests stay failing, with gold labels and assertions unchanged ([EXP-40](research/EXPERIMENT_LOG.md#exp-40-trap-deletion-misses-c25-and-s06-diagnosis-and-a-rejected-candidate-completed-accepted-as-known-limitations)).
 - **Recall is about 0.55.** Facts mentioned in passing inside long requests are the main miss.
 - **Precision dropped on unseen users** (0.75 vs 0.87 in development): more stored items match no labelled fact.
 - **Updates replace the old value about half the time.** An unlinked update leaves both values live.

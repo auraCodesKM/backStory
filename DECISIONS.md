@@ -489,6 +489,8 @@ Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and r
   - The threshold on the embedding scale (0.45) is provisional until it is measured.
 - **Tests:** `tests/test_forget_requests.py` (offered, not deleted; deleted on yes; a yes elsewhere deletes nothing).
 
+- **Reaffirmed at release (EXP-40):** two development trap misses (c25 job search, s06 band) were left unfixed, with the user's approval, rather than letting partial or meaning-only matches delete. The one narrow alternative measured, "what I told you about X" as an all-scope request, deleted an unrelated memory on dev8 (wrong deletions 29 → 30) and was rejected.
+
 ## ADR-38 Round 8: attribution inside relationship facts; unnamed children (refines ADR-33)
 - **Problem (development data, Round 8 end-to-end run v8a):**
   - The model writes other people's tastes and habits as part of the user's relationship fact: "Has a friend named Gerry who is vegetarian", "friend Margit who cooks kale soup every Thursday". The ADR-33 check only saw facts whose grammatical subject is the other person.
