@@ -558,7 +558,7 @@ def main() -> None:
         p.add_argument("--model", default=llm.DEFAULT_MODEL)
         p.add_argument("--prompt", default="v2")
         p.add_argument("--retrieval", default="two_tier")
-        p.add_argument("--workers", type=int, default=2)
+        p.add_argument("--workers", type=int, default=1, help="1 = exact cache replay; more interleaves users, changing memory ids in prompts")
         p.add_argument("--suggest", action="store_true")
         p.add_argument("--variant", default="", help="eval/corpus/variants.py function to apply first")
         p.add_argument("--users", default="", help="comma-separated subset of the split (partial runs)")
