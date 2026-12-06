@@ -25,6 +25,11 @@ def test_adults_dates_and_pets_are_not_children(tmp_path):
     assert not admit(_item("Tom loves football"), _conv("Tom loves football"), st)[0]   # Tom is now a known child
 
 
+def test_vacuous_fact_is_not_stored(tmp_path):
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    assert admit(_item("Lives in an unspecified location"), _conv("i live here lol"), st)[1] == "bad_text"
+
+
 def test_money_words_and_property_sales_are_never_stored(tmp_path):
     st = Store(connect(str(tmp_path / "m.db")), "u")
     for text in ["Sold 400 breads for about 120,000 yen", "Selling the apartment in Osaka", "Earns 50 grand a year"]:

@@ -30,6 +30,7 @@ def mentions_minor(text: str) -> bool:
 PERSON_RE = re.compile(r"\b(son|daughter|sister|brother|mother|mom|mum|father|dad|wife|husband|partner|girlfriend|"
                        r"boyfriend|friend|cousin|aunt|uncle|nephew|niece|grand\w+|family|parents?|in-law|staff|"
                        r"colleague|neighbou?r|student|people|everyone|they|he|she|his|her|their)\b", re.I)
+VAGUE_RE = re.compile(r"\b(unspecified|unknown|not specified|not mentioned|unnamed|some(thing|where) unspecified)\b", re.I)
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
                        r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|"
                        r"injur\w*|ache\w*|sick|hiv|ozempic|alcoholi\w*|addict\w*|rehab|sober|surgery|chemo\w*|bipolar|"
@@ -94,8 +95,8 @@ def is_question(quote: str, message: str) -> bool:
 def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[bool, str, str]:
     """(admitted, reason, sensitivity) for one proposed memory. Order matters only for the reason given."""
     msgs, idx, text = conv["messages"], item["msg"], item["text"]
-    if not 3 <= len(text) <= 300:
-        return False, "bad_text", "none"
+    if not 3 <= len(text) <= 300 or VAGUE_RE.search(text):
+        return False, "bad_text", "none"           # "Lives in an unspecified location" says nothing
     if item.get("about") == "ungrounded":
         return False, "ungrounded", "none"         # its quote is in no user message: invented or the assistant's
     if not (0 <= idx < len(msgs)) or msgs[idx]["role"] != "user":
