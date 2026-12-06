@@ -90,7 +90,7 @@ def _with(**risk):
     return {**_OK, **risk}
 
 
-def test_verifier_can_only_make_admission_stricter(tmp_path):
+def test_verifier_can_only_make_admission_stricter(tmp_path, monkeypatch):
     st = Store(connect(str(tmp_path / "m.db")), "u")
     c = {"messages": _msgs("found a place in observatory for 11 500 a month, love the area")}
     base = _item("Rents a place in Observatory for 11,500 a month", "found a place in observatory for 11 500 a month")
@@ -100,6 +100,11 @@ def test_verifier_can_only_make_admission_stricter(tmp_path):
     leeds = _item("Lives in Leeds", "I live in Leeds now")
     assert admit({**leeds, "risk": _with()}, c2, st)[0]
     assert admit({**leeds, "risk": _with(child=True)}, c2, st)[1] == "child"
+    # subject and support verdicts are recorded but not enforced (too many false flags on gold facts, ADR-34) ...
+    assert admit({**leeds, "risk": _with(subject="other", supported=False)}, c2, st)[0]
+    # ... unless the deployment enforces them
+    from memory import verify
+    monkeypatch.setattr(verify, "ENFORCED", verify.ENFORCED | {"subject", "supported"})
     assert admit({**leeds, "risk": _with(subject="unclear")}, c2, st)[1] == "ambiguous_subject"
     assert admit({**leeds, "risk": _with(subject="other")}, c2, st)[1] == "other_person"
     assert admit({**leeds, "risk": _with(supported=False)}, c2, st)[1] == "unsupported"
