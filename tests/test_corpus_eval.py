@@ -1,4 +1,6 @@
 """Corpus evaluator on a toy user with a stubbed model: scoring logic, not model quality."""
+import re
+
 from eval.corpus import evaluate as ev
 from eval.corpus.validate import check
 from memory import llm
@@ -48,10 +50,8 @@ USER = {
 
 
 def mem(text, idx, sup=-1):
-    return {"text": text, "category": "location", "slot": "home_city" if "Lives" in text else "none",
-            "subject": "user", "sensitivity": "none", "about_child": False, "user_asked_to_remember": False,
-            "overrides_assistant_judgement": False, "always_on": False, "tags": [], "valid_until": "",
-            "source_message_idx": idx, "supersedes_id": sup}
+    return {"fact": text, "topic": "", "msg": idx, "about": "user", "child": False, "sensitive": "none",
+            "forgotten": False, "standing": False, "replaces": sup, "until": ""}
 
 
 def test_toy_user_is_valid():
@@ -73,7 +73,9 @@ def test_e2e_with_stubbed_model(monkeypatch):
 
     def fake(system, prompt, schema, model, **k):
         cid = "p99c2" if "York" in prompt else "p99c1"
-        return ({"conversation_opt_out": False, "forget": [], "memories": outputs[cid]},
+        leeds = re.search(r"id=(\d+): Lives in Leeds", prompt)   # the model points the move at the old city
+        mems = [mem("Lives in York", 0, int(leeds.group(1)))] if cid == "p99c2" and leeds else outputs[cid]
+        return ({"memories": mems},
                 {"latency_ms": 5, "input_tokens": 10, "output_tokens": 5, "cached": False})
     monkeypatch.setattr(llm, "llm_json", fake)
     run = ev.e2e([USER], "stub", 1)

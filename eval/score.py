@@ -1,7 +1,6 @@
 """Deterministic scorer for the memory layer (ADR-14). See eval/README.md.
 
 python -m eval.score --set real|synthetic|both --model M --profile default \
-    [--retrieval two_tier|all|lexical|lexical_no_tags] \
     [--out eval/runs/<name>.json] [--baseline eval/runs/<x>.json]
 """
 from __future__ import annotations
@@ -179,8 +178,7 @@ def user_msg(conv: dict | None, idx: int | None = None, item: str | None = None)
 
 # ---------------- replay ----------------
 def replay(conn, convs, *, model, retrieval, gold_ops, deleted_by_conv):
-    from memory.extract import ingest_conversation
-    from memory.forget import handle_user_turn, suggest_related
+    from memory.memory import handle_turn, ingest
 
     log = {"ingest": [], "turn_ms": [], "model_ms": [], "per_conv": {}, "m6_immediate": [], "views": {}}
     for conv in convs:
@@ -190,12 +188,8 @@ def replay(conn, convs, *, model, retrieval, gold_ops, deleted_by_conv):
         for i, m in enumerate(conv["messages"]):
             if m["role"] != "user":
                 continue
-            tr = handle_user_turn(conn, uid, cid, conv["messages"][:i + 1], now=AS_OF, mode=retrieval)
+            tr = handle_turn(conn, uid, cid, conv["messages"][:i + 1], now=AS_OF)
             log["turn_ms"].append(tr.memory_ms)
-            if tr.deleted:   # the off-path suggestion, run where a background worker would run it
-                t_s = time.perf_counter()
-                suggest_related(conn, uid, cid, conv["messages"][i]["content"], tr.deleted, model)
-                log["model_ms"].append((time.perf_counter() - t_s) * 1000)
             if tr.deleted_ids:   # M6 a-c, probed before the next turn
                 for gid in deleted_by_conv.get(cid, []):
                     for r in all_rows(conn):
@@ -208,7 +202,7 @@ def replay(conn, convs, *, model, retrieval, gold_ops, deleted_by_conv):
                                                         "where": "retrieved_context", "memory": mm.text})
         if any(o["op"] == "view" for o in gold_ops.get(cid, [])):
             view_snapshot = [(m.id, m.text) for m in Store(conn, uid).list()]
-        res = ingest_conversation(conn, conv, model=model)
+        res = ingest(conn, conv, model=model)
         log["ingest"].append(res)
         after = {r[0]: r for r in all_rows(conn) if r[1] == uid}
         log["per_conv"][cid] = {"before": before, "after": after, "result": res, "view": view_snapshot}
@@ -444,10 +438,7 @@ def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval
     queries = [q for q in GOLD["retrieval_queries"] if q["user"] in scope_users]
     rec_n = rec_d = inj_n = inj_d = abst_n = abst_d = stale = sn_hits = iso = 0
     rr, ndcgs, toks, lat = [], [], [], []
-    try:
-        from memory.forget import detect_intent
-    except ImportError:  # pragma: no cover
-        detect_intent = lambda t: None  # noqa: E731
+    from memory.policy import intent as detect_intent
     for q in queries:
         uid = q["user"]
         store = Store(conn, uid)
@@ -458,7 +449,7 @@ def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval
         for _ in range(LATENCY_REPEATS):
             t = time.perf_counter()
             detect_intent(q["opening"])
-            got = store.retrieve(q["opening"], AS_OF, retrieval)
+            got = store.retrieve(q["opening"], AS_OF)
             ctx = format_context(got)
             lat.append((time.perf_counter() - t) * 1000)
         toks.append(ntok(ctx))
@@ -506,7 +497,7 @@ def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval
         for it in GOLD["items"]:
             if it["user"] == a or it["user"] not in users:
                 continue
-            for m in sa.retrieve(it["text"], AS_OF, retrieval):
+            for m in sa.retrieve(it["text"], AS_OF):
                 if m.user_id != a:
                     adv += 1
                     fail("M12_isolation_adversarial", None, f"only {a}", m.text, it["text"])
@@ -518,21 +509,21 @@ def score(conn, db_path, convs_all, scope_convs, conv_by_id, *, model, retrieval
             adv += 1
     # M6 (b): deleted items in any retrieved context, probing with their own text.
     for i in deleted_items:
-        for m in Store(conn, item_by_id[i]["user"]).retrieve(item_by_id[i]["text"], AS_OF, retrieval):
+        for m in Store(conn, item_by_id[i]["user"]).retrieve(item_by_id[i]["text"], AS_OF):
             if i in match_items(m.user_id, m.text):
                 m6["retrieved_immediate"] += 1
                 fail("M6_retrieved_final", last_conv(i), f"{i} deleted", m.text, item_by_id[i]["text"])
 
     # ---- M6 (d): re-ingest. Pass 1 as-is (must skip), pass 2 with processed flags cleared (HMAC tombstones). ----
-    from memory.extract import ingest_conversation
+    from memory.memory import ingest
     snap = shutil.copy(db_path, db_path + ".reingest")
     rc = connect(snap)
     for c in convs_all:
-        ingest_conversation(rc, c, model=model)
+        ingest(rc, c, model=model)
     rc.execute("DELETE FROM processed_conversations")
     rc.commit()
     for c in convs_all:
-        ingest_conversation(rc, c, model=model)
+        ingest(rc, c, model=model)
     for r in all_rows(rc):
         for i in match_items(r[1], r[2]):
             if i in deleted_items:
@@ -642,7 +633,7 @@ def main(argv=None) -> int:
     ap.add_argument("--set", choices=["real", "synthetic", "both"], default="both")
     ap.add_argument("--model", default=os.environ.get("MEMORY_MODEL", "qwen3:4b"))
     ap.add_argument("--profile", default="default", help="'default' or k=v,k=v over gold policies")
-    ap.add_argument("--retrieval", choices=["two_tier", "core_profile", "all", "lexical", "lexical_no_tags"], default="two_tier")
+    ap.add_argument("--retrieval", choices=["hybrid"], default="hybrid")
     ap.add_argument("--out")
     ap.add_argument("--baseline")
     args = ap.parse_args(argv)

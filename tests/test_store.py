@@ -17,7 +17,6 @@ def db(tmp_path):
 
 
 def add(s, text, **kw):
-    kw.setdefault("category", "other")
     return s.add(text=text, valid_from="2026-10-01", source_conversation_id=kw.pop("cid", "c1"),
                  source_message_idx=kw.pop("idx", 0), **kw)
 
@@ -27,7 +26,7 @@ def test_isolation(db):
     a, b = Store(conn, "A"), Store(conn, "B")
     bid = add(b, "Plays the zither on weekends")
     assert a.list() == [] and a.get(bid) is None
-    assert a.retrieve("zither weekends", NOW) == [] and a.retrieve("zither", NOW, "all") == []
+    assert a.retrieve("zither weekends", NOW) == [] and a.live(NOW) == []
     assert a.delete([bid]) == [] and b.get(bid) is not None
     assert a.delete_all() == [] and len(b.list()) == 1
 
@@ -40,7 +39,7 @@ def test_empty_user_rejected(db):
 def test_delete_everywhere(db):
     conn, path = db
     s = Store(conn, "A")
-    mid = add(s, "Plays bass in a band called Quokkaflux", tags=["music"])
+    mid = add(s, "Plays bass in a band called Quokkaflux", topic="music")
     keep = add(s, "Likes tea")
     assert s.retrieve("quokkaflux", NOW)
     assert s.delete([mid]) == [mid]
@@ -53,8 +52,8 @@ def test_delete_everywhere(db):
 
 def test_delete_takes_supersession_chain(db):
     s = Store(db[0], "A")
-    old = add(s, "Lives in Leeds", slot="home_city")
-    new = add(s, "Lives in Manchester", slot="home_city")
+    old = add(s, "Lives in Leeds")
+    new = add(s, "Lives in Manchester", supersedes_id=old)
     assert s.delete([new]) == sorted([old, new])
     assert s.list(include_superseded=True) == []
 
@@ -80,20 +79,18 @@ def test_conversation_opt_out(db):
 
 def test_processed_flag(db):
     s = Store(db[0], "A")
-    t = s.claim("c1")
-    assert t and not s.claim("c1")                       # live lease: second claim refused
-    assert Store(db[0], "B").claim("c1")                  # per user
-    s.release("c1", t)
-    t = s.claim("c1")
+    assert not s.processed("c1")
     with s.transaction():
-        s.complete("c1", t)
-    assert not s.claim("c1", lease_s=0)                   # done is final, whatever the lease
+        s.mark_processed("c1")
+    assert s.processed("c1") and not Store(db[0], "B").processed("c1")   # per user
+    with pytest.raises(sqlite3.IntegrityError), s.transaction():         # a second writer cannot mark it again
+        s.mark_processed("c1")
 
 
-def test_supersession_via_slot(db):
+def test_supersession_keeps_history_hidden(db):
     s = Store(db[0], "A")
-    old = add(s, "Wants distances in miles", slot="distance_units", always_on=True)
-    new = add(s, "Wants distances in kilometres", slot="distance_units", always_on=True)
+    old = add(s, "Wants distances in miles", always_on=True)
+    new = add(s, "Wants distances in kilometres", always_on=True, supersedes_id=old)
     assert [m.id for m in s.list()] == [new]
     o = s.get(old)
     assert o.status == "superseded" and o.valid_until == "2026-10-01"
@@ -113,17 +110,16 @@ def test_supersession_via_id(db):
 
 def test_sensitive_superseded_value_is_dropped(db):
     s = Store(db[0], "A")
-    old = add(s, "Takes metformin", sensitivity="health", consent="explicit", slot="medication")
-    add(s, "Takes a different medication", sensitivity="health", consent="explicit", slot="medication")
+    old = add(s, "Takes metformin", sensitivity="health", consent=True)
+    add(s, "Takes a different medication", sensitivity="health", consent=True, supersedes_id=old)
     assert s.get(old) is None
 
 
 @pytest.mark.parametrize("kw", [
     {"sensitivity": "health"},   # regression: CHECK used to pass when consent IS NULL (fixed, see FAILURE_ANALYSIS F-11)
-    {"sensitivity": "health", "consent": "explicit", "always_on": True},
-    {"sensitivity": "money", "consent": "explicit"},                 # money cannot be stored
-    {"sensitivity": "children", "consent": "explicit"},              # children cannot be stored
-    {"category": "nonsense"},
+    {"sensitivity": "health", "consent": True, "always_on": True},
+    {"sensitivity": "money", "consent": True},                       # money cannot be stored
+    {"sensitivity": "children", "consent": True},                    # children cannot be stored
 ])
 def test_check_constraints(db, kw):
     with pytest.raises(sqlite3.IntegrityError):
@@ -140,9 +136,8 @@ def test_expiry_filtering(db):
     gone = add(s, "Band gig on Saturday", valid_until="2026-10-03")
     live = add(s, "Wedding gig in December", valid_until="2026-12-12")
     today = add(s, "Dentist gig today", valid_until=NOW)
-    for mode in ("two_tier", "all", "lexical", "lexical_no_tags"):
-        got = {m.id for m in s.retrieve("gig", NOW, mode)}
-        assert gone not in got and {live, today} <= got, mode
+    assert {m.id for m in s.retrieve("gig", NOW)} == {live, today}
+    assert {m.id for m, _ in s.live(NOW)} == {live, today}
     assert gone in {m.id for m in s.list()}                          # kept for history, not injected
 
 
@@ -150,16 +145,16 @@ def test_expiry_filtering(db):
                                "AND OR NOT", "^start", "(((", "", "   ", "🙂 émigré naïve", "-minus +plus", "{x} [y]"])
 def test_fts_query_sanitising(db, q):
     s = Store(db[0], "A")
-    add(s, "Likes tea and NEAR things", tags=["tea"])
-    for mode in ("two_tier", "lexical", "lexical_no_tags"):
-        s.retrieve(q, NOW, mode)                                      # must not raise
+    add(s, "Likes tea and NEAR things", topic="tea")
+    s.retrieve(q, NOW)                                                # must not raise
     assert s.list()
 
 
-def test_two_tier_always_on_and_tags(db):
+def test_always_on_topic_and_meaning(db):
     s = Store(db[0], "A")
     pref = add(s, "Prefers short answers", always_on=True)
-    diab = add(s, "Has type 2 diabetes", sensitivity="health", consent="explicit", tags=["food", "snack"])
-    assert [m.id for m in s.retrieve("explain compound interest", NOW)] == [pref]
-    assert diab in {m.id for m in s.retrieve("what snack before my run", NOW)}
-    assert diab not in {m.id for m in s.retrieve("what snack before my run", NOW, "lexical_no_tags")}
+    diab = add(s, "Has type 2 diabetes", sensitivity="health", consent=True, topic="food snack")
+    veg = add(s, "Is vegetarian", topic="diet")
+    assert [m.id for m in s.retrieve("explain compound interest", NOW)] == [pref]    # abstains, keeps the standing rule
+    assert diab in {m.id for m in s.retrieve("what snack before my run", NOW)}        # via the topic words
+    assert veg in {m.id for m in s.retrieve("what should I eat tonight?", NOW)}       # via meaning, no shared word
