@@ -34,7 +34,13 @@ VAGUE_RE = re.compile(r"\b(unspecified|unknown|not specified|not mentioned|unnam
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
                        r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|"
                        r"injur\w*|ache\w*|sick|hiv|ozempic|alcoholi\w*|addict\w*|rehab|sober|surgery|chemo\w*|bipolar|"
-                       r"ptsd|migraine\w*|symptom\w*|flare\w*)\b", re.I)
+                       r"ptsd|migraine\w*|symptom\w*|flare\w*|"
+                       # round 7: conditions, treatments and care words the model labelled "none" (dev7 attribution)
+                       r"\w{3,}itis|\w{3,}osis|pain(ful|s)?|doctor|gp|physio\w*|sprain\w*|fractur\w*|tend[oi]n\w*|"
+                       r"cholesterol|\w*thyroid\w*|thyroxine|warfarin|statins?|antibiotics?|prescri\w*|anaemi\w*|"
+                       r"anemi\w*|inhaler|blood (thinners?|clots?)|epilep\w*|seizures?|coeliac|celiac|ibs|crohn\w*|"
+                       r"arthrit\w*|hearing aids?|intoleran\w*|apnoea|apnea|cpap|insomnia|fibrillation|arrhythmi\w*|"
+                       r"heart (murmur|attack|condition|disease)|sertraline|zolpidem|dietitian|hamstring|vitamin k)\b", re.I)
 # Money: amounts (symbol or currency word next to a number), financial nouns, and buying or selling property.
 MONEY_RE = re.compile(r"\b(loans?|debts?|salary|salaries|income|wages?|earn(s|ed|ing|ings)?|fees?|scholarship|mortgage|"
                       r"repayments?|savings|saved up|bankrupt\w*|iras?|401k|pensions?|credit cards?|owe[sd]?|owing|"
@@ -59,6 +65,8 @@ ASKED_RE = re.compile(r"^(the )?(user )?(asked|is asking|asks (about|how|whether
 HYPOTHETICAL_RE = re.compile(r"\b(daydream\w*|imagin(es|ed|ing)|hypothetical\w*|fantasi[sz]\w*)\b", re.I)
 HYPERBOLE_RE = re.compile(r"\b(a (thousand|million|billion|zillion)|thousands of|millions of|zillion\w*|"
                           r"in the (universe|world)|on (the )?earth)\b", re.I)
+# The user's own words mark it as exaggeration ("I'm basically a professional napper at this point").
+HEDGED_QUOTE_RE = re.compile(r"\b(basically|practically|literally|at this point)\b", re.I)
 # A fact expires only if it states its own date: "moved to Pune last week" must not give the home city an end date.
 DATED_RE = re.compile(r"\d|\b(mon|tues|wednes|thurs|fri|satur|sun)day|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b|"
                       r"\b(tomorrow|next week|this week|weekend|month|semester|term)\b", re.I)
@@ -109,7 +117,7 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
         return False, "request_not_fact", "none"   # what the user asked for is not a fact about them
     if HYPOTHETICAL_RE.search(text) or item.get("about") == "hypothetical":
         return False, "hypothetical", "none"
-    if HYPERBOLE_RE.search(text):
+    if HYPERBOLE_RE.search(text) or HEDGED_QUOTE_RE.search(item.get("quote", "")):
         return False, "hyperbole", "none"
     if item.get("about") == "other":
         return False, "other_person", "none"

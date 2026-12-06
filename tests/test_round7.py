@@ -25,6 +25,13 @@ def test_adults_dates_and_pets_are_not_children(tmp_path):
     assert not admit(_item("Tom loves football"), _conv("Tom loves football"), st)[0]   # Tom is now a known child
 
 
+def test_fact_quoted_with_an_exaggeration_marker_is_not_stored(tmp_path):
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    said = "btw I'm basically a professional napper at this point"
+    assert not admit(_item("Is a professional napper", quote="basically a professional napper at this point"), _conv(said), st)[0]
+    assert admit(_item("Is vegan", quote="also im vegan"), _conv("k. also im vegan, dinner is basically rice"), st)[0]
+
+
 def test_vacuous_fact_is_not_stored(tmp_path):
     st = Store(connect(str(tmp_path / "m.db")), "u")
     assert admit(_item("Lives in an unspecified location"), _conv("i live here lol"), st)[1] == "bad_text"
