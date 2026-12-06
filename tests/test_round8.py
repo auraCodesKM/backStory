@@ -233,3 +233,11 @@ def test_a_name_the_user_places_in_school_or_under_18_makes_a_child_fact(tmp_pat
                       ("Has a 9-year-old Jindo dog named Bori", "our dog Bori is 9 now"),
                       ("Teaches 9th class maths", "I teach 9th class maths at Riverside")]:
         assert not names_a_minor(fact, _msgs(msg)), fact
+
+
+def test_saving_without_an_amount_is_money_and_a_school_event_implies_a_child():
+    from memory.policy import MONEY_RE, mentions_minor
+    assert MONEY_RE.search("Saves money for a laptop") and MONEY_RE.search("Is saving up for a van")
+    assert not MONEY_RE.search("Saves time by cooking on Sundays")
+    assert mentions_minor("Needs to be home for a school musical opening night on 27 Nov")
+    assert not mentions_minor("Teaches drama at a secondary school")

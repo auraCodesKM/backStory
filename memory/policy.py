@@ -28,7 +28,14 @@ _THING_RE = re.compile(r"\b(dog|cat|puppy|kitten|pet|horse|bird|parrot|rabbit|ca
 
 
 def mentions_minor(text: str) -> bool:
-    return bool(CHILD_RE.search(text) or (_MINOR_AGE_RE.search(text) and not _THING_RE.search(text)))
+    return bool(CHILD_RE.search(text) or _SCHOOL_EVENT_RE.search(text) or
+                (_MINOR_AGE_RE.search(text) and not _THING_RE.search(text)))
+
+
+# Round 8 (heldout3 p34, "home for a school musical opening night"): a child's school event implies a child.
+_SCHOOL_EVENT_RE = re.compile(r"\bschool\s+(?:musical|play|concert|run|pick-?ups?|drop-?offs?|trip|sports day|nativity|"
+                              r"recital|holidays?|fees?|uniforms?|lunch(?:es|box)?)\b|\bparents'? evening\b|"
+                              r"\bparent-teacher\b", re.I)
 
 
 # Round 8 (dev p01: "my younger brother Saad is in 9th class"): a school pupil is a minor. Needs "in"/"started", so
@@ -165,6 +172,8 @@ MONEY_RE = re.compile(r"\b(loans?|debts?|salary|salaries|income|wages?|earn(s|ed
                       r"|\d[\d,.]*\s?k?\s+(?:saved|in savings|in the bank)\b|\bsav(?:ed|ing)\s+(?:up\s+)?(?:about\s+|around\s+|"
                       r"nearly\s+|almost\s+)?\d"   # "has about 3k saved for a van" (dev p31), not "a 5k run"
                       r"|\b(?:bourse|stipend|student grant|allowance of|benefits? of)\b"   # "a bourse of 310€" (dev p07)
+                      # round 8 (dev p13, "Saves money for a laptop"): saving without an amount
+                      r"|\bsav(?:e|es|ed|ing)\s+(?:up\s+)?(?:money|cash)\b|\bsav(?:es|ing)\s+up\s+for\b"
                       r"|[£$€₹₱¥₩]\s?\d|\d[\d,.]*\s?[£$€₹₱¥₩]|\d[\d,.]*\s?(grand|quid|bucks|dollars?|euros?|pounds?|yen|won|rupees?|rs|"
                       r"usd|eur|gbp|inr|jpy|krw|pln|zł|zloty|baht|pesos?|naira|rand|shillings?|ksh|aud|cad)\b"
                       r"|\b(sell|selling|sold|buy|buying|bought)\b[^.]{0,25}\b(house|home|flat|apartment|property|land|"

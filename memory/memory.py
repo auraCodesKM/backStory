@@ -22,7 +22,7 @@ from memory.store import Memory, Store, Suppressed, embed, format_context, stem,
 OLD_RE = re.compile(r"\b(previous|old|former|ex|past|earlier|before)\b", re.I)
 ALL_RE = re.compile(r"^(?:all|everything|anything)\b", re.I)   # "forget all the band stuff": the user's own scope
 ASK_SIMILARITY = 0.40        # a memory sharing no word with the request but this close in meaning is asked about
-ASK_SIMILARITY_EMB = 0.45    # the same on the retrieval-embedding scale (round 8; provisional until measured on dev)
+ASK_SIMILARITY_EMB = 0.45    # the same on the retrieval-embedding scale (round 8; dev oracle: 0.40-0.55 change little)
 REPLACE_SIMILARITY = 0.50    # the model's "replaces" is trusted only for the same fact: a shared word or this close
 DUPLICATE_SIMILARITY = 0.90  # a new fact this close to a stored one is the same fact reworded
 MAX_ASK = 3                  # a yes/no question lists at most this many memories
