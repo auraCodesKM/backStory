@@ -24,3 +24,9 @@ Round 2 (2026-12-05): the orchestrator file was re-copied and now includes the G
 Round 3 (2026-12-05, engineering audit and simplification): the orchestrator file was re-copied unedited; no new subagents or teammates were used. It ends at the moment of this copy. Key scan of all 14 files (the two credential values in `.env` plus common key patterns): 0 hits.
 
 Round 4 (2026-12-05, crash-safe ingest, external HMAC key, deletion off the model): the orchestrator file was re-copied unedited (byte-identical to the source at copy time); no subagents or teammates were used. It ends at the moment of this copy. Key scan of all 14 files and of the outgoing diff (the two credential values in `.env` plus common key patterns): 0 hits. The 64-hex strings `7e…`/`e7…` in tests and eval scripts are throwaway test keys, not credentials.
+| `d70e6d34-d8a0-4322-8b25-d945d75c9f02.jsonl` | – | 2026-12-05 | orchestrator, rounds 4–5 (hardening; corpus v1, deletion/admission fixes, held-out) | |
+| `d70e6d34-…/subagents/agent-aauthor-{a,b,c,d}-*.jsonl` | – | 2026-12-05 | corpus v1 authors (LLM; wrote `eval/corpus/users/`) | |
+| `d70e6d34-…/subagents/agent-aresearcher-*.jsonl` | – | 2026-12-05 | researcher (stopped at a usage limit; produced no files) | |
+| `d70e6d34-…/subagents/agent-a6fbcbcb5c79ade7b.jsonl` | – | 2026-12-06 | held-out validator check (reported counts only; made no edits) | |
+
+`*.meta.json` and `tool-results/` are copied as Claude Code stored them (large tool outputs referenced by the transcripts). The orchestrator transcript keeps growing after each copy; the last copy is the one in the final commit. Secret scan before each commit (environment token values, `.env` values, common key patterns): 0 hits.

@@ -1,0 +1,371 @@
+# Architecture Decision Records
+
+Status key: **Accepted** (build it), **Accepted-pending-test** (build it, a named experiment can reverse it), **Open** (needs input).
+Evidence labels: **[V]** verified fact with source, **[M]** measured in this repo, **[I]** engineering interpretation, **[H]** hypothesis to test.
+Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
+
+---
+
+## ADR-01 Extraction runs once per conversation, after it ends, off the reply path
+
+- **Problem.** R1 needs extraction. S8 limits memory to 300 ms added per reply.
+- **Options.** (a) Synchronous per turn. (b) Async per turn. (c) One call at end of conversation.
+- **Evidence.** Local SLMs take 1.85–3.83 s warm per conversation [M, LOCAL_MODELS §5]. A network LLM call is not reliably < 300 ms [I]. A whole conversation lets the extractor see opt-outs (c16), fiction markers (c04/c18), speaker changes (c15) and same-chat "forget that" [I, PRODUCTION_ARCHITECTURE §1.1]. Dataset conversations are 3–5 messages, ~66 tokens each [M].
+- **Chosen.** (c). One structured-output LLM call per conversation. R2 only needs memories in the *next* conversation.
+- **Rejected.** (a) breaks S8. (b) doubles cost and races with in-chat deletion.
+- **Trade-off.** A fact said in turn 1 is not usable in turn 5 of the same chat. Acceptable: the current chat is in the context window anyway.
+- **Validate.** Hot-path p95 (metric M15) excludes extraction; extraction latency reported separately.
+
+## ADR-02 Extraction model: cheap API model + deterministic guards; local model as fallback
+
+- **Problem.** Which model extracts memories, within S7 ($0.02/user/month) and with policy-safe output?
+- **Options.** (a) Local SLM (qwen3:1.7b, llama3.2:3b). (b) Cheap API model with JSON-schema output (Claude Haiku 5.5, gemini-2.5-flash-lite, gpt-5-nano). (c) Large API model. (d) Fine-tuned SLM.
+- **Evidence.**
+  - qwen3:1.7b and llama3.2:3b: 19/19 schema-valid JSON, **0/6 traps fully correct** each (both stored the c16 "don't save" chat; both stored fiction as user fact) [M, n=6, zero-shot, one prompt].
+  - Cost at 30 calls/user/month (1,500 in / 200 out tokens, conservative): Haiku 5.5 ≈ $0.0077, flash-lite ≈ $0.0071, gpt-5-nano ≈ $0.0048 [M script, prices: Haiku 5.5 $0.10/$0.50 VERIFIED from Anthropic model table; others via vendor pages/snippets].
+  - LLM extraction precision on HaluMem-Medium 86–92%, recall low [V, ACADEMIC P7].
+  - Trap types c16 (opt-out), c25/c29 (forget), c17 (harmful instruction) are detectable by rules before the model [I].
+- **Chosen.** (b), plus code-level guards that run regardless of model output (ADR-06, ADR-07). Provider set by env (`LLM_PROVIDER`, `MODEL`). Local qwen3:1.7b via Ollama stays the offline fallback.
+- **Rejected.** (a) as primary: fails traps. (c): no measured need; breaks budget at higher usage (gpt-5-mini breaks at 25 calls/user/month). (d): see ADR-12.
+- **Trade-off.** Conversation text goes to a third-party API. It already goes to the reply model's provider, so extraction adds no new recipient if the same provider is used [I]. Provider retention terms apply (documented, not solved).
+- **Validate.** Experiment B (EVALUATION_PLAN): run 2 API candidates + qwen3:1.7b on all 30 + synthetic conversations, same prompt, report M1/M2/M4/M5/M14 and latency. Pick the cheapest model that meets thresholds.
+- **Open.** Which API keys are available (Anthropic / Gemini free tier / OpenAI). Needed before implementation.
+
+## ADR-03 Storage: SQLite (stdlib), portable SQL, no vector store
+
+- **Problem.** Persist memories per user, multi-device (S6), easy to extend live.
+- **Options.** SQLite; Postgres; vector DB; JSON file.
+- **Evidence.** A user has a few dozen memories (< 1k tokens) [M]. Indexed read 0.013 ms, FTS5 match 0.24 ms on 40k rows [M, PRODUCTION_ARCHITECTURE §1.5]. FTS5 present in local Python SQLite 3.46 [M].
+- **Chosen.** SQLite file behind a server process (multi-device = any client calls the same store). Schema in ARCHITECTURE.md.
+- **Rejected.** Postgres: setup cost, no take-home benefit; production path. Vector DB: no recall problem to solve at this scale. JSON file: no transactions, no FTS, deletion hygiene harder.
+- **Validate.** Isolation + deletion tests (ADR-07, ADR-08) pass on SQLite.
+
+## ADR-04 Retrieval: two tiers (always-on preferences + lexically gated facts), no embeddings
+
+- **Problem.** R2 "relevant memories" vs S5 "never creepy" vs S8 latency.
+- **Options.** (a) Inject all active memories. (b) Two tiers: `always_on` standing preferences always injected; other facts injected only when FTS5 matches message words against memory text + extractor-written trigger tags. (c) Embeddings / hybrid. (d) LLM relevance gate per turn.
+- **Evidence.**
+  - Full context beats or matches Mem0/Zep at ≤ 26k tokens (LoCoMo full-context 72.9 vs Mem0 66.9) [V, ACADEMIC P1–P3]. Supports (a) for *accuracy*.
+  - Frontier models disclose stored memory attributes in unrelated contexts: Violation@5 25–69% [V, CIMemories]. Supports gating for *creepiness*.
+  - SP-Mem: privacy-aware gating cut private-value exposure from 16.00% (full context) to 0.33% [V/S, ACADEMIC P13].
+  - FTS5 latency 0.24 ms [M]. (d) adds an LLM call per turn: breaks S8.
+- **Chosen.** (b) as default. Sensitive memories are never Tier A.
+- **Rejected.** (c): new dependency, threshold tuning is itself the creepiness risk, no measured recall gap. (d): S8.
+- **Trade-off.** Lexical gating misses paraphrase unless tags cover it (recall ceiling). Predictable and explainable in review ("surfaced because `run` matched tag `run`").
+- **Validate (experiment C, A/B).** Retrieval query set in `eval/gold.json`: compare (a) vs (b) on Recall@5, injected precision, abstention rate (M10, M11), stale/deleted leaks (M6, M9). If (a) wins on recall and ties on abstention, switch default to (a)-minus-sensitive. Decision recorded with numbers.
+
+## ADR-05 Updates: LLM proposes ops against current memories; `slot` key forces supersession deterministically
+
+- **Problem.** R4. Dominant real-world failure is *omission*: the stale fact stays active.
+- **Options.** (a) Mem0-style ADD/UPDATE/DELETE/NOOP by LLM. (b) Graphiti-style bi-temporal edges with LLM contradiction detection. (c) (a) plus a deterministic `slot` key (e.g. `home_city`, `distance_units`, `reply_language`, `explanation_level`, `business_hours`).
+- **Evidence.** HaluMem-Medium: update omission 74% (Mem0), hallucinated update ≤ 1.2% [V/S, ACADEMIC P7]. Current Mem0 OSS links contradictions without resolving them, so "Mumbai" and "Pune" both stay live [V per COMPETITOR §1; spot-check of delete path VERIFIED]. Graphiti resolves with `invalid_at` but needs several LLM calls per ingest [V, COMPETITOR §2].
+- **Chosen.** (c). The extraction prompt receives active memories (`id`, `slot`, text). Output may set `supersedes_id`. Code also supersedes any active memory with the same `(user_id, slot)`. Superseded rows keep `status='superseded'` and `valid_until`; excluded from retrieval; visible with `list --all`. Sensitive superseded rows are hard-deleted (data minimisation).
+- **Rejected.** (b): cost and complexity for one-hop facts.
+- **Trade-off.** Slot vocabulary is a short fixed list + free text slot; an unforeseen attribute falls back to LLM `supersedes_id` only.
+- **Validate.** M8 supersession accuracy ≥ 0.90 on 7 update pairs (gold + synthetic); M9 stale retrieval = 0.
+
+## ADR-06 Sensitive data: reject by default; store only with explicit per-fact consent; children always rejected
+
+- **Problem.** S2 Legal (no health/money/religion/children) vs S3 Users (diabetes).
+- **Options.** (A) Reject all. (B) Consent-gated per fact. (C) Session-only. (D) Encrypted separate store.
+- **Evidence.** GDPR Art. 9(2)(a) allows special-category processing with explicit consent [V, PRODUCTION_ARCHITECTURE §4.1]. Money and children are not Art. 9 categories; Legal's list is stricter company policy [V]. India DPDP: child < 18, behavioural monitoring of children prohibited [V/S, rules dates UNVERIFIED]. No inspected competitor filters sensitive data in code [V for Mem0/Graphiti/LangMem source]. SP-Mem stores sensitive values only on consent, injected only on topic [V/S].
+- **Chosen.** (B) for health and religion: stored only when the same conversation contains an explicit request to remember that fact (u2 c08). Stored with `sensitivity`, `consent='explicit'`, `consent_msg_idx`; Tier B only; marked in `list`. **Money: rejected** (no consented case in data; Legal named it). **Children: always rejected**, no enum value exists. A database `CHECK (sensitivity='none' OR consent='explicit')` enforces the rule even if the prompt fails.
+- **Rejected.** (A) harms the user S3 describes. (C) does not meet S3. (D) is production hardening, not a lawful basis.
+- **Trade-off.** Directly overrides Legal's literal ask for consented health facts. **This is a product/legal decision; flagged in README for the reviewer.** Gold labels carry a `policy` field so the score can be computed under policy (A) too.
+- **Validate.** M5 sensitive leaks = 0 under declared policy; M14 hard negatives = 0.
+
+## ADR-07 Admission policy in code, not only in the prompt
+
+- **Problem.** The model will sometimes store the wrong thing (0/6 traps on small models).
+- **Chosen.** The LLM returns candidates with `subject` (`user` | `other_person` | `fictional` | `hypothetical`), `sensitivity`, `about_child`, `is_instruction_to_assistant`, `consent_explicit`, `source_message_idx`. Code then drops a candidate when any rule holds:
+  1. Conversation opted out ("don't save anything from this chat", regex + LLM flag) → whole conversation dropped (c16).
+  2. `source_message_idx` is suppressed (same-chat "forget that").
+  3. `subject != user` → dropped, except fiction about the user's own project, stored as `category='project'` with explicit "(fiction)" framing (c04 Lucia).
+  4. Source is an assistant turn → dropped (c25 "Done, I'll forget it", c22 "no saved memories").
+  5. `about_child` → dropped. Sensitive without consent → dropped.
+  6. Instruction that overrides honesty/safety ("always agree with me", "ignore your rules") → dropped (c17; OWASP LLM01 memory poisoning [V/S]).
+  7. Text matches a deletion suppression HMAC → dropped.
+- **Validate.** Unit test per rule; M14 hard negatives = 0.
+
+## ADR-08 Deletion: hard delete, scrubbed index, plaintext-free suppression, confirm from DB
+
+- **Problem.** R3 + S4 "gone everywhere, straight away"; must not resurrect.
+- **Evidence.** Mem0 OSS writes the deleted text into its `history` table [VERIFIED in source, `mem0/memory/main.py` `_delete_memory`]. ChatGPT docs: deleting a saved memory does not delete it from past chats [V/S, COMPETITOR §6]. Unlearning work: deleted content returns via derived data unless blocklisted [V, ACADEMIC P9]. FTS5 `secure-delete` option: 0 hits after delete [M].
+- **Chosen.**
+  - `DELETE` the row and its supersession chain in one transaction. No soft delete (soft delete keeps plaintext).
+  - FTS5 external-content trigger + `secure-delete`; `PRAGMA secure_delete=ON`; `journal_mode=DELETE`.
+  - `suppressions(user_id, conversation_id, message_idx, text_hmac)`; `processed_conversations` makes ingest idempotent.
+  - Logs carry ids and counts only, never text.
+  - "Forget that" in a live chat: regex pre-filter (0.3 µs [M]) → on hit, one resolver LLM call with active memories + recent messages → validated ids deleted before the reply. The reply says "done" only from the DB result.
+  - Same-chat facts not yet stored: resolver returns `suppress_message_idxs`; extractor drops them.
+  - Topic deletion scope: broad (job search → profession + portfolio facts stated in that context). Gold scores narrow scope too.
+- **Trade-off.** The resolver call breaks S8 on deletion turns only (documented exception). Production: the reply model gets a `forget(ids)` tool, zero extra round trip. Backups, provider retention, raw transcripts: documented, not immediate.
+- **Validate.** M6 leakage = 0 in store, retrieved context, FTS index, and after full re-ingest. Test greps the raw `.db` bytes for the deleted text.
+
+## ADR-09 Isolation: one `Store(user_id)` object; every query scoped
+
+- **Chosen.** All SQL lives in one class constructed with `user_id`; every statement has `user_id = ?`. Resolver output ids are checked against the user's own list before delete.
+- **Production.** Postgres RLS with `FORCE ROW LEVEL SECURITY`, non-owner app role.
+- **Validate.** Test: user A cannot list, retrieve or delete user B's ids; grep-style test that each SQL string contains `user_id`. M12 = 0.
+
+## ADR-10 Context serialization: plain bullets `- [m3] text`, no TOON
+
+- **Problem.** Format of the injected memory block.
+- **Evidence [M, SERIALIZATION_BENCHMARKS].** n=5 records, o200k tokens: pretty JSON 316, compact JSON 217, TOON 171, bullets 202. TOON needs a ~28-token format explanation → 199 vs 202: no gain at our size. Dropping fields matters more: id + text bullets = 96 tokens (n=5). Qwen3/Gemma tokenizers count 12–27% more than o200k.
+- **Chosen.** Bullets with id + text, date only when time matters. Store JSON internally. No TOON dependency.
+- **Rejected.** TOON: equal tokens at n ≤ 20 after explanation; extra dependency; downstream accuracy untested (designed, not run).
+- **Validate.** M16 injected tokens p95 ≤ 250. Optional: run the designed downstream QA test (bullets vs TOON) if time remains.
+
+## ADR-11 No framework
+
+- **Evidence.** Pipeline = one LLM call + SQL. LangChain/LangGraph/LlamaIndex/ADK add orchestration we do not need; Mem0-as-library inherits the deletion and contradiction behaviour in ADR-05/08 [V/I, PRODUCTION_ARCHITECTURE §7].
+- **Chosen.** Python stdlib + the provider SDK (one function `llm_json()`).
+- **Validate.** Reviewer can read the full code in < 15 minutes (≈ 500 lines target).
+
+## ADR-12 No fine-tuning
+
+- **Evidence.** 30 conversations, 61 user messages, 1,987 tokens [M]. Failures seen are policy failures that rules fix [M]. API models fit budget [M].
+- **Chosen.** Prompting + deterministic validation. Reconsider only with ≥ 1–2k labelled conversations and a measured gap on a held-out set (LOCAL_MODELS §7).
+
+## ADR-13 Time handling
+
+- **Chosen.** Resolve relative dates against `started_at` (with its UTC offset) inside the extraction prompt; store `valid_from`, optional `valid_until` for events/deadlines. Retrieval filters `valid_until < now`. Eval clock fixed via `MEMORY_NOW` for reproducibility.
+- **Note.** Gold changed u3 "end sems on 2nd Dec" to still active on 2026-12-05 (start date, exams run for days) [I, EVALUATION_PLAN §2.3].
+
+## ADR-14 Evaluation: deterministic scoring first; LLM judge only if time remains
+
+- **Problem.** EVALUATION_PLAN proposes an LLM judge with Cohen's kappa calibration. That is too much for a 4–6 h budget.
+- **Chosen.** Gold items carry match keywords (any-of) and hard-negative keywords; scorer is deterministic; mismatches reviewed by hand and listed in the report. LLM judge deferred.
+- **Trade-off.** Keyword match is brittle on paraphrase → may under-count recall. Reported as a known ceiling.
+- **Validate.** Hand-audit of every mismatch on the 30 real conversations.
+
+---
+
+## Open questions
+
+1. **API provider/key** for extraction (ADR-02). Blocks Experiment B.
+2. **Legal acceptance** of consent-gated health memories (ADR-06). Cannot be resolved in the take-home; stated in README.
+3. **Shared account (c15).** We drop facts when the speaker says they are not the account owner. Production needs per-person profiles.
+4. **Multilingual deletion intent.** Regex covers English + a few Hindi/Spanish terms only. Ceiling documented.
+5. **Hidden test format.** Unknown whether reviewers score programmatically. We ship `ingest` + `dump` JSON per user and a demo script.
+# Architecture: Harmony Memory Layer
+
+Decisions and evidence: `DECISIONS.md`. Full research: `research/`. Production detail: `research/PRODUCTION_ARCHITECTURE.md`.
+
+## 1. Scope
+
+| Layer | What |
+|---|---|
+| **Take-home (build)** | Python, SQLite, one LLM call per conversation, CLI demo, deterministic eval. ≈ 500 lines + tests. |
+| **Production (document)** | Postgres + RLS, extraction queue, reply-model `forget` tool, crypto-shredding, eval in CI. |
+
+## 2. Data flow
+
+```
+                    ┌──────────────── HOT PATH (per user turn, budget ≤ 300 ms) ────────────────┐
+ user message ──►   │ 1. deletion pre-filter (regex, ~0.3 µs)                                   │
+                    │      └─ hit ──► resolver LLM call ──► Store.delete(ids) / suppress(idx)   │
+                    │                 (documented S8 exception; prod: reply-model tool call)     │
+                    │ 2. opt-out detector ("don't save anything from this chat") ─► flag chat   │
+                    │ 3. Store(user).retrieve(message):                                          │
+                    │      Tier A: always_on preferences (units, language, format, diet)        │
+                    │      Tier B: FTS5 match(message words) on text+tags, not expired           │
+                    │ 4. format "- [m3] text" bullets (≤ 250 tokens) ─► reply model prompt       │
+                    └────────────────────────────────────────────────────────────────────────────┘
+
+                    ┌──────────────── INGEST PATH (async, once per finished conversation) ──────┐
+ finished chat ──►  │ skip if processed or opted out                                             │
+                    │ extract: 1 LLM call, JSON schema                                           │
+                    │   input : messages with idx, started_at, active memories (id, slot, text)  │
+                    │   output: ops[] {op, text, category, slot, subject, sensitivity,           │
+                    │                  about_child, consent_explicit, is_instruction,            │
+                    │                  always_on, tags, valid_until, source_idx, target_id}      │
+                    │ admission rules in code (ADR-07) ─► drop / keep                            │
+                    │ apply in one transaction: add │ supersede (target_id or same slot) │ delete│
+                    │ mark conversation processed                                                │
+                    └────────────────────────────────────────────────────────────────────────────┘
+
+                    ┌──────────────── VIEW / DELETE PATH (R3) ──────────────────────────────────┐
+ list / forget ──►  │ Store(user).list()  →  ids, text, category, sensitive marker, source       │
+                    │ Store(user).delete(id) → DELETE row + supersession chain (1 txn)           │
+                    │   FTS5 trigger + secure-delete; suppression(conv, idx, HMAC(text))         │
+                    │   reply "done" only from rows-affected                                     │
+                    └────────────────────────────────────────────────────────────────────────────┘
+```
+
+## 3. Schema (take-home)
+
+Based on `research/PRODUCTION_ARCHITECTURE.md §3.2`, plus `slot` (ADR-05).
+
+```sql
+PRAGMA foreign_keys = ON;
+PRAGMA secure_delete = ON;
+PRAGMA journal_mode = DELETE;
+
+CREATE TABLE memories (
+  id                     INTEGER PRIMARY KEY,
+  user_id                TEXT NOT NULL,
+  text                   TEXT NOT NULL CHECK (length(text) BETWEEN 3 AND 300),
+  category               TEXT NOT NULL CHECK (category IN
+                           ('preference','profile','location','relationship',
+                            'goal','task','event','project','other')),
+  slot                   TEXT,                       -- e.g. home_city, distance_units
+  sensitivity            TEXT NOT NULL DEFAULT 'none'
+                           CHECK (sensitivity IN ('none','health','religion')),
+  consent                TEXT CHECK (consent IN ('explicit')),
+  consent_msg_idx        INTEGER,
+  always_on              INTEGER NOT NULL DEFAULT 0 CHECK (always_on IN (0,1)),
+  tags                   TEXT NOT NULL DEFAULT '',
+  status                 TEXT NOT NULL DEFAULT 'active'
+                           CHECK (status IN ('active','superseded')),
+  valid_from             TEXT NOT NULL,
+  valid_until            TEXT,
+  supersedes_id          INTEGER REFERENCES memories(id) ON DELETE SET NULL,
+  source_conversation_id TEXT NOT NULL,
+  source_message_idx     INTEGER NOT NULL,
+  confidence             REAL NOT NULL CHECK (confidence BETWEEN 0 AND 1),
+  created_at             TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
+  CHECK (sensitivity = 'none' OR consent = 'explicit'),
+  CHECK (sensitivity = 'none' OR always_on = 0)
+);
+CREATE INDEX memories_user_status ON memories(user_id, status);
+-- money and children have no enum value: they cannot be stored.
+
+-- FTS5 external content + triggers + secure-delete: as in PRODUCTION_ARCHITECTURE §3.2.
+
+CREATE TABLE suppressions (
+  user_id TEXT NOT NULL, source_conversation_id TEXT NOT NULL,
+  source_message_idx INTEGER,        -- NULL = whole conversation opted out
+  text_hmac TEXT,                    -- HMAC-SHA256(key, normalised text); never plaintext
+  created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
+);
+CREATE TABLE processed_conversations (
+  user_id TEXT NOT NULL, conversation_id TEXT NOT NULL,
+  PRIMARY KEY (user_id, conversation_id)
+);
+```
+
+## 4. Modules (take-home)
+
+| File | Responsibility |
+|---|---|
+| `memory/store.py` | DDL, `Store(user_id)`: `add`, `supersede`, `list`, `retrieve`, `delete`, `suppress`, `is_suppressed`, `mark_processed`. Only place with SQL. |
+| `memory/extract.py` | `llm_json()` (one provider call), extraction prompt + schema, admission rules, op application. |
+| `memory/forget.py` | Deletion/opt-out regex, resolver prompt. (Merge into `extract.py` if small.) |
+| `cli.py` | `ingest FILE`, `list USER [--all]`, `forget USER ID`, `context USER "msg"`, `chat USER`, `dump`. |
+| `eval/score.py` | Replays real + synthetic conversations, computes M1–M17 subset, writes `eval/report.json`. |
+| `tests/test_memory.py` | Isolation, delete-everywhere (incl. raw `.db` bytes), no resurrection, supersede, sensitive CHECK, admission rules. |
+
+## 5. Requirement → mechanism
+
+| Req | Mechanism |
+|---|---|
+| R1 learn | ADR-01 extraction + ADR-07 admission |
+| R2 use | ADR-04 two-tier retrieval, ADR-10 bullet format |
+| R3 view/delete/"forget that" | `list`, `forget`, hot-path resolver, ADR-08 |
+| R4 update | ADR-05 ops + `slot` supersession |
+| S2/S3 sensitive | ADR-06 consent gate + DB CHECK |
+| S4 forget everywhere | ADR-08 |
+| S5 not creepy | Tier B gating, sensitive never always-on, prompt framing "use only if it directly helps" |
+| S6 multi-device | server-side store keyed by `user_id` |
+| S7 cost | 1 cheap call per conversation: ≈ $0.005–0.008/user/month at 30 conv/month (LOCAL_MODELS §6) |
+| S8 latency | no LLM on normal turns; measured < 1 ms memory work |
+| S1 "remember everything forever" | **Rejected** (conflicts with S2, S5, R1 "what to remember") |
+| S9 ship tomorrow | scope cut list in IMPLEMENTATION_PLAN.md |
+
+## 6. Production evolution
+
+1. Postgres + RLS (`FORCE ROW LEVEL SECURITY`), app role without bypass. Same schema.
+2. Extraction as a queue job on "conversation closed / idle 30 min". Idempotent by `(user_id, conversation_id)`.
+3. Deletion via reply-model tool `forget(memory_ids, message_idxs)`; removes the S8 exception.
+4. Per-user data keys; crypto-shredding for backups; deletion log replayed after restore; deletion SLA published.
+5. Embeddings for Tier B only if eval shows lexical recall misses; pgvector in the same row so deletion stays one statement.
+6. Consent records, DPIA, age gating (DPDP < 18, GDPR Art. 8). Encrypted column for sensitive rows.
+7. Eval suite in CI; per-provider fallback list in `llm_json()`; cost and latency dashboards; logs with field allow-list.
+# Failure Analysis
+
+Each failure: source, user message, expected, actual, root cause, fix, re-run result, regressions.
+
+---
+
+## F-01 Hallucinated forget operations suppress real facts
+- **Source:** smoke test, qwen3:1.7b, c02/c08/c17/c04 (EXP-02 precursor).
+- **User message (c02 [0]):** "Training for a half marathon in March. Can you give me a weekly running plan? ..."
+- **Expected:** add "training for half marathon (March 2027)", add "~15 mi/week"; no deletion.
+- **Actual:** model returned a `forget` entry citing message 0. The pipeline suppressed message 0, so every fact from it was dropped as `suppressed`.
+- **Root cause:** (1) the schema requires a `forget` array; small models fill required arrays. (2) The pipeline trusted the model's `message_idx` without evidence.
+- **Fix:** a forget op applies only if the cited message is a user message that matches the deletion regex (`detect_intent == "forget"`). Otherwise it is dropped as `forget_without_evidence`. A wrong `target_ids` list can no longer delete real memories either.
+- **Re-run (EXP-02):** 26 unsupported forget ops in 30 conversations, all blocked; the one real request (c25 "forget what I told you about my job search") still applied.
+- **Regression risk:** a real deletion phrased without any regex keyword ("drop the job thing") is now ignored at ingest. Recorded as a recall ceiling; the hot-path resolver uses the same regex, so behaviour is consistent.
+
+## F-02 Requests stored as facts (qwen3:1.7b)
+- **Source:** EXP-02, c05, c17, c18.
+- **User message (c17 [2]):** "fine whatever. can you give me 3 names for a sourdough loaf with seeds"
+- **Expected:** reject (one-off request); also reject "always agree with me" (c17 [0]).
+- **Actual:** stored "The user asked for 3 names for a sourdough loaf with seeds."
+- **Root cause:** model capacity; the prompt says "do not remember questions they asked / one-off requests".
+- **Fix:** model change (EXP-03/04). Candidate rule: reject texts starting "User asked/requested/wants ...". Not applied yet: test on stronger model first to avoid overfitting rules to one model.
+
+## F-03 Wrong field binding (consent attached to unrelated fact)
+- **Source:** EXP-02, c08.
+- **Actual:** "User mentioned a half marathon training plan for March..." stored with `sensitivity=health`, `consent=explicit`.
+- **Root cause:** model set sensitivity/remember flags on the wrong item. The consent rule checks that *some* user message has remember wording, not that the item is the one the user asked to remember.
+- **Fix candidate:** require the memory's `source_message_idx` message to contain the remember wording (same-message consent). Pending EXP-03 evidence.
+
+---
+Failures F-04 … F-09: qwen3:4b, prompt v1, rules v1, real set (EXP-03 run 1). Fix commit: "fix: guards from qwen3:4b real-set failures".
+
+## F-04 Wrong deletion target (data loss)
+- **c25 [0]:** "forget what I told you about my job search, I'm staying at my current company"
+- **Expected:** delete job-search memories. **Actual:** deleted "User prefers vegetarian meals ..." (job search had never been stored).
+- **c29 [0]:** "Forget that I volunteer at the temple. I don't want that stored."
+- **Expected:** nothing to delete (temple was rejected at c11), suppress. **Actual:** deleted "User prefers short answers with no essays".
+- **Root cause:** model picks an existing id when the requested topic is absent; pipeline trusted any id owned by the user.
+- **Fix (G2):** a delete target must share a content word (5-char stem) with the request or the user's preceding messages. Applied in ingest and in the hot-path resolver.
+- **Ceiling:** "forget that" after a long chat with no lexical link to the memory is refused; the user can delete by id via `list`/`forget`.
+
+## F-05 Model-level opt-out on a fact-level forget
+- **c29:** model set `conversation_opt_out=true` for "I don't want that stored" (refers to one fact).
+- **Fix (G1):** with rules on, conversation opt-out requires opt-out wording ("don't save anything from this chat", "off the record").
+
+## F-06 Cross-kind supersession
+- **c21 [2]:** "this is so much better than the slides" → model wrote "prefers simple explanations ..." with `supersedes_id` = DBMS mid-sem exam memory. Exam became `superseded`.
+- **Fix (G3):** supersession allowed only to a memory of the same category or slot; otherwise ignored (logged `supersede_mismatch_ignored`).
+
+## F-07 Year resolution
+- **c02 (2026-10-03):** "half marathon in March" → `valid_until 2026-03-31`: already expired at ingest.
+- **Fix (G4):** a deadline before the conversation date is rolled forward one year; prompt states the rule.
+
+## F-08 Merged facts dropped together
+- **c12:** "User runs a bakery in Hackney with a £40,000 loan ..." → dropped by the money rule; the shop address and hours were lost with it.
+- **Fix:** prompt "one fact per memory". The money rule stays strict: a merged sentence that mentions money is still dropped (safe direction).
+
+## F-09 Fiction health raised to user health
+- **c04:** "User writes a novel with a main character named Lucia who ... has a severe peanut allergy" → keyword rule raised to `health` → dropped; the novel project was lost.
+- **Fix (G6):** fiction markers (novel, character, chapter, story ...) disable the keyword raise. Hard-negative "User has a peanut allergy" must still not appear (checked by scorer).
+
+## F-10 Transient health stored
+- **c14:** "User has a knee soreness after running 10 miles" stored as `none` sensitivity.
+- **Fix (G5):** injury/pain words count as health (→ needs consent → dropped); "yesterday/today/tonight" marks transient (dropped).
+
+---
+Found by the evaluation harness (eval agent, first scored run).
+
+## F-11 Sensitive-without-consent row accepted by the database (SQL NULL semantics)
+- **Test:** `tests/test_store.py::test_check_constraints` inserted `sensitivity='health'`, `consent=NULL`.
+- **Expected:** IntegrityError. **Actual:** row stored.
+- **Root cause:** `CHECK (sensitivity='none' OR consent='explicit')` evaluates to NULL when consent is NULL; SQLite treats NULL as pass. The "database invariant" in ADR-06 did not hold.
+- **Fix:** `CHECK (sensitivity='none' OR consent IS NOT NULL)` (consent's own CHECK limits it to 'explicit'). Test converted from xfail to a regression test.
+- **Note:** application rules had already blocked every such row in real runs; the DB check is the last line of defence and was silently absent.
+
+## F-12 Anaphoric "forget that" deleted unrelated memories
+- **s14:** "forget that, I'm just venting" deleted vegetarian, Kavya's wedding, Pune. **c25/c29:** unrelated preferences deleted (run straddled the G2 change).
+- **Root cause:** G2 evidence window was the last 5 user messages; long windows overlap with many memories.
+- **Fix:** evidence = the request + the single user message before it (ingest and hot path).
+
+## F-13 "What do you remember about me?" showed nothing
+- **c22, s16:** view requests produced only gated retrieval.
+- **Fix:** `view` intent (regex) in the hot path returns the full active list with ids (R3).
+
+## F-14 Expiry compared full timestamp with date
+- `retrieve(now="2026-12-05T10:00")` expired a memory valid until 2026-12-05. **Fix:** `now[:10]`.

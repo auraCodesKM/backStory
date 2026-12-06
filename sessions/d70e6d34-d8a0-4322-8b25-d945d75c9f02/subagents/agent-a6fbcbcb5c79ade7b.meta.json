@@ -1,0 +1,1 @@
+{"agentType":"general-purpose","isBuiltIn":true,"launchedOnNamedModel":true,"description":"Fix held-out validator errors","toolUseId":"toolu_01Sg4WWbF8JaGLF8Jrcj62zC","spawnDepth":1,"requestShape":"background","requestNonInteractive":true,"model":"sonnet","effort":"medium","pickedEffortModel":"claude-opus-5-5","finished":true}
