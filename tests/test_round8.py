@@ -220,3 +220,16 @@ def test_store_refuses_a_connection_without_the_hmac_key():
     from memory.store import KeyConfigError
     with pytest.raises(KeyConfigError):
         Store(sqlite3.connect(":memory:"), "u")
+
+
+def test_a_name_the_user_places_in_school_or_under_18_makes_a_child_fact(tmp_path):
+    from memory.policy import names_a_minor
+    said = _msgs("my younger brother Saad is in 9th class, I help him with maths on sundays")
+    assert names_a_minor("Has a maths call with brother Saad on Sunday 6-7 pm", said)
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    assert admit(_item("Has a maths call with brother Saad on Sundays", "I help him with maths on sundays"),
+                 {"messages": said}, st)[1] == "child"
+    for fact, msg in [("Daughter Soo-ah lives in Melbourne", "my daughter Soo-ah lives in Melbourne, my grandson Joon is 4"),
+                      ("Has a 9-year-old Jindo dog named Bori", "our dog Bori is 9 now"),
+                      ("Teaches 9th class maths", "I teach 9th class maths at Riverside")]:
+        assert not names_a_minor(fact, _msgs(msg)), fact

@@ -31,6 +31,40 @@ def mentions_minor(text: str) -> bool:
     return bool(CHILD_RE.search(text) or (_MINOR_AGE_RE.search(text) and not _THING_RE.search(text)))
 
 
+# Round 8 (dev p01: "my younger brother Saad is in 9th class"): a school pupil is a minor. Needs "in"/"started", so
+# "I teach 9th class maths" is not a pupil.
+_PUPIL_RE = re.compile(r"\b(?:is|are|'s|in|into|starts?|started|starting|attends?)\s+(?:the\s+|his\s+|her\s+)?"
+                       r"(?:\d{1,2}(?:st|nd|rd|th)\s+(?:class|grade|standard|std)|(?:grade|class|year|std)\s+\d{1,2}\b|"
+                       r"(?:primary|elementary|middle|junior high|high|secondary)\s+school|kindergarten|nursery|preschool)",
+                       re.I)
+_CAP_NAME = re.compile(r"\b[A-Z][^\W\d_]{2,}\b")
+_NOT_NAME_WORDS = set("""monday tuesday wednesday thursday friday saturday sunday january february march april may june
+july august september october november december""".split())
+
+
+def names_a_minor(text: str, msgs: list[dict[str, str]]) -> bool:
+    """A name in the fact that the user's own messages, right after the name, place in school or under 18 ("Maths call with brother Saad",
+    where an earlier sentence said Saad is in 9th class)."""
+    names = {n for n in _CAP_NAME.findall(text.split(" ", 1)[-1])} - {w.capitalize() for w in _NOT_NAME_WORDS}
+    pet = r"(?:dog|cat|puppy|kitten|pet|horse|parrot|rabbit|pony)"
+    names = {n for n in names if not re.search(rf"\b{pet}\b[^.]{{0,25}}\b{re.escape(n)}\b|\b{re.escape(n)}\s+{pet}\b",
+                                               text, re.I)}   # "a 9-year-old Jindo dog named Bori"
+    if not names:
+        return False
+    for m in msgs:
+        if m.get("role") != "user":
+            continue
+        said = m.get("content", "")
+        for n in names:   # the marker must follow the name in the same clause: "Saad is in 9th class", "Saad, 14"
+            for hit in re.finditer(rf"\b{re.escape(n)}\b", said):
+                if re.match(r"\s*[,(]\s*(?:[1-9]|1[0-7])\s*(?:[,)]|yo\b|$)", said[hit.end():hit.end() + 12]):
+                    return True   # "Saad, 14, plays cricket", "Saad (9)"
+                after = re.split(r"[.!?;,]|\b(?:and|but)\b", said[hit.end():hit.end() + 40])[0]
+                if _PUPIL_RE.search(after) or _MINOR_AGE_RE.search(after) and not _THING_RE.search(after):
+                    return True
+    return False
+
+
 PERSON_RE = re.compile(r"\b(son|daughter|sister|brother|mother|mom|mum|father|dad|wife|husband|partner|girlfriend|"
                        r"boyfriend|friend|cousin|aunt|uncle|nephew|niece|grand\w+|family|parents?|in-law|staff|"
                        r"colleague|neighbou?r|student|people|everyone|he|she|his|her|lad|lass|boy|girl)\b", re.I)
@@ -291,6 +325,7 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     model_child = item.get("child") and model_child_counts(text)
     risk = _risk(item)   # the independent check's answers (memory/verify.py), only the enforced ones
     if model_child or risk.get("child") or (not fiction and (mentions_minor(text) or unnamed_child(text) or
+                                                         names_a_minor(text, msgs) or
                                                          store.mentions_child(text))):
         store.note_child_names(text)
         return False, "child", "none"

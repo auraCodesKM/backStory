@@ -408,7 +408,7 @@ class Store:
             sims = {m.id: float(vec[m.id] @ qv) for m in mems}
         return sorted(((m, sims[m.id]) for m in mems), key=lambda x: -x[1]), "embedding" if q else "static"
 
-    def retrieve(self, message: str, now: str, k: int = 3) -> list[Memory]:
+    def retrieve(self, message: str, now: str, k: int = 3, trace: dict | None = None) -> list[Memory]:
         """Standing instructions, plus the top k by reciprocal-rank fusion of BM25 and embedding similarity; with
         nothing relevant, nothing is injected. With retrieval vectors (round 7): a memory matched by meaning must reach
         RETRIEVE_MIN, one matched by words must also reach LEXICAL_GATE. Without them (embedding model off or slow):
@@ -440,6 +440,11 @@ class Store:
                 score[i] = score.get(i, 0.0) + 1 / (RRF_K + r)
         top = sorted(score, key=lambda i: -score[i])[:k]
         always = [m.id for m, _ in live if m.always_on and m.id not in top]
+        if trace is not None:   # why each memory was or was not picked (evaluator CLI); ids and numbers only
+            trace.update({"path": "embedding" if q else "static", "floor": floor, "live": len(live),
+                          "lexical": lexical[:k], "semantic": semantic, "always_on": always,
+                          "sims": {i: round(sims[i], 3) for i in sorted(sims, key=lambda i: -sims[i])[:5]},
+                          "rrf": {i: round(score[i], 4) for i in top}})
         return [by_id[i] for i in always + top]
 
 

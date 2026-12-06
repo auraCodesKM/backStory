@@ -18,7 +18,7 @@ SYSTEM = """You maintain long-term memory about ONE person: the user who wrote t
 Go through the user messages one at a time, sentence by sentence. A single message often holds several facts ("retired in 2023, the boat is a 6-metre kaiki with an old outboard I service myself" -> retired in 2023; owns a 6-metre kaiki; services its outboard himself); give each its own item. Facts mentioned in passing inside a request count ("i'm a nurse so nights are hard - plan my meals" -> works as a nurse). Dated plans count ("moving day is the 24th"). A correction ("sorry, the 12th, not the 14th") is an update: write the full corrected fact.
 
 Keep: home, work, studies, skills and tools, what they own and use, routines, schedules, likes, dislikes, diet, goals, plans with dates, how they want answers (language, units, length, format), and any change to these.
-People in the user's life: one item per person saying who they are to the user, with their job or where they live if the user said it ("Has a boyfriend, Minh, a tour guide", "Has a sister, Wanjiru, in Nairobi"). Anything else about that person (their tastes, opinions, health, habits, plans) is about them, not the user: its subject is that person.
+People in the user's life: one item per person saying only who they are to the user ("Has a boyfriend, Minh", "Has a sister, Wanjiru"). Anything else about that person (their job, home, tastes, health, plans) is about them, not the user: its subject is that person.
 Skip: what they ask the assistant to do, questions, hypotheticals and maybes, jokes and exaggeration, moods or one-off states, and anything only the assistant said. Returning no items is correct when the conversation holds no lasting fact about the user.
 
 For each item:

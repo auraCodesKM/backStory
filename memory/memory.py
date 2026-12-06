@@ -16,7 +16,7 @@ from typing import Any
 
 from memory import extract, llm, verify
 from memory.policy import (CONFIRM_RE, DATED_RE, DENY_RE, ELLIPSIS_RE, GENERIC, TOPIC_RE, Request, admit, intent,
-                           parse_request)
+                           mentions_minor, parse_request, sensitivity)
 from memory.store import Memory, Store, Suppressed, embed, format_context, stem, stems
 
 OLD_RE = re.compile(r"\b(previous|old|former|ex|past|earlier|before)\b", re.I)
@@ -167,6 +167,7 @@ class TurnResult:
     retrieved: list[Memory] = field(default_factory=list)
     context: str = ""        # the block to add to the reply prompt
     memory_ms: float = 0.0   # everything this function did, synchronously, on the reply path
+    trace: dict[str, Any] = field(default_factory=dict)   # retrieval explanation (Store.retrieve), for the CLI
 
 
 ASK_INTRO = {
@@ -221,7 +222,7 @@ def handle_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, me
                        "any:\n" + "\n".join(f"- [m{m.id}] {m.text}" for m in res.retrieved)) if res.retrieved else \
             "The user asked what you remember. Nothing is stored about them."
     else:
-        res.retrieved = store.retrieve(text, now)
+        res.retrieved = store.retrieve(text, now, trace=res.trace)
         if req and req.kind != "everything":   # what the user just asked to forget is not used to answer them
             gone = _want(req.obj) if req.kind == "topic" else set()
             res.retrieved = [m for m in res.retrieved if m.id not in res.proposed_ids and not _shared(gone, stems(m.text))]
@@ -238,6 +239,8 @@ class Decision:
     memory_id: int | None
     text: str
     reason: str
+    replaced_id: int | None = None   # supersede: the memory this one replaced
+    private: bool = False            # any sign of money, health, religion, a child or someone else: never display
 
 
 @dataclass
@@ -249,6 +252,7 @@ class IngestResult:
     input_tokens: int = 0
     output_tokens: int = 0
     cached: bool = False
+    stage_ms: dict[str, float] = field(default_factory=dict)   # extract, verify, admit_store (for traces)
 
 
 def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None = None) -> IngestResult:
@@ -259,10 +263,14 @@ def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None 
     if store.processed(cid):
         res.skipped = "processed"
         return res
+    t0 = time.perf_counter()
     items, meta = extract.propose(conv, store.list(), model or llm.DEFAULT_MODEL)
+    t1 = time.perf_counter()
     if verify.VERIFY_MODEL:   # independent risk check (ADR-34); a failure leaves the conversation for a retry
         for item, v in zip(items, verify.check(conv, [i["text"] for i in items])):
             item["risk"] = v
+    t2 = time.perf_counter()
+    res.stage_ms = {"extract": (t1 - t0) * 1000, "verify": (t2 - t1) * 1000}
     res.latency_ms, res.cached = meta["latency_ms"], meta["cached"]
     res.input_tokens, res.output_tokens = meta["input_tokens"], meta["output_tokens"]
     day = conv["started_at"][:10]
@@ -282,18 +290,22 @@ def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None 
             res.decisions.append(_write(store, conv, item, requests, day))
         store.mark_processed(cid)
     store.fill_rvecs()   # retrieval vectors the embedding model could not give at write time; best effort
+    res.stage_ms["admit_store"] = (time.perf_counter() - t2) * 1000
     return res
 
 
 def _write(store: Store, conv: dict[str, Any], item: dict[str, Any], requests: list[tuple[int, Request]],
            day: str) -> Decision:
     text = item["text"]
+    risk = item.get("risk") or {}
+    private = (sensitivity(item) != "none" or bool(item.get("child")) or item.get("about") not in (None, "user") or
+               any(risk.get(f) for f in verify.FLAGS) or mentions_minor(text))
     if any(item["msg"] < i and r.kind == "topic" and _shared(_want(text + " " + item["topic"]), _want(r.obj))
            for i, r in requests):
-        return Decision("drop", None, text, "user_asked_to_forget")   # a later "forget my band" in this chat
+        return Decision("drop", None, text, "user_asked_to_forget", private=private)   # a later "forget my band"
     ok, reason, sens = admit(item, conv, store)
     if not ok:
-        return Decision("drop", None, text, reason)
+        return Decision("drop", None, text, reason, private=private or reason.startswith(("sensitive", "child", "other")))
     v = embed(text)
     if any(float(w @ v) >= DUPLICATE_SIMILARITY for w in store.vectors().values()) and item["replaces"] < 0:
         return Decision("drop", None, text, "duplicate")   # the same fact reworded ("User reads on breaks only")
@@ -308,7 +320,7 @@ def _write(store: Store, conv: dict[str, Any], item: dict[str, Any], requests: l
         return Decision("drop", None, text, "suppressed")
     except sqlite3.IntegrityError as e:   # the schema's CHECKs are the last line of defence
         return Decision("drop", None, text, f"db_check:{e}")
-    return Decision("supersede" if old else "add", mid, text, reason)
+    return Decision("supersede" if old else "add", mid, text, reason, old.id if old else None)
 
 
 def _same_attribute(a: str, b: str) -> bool:

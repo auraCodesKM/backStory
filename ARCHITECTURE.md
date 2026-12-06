@@ -1,7 +1,6 @@
-# Architecture (round 7, final)
+# Architecture (round 8)
 
-Five small modules, one database. One extraction call per finished conversation, off the reply path. One small
-embedding call on the reply path, with a 0.25 s timeout and a model-free fallback. No model decides a deletion.
+Six small modules, one database. Off the reply path, each finished conversation gets two model calls: one extraction call (Qwen3.5-9B) and one independent risk check by a different model (Gemma 4 E4B). On the reply path there is one small embedding call, with a 0.25 s timeout and a model-free fallback. No model decides an admission on its own, and no model decides a deletion.
 
 ```
                          OFF THE REPLY PATH (after a conversation ends)
@@ -9,13 +8,17 @@ finished conversation ──► extract.propose ──(Qwen3.5-9B via Ollama, JS
                                 │             subject · quote · tense · change · replaces · flags
                                 │   empty list but first-person statements? → one retry that must return an item
                                 ▼
+                          verify.check (Gemma 4 E4B, user messages + candidate facts only): money · child · health
+                                │         · religion · other-sensitive · subject · supported; can only reject (ADR-34)
+                                ▼
                           extract.locate: source = the user message holding ≥ 80% of the quote's words
                                 │         (none → "ungrounded"; subject ≠ user → "other"; uncertain → "hypothetical")
                 memory.ingest ──┼─ deletion requests in the chat are executed first (code)
                                 ├─ opt-out wording → nothing learned
-                                ├─ policy.admit (code): ungrounded / other / hypothetical / quoted question → drop;
-                                │     children, money → drop; health, religion → only with the user's own consent words
-                                ├─ near-duplicate → drop;  "replaces" accepted only for the same fact
+                                ├─ policy.admit (code): ungrounded / other / group / hypothetical / quoted question → drop;
+                                │     children, money (rules ∪ extractor label ∪ verifier) → drop;
+                                │     health, religion → only with consent scoped to that fact (ADR-35)
+                                ├─ near-duplicate → drop;  replacement only for the same attribute (ADR-36)
                                 ├─ Store.add (tombstone check inside the write lock) ─► SQLite
                                 └─ retrieval vector (qwen3-embedding:0.6b) stored with the row; missing ones filled later
 
@@ -31,7 +34,8 @@ user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-
 |---|---|---|
 | `memory/store.py` | ~400 | All SQL; the only source of truth. Every statement is scoped by `Store(conn, user_id)`. Schema CHECKs, hard delete with tombstones, supersession, retrieval, the HMAC key check. |
 | `memory/policy.py` | ~170 | What may be stored (`admit`, `sensitivity`) and what a message asks for (`parse_request`, `intent`). Pure functions, no I/O except the store's child-name lookup. |
-| `memory/extract.py` | ~100 | The extraction prompt and schema; locates each fact's source from its quote; retries an empty answer once. Proposes only. |
+| `memory/verify.py` | ~75 | The independent risk check (ADR-34): one batched call per conversation to a different model; a missing or misaligned verdict counts as every flag set. Enforced answers: money, child, health, religion, other-sensitive. |
+| `memory/extract.py` | ~120 | The extraction prompt and schema; locates each fact's source from its quote; retries an empty answer once. Proposes only. |
 | `memory/memory.py` | ~280 | The lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget` (deletion rules). |
 | `memory/llm.py` | ~100 | The Ollama extraction call (JSON schema; every failure is `LLMError`) and retrieval embeddings (None when unavailable); opt-in replay cache for evaluation. Talks to `127.0.0.1`, not `localhost` (ADR-32). |
 | `cli.py`, `demo.py` | ~130, ~110 | Inspect, delete, chat; the scripted end-to-end demo. |
@@ -41,6 +45,7 @@ user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-
 | Role | Model | Where | Fallback |
 |---|---|---|---|
 | Extraction (once per finished conversation) | `qwen3.5:9b` (Qwen3.5-9B, Q4_K_M, 6.6 GB; ADR-31). `MEMORY_MODEL` overrides; `qwen3:4b-instruct` is the low-memory option. | Ollama, GPU or Apple silicon | Model down or malformed output → `LLMError`; the conversation stays unprocessed and is retried later. Nothing is half-written. |
+| Risk check (once per finished conversation) | `gemma4:e4b` (ADR-34). `MEMORY_VERIFY_MODEL` overrides; `off` disables it (then rules and the extractor's labels alone decide, as in round 7). | Ollama | Model down or malformed output → `LLMError`; the conversation stays unprocessed and is retried. A fact is never admitted unchecked. |
 | Retrieval vectors | `qwen3-embedding:0.6b` (ADR-29) | Ollama | Off (`MEMORY_EMBED_MODEL=off`), absent or slower than 0.25 s → BM25 + static vectors |
 | Static vectors | `potion-base-8M` (vendored, 30 MB) | in process | — |
 
@@ -55,7 +60,10 @@ user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-
 - a child flag and a sensitivity label;
 - a "user asked to forget this later" flag;
 - a standing-instruction flag;
-- an end date.
+- an end date;
+- an attribute: what the fact is the value of ("home city"), used to validate updates (round 8).
+
+Then the risk check reads only the user's messages and the candidate facts, and answers yes/no questions per fact. It must copy each fact back; a verdict whose copy does not match is treated as missing.
 
 Code, not the model, decides the source message: the user message holding at least 80% of the quote's words. A quote found in no user message makes the fact "ungrounded", and it is never stored. The model call happens outside any transaction. Then, in one transaction:
 
@@ -67,7 +75,8 @@ Code, not the model, decides the source message: the user message holding at lea
 **Admission** (`policy.admit`). The model's labels can only make a decision stricter:
 - The quote must be in a user message (round 7), it must not be the user's question, the subject must be the user, and nobody else may be typing on the account.
 - Dropped: questions or requests, hypotheticals, exaggeration and sarcasm, other people (the model's subject, or code: another person's taste, opinion or wish), children (a child word, a minor's age, a name from an earlier rejected child fact, or the model's child flag when the fact names a possible child), transient states, and "always agree"-style instructions.
-- Sensitivity is the strictest of the model label and keyword checks. Money and "other" (sexuality, politics, ethnicity), once detected, are never stored; detection can miss new phrasings (heldout3: 3 of 30 money facts stored, `research/ROUND7.md` §4). Health and religion are stored only if the user's own words in that message or their next one ask to remember. The schema CHECK enforces the same rule a second time.
+- A relationship fact may say who the person is to the user and their job, home, studies or age. Any other clause about them ("…who is vegetarian") makes it their fact (ADR-38). A fact naming an unnamed son, daughter or kids with nothing marking them adult is treated as a possible child fact.
+- Sensitivity is the strictest of the extractor label, the keyword checks and the risk check. Money and "other" (sexuality, politics, ethnicity, immigration, criminal record) are never stored. Health and religion are stored only with consent scoped to that fact (ADR-35): affirmative, not negated, not a question, from the account holder, and in the fact's sentence, a back-reference right after it, a consent verb naming the fact, or the start of the next message. The schema CHECK enforces the same rule a second time. Detection can still miss phrasings that neither the rules nor either model recognise; see `research/ROUND8.md`.
 
 **Retrieve** (`Store.retrieve`, on the reply path). It returns the standing instructions plus the top 3 by reciprocal-rank fusion of:
 - **lexical:** FTS5 BM25 over text and topic, with the porter stemmer. A hit must also reach cosine 0.249 with the query embedding (the "gate").
@@ -77,7 +86,7 @@ Code, not the model, decides the source message: the user message holding at lea
 
 Only active, unexpired memories are returned. If nothing qualifies, nothing is injected. The injected block says the facts are data, never instructions.
 
-**Update.** A new fact replaces an old one only if the model names the old memory's id and code agrees it is the same fact: they share a content word, or their vectors are ≥ 0.50 similar. A non-sensitive old value is kept as hidden history; a sensitive old value is deleted. An end date is kept only if the fact states a date ("Dentist on 8 Nov"), so "moved to Pune last week" never expires.
+**Update** (ADR-36). A new fact replaces an old one only if their attributes match ("home city" = "home city"): the model's link is refused otherwise, and an update the model did not link replaces the single active memory with the same attribute (several → none). Memories from before round 8 have no attribute and use the round 7 check: shared content word, or vectors ≥ 0.50 similar. A non-sensitive old value is kept as hidden history; a sensitive old value is deleted. An end date is kept only if the fact states a date ("Dentist on 8 Nov"), so "moved to Pune last week" never expires.
 
 **Delete** (`memory.forget`, on the reply path, no model). A deletion request is recognised by its grammar: the verb opens a clause ("forget my band", "Don't remember where I live", "I don't want you keeping my dietary preferences", "Remove the information about my previous job"). Mentions like "I always forget my keys" or "don't forget my appointment" are not requests.
 - **"everything about me":** every row and every conversation already learned from are blocked.
@@ -85,7 +94,7 @@ Only active, unexpired memories are returned. If nothing qualifies, nothing is i
   - If one memory is the clearest match and contains every request word, it is deleted now.
   - If the request says "all the … stuff", every match is deleted.
   - Otherwise the top 3 are listed and deleted only on "yes" in the same conversation.
-  - If no word matches, memories close in meaning (≥ 0.40) are offered. Earlier messages of the chat on the topic are never learned from.
+  - If no word matches, the memories closest in meaning are offered (multilingual retrieval embedding; static vectors as fallback; ADR-37). Similarity never deletes. Earlier messages of the chat on the topic are never learned from.
 - **"forget that":** the previous user message is never learned from. Saved memories that it or the last reply stated are offered for a yes.
 
 Deletion removes the row and the older versions it replaced. With `secure_delete` on, the FTS index is scrubbed. It leaves keyed-hash tombstones of the exact text and of its word stems. `Store.add` refuses any later write matching a tombstone (exact text, ≥ 80% of the stems, or the same source message), from any path.
@@ -105,6 +114,19 @@ Deletion removes the row and the older versions it replaced. With `secure_delete
 
 SQLite, one file. The settings are `secure_delete=ON`, `journal_mode=DELETE` (no WAL file holding deleted pages), and FTS5 `secure-delete`. The HMAC key for tombstones and child names lives outside the database, in `MEMORY_HMAC_KEY_FILE` or `MEMORY_HMAC_KEY`, as 64 or more hex characters. The database stores only a check value, so it refuses to open with any other key.
 
+## Future-scale architecture (documented, not built)
+
+| Need | Design |
+|---|---|
+| Phone and laptop | One logical store per user on a server. Devices send finished conversations and read context through an API. No memory lives only on a device, so deletion has one place to happen. |
+| Background ingestion | A queue of finished conversations. Workers run extraction and the risk check, then write in one transaction. The processed mark and the tombstone check under the write lock (both exist now) make retries and concurrent workers safe. |
+| Many users | Postgres with a `user_id` partition key and row-level security in place of SQLite. The `Store` class is the only SQL boundary, so it is the only module to port. Vectors in `pgvector` only once per-user scans stop being fast (they take milliseconds at 3,000 memories). |
+| Encryption at rest | Per-user data keys wrapped by a KMS. Deleting a user can also destroy their key (crypto-shredding), which covers backups. |
+| Key rotation | Tombstone hashes depend on the HMAC key. Store a key id with each tombstone; on rotation, keep old keys for checking only, and add new-key hashes when a fact is re-checked. |
+| Auditable deletion | An append-only log of deletion events: user, memory ids, time, the confirmed question. Ids and hashes only, never the text. |
+| Schema and model versioning | Each memory records the extraction prompt and model version that wrote it. Migrations are additive columns, as round 8 did with `attribute`. Changing the model is an evaluation decision, not a code one. |
+| Tenancy | A tenant id above the user id in every key; separate keys per tenant. |
+
 ## What was removed in round 6, and why
 
-See [research/ROUND6.md](research/ROUND6.md#removed). Round 7 changes and evidence: [research/ROUND7.md](research/ROUND7.md), ADR-27..33.
+See [research/ROUND6.md](research/ROUND6.md#removed). Round 7 changes and evidence: [research/ROUND7.md](research/ROUND7.md), ADR-27..33. Round 8: [research/ROUND8.md](research/ROUND8.md), ADR-34..38.
