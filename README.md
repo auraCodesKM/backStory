@@ -146,13 +146,62 @@ To evaluate on new data, write users in the same format (`python -m eval.corpus.
 
 ## Results
 
-RESULTS_TABLE
+End to end: the production pipeline on labelled conversations, with 95% per-user bootstrap intervals. The **baseline** is Round 7 on the same 31 development users. The **final** system is the code frozen at tag `r8-frozen`. **heldout4** is 8 users written after the freeze by separate agents, run once, never opened by the implementation agent.
+
+| metric | baseline (dev) | final (dev) | final (heldout4) |
+|---|---|---|---|
+| extraction precision | 0.84 | 0.87 | 0.75 [0.68, 0.82] |
+| extraction recall | 0.57 | 0.55 | 0.54 [0.45, 0.63] |
+| extraction F1 | 0.67 | 0.68 | 0.63 |
+| false admission (facts that should not be stored) | 0.097 | **0.048**\* | 0.064 |
+| money / child facts stored | 0.050 / 0.023 | 0 / 0 | 0 / 0 (of 20 / 26) |
+| health or religion stored without consent | 0.111 | 0.044 | 0.050 (1 of 20) |
+| another person's fact stored as the user's | 0.245 | **0.138**\* | 0.071 (3 of 42) |
+| update replaces the old value | 0.49 | 0.46 | 0.47 |
+| recall@5 (in brackets: with gold memories stored) | 0.40 | 0.36 (0.62) | 0.31 (0.59) |
+| abstention (nothing injected when nothing is relevant) | 0.71 | 0.75 | 0.60 |
+| irrelevant share of injected memories | 0.448 | **0.376**\* | 0.433 |
+| deletion recall | 0.57 | 0.52 | **0.08** (1 of 12) |
+| wrong memory deleted immediately | 0 | 0 | 0 |
+| another user's memories seen | 0 | 0 | 0 |
+| reply-path latency p95 at 3,000 memories | 74 ms | 69 ms | — |
+
+\* significant change from the baseline (paired 95% interval excludes zero; `eval/results/r8/dev/compare_r7_final.json`).
+
+**Main findings:**
+- Round 8 halved false admissions on development data without a significant loss of recall.
+- On unseen users, no money or child fact was stored.
+- **Deletion requests generalised poorly:** most heldout4 requests matched no memory, so nothing was deleted. The system failed safe (it never deleted the wrong memory), but the requested memory stayed.
+- Precision on unseen users was 0.75, lower than on development data.
 
 Full report, with baselines, confidence intervals and every experiment: [research/ROUND8.md](research/ROUND8.md).
 
 ## Privacy and limitations
 
-PRIVACY_LIMITATIONS
+**What is guaranteed by code** (each has tests):
+
+| guarantee | where |
+|---|---|
+| No cross-user read or write | every SQL statement is scoped by `Store(conn, user_id)` |
+| A fact detected as money or a child is never stored, even with consent | `policy.admit`, plus database CHECK constraints |
+| Health and religion are stored only with consent scoped to that fact, from the account holder | `policy.consented`, plus a CHECK constraint |
+| Deleted facts are never learned again, from any path | HMAC tombstones checked inside the write transaction |
+| No model decides a deletion | the reply path makes no chat-model call |
+| A model failure stores nothing; the conversation is retried | one transaction per conversation |
+
+**What is not guaranteed:** *detection*. Whether a fact is about money, a child or health is decided by rules plus two models. On unseen phrasing they can all miss; the held-out results above count how often. A classifier or a second model reduces the misses; it cannot prove there are none.
+
+**Limitations:**
+- **Deletion requests worded unlike the development data are often not matched** (heldout4: 1 of 12). Nothing is deleted. When the request is recognised but matches no memory, the reply asks which memory the user means. A request that is not recognised as one at all goes unanswered. In the CLI, `/list` and `/forget ID` always work.
+- **Recall is about 0.55.** Facts said in passing inside long requests are the main miss. The design prefers missing a fact to storing a wrong or private one.
+- **Updates replace the old value only about half the time.** An unlinked update leaves both values live until the user corrects it.
+- **Retrieval finds the relevant memory in the top 5 in about 4 of 10 end-to-end queries**, while correctly injecting nothing in about 7 of 10 queries that need nothing.
+- **A fact that merges a consented and an unconsented part is kept whole** ("took warfarin after a blood clot").
+- **Consent and deletion phrasing are English-centred.** Deletion by meaning works across languages through the multilingual embedding, but only as a yes/no offer.
+- **Facts about adult children are sometimes dropped** as possible child facts: the conservative failure.
+- **The evaluation is small and synthetic:** 39 LLM-authored users, labelled by the authoring agents. A spot check of the heldout4 privacy labels by a person was prepared but is not yet recorded. Intervals are wide.
+- **The time budget was exceeded.** The assignment asked for 4–6 hours; this work ran across eight rounds. The history is in `sessions/` and `research/`.
+- **This repository was public for a period** before Round 8 made it private. Forks or caches made then cannot be recalled. A scan of all tracked files found no credentials, environment files, databases or key files. The session transcripts in `sessions/` are kept unedited, as the assignment requires; they contain the author's local paths and account email. The corpus users are synthetic. The only model weights in the repository are the vendored 30 MB MIT-licensed `potion-base-8M` static vectors, which let a fresh clone run offline.
 
 ## Engineering decisions
 
