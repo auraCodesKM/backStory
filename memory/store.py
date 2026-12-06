@@ -83,7 +83,10 @@ should will shall do does did done have has had not no yes please thanks thank h
 very really also too want need like get give make tell know think help let im ive id dont cant wont ok okay yeah new
 good user they them their stuff thing things info information anything everything""".split())
 
-EMBED_MODEL = "minishlab/potion-base-8M"   # static word vectors: a table lookup, no inference server, ~0.01 ms
+# Static word vectors: a table lookup, no inference server, ~0.01 ms. Vendored (MIT licence, 30 MB) so a fresh clone
+# needs no download; the Hugging Face id is the fallback.
+_VENDORED = Path(__file__).resolve().parents[1] / "models" / "potion-base-8M"
+EMBED_MODEL = str(_VENDORED) if (_VENDORED / "model.safetensors").exists() else "minishlab/potion-base-8M"
 SEMANTIC_MIN = 0.25    # cosine floor for a memory matched by meaning only (oracle bake-off, dev/tune; EXP-17)
 # Round 7, retrieval embeddings (qwen3-embedding:0.6b), dev7 gold-memory bake-off: a memory matched by meaning must
 # reach the 90th percentile of query-memory similarity; a word match must also reach the 50th (EXP-21).
