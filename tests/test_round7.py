@@ -177,3 +177,11 @@ def test_retrieval_vectors_gate_and_fallback(tmp_path, monkeypatch):
     assert [m.text for m in st.retrieve("Lisbon food tour ideas?", NOW)] == ["Visits Lisbon in May"]
     monkeypatch.setattr(llm, "embed", lambda *a, **k: None)            # embedding model down: static fallback
     assert "Visits Lisbon in May" in [m.text for m in st.retrieve("Lisbon food tour ideas?", NOW)]
+
+
+def test_sarcasm_needs_a_shouted_word_and_an_ironic_tag(tmp_path):
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    msg = "and yeah I'm SUCH a morning person, that's why I booked a 6am flight. genius."
+    assert admit(_item("Is a morning person", quote="I'm SUCH a morning person"), _conv(msg), st)[1] == "sarcasm"
+    assert admit(_item("Is a morning person", quote="I'm a morning person"), _conv("I'm a morning person, up at 5"), st)[0]
+    assert admit(_item("Loves bouldering", quote="I LOVE bouldering"), _conv("I LOVE bouldering, three times a week"), st)[0]

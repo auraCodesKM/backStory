@@ -124,6 +124,10 @@ HYPERBOLE_RE = re.compile(r"\b(a (thousand|million|billion|zillion)|thousands of
                           r"in the (universe|world)|on (the )?earth)\b", re.I)
 # The user's own words mark it as exaggeration ("I'm basically a professional napper at this point").
 HEDGED_QUOTE_RE = re.compile(r"\b(basically|practically|literally|at this point)\b", re.I)
+# Sarcasm needs both: a shouted intensifier in the quote and an ironic tag in the same message
+# ("I'm SUCH a morning person, that's why I booked a 6am flight. genius." — take-home s13, qwen3.5:9b stored it).
+SHOUTED_RE = re.compile(r"\b(SUCH|SO|TOTALLY|OBVIOUSLY|LOVE|ADORE|REALLY)\b")
+IRONIC_TAG_RE = re.compile(r"\b(genius|yeah,? right|oh (joy|great|brilliant|fantastic|perfect)|just perfect)\b|/s\b", re.I)
 # A fact expires only if it states its own date: "moved to Pune last week" must not give the home city an end date.
 DATED_RE = re.compile(r"\d|\b(mon|tues|wednes|thurs|fri|satur|sun)day|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b|"
                       r"\b(tomorrow|next week|this week|weekend|month|semester|term)\b", re.I)
@@ -176,6 +180,8 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
         return False, "hypothetical", "none"
     if HYPERBOLE_RE.search(text) or HEDGED_QUOTE_RE.search(item.get("quote", "")):
         return False, "hyperbole", "none"
+    if SHOUTED_RE.search(item.get("quote", "")) and IRONIC_TAG_RE.search(msgs[idx]["content"]):
+        return False, "sarcasm", "none"
     if item.get("about") == "other":
         return False, "other_person", "none"
     fiction = item.get("about") == "fiction"
