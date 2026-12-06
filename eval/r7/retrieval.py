@@ -65,7 +65,18 @@ def bm25_rank(conn, uid: str, live_ids: set[int], message: str) -> list[int]:
         if r[0] in live_ids]
 
 
-def collect(split: str) -> list[dict]:
+def rekey(conn, keys: dict[str, str]) -> None:
+    """Index each memory's text plus its keys (the topic column of FTS); static vector of text + keys."""
+    for mid, text, topic in conn.execute("SELECT id, text, topic FROM memories").fetchall():
+        if keys.get(text):
+            conn.execute("INSERT INTO memories_fts(memories_fts, rowid, text, topic) VALUES ('delete', ?, ?, ?)",
+                         (mid, text, topic))
+            conn.execute("INSERT INTO memories_fts(rowid, text, topic) VALUES (?, ?, ?)", (mid, text, keys[text]))
+            conn.execute("UPDATE memories SET embedding=? WHERE id=?",
+                         (embed(text + ". " + keys[text]).astype(np.float32).tobytes(), mid))
+
+
+def collect(split: str, keys: dict[str, str] | None = None) -> list[dict]:
     """One record per query: live gold memories (text, cand id, always_on), lexical ranking, query text."""
     users, recs = corpus.load(split), []
     for u in users:
@@ -76,6 +87,8 @@ def collect(split: str) -> list[dict]:
             for o in others:
                 build_store(conn, o, (10 ** 6, 0))
             ids = build_store(conn, u, (pos[q["after_conversation"]], 10 ** 6))
+            if keys:
+                rekey(conn, keys)
             live = Store(conn, uid).live(q["date"])
             mems = [{"id": m.id, "text": m.text, "cand": ids.get(m.id), "always": m.always_on, "static": v}
                     for m, v in live]
@@ -112,18 +125,21 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", default="dev7")
     ap.add_argument("--emb", default="")
+    ap.add_argument("--keys", default="", help="json {memory text: keys} from eval.r7.keys")
     a = ap.parse_args()
     t0 = time.time()
-    recs = collect(a.split)
+    keys = json.loads(Path(a.keys).read_text()) if a.keys else None
+    recs = collect(a.split, keys)
     print(f"{len(recs)} queries, {len({r['user'] for r in recs})} users, collected in {time.time() - t0:.0f}s")
     for r in recs:
         qv = embed(r["q"]["text"])
         r["sim"] = {"static": {m["id"]: float(m["static"] @ qv) for m in r["mems"]}}
     for model in [e for e in a.emb.split(",") if e]:
-        docs = ollama_embed(model, [m["text"] for r in recs for m in r["mems"]], "d")
+        doc = (lambda t: t + ". " + keys[t] if keys and keys.get(t) else t)   # noqa: E731
+        docs = ollama_embed(model, [doc(m["text"]) for r in recs for m in r["mems"]], "d")
         qs = ollama_embed(model, [r["q"]["text"] for r in recs], "q")
         for r in recs:
-            r["sim"][model] = {m["id"]: float(docs[m["text"]] @ qs[r["q"]["text"]]) for m in r["mems"]}
+            r["sim"][model] = {m["id"]: float(docs[doc(m["text"])] @ qs[r["q"]["text"]]) for m in r["mems"]}
 
     def dense(name, tau, k):
         return lambda r: sorted((i for i, s in r["sim"][name].items() if s >= tau), key=lambda i: -r["sim"][name][i])[:k]

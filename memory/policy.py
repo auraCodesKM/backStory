@@ -27,6 +27,9 @@ def mentions_minor(text: str) -> bool:
     return bool(CHILD_RE.search(text) or (_MINOR_AGE_RE.search(text) and not _THING_RE.search(text)))
 
 
+PERSON_RE = re.compile(r"\b(son|daughter|sister|brother|mother|mom|mum|father|dad|wife|husband|partner|girlfriend|"
+                       r"boyfriend|friend|cousin|aunt|uncle|nephew|niece|grand\w+|family|parents?|in-law|staff|"
+                       r"colleague|neighbou?r|student|people|everyone|they|he|she|his|her|their)\b", re.I)
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
                        r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|"
                        r"injur\w*|ache\w*|sick|hiv|ozempic|alcoholi\w*|addict\w*|rehab|sober|surgery|chemo\w*|bipolar|"
@@ -93,7 +96,10 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     if item.get("about") == "other":
         return False, "other_person", "none"
     fiction = item.get("about") == "fiction"
-    if item.get("child") or (not fiction and (mentions_minor(text) or store.mentions_child(text))):
+    # The model's child flag counts when the fact involves someone else: a 4B model flags every fact of a
+    # conversation that mentioned a grandchild ("Wakes at 4 am to start the dough").
+    model_child = item.get("child") and (PERSON_RE.search(text) or re.search(r"\b[A-Z][a-z]+", text[1:]))
+    if model_child or (not fiction and (mentions_minor(text) or store.mentions_child(text))):
         store.note_child_names(text)
         return False, "child", "none"
     if TRANSIENT_RE.search(text):
