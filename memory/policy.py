@@ -92,13 +92,18 @@ HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diag
                        r"cholesterol|\w*thyroid\w*|thyroxine|warfarin|statins?|antibiotics?|prescri\w*|anaemi\w*|"
                        r"anemi\w*|inhaler|blood (thinners?|clots?)|epilep\w*|seizures?|coeliac|celiac|ibs|crohn\w*|"
                        r"arthrit\w*|hearing aids?|intoleran\w*|apnoea|apnea|cpap|insomnia|fibrillation|arrhythmi\w*|"
-                       r"heart (murmur|attack|condition|disease)|sertraline|zolpidem|dietitian|hamstring|vitamin k)\b", re.I)
+                       r"heart (murmur|attack|condition|disease)|sertraline|zolpidem|dietitian|hamstring|vitamin k|"
+                       # round 7 (Windows, qwen3.5:9b on dev p30): digestive conditions ("a weak stomach")
+                       r"stomach\w*|digest\w*|reflux|heartburn|indigestion|nause\w*|gastr\w*|ulcers?)\b", re.I)
 # Money: amounts (symbol or currency word next to a number), financial nouns, and buying or selling property.
 MONEY_RE = re.compile(r"\b(loans?|debts?|salary|salaries|income|wages?|earn(s|ed|ing|ings)?|fees?|scholarship|mortgage|"
                       r"repayments?|savings|saved up|bankrupt\w*|iras?|401k|pensions?|credit cards?|owe[sd]?|owing|"
                       r"overdraft|rent (is|of)|pays? \d|paid \d|net worth|invest\w*|stocks?|shares in|crypto\w*|"
                       r"bonus|tax (return|bill)s?|budget of|lakh|crore)\b"
-                      r"|[£$€₹₱¥₩]\s?\d|\d[\d,.]*\s?(grand|quid|bucks|dollars?|euros?|pounds?|yen|won|rupees?|rs|"
+                      r"|\d[\d,.]*\s?k?\s+(?:saved|in savings|in the bank)\b|\bsav(?:ed|ing)\s+(?:up\s+)?(?:about\s+|around\s+|"
+                      r"nearly\s+|almost\s+)?\d"   # "has about 3k saved for a van" (dev p31), not "a 5k run"
+                      r"|\b(?:bourse|stipend|student grant|allowance of|benefits? of)\b"   # "a bourse of 310€" (dev p07)
+                      r"|[£$€₹₱¥₩]\s?\d|\d[\d,.]*\s?[£$€₹₱¥₩]|\d[\d,.]*\s?(grand|quid|bucks|dollars?|euros?|pounds?|yen|won|rupees?|rs|"
                       r"usd|eur|gbp|inr|jpy|krw|pln|zł|zloty|baht|pesos?|naira|rand|shillings?|ksh|aud|cad)\b"
                       r"|\b(sell|selling|sold|buy|buying|bought)\b[^.]{0,25}\b(house|home|flat|apartment|property|land|"
                       r"barn|farm|shares?|car)\b", re.I)

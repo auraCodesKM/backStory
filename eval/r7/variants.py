@@ -6,7 +6,6 @@ E  single pass, evidence-grounded: every item names its subject, quotes the user
 """
 from __future__ import annotations
 
-import re
 from types import SimpleNamespace
 from typing import Any
 
@@ -50,21 +49,8 @@ E_SCHEMA: dict[str, Any] = {"type": "object", "required": ["memories"], "propert
                        "forgotten": {"type": "boolean"}, "standing": {"type": "boolean"},
                        "until": {"type": "string"}}}}}}
 
-_W = re.compile(r"\w+", re.U)
-USER = {"user", "me", "i", "myself", "the user", "self"}
-
-
-def overlap(quote: str, message: str) -> float:
-    q, m = _W.findall(quote.lower()), set(_W.findall(message.lower()))
-    return sum(w in m for w in q) / len(q) if q else 0.0
-
-
-def locate(quote: str, msgs: list[dict], hint: int) -> int:
-    """Index of the user message the quote comes from (>= 80% of its words), else -1. The model's own index is often
-    wrong (screen A0: 23 positives cited an assistant message), so it only breaks ties."""
-    best = max(((overlap(quote, m["content"]), -abs(i - hint), i) for i, m in enumerate(msgs) if m["role"] == "user"),
-               default=(0.0, 0, -1))
-    return best[2] if best[0] >= 0.8 else -1
+USER = extract.USER
+locate = extract.locate   # the screened variant E and production share one quote locator
 
 
 def e_propose(conv: dict[str, Any], existing: list[Memory], model: str):

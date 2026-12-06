@@ -1,6 +1,6 @@
 """Dataset-trap regressions on CACHED LLM outputs only (no network). Skipped when the cache is cold.
 
-Fill the cache once: MEMORY_LLM_CACHE=$PWD/llm_cache python -m eval.score --set both --model qwen3:4b-instruct
+Fill the cache once (default model): MEMORY_LLM_CACHE=$PWD/llm_cache python -m eval.score --set both
 """
 import argparse
 import json

@@ -20,10 +20,10 @@ from memory.store import Memory, Store, Suppressed, embed, format_context, stem,
 
 OLD_RE = re.compile(r"\b(previous|old|former|ex|past|earlier|before)\b", re.I)
 ALL_RE = re.compile(r"^(?:all|everything|anything)\b", re.I)   # "forget all the band stuff": the user's own scope
-ASK_SIMILARITY = 0.40   # a memory that shares no word with the request but is this close in meaning is asked about
-REPLACE_SIMILARITY = 0.50
-DUPLICATE_SIMILARITY = 0.90
-MAX_ASK = 3   # a yes/no question lists at most this many memories   # the model's "replaces" is trusted only for the same fact: a shared word or this close
+ASK_SIMILARITY = 0.40        # a memory sharing no word with the request but this close in meaning is asked about
+REPLACE_SIMILARITY = 0.50    # the model's "replaces" is trusted only for the same fact: a shared word or this close
+DUPLICATE_SIMILARITY = 0.90  # a new fact this close to a stored one is the same fact reworded
+MAX_ASK = 3                  # a yes/no question lists at most this many memories
 _GENERIC = {stem(w) for w in GENERIC}
 
 
@@ -54,8 +54,8 @@ def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
 
 
 def _names(text: str) -> set[str]:
-    """Capitalised words: people, places, products. A first word ending in s is a verb ("Lives in Leeds")."""
-    # ponytail: a name ending in s at the start ("James plays...") is missed; fine while memories start with a verb
+    """Capitalised words: people, places, products. A first word ending in s is a verb ("Lives in Leeds"), so a name
+    ending in s at the start ("James plays ...") is missed; fine while user memories start with a verb."""
     ws = re.findall(r"\b[A-Z][\w'-]+", text)
     if ws and text.startswith(ws[0]) and ws[0].endswith("s"):
         ws = ws[1:]

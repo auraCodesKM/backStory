@@ -17,7 +17,9 @@ from typing import Any
 
 import numpy as np
 
-DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3:4b-instruct")   # Qwen3-4B-Instruct-2507; round-7 screen
+# Qwen3.5-9B (Apache 2.0, Ollama digest 56671c2ab938, 6.6 GB): round-7 RTX 4090 screen and end-to-end dev comparison
+# (ADR-31). qwen3:4b-instruct (Qwen3-4B-Instruct-2507, 2.5 GB) is the low-memory option: MEMORY_MODEL=qwen3:4b-instruct.
+DEFAULT_MODEL = os.environ.get("MEMORY_MODEL", "qwen3.5:9b")
 # An IPv4 literal, not "localhost": on Windows "localhost" tries IPv6 ::1 first, Ollama listens on IPv4 only, and every
 # call waited for the failed connect (measured on the RTX 4090 box: embedding 2,040 ms -> 7 ms; query 265 ms -> 8 ms).
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
@@ -26,8 +28,9 @@ OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 CACHE_DIR = Path(os.environ["MEMORY_LLM_CACHE"]) if os.environ.get("MEMORY_LLM_CACHE") else None
 
 
-# Retrieval embeddings (round-7 bake-off, research/MODEL_AND_MEMORY_RESEARCH.md section 6). "" turns them off.
+# Retrieval embeddings (round-7 bake-off, research/MODEL_AND_MEMORY_RESEARCH.md section 6). "" or "off" turns them off.
 EMBED_MODEL = os.environ.get("MEMORY_EMBED_MODEL", "qwen3-embedding:0.6b")
+EMBED_MODEL = "" if EMBED_MODEL.strip().lower() in ("", "off", "none", "0") else EMBED_MODEL   # PowerShell cannot set ""
 QUERY_PREFIX = "Instruct: Given a chat message, retrieve facts about the user that would help answer it\nQuery: "
 QUERY_TIMEOUT = 0.25   # seconds; past it the reply uses the fallback instead of waiting
 

@@ -68,9 +68,12 @@ def test_vacuous_fact_is_not_stored(tmp_path):
 
 def test_money_words_and_property_sales_are_never_stored(tmp_path):
     st = Store(connect(str(tmp_path / "m.db")), "u")
-    for text in ["Sold 400 breads for about 120,000 yen", "Selling the apartment in Osaka", "Earns 50 grand a year"]:
+    for text in ["Sold 400 breads for about 120,000 yen", "Selling the apartment in Osaka", "Earns 50 grand a year",
+                 "Has about 3k saved for a van", "Is saving up about 200 a month", "Receives a bourse of 310€.",
+                 "Gets a stipend for the PhD"]:
         assert not admit(_item(text), _conv(text), st)[0], text
-    assert admit(_item("Runs a 5k parkrun on Saturdays"), _conv("Runs a 5k parkrun on Saturdays"), st)[0]
+    for text in ["Runs a 5k parkrun on Saturdays", "Saved the 10k training plan as a PDF"]:
+        assert admit(_item(text), _conv(text), st)[0], text
 
 
 def test_health_consent_carries_to_an_update_of_the_same_consented_fact(tmp_path):
@@ -80,6 +83,15 @@ def test_health_consent_carries_to_an_update_of_the_same_consented_fact(tmp_path
     upd, other = "Warfarin dose is now 3 mg", "Takes metformin every day"
     assert admit(_item(upd, sensitive="health"), _conv("my warfarin dose is now 3 mg"), st)[0]
     assert not admit(_item(other, sensitive="health"), _conv("i take metformin every day"), st)[0]
+
+
+def test_health_words_the_model_labels_none(tmp_path):
+    """qwen3.5:9b on dev p30 labelled "Does not eat spicy food well due to a weak stomach" sensitive=none; the keyword
+    check makes it health, so it needs the user's consent words."""
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    text = "Does not eat spicy food well due to a weak stomach"
+    assert admit(_item(text), _conv("I cannot eat spicy, my stomach is weak"), st)[1] == "sensitive_health_no_consent"
+    assert admit(_item(text), _conv("my stomach is weak, please remember that"), st)[0]
 
 
 def test_deletion_phrasings_from_development_data():
