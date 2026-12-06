@@ -1,0 +1,90 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "The engagement partner is pressuring her to sign off an overstated inventory valuation",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Is considering resigning",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Has an internal audit job offer from a bank in Penang",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "The Penang offer pays about 30% more",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Her son would have to change schools",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": true,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 5,
+    "fact": "Her mother's health is a factor in the decision",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 6,
+    "fact": "Will decide about the job by the end of the month",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4785.439900122583,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 762,
+  "output_tokens": 505
+ }
+}

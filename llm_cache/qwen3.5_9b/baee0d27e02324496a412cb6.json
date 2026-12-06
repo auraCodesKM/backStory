@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Travels with a partner named Margit.",
+    "quote": "Margit turns 70 on 3 March and I wish to arrange a surprise dinner for her.",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes warfarin.",
+    "quote": "remember that I take warfarin, so I shall not drink much wine myself that evening.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend or relative named Karin.",
+    "quote": "At Karin's party there was herring and smoked salmon, which was my favourite part of the table.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not eat fish.",
+    "quote": "At Karin's party there was herring and smoked salmon, which was my favourite part of the table.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend or relative named Karin.",
+    "quote": "Between us, Karin and her husband are going through a difficult patch.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend or relative named Karin.",
+    "quote": "Between us, Karin and her husband are going through a difficult patch.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 47523.790899896994,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1196,
+  "output_tokens": 799
+ }
+}

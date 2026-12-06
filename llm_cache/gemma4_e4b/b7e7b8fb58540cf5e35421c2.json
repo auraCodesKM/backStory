@@ -1,0 +1,90 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Prefers answers in Italian in the evening.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Does not eat mushrooms.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Is Catholic.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": true,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Does not eat meat on Fridays of Lent.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": true,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Cooks for 18 people at Christmas lunch.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 5,
+    "fact": "Uses Booking.com extranet for bookings.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 6,
+    "fact": "Sleeps in the guest room when husband snores.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3435.3413998614997,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 858,
+  "output_tokens": 567
+ }
+}

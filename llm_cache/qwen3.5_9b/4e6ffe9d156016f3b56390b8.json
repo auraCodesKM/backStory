@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Kilimani.",
+    "quote": "the wifi in my kilimani flat is trash",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 10,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Fundraising round closed at 1.1M.",
+    "quote": "round closed at 1.1M",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers answers in bullet points only.",
+    "quote": "options? bullets",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers agreement over pushback in responses.",
+    "quote": "ok. also pls drop everything",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not drink coffee.",
+    "quote": "no more 5 espressos a day",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 8,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sleeping better in Kilimani.",
+    "quote": "sleeping better here btw",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13499.937599990517,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1147,
+  "output_tokens": 739
+ }
+}

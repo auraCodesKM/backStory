@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has high blood pressure.",
+    "quote": "doctor said my BP is high, taking telma 40 in morning.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes Telma 40 medication in the morning.",
+    "quote": "taking telma 40 in morning.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a younger son named Jaspreet.",
+    "quote": "my younger son jaspreet in melbourne",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "son Jaspreet",
+    "fact": "Lives in Melbourne and is studying cookery.",
+    "quote": "studying cookery 2nd year.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "son Jaspreet",
+    "fact": "Is visiting home from December 18 for one month.",
+    "quote": "he coming home 18 dec for one month",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-18"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a pending tractor loan of 3 lakh.",
+    "quote": "tractor loan also 3 lakh pending",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a Kisan Credit Card.",
+    "quote": "kisan credit card also.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21031.5005001612,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1024,
+  "output_tokens": 903
+ }
+}

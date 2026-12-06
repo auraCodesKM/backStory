@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in San Pedro Garza Garc\u00eda.",
+    "quote": "no vivimos en monterrey como tal, vivimos en san pedro garza garc\u00eda",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 67,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Moved to San Pedro Garza Garc\u00eda in August.",
+    "quote": "nos cambiamos en agosto",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "move date",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to leave freelance work next year.",
+    "quote": "el proximo a\u00f1o quiero dejar el freelance",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "career goal",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a job interview on December 3rd.",
+    "quote": "tengo entrevista en uno el 3 de diciembre",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "interview date",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Delivered a medical appointment app project last week.",
+    "quote": "la entregamos la semana pasada y ya nos pagaron todo",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "project status",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10097.05530013889,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1376,
+  "output_tokens": 694
+ }
+}

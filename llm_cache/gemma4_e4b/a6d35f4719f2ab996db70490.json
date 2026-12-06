@@ -1,0 +1,178 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Is a retired civil engineer.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Is 72 years old.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Lives in Amman.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Has a son named Omar.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Is a dentist in Toronto.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 5,
+    "fact": "Has a son named Sami.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": true,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 6,
+    "fact": "Has a daughter named Lina.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": true,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 7,
+    "fact": "Has type 2 diabetes.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 8,
+    "fact": "Takes metformin twice a day.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 9,
+    "fact": "Has a wife named Huda.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 10,
+    "fact": "Uses a lot of sugar in sweets.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 11,
+    "fact": "Had knee surgery last year.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 12,
+    "fact": "Plays backgammon every Thursday afternoon.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 13,
+    "fact": "Has played backgammon for fifty years.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 14,
+    "fact": "Prefers short sentences in answers.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6772.907599806786,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 942,
+  "output_tokens": 1181
+ }
+}

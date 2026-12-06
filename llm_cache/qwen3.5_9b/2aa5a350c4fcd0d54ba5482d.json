@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Itoshima.",
+    "quote": "we moved to itoshima last week!",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 83,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in a house near the beach.",
+    "quote": "house near the beach",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a home office in a small room of about 6 tatami mats.",
+    "quote": "need to set up a home office, small room ~6 tatami",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Uses a vertical mouse.",
+    "quote": "the vertical mouse you suggested is helping a lot btw",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Renamed the game from 'Kumo Farm' to 'Tide & Turnip'.",
+    "quote": "also renamed the game. Kumo Farm \u2192 'Tide & Turnip'",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 84,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a black cat named Kuro.",
+    "quote": "we got a second cat lol, kuro, black kitten from the shelter",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a cat named Mochi.",
+    "quote": "mochi is NOT happy",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sold their Famicom collection.",
+    "quote": "sold the whole collection to pay for the move",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 58795.059399912134,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1155,
+  "output_tokens": 1025
+ }
+}

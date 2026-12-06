@@ -1,0 +1,79 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Volunteers at a lifeboat station on Wednesdays.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Has a brother named Callum who lives in Perth.",
+    "subject": "other",
+    "supported": false,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Takes sertraline.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Attends a Gaelic language class on Monday nights at the college.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Is 63 years old.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 5,
+    "fact": "Voted for the SNP all his life.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": true
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2397.125900024548,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 936,
+  "output_tokens": 363
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Runs a small bike repair shop in Phibsborough.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Lives in Drumcondra.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Uses a paper ledger for accounting.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Has a part-time employee named Kev who works on Saturdays.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Prefers plain text responses without bullet points or lists.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 5,
+    "fact": "Has a monthly turnover of about six thousand euros in good months.",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 6,
+    "fact": "Has gout and gets flare-ups after drinking alcohol.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 7,
+    "fact": "Decided to ask an employee named Kev about software instead.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3523.4064999967813,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 875,
+  "output_tokens": 575
+ }
+}

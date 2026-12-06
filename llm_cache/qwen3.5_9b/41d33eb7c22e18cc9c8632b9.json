@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a little sister named Fatou who is 12 years old.",
+    "quote": "my little sister fatou (she's 12)",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "younger sibling name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a younger sister named Fatou who is coming from Dakar in April for holidays.",
+    "quote": "is coming from dakar in april for the holidays",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sibling visit plan",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-04-30"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34252.88729998283,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1452,
+  "output_tokens": 312
+ }
+}

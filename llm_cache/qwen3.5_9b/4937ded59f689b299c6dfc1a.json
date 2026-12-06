@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "CPA exams completed with results expected in February 2026.",
+    "quote": "Exams done!! Results come out in February.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 101,
+    "attribute": "exam status",
+    "topic": "exams",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother named Brian.",
+    "quote": "My brother Brian wants me to help him...",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "brother name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Paid off HELB loan last year.",
+    "quote": "I paid mine off last year thank God.",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "helb status",
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Audit trip to Kisumu rescheduled to 12-15 January 2026.",
+    "quote": "the audit in Kisumu got pushed to January, 12th to 15th.",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 108,
+    "attribute": "audit trip dates",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a wedding in Mombasa on 19 December 2026.",
+    "quote": "And the Mombasa wedding is on the 19th of December.",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "wedding date",
+    "topic": "events",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to attend the Kisumu audit or Mombasa wedding.",
+    "quote": "Both. ... Ugh actually just forget the trip, I don't want to think about it right now.",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "event attendance preference",
+    "topic": "events",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22782.487699994817,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1401,
+  "output_tokens": 522
+ }
+}

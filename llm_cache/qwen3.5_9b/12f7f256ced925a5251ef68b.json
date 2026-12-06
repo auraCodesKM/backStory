@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Yumi.",
+    "quote": "My daughter Yumi and her husband have problems",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a wife named Keiko.",
+    "quote": "Keiko and I think maybe we should move",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "spouse name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter-in-law named Hana.",
+    "quote": "She lives in Kyoto with Hana",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter-in-law name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has been unable to sleep well for one month.",
+    "quote": "I cannot sleep well since one month because I worry",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sleep status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4230.311200022697,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1254,
+  "output_tokens": 545
+ }
+}

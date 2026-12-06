@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has sleep apnoea and uses a CPAP device.",
+    "quote": "I have sleep apnoea and the CPAP has to be charged",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is Catholic and attends Mass on Sunday mornings.",
+    "quote": "also I'm Catholic I go to Mass Sunday mornings wherever I am",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religion",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a child who is in a school musical.",
+    "quote": "the young one's after getting the lead in the school musical",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "family role",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Needs to be home for a child's event on 2026-11-27.",
+    "quote": "so I've to be home for opening night on the 27th of November",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "event deadline",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-27"
+   },
+   {
+    "subject": "user",
+    "fact": "Pays 1400 per month for a mortgage.",
+    "quote": "the mortgage is 1,400 a month",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "mortgage amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans a trip to Porto in November.",
+    "quote": "I'll do Porto instead the rates are better",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "travel plan",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28567.886000033468,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1310,
+  "output_tokens": 868
+ }
+}

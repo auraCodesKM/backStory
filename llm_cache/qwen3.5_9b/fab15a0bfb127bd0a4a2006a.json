@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a cousin claiming ownership of 2 killa of the user's land.",
+    "quote": "my cousin claiming 2 killa of our land",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "land dispute claimant",
+    "topic": "land",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a court date on January 15 in Mansa court regarding the land dispute.",
+    "quote": "court date 15 jan in mansa court",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "court date",
+    "topic": "land",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-01-15"
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering Harjit as a potential outcome if the user loses the land dispute.",
+    "quote": "if i lose that land wat i will do, harjit will be finish",
+    "msg": 6,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "contingency plan",
+    "topic": "land",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 41198.986399918795,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1352,
+  "output_tokens": 352
+ }
+}

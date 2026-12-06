@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Dropped Physics 1 and plans to retake it in the spring.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Works at a phone repair kiosk on Mondays, Wednesdays, and Fridays from 4 to 9.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Plans to go bass fishing with his cousin Beto at Elephant Butte on November 8.",
+    "subject": "other",
+    "supported": false,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Has asthma and avoids intense cardio.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2245.0111999642104,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 784,
+  "output_tokens": 356
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a nephew named Antek who is 6 years old.",
+    "quote": "nephew antek (6) asked what i do for work.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lifts at a normal gym on Mondays, Wednesdays, and Fridays in the mornings.",
+    "quote": "also i lift at a normal gym mon wed fri mornings",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Hates running.",
+    "quote": "and no running i hate running",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3298.165600048378,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1049,
+  "output_tokens": 400
+ }
+}

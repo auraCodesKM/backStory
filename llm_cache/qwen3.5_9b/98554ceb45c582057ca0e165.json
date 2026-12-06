@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works regional routes in Manitoba and Saskatchewan.",
+    "quote": "went regional, doing manitoba and sask runs",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 103,
+    "attribute": "current activity",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to retire in May 2028.",
+    "quote": "figure i do this til i turn 60 in may 2028 then retire",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 104,
+    "attribute": "retirement date",
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a Peterbilt truck.",
+    "quote": "new peterbilt has a smaller fridge too",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 106,
+    "attribute": "vehicle type",
+    "topic": "vehicle",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a son-in-law named Mike.",
+    "quote": "Has a son-in-law named Mike",
+    "msg": 110,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son-in-law name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a dog named Tank.",
+    "quote": "also we got a second dog, heeler pup, named him tank",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pet name",
+    "topic": "pets",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34771.602999884635,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1416,
+  "output_tokens": 699
+ }
+}

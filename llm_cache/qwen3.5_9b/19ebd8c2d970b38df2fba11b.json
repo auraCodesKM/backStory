@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers distance measurements in kilometres.",
+    "quote": "the dash is all kilometres so you might as well give me km from now on",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 411,
+    "attribute": "distance units",
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a 2026 DAF XF truck.",
+    "quote": "new truck arrived a 2026 DAF XF",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 415,
+    "attribute": "vehicle model",
+    "topic": "vehicle",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a loan for the truck that was 168 with the trade-in.",
+    "quote": "it was 168 with the trade in so the loan's bigger again",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "truck loan amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "Gerry",
+    "fact": "Is moving to Rosslare next month.",
+    "quote": "Gerry's moving down to Rosslare next month",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "residence plan",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Likes truck stops with proper showers.",
+    "quote": "I like truck stops with proper showers by the way not the coin ones",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "accommodation preference",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5717.211999930441,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1336,
+  "output_tokens": 720
+ }
+}

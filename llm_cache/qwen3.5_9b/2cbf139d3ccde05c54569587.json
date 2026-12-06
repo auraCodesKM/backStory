@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as a financial analyst at a bank in Upper Hill starting March 2027.",
+    "quote": "And I got an offer from a bank as a financial analyst, starting 1 March.",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 100,
+    "attribute": "job title and location",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Earns 210 shillings per month at the new bank job.",
+    "quote": "Salary is 210 a month, way better than the 140 I get now.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "salary amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Passed all CPA exam papers.",
+    "quote": "Passed all my CPA papers!!!",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 110,
+    "attribute": "exam status",
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Will no longer work at the logistics company after March 2027.",
+    "quote": "you can drop those now, I won't be there after this month.",
+    "msg": 8,
+    "tense": "future",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "previous employer status",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to attend the Kisumu audit trip.",
+    "quote": "Does not want to attend the Kisumu audit",
+    "msg": 14,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "event attendance preference",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to attend the Mombasa wedding.",
+    "quote": "or Mombasa wedding",
+    "msg": 14,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "event attendance preference",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32728.3934999723,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1503,
+  "output_tokens": 866
+ }
+}

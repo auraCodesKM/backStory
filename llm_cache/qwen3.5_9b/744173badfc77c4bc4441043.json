@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to Westlands this weekend.",
+    "quote": "We moved to Westlands this weekend, finally.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 107,
+    "attribute": "home location current",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "First CPA exam paper is on 25 November.",
+    "quote": "Sorry, 25th, not 22nd. I misread it, the 22nd is a Sunday lol.",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 103,
+    "attribute": "exam date",
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want health information stored.",
+    "quote": "Actually forget that, I don't want my health stuff on here.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health data preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Otieno.",
+    "quote": "my friend Otieno is coming for dinner Friday...",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "Otieno",
+    "fact": "Is vegetarian.",
+    "quote": "He's vegetarian.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14531.27250005491,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1383,
+  "output_tokens": 693
+ }
+}

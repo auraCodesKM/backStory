@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a girlfriend named Ola.",
+    "quote": "ola and i broke up btw",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 305,
+    "attribute": "girlfriend name",
+    "topic": "relationship",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7694.391600089148,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1383,
+  "output_tokens": 144
+ }
+}

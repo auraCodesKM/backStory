@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has tendinitis in the right wrist and needs to rest it.",
+    "quote": "\u6700\u8fd1 right wrist ga itai. doctor said tendinitis, I need to rest it.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Hates trackballs because they felt slow.",
+    "quote": "I tried a trackball last year tho, hated it, felt slow",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has about 200 Famicom carts, mostly 80s RPGs.",
+    "quote": "I have like 200, mostly 80s RPGs.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a cat named Mochi.",
+    "quote": "our cat mochi keeps knocking them off the shelf anyway.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does contract UI work for a mobile game studio 3 days a week.",
+    "quote": "by the way I do contract UI work for a mobile game studio 3 days a week",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Earns 550k per month from contract work.",
+    "quote": "contract pays 550k a month so we're ok for now",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Eats ramen on Sundays.",
+    "quote": "aya to sunday wa ramen day \ud83c\udf5c",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 48686.84779992327,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1157,
+  "output_tokens": 943
+ }
+}

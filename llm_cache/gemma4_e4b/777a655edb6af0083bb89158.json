@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Teaches residents and covers a department teaching coordinator role starting in November.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Prefers not to run on the day after a night shift.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 576.0022001340985,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 755,
+  "output_tokens": 130
+ }
+}

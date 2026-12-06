@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has mild asthma and uses an inhaler.",
+    "quote": "I have mild asthma and the doctor gave me an inhaler",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to jog along M\u1ef9 Kh\u00ea in the mornings before work, 3 times a week.",
+    "quote": "I want to start jogging along M\u1ef9 Kh\u00ea in the mornings before work, 3 times a week",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "boyfriend Minh",
+    "fact": "Is a hotel manager.",
+    "quote": "Minh got a new job, he's a hotel manager now",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 13,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "boyfriend Minh",
+    "fact": "Moved in with the user last week.",
+    "quote": "he moved in with me last week",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4293.408599914983,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1180,
+  "output_tokens": 535
+ }
+}

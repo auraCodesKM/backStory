@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has asthma and carries an inhaler.",
+    "quote": "mujhe asthma hai, inhaler hamesha saath hota hai",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a roommate named Hira.",
+    "quote": "meri roommate hira bhi ja rahi hai",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "roommate name",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does Instagram pencil sketch portrait commissions for 1500.",
+    "quote": "main insta pe pencil sketch portraits ki commissions leti hun, 1500 ka ek",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "side hustle income",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants budget information for the trip removed from memory.",
+    "quote": "budget wali baat bhool jao, wo irrelevant thi",
+    "msg": 10,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "budget constraint",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29252.614399883896,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1516,
+  "output_tokens": 574
+ }
+}

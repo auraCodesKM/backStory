@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Berlin.",
+    "quote": "jestem ju\u017c w berlinie",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 39,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled gym membership and now only climbs.",
+    "quote": "cancelled the gym membership, its just climbing now",
+    "msg": 4,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "fitness routine",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Found a bouldering hall in Kreuzberg.",
+    "quote": "found a bouldering hall in kreuzberg",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "bouldering location",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Ola",
+    "fact": "Flies to Berlin on December 30 from Wroclaw for New Year's Eve.",
+    "quote": "ola przylatuje 30 grudnia z wroc\u0142awia na sylwestra",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "visit date",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Ola",
+    "fact": "Follows a vegan diet.",
+    "quote": "ona wega\u0144ska",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 45583.89040012844,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1373,
+  "output_tokens": 692
+ }
+}

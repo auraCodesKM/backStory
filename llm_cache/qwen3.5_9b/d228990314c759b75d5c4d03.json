@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is allergic to bee stings.",
+    "quote": "im allergic to bee stings, carry an epipen",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "allergies",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to move to Cape Town on October 27th, 2026.",
+    "quote": "sorry not the 24th, the truck company can only do the 27th",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 35,
+    "attribute": "moving date",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Kyle who is a chef in Cape Town.",
+    "quote": "my mate kyle is a chef in cape town",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has about 40 grand saved for a house deposit.",
+    "quote": "we've got about 40 grand saved for the deposit",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "savings amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Likes to sing in a church choir on Sundays.",
+    "quote": "choir is my thing on sundays",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "hobby",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 24997.868899954483,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1394,
+  "output_tokens": 714
+ }
+}

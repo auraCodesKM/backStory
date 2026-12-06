@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Returned to night shifts after a stint as teaching coordinator.",
+    "quote": "The teaching coordinator stint ended last week and I'm back on the normal rotation, nights included.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 129,
+    "attribute": "teaching role",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers to eat a snack before midnight on night shifts.",
+    "quote": "Please keep nudging me to eat something before midnight on those.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "night shift routine",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped doing long runs after night shifts.",
+    "quote": "Also, forget the rule about no long runs after nights.",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 122,
+    "attribute": "running constraint",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Valdivia with husband Andr\u00e9s.",
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "moving plan",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34493.27370012179,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1452,
+  "output_tokens": 577
+ }
+}

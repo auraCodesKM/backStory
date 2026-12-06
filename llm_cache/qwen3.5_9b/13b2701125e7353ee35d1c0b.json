@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Kyoto.",
+    "quote": "And now we finished moving to Kyoto last week.",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not drink alcohol.",
+    "quote": "In the evening I enjoy one glass of sake with Keiko, it is our small pleasure.",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 10,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wife Keiko's birthday is March 14.",
+    "quote": "Last week I forgot Keiko's birthday, she was angry, ha ha. It is 14 March, please help me remember next year.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21510.184800019488,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1071,
+  "output_tokens": 411
+ }
+}

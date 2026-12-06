@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in La Reina.",
+    "quote": "The commute from our new place in La Reina is longer than I expected",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 6,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is 17 weeks pregnant.",
+    "quote": "Correct, I'm 17 weeks now.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 11,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a child who is eight years old.",
+    "quote": "our older one is eight and has started asking where babies come from",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Will give a talk on sepsis bundles at a regional meeting on 29 January.",
+    "quote": "My chief asked me to give a talk on sepsis bundles at a regional meeting on 29 January",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4290.700700134039,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1198,
+  "output_tokens": 539
+ }
+}

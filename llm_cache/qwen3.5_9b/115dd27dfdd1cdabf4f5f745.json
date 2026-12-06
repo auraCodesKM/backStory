@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Took warfarin after a blood clot in August 2026.",
+    "quote": "After a small blood clot in my leg in August, the doctor has put me on warfarin.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medication",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Avoids fish.",
+    "quote": "I do not eat fish, by the way",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Volunteers as a conductor on the museum steam railway at weekends in summer.",
+    "quote": "In summer I volunteer as a conductor on the museum steam railway at weekends",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "volunteer job",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Margit who cooks kale soup every Thursday.",
+    "quote": "Margit makes kale soup every Thursday.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends the society's autumn dinner on 24 October.",
+    "quote": "the society's autumn dinner on 24 October is always fish, but I shall go for the company.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "event attendance",
+    "topic": "social",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29652.175899827853,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1301,
+  "output_tokens": 721
+ }
+}

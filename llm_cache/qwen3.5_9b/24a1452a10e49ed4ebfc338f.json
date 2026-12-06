@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Attends classes starting at 9:00 from next semester.",
+    "quote": "next semester se classes 9 baje se hongi",
+    "msg": 8,
+    "tense": "future",
+    "change": "update",
+    "replaces": 3,
+    "attribute": "class start time",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a roommate named Hira.",
+    "quote": "hira bhi shaadi pe aa sakti hai",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "roommate name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to learn guitar.",
+    "quote": "guitar seekhne ka soch rahi hun",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "learning goal",
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25021.637000143528,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1602,
+  "output_tokens": 423
+ }
+}

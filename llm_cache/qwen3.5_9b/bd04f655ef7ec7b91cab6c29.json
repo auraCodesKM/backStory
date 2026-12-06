@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a portfolio jury on November 24.",
+    "quote": "portfolio jury hai 20 nov ko aur kuch ready nahi",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": -1,
+    "topic": "school",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Needs to create 10 pieces for the jury.",
+    "quote": "10 pieces chahiye, 4 ready hain",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "school",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers to receive plans in Roman Urdu.",
+    "quote": "daily plan bana do aur roman urdu mein hi likhna jaise pehle",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has 600 followers on Instagram and wants to reach 1000 by December.",
+    "quote": "insta page ke abhi 600 followers hain, december tak 1000 karne hain",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "social",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Decided to focus only on digital portraits for commissions.",
+    "quote": "ab sirf digital portraits, pencil wale band",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to apply for an exchange semester in Turkey next year.",
+    "quote": "honestly next year turkey ke exchange semester ke liye apply karne ka plan hai",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "school",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Decided not to apply for the Turkey exchange semester.",
+    "quote": "nahi yaar forget that, abhi bas idea hai",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 6,
+    "topic": "school",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Portfolio jury is on November 24.",
+    "quote": "jury 20 nahi 24 nov ko hai",
+    "msg": 12,
+    "tense": "future",
+    "change": "update",
+    "replaces": 0,
+    "topic": "school",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8396.491100080311,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1201,
+  "output_tokens": 1074
+ }
+}

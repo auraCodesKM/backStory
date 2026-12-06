@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has asthma.",
+    "quote": "wait important, i have asthma. keep it in mind for anything sport related pls",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a cousin named Ibrahima who is 24 and lives in Paris.",
+    "quote": "my cousin Ibrahima (he's 24, lives in paris) destroys me every sunday night on EA FC",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plays EA FC online on PS5 with cousin Ibrahima every Sunday night.",
+    "quote": "we play online on ps5. any tips for defending bc i'm tired of losing 5-0",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is worried about training during Ramadan due to fasting.",
+    "quote": "tbh i'm a bit worried about training when ramadan comes, fasting + sport is hard",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Limits cardio training to 3 days a week due to TPs (Tutorats).",
+    "quote": "make the cardio plan 3 days a week max, i don't have more time with the TPs",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12749.005799880251,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1083,
+  "output_tokens": 716
+ }
+}

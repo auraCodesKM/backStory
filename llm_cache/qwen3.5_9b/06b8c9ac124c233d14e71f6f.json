@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Dislikes temperatures below 10 degrees Celsius.",
+    "quote": "eu odeio frio, a s\u00e9rio, I'm useless below 10 degrees.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "temperature preference",
+    "topic": "diet health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Always forgets to bring gloves.",
+    "quote": "and put gloves first because I always forget them",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "habit",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends pottery classes on Thursdays in Gaia.",
+    "quote": "a olaria mudou para quintas, the wednesday group was all retirees talking politics",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "attribute": "hobby schedule",
+    "topic": "hobby",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Corrected view on Catarina regarding gluten-free diet.",
+    "quote": "esquece o que disse sobre a Catarina achar que o sem gl\u00faten \u00e9 moda. fui injusta, ela tem sido super cuidadosa comigo",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "relationship note",
+    "topic": "friend",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers gluten-free bread not to be stored anywhere.",
+    "quote": "it's not wrong, I just don't like it being stored anywhere",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "food storage preference",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6186.790400184691,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1276,
+  "output_tokens": 727
+ }
+}

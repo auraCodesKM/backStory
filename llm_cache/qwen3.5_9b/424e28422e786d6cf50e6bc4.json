@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Does not want dietary preferences kept.",
+    "quote": "I don't want you keeping my dietary preferences",
+    "msg": 8,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 3,
+    "attribute": "diet preference",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1198.3982999809086,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1022,
+  "output_tokens": 145
+ }
+}

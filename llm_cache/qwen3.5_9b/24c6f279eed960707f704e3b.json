@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Emi.",
+    "quote": "My daughter Emi lives in Tokyo",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a grandson named Ren.",
+    "quote": "my grandson Ren, he is 5",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "grandson name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Grandson Ren lives in Tokyo.",
+    "quote": "My daughter Emi lives in Tokyo with her husband and my grandson Ren",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "grandson location",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wakes up at 4 o'clock every day.",
+    "quote": "Every day I wake up at 4 o'clock",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "wake time",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Husband Hiroshi wakes up at 5 o'clock.",
+    "quote": "Hiroshi wakes at 5",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "husband wake time",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to sell sweet potato bread at the Osaka bread festival.",
+    "quote": "We will have a booth at the Osaka bread festival on 23 and 24 November. I want to sell sweet potato bread there.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "event plan",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-24"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29998.707399936393,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1423,
+  "output_tokens": 848
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Pune.",
+    "quote": "Since you live in Pune",
+    "msg": 1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to keep dietary preferences.",
+    "quote": "I don't want you keeping my dietary preferences",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet preference retention",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to keep half marathon plans.",
+    "quote": "please forget my half marathon",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "running plan retention",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3151.3940999284387,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1051,
+  "output_tokens": 402
+ }
+}

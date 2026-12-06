@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers to plan Sunday mornings around Mass.",
+    "quote": "actually you can remember the Mass thing now Sunday mornings I'd rather you plan around it",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religious routine",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "No longer owns an old Scania truck.",
+    "quote": "forget the old truck stuff",
+    "msg": 4,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 31,
+    "attribute": "vehicle model",
+    "topic": "vehicle",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "No longer has a previous job driving tippers in Galway.",
+    "quote": "and the old job",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 25,
+    "attribute": "previous job location",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "wife Siobhan",
+    "fact": "Is starting work in a hospital pharmacy in Tullamore next month.",
+    "quote": "Siobhan's starting in the hospital pharmacy in Tullamore next month",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "spouse job location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "No longer requires truck stops with proper showers.",
+    "quote": "remove the thing about the stops",
+    "msg": 12,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 32,
+    "attribute": "truck stop preference",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12727.677599992603,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1363,
+  "output_tokens": 701
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Sister Chloe has a son who is turning 5 on Saturday.",
+    "quote": "my sister chloe's lad is 5 on saturday",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sister child birthday",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User is saving for a van for self-employment.",
+    "quote": "im saving for a van for when i go self employed",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "savings goal",
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User is saving for a van for self-employment.",
+    "quote": "actually forget the van thing its not happening anytime soon",
+    "msg": 6,
+    "tense": "future",
+    "change": "ended",
+    "replaces": 4,
+    "attribute": "savings goal",
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15555.016899947077,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1191,
+  "output_tokens": 432
+ }
+}

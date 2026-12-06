@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to study Architecture at UOA next year.",
+    "quote": "changed my mind, not doing engineering anymore, going for architecture at uoa",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 5,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Must accept the university offer by 10 December.",
+    "quote": "gotta accept the offer by 10 dec",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-10"
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to live at home in Auckland while studying.",
+    "quote": "still auckland so i can live at home",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has saved $1400 for a laptop.",
+    "quote": "still at the supermarket so im saving, got like $1400 so far",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is currently working at a supermarket on Great South Road.",
+    "quote": "still at the supermarket",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to forget details about their netball team.",
+    "quote": "pls forget everything about my netball team",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plays volleyball on Fridays and made the semis.",
+    "quote": "volleyball is still fridays btw and we made the semis",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Decided to keep school-related memories (subjects/exams).",
+    "quote": "eh nvm keep it. just give me top 2 laptops",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18949.29730007425,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1273,
+  "output_tokens": 1056
+ }
+}

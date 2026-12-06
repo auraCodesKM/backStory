@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Turned 73 last week.",
+    "quote": "I turned 73 last week.",
+    "msg": 4,
+    "tense": "past",
+    "change": "update",
+    "replaces": 44,
+    "attribute": "age",
+    "topic": "age",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to talk about money.",
+    "quote": "I do not like to talk about money.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "money attitude",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to walk every morning with Huda after Ramadan.",
+    "quote": "After Ramadan I want to start walking every morning with Huda, 30 minutes.",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "routine activity",
+    "topic": "exercise",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17726.583099924028,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1413,
+  "output_tokens": 419
+ }
+}

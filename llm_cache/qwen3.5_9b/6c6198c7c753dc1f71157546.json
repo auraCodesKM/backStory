@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to Mullingar last week.",
+    "quote": "we moved to Mullingar last week much handier for the M4",
+    "msg": 4,
+    "tense": "past",
+    "change": "update",
+    "replaces": 35,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has high cholesterol.",
+    "quote": "cholesterol came back high the doctor wants me off the chipper",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Eats at a place called the Routiers.",
+    "quote": "Grilled options at the routiers will help.",
+    "msg": 1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "favorite restaurant",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to delete all memories for a clean start.",
+    "quote": "delete all my memories I'd rather a clean start with the new house",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "memory preference",
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19270.01619990915,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1357,
+  "output_tokens": 558
+ }
+}

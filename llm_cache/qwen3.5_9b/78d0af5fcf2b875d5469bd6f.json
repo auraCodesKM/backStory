@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Came to the UK in 2012.",
+    "quote": "came to the uk in 2014, did cleaning first then care. 6 years at the care home, did my NVQ 3 there, now HCA on the stroke unit",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 1,
+    "topic": "background",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother-in-law who owes money for flights.",
+    "quote": "my brother in law still owes us the money for the flights grr",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to mention back problems in applications.",
+    "quote": "can you forget my back problems? i dont want that on any application or anything",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a ward manager who will write a reference.",
+    "quote": "my ward manager will write my reference",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a goal to complete an apprenticeship application by March 15.",
+    "quote": "the closing date is 15 march btw",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-03-15"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12713.62469997257,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1228,
+  "output_tokens": 699
+ }
+}

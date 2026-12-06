@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Changed fishing schedule to leave at 4am and return at 9am.",
+    "quote": "i change my fishing now, 4am to 9am only",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 43,
+    "attribute": "fishing schedule",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wife Lorna reminds user to take amlodipine.",
+    "quote": "pero si lorna ang mag remind",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "medication reminder method",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sells dried danggit online with nephew's help.",
+    "quote": "me and lorna start selling danggit dried fish online",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sales method",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sells 250g packs of dried danggit for 180 pesos.",
+    "quote": "250g pack 180 pesos",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "product price",
+    "topic": "sales",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Jhen.",
+    "quote": "keep jhen, she is big already",
+    "msg": 14,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has younger children who are not saved in memory.",
+    "quote": "just the small ones",
+    "msg": 14,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "children status",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18940.926500130445,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1522,
+  "output_tokens": 842
+ }
+}

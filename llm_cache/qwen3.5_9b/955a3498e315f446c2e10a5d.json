@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Planned to visit Melbourne from 18 December until 24 January.",
+    "quote": "now I come back 24 January",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 90,
+    "attribute": "travel plan dates",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want assistant to correct English mistakes.",
+    "quote": "I want to stop the English corrections",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 88,
+    "attribute": "answer format preference",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want assistant to remember home address.",
+    "quote": "Please do not remember where I live.",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 86,
+    "attribute": "home address",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21418.834900017828,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1556,
+  "output_tokens": 420
+ }
+}

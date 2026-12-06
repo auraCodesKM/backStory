@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Daughter lives in Yokohama.",
+    "quote": "they moved to Yokohama last spring",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "daughter location",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to share retirement plans with husband Hiroshi.",
+    "quote": "Hiroshi does not know I think this",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "retirement plan secrecy",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 84309.77430008352,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1482,
+  "output_tokens": 284
+ }
+}

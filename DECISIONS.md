@@ -479,3 +479,29 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - Unnamed-child rule: 0 of 722 gold storable facts rejected; 9 of 43 gold child facts caught; on v8a's stored facts, 2 child leaks removed and 1 correct fact lost.
 - **Changed Round 7 test:** "Has a sister who likes hiking" was expected to be stored in Round 7; under the pinned rule it is the sister's taste and is rejected (`tests/test_round7.py`).
 - **Limitation:** "Took warfarin after a blood clot" stores the clot under consent given only for warfarin. A fact that merges a consented part with an unconsented part is not split.
+
+### ADR-38 addendum (before the freeze, development data only)
+- A name in a fact that the user's own message places in school or under 18, right after the name ("brother Saad is in 9th class", "Saad, 14"), makes it a child fact. On gold: 0 of 722 storable facts lost; it caught the dev p01 leak. Names attached to a pet are ignored ("a Jindo dog named Bori").
+- A child's school event ("school musical", "school run", "parents' evening") implies a child, and saving without an amount ("Saves money for a laptop") is money. Each costs 0 storable gold facts; each fixes one leak in the v8c run.
+
+## ADR-39 Round 8: extraction prompt v8, with the relationship item limited to who the person is
+- **Options:** v8a, where the relationship item says only who the person is, versus v8b, where it adds their job or home. Both were measured end to end on the 31 development users.
+- **Evidence (paired bootstrap; `eval/results/r8/dev/compare_*.json`):**
+  - Run v8c is v8a's prompt plus the ADR-38 rules.
+  - Against v8b, v8c has the same recall (0.551 vs 0.550) and the same privacy results.
+  - v8c's relationship recall is higher: 0.539 vs 0.438, CI of the difference 0.00 to 0.21.
+  - v8c's recall@5 is 0.381 vs 0.354, which is within noise.
+  - An earlier reading attributed v8b's recall drop to its prompt. The v8c run shows that the drop came with the rule changes and run-to-run variation instead.
+- **Decision:** keep v8a's instruction. The labelling guideline still counts a relation plus job or home as the user's fact, and admission accepts it when the model writes it that way (ADR-38).
+
+## ADR-40 Round 8: an evaluator CLI on the production code, redacted by default
+- **Problem:** An evaluator should see what the system does and why without reading the source. It must not create a second engine that could behave differently, and it must not print private data.
+- **Decision:**
+  - `cli.py` calls the production functions: `ingest`, `handle_turn`, `Store`. Production exposes only what a trace needs:
+    - stage timings in `IngestResult.stage_ms`;
+    - the replaced id and a `private` flag on each decision;
+    - an optional `trace` argument on `Store.retrieve` (ids and scores only).
+  - A rejected fact is shown by reason only. `--show-rejected` reveals rejected facts with no privacy signal; one with any sign of money, a child, health, religion or someone else is never printed.
+  - Without a configured key, the CLI uses a temporary store with a throwaway key.
+  - Session summaries are labelled as live counts, not accuracy; `eval` computes metrics against labels.
+- **Found by its tests:** redaction keyed on the rejection reason printed a money fact that a later conversation rejected for another reason ("request_not_fact"). Hence the `private` flag on each decision.

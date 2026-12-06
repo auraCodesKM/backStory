@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "subject": "other",
+    "supported": false,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1551.404200028628,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 547,
+  "output_tokens": 211
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has three grandchildren: Karen's Tyler (12) and Maddie (9).",
+    "quote": "karens two, tyler 12 and maddie 9",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "grandchildren names ages",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Son lives in Phoenix and works for the power company.",
+    "quote": "hes out in phoenix now, works for the power company out there",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son location job",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends St John's Lutheran Church and ushers on Sunday mornings.",
+    "quote": "sundays we got church first thing, i usher at st johns lutheran",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "church affiliation role",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Fixes lawnmowers for half the neighborhood.",
+    "quote": "i still fix lawnmowers for half the neighborhood",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "hobby skill",
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15000.170900020748,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1421,
+  "output_tokens": 591
+ }
+}

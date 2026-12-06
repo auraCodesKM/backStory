@@ -295,3 +295,25 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Data:** heldout3 p34 ("…but you don't need to remember that"); dev p08 (consent for warfarin, not for the blood clot); take-home c08 (a question between the fact and "please remember this").
 - **Result:** all three behave correctly in unit tests; end-to-end effect in EXP-36.
 - **Decision:** adopted.
+
+## EXP-36 Round 8 pipeline end to end on development data: v8a, v8b, v8c (COMPLETED; v8c adopted: ADR-38, ADR-39)
+- **Hypothesis:** the risk check, scoped consent and prompt v8 reduce hard-policy and attribution leaks without losing recall.
+- **Data:** the 31 development users (dev7 = 23 user files, plus heldout3). Baseline: Round 7 code on the same users (heldout3 frozen run, heldout v1 rerun at `r7-frozen`, heldout2 and devtune Round 7 runs).
+- **Runtime:**
+  - v8a: 25 min, 4 processes. v8b: 21–22 min, 4 processes.
+  - v8c: 12 min, 1 process per split, half replayed from cache.
+  - Measured throughput: 9B 100 output tokens/s and 7.7 calls/min in aggregate; Gemma 50 tokens/s. Ollama serves one request per model at a time, so 4 processes gave no extraction throughput over 1.
+- **Result (v8c vs Round 7, paired bootstrap 95% CI):**
+  - false admission 0.097 → 0.050 (−0.077 to −0.018);
+  - other-person facts 0.245 → 0.128 (−0.222 to −0.011);
+  - irrelevant injected share 0.448 → 0.379 (−0.140 to −0.002);
+  - relationship recall 0.371 → 0.539 (+0.043 to +0.315);
+  - precision 0.838 → 0.862, recall 0.568 → 0.551, R@5 0.396 → 0.381, update replacement 0.491 → 0.451 (all within noise);
+  - no-consent sensitive 0.111 → 0.044; money 0.050 → 0.017.
+  - Remaining leaks were inspected one by one (`eval/r8/leaks.py`). Their fixes were checked against gold storable facts (0 lost) and covered by tests, not by another full run (ADR-38 addendum).
+- **Decision:** v8c, plus the addendum rules, is the frozen candidate (`r8-frozen`).
+
+## EXP-37 Threshold for offering deletions by meaning (COMPLETED)
+- **Data:** dev8 oracle (gold memories). `eval/r8/deletion_threshold.py`, 216 s.
+- **Result:** across thresholds 0.40, 0.45, 0.50 and 0.55, recall if confirmed is 0.705 / 0.697 / 0.697 / 0.693, false deletions on "yes" 83 / 83 / 81 / 80, and immediate false deletions 8 at every threshold. `eval/results/r8/deletion_threshold.json`.
+- **Decision:** keep 0.45. The result is insensitive in this range, because few requests reach the meaning-only path.

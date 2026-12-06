@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Emi.",
+    "quote": "My son-in-law lost a lot of money in pachinko, and Emi asked us to lend 2 million yen.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1356.8845000118017,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1375,
+  "output_tokens": 161
+ }
+}

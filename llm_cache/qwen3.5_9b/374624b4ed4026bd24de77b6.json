@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers short answers.",
+    "quote": "keep everything that short from now on",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "answer length preference",
+    "topic": "communication style",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Thabo who is in Durban.",
+    "quote": "thabo's coming down in january to rejoin",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend",
+    "topic": "friends",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "Thabo",
+    "fact": "Is in Durban until January.",
+    "quote": "he's in durban till then sorting his mom's house",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "location",
+    "topic": "friends",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21607.070099795237,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1333,
+  "output_tokens": 414
+ }
+}

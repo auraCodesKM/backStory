@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to transfer to UTEP for computer science.",
+    "quote": "nah forget i said i wanted mech e then, im switching to comp sci. still transferring to utep tho",
+    "msg": 10,
+    "tense": "future",
+    "change": "update",
+    "replaces": 86,
+    "attribute": "education major",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34573.48080002703,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1499,
+  "output_tokens": 164
+ }
+}

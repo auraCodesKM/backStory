@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Daughter Eleni is a lawyer in Athens.",
+    "quote": "to Eleni",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to visit daughter Eleni in Athens from 23 December to 6 January.",
+    "quote": "Going to Athens 23 December to 6 January",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a 5-year-old grandson who likes boats.",
+    "quote": "He likes boats like his pappou",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Daughter Eleni moved the user from Viber to WhatsApp.",
+    "quote": "Eleni made me move to WhatsApp",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 8,
+    "topic": "communication",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled the trip to Gavdos with friends.",
+    "quote": "Forget the trip",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 13,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Observes the Christmas fast (40 days) and eats fish only on allowed days.",
+    "quote": "And now is the Christmas fast, 40 days",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6138.1510000210255,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1030,
+  "output_tokens": 779
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has high blood pressure and takes amlodipine.",
+    "quote": "pls remember i have high blood ha, i forget if i told you already. still amlodipine",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Leaves for fishing at 5am.",
+    "quote": "also fishing is 5am now not 4",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": 43,
+    "attribute": "fishing departure time",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Uses radio for weather forecasts instead of the Windy app.",
+    "quote": "and forget the windy app pls, my phone too old na. i listen to the radio now for weather",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "weather source",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 26080.93039994128,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1415,
+  "output_tokens": 450
+ }
+}

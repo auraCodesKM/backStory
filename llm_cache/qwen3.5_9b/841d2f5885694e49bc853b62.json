@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers French for administrative tasks (CAF, pr\u00e9fecture) and English for code and other topics.",
+    "quote": "for admin stuff like CAF, pr\u00e9fecture etc reply in french. for code and everything else english is still good",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 2,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a residence permit renewal appointment scheduled for March 3, 2027 at 9:00.",
+    "quote": "i have my titre de s\u00e9jour renewal rdv on 3 march at 9h",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "legal",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Requests not to store information about their workplace due to manager's privacy concerns.",
+    "quote": "pls forget where i work, my manager is weird about this kind of stuff",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 9,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is currently fasting and experiencing fatigue during training.",
+    "quote": "fasting started this week so i'm sooo tired at training lol",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Receives a scholarship of 310.",
+    "quote": "it's still 310",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12666.296500014141,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1216,
+  "output_tokens": 701
+ }
+}

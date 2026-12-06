@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to run the City to Surf in Perth (12k) at the end of August 2027.",
+    "quote": "signed up for city to surf in perth, the 12k, end of aug next yr.",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "running event date",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-08-31"
+   },
+   {
+    "subject": "user",
+    "fact": "Never runs more than 5km.",
+    "quote": "never run more than 5k",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "max running distance",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plays 5-a-side soccer on Tuesday nights in Joondalup when home.",
+    "quote": "also i play 5 a side soccer tues nights in joondalup when im home",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "soccer schedule",
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is a member of the Eagles.",
+    "quote": "and im an eagles member",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sports club membership",
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4698.876999784261,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1366,
+  "output_tokens": 600
+ }
+}

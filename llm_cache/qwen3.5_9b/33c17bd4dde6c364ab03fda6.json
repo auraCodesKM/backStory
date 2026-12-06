@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is considering resigning due to ethical concerns about a client's inventory valuation.",
+    "quote": "I am considering resigning over it.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "work situation",
+    "topic": "job ethics",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has received a job offer from a bank in Penang for an internal audit role.",
+    "quote": "I also have an offer from a bank in Penang, in internal audit,",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "job offer location",
+    "topic": "career move",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a son named Irfan who is currently attending school.",
+    "quote": "Irfan would have to change schools.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a mother who lives with him and has health concerns.",
+    "quote": "my mother's health",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "mother health status",
+    "topic": "family health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to decide on the job offer by the end of November 2026.",
+    "quote": "I will decide by the end of the month.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "decision deadline",
+    "topic": "career decision",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-30"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 27568.721499992535,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1477,
+  "output_tokens": 550
+ }
+}

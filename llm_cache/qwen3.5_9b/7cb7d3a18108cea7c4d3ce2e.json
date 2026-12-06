@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a brother named Brian.",
+    "quote": "My brother Brian wants me to help him with his HELB repayment plan",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "brother name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Paid off their own HELB loan last year.",
+    "quote": "I paid mine off last year thank God",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "helb status",
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled plans to travel to Kisumu for an audit.",
+    "quote": "Ugh actually just forget the trip, I don't want to think about it right now",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 111,
+    "attribute": "travel plan status",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled plans to attend a wedding in Mombasa.",
+    "quote": "Both.",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 107,
+    "attribute": "wedding plan status",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9863.273599883541,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1422,
+  "output_tokens": 322
+ }
+}

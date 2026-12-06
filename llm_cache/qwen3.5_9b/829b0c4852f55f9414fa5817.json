@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in a studio apartment in S\u01a1n Tr\u00e0, \u0110\u00e0 N\u1eb5ng.",
+    "quote": "moved last weekend, I'm in a studio in S\u01a1n Tr\u00e0",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 5,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Pays 5 million VND per month for rent.",
+    "quote": "5 million a month",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 5,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers TypeScript examples for Playwright over Python.",
+    "quote": "my team switched everything to TypeScript last week, so please use TypeScript examples from now on, not Python anymore",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Registered for the ISTQB test automation engineer exam on March 18.",
+    "quote": "I registered for the ISTQB test automation engineer exam on 18 March",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not like having old addresses stored.",
+    "quote": "forget my old address in B\u00ecnh Th\u1ea1nh, I don't live there anymore and I don't like old addresses lying around",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes Korean classes with boyfriend Minh on Tuesday and Thursday evenings.",
+    "quote": "Minh and I also started a Korean class on Tuesday and Thursday evenings",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Uses the Talk To Me In Korean app while commuting.",
+    "quote": "we use the Talk To Me In Korean app on the bus",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "boyfriend Minh",
+    "fact": "Speaks Korean from guiding tourists.",
+    "quote": "he speaks a bit already from guiding Korean tourists",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8384.238099912181,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1164,
+  "output_tokens": 1065
+ }
+}

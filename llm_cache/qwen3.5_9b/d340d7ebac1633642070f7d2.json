@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is a nurse in Glasgow.",
+    "quote": "I'm a nurse in Glasgow",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "job location",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Volunteers at a lifeboat station on Thursdays.",
+    "quote": "I volunteer down at the lifeboat station on Thursdays",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "volunteer schedule",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to attend aqua fit class on Tuesdays starting next week.",
+    "quote": "signed up for the aqua fit class at the leisure centre on Tuesdays, starting next week",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "exercise schedule",
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13380.703300004825,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1421,
+  "output_tokens": 429
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Runs from home along the Malv\u00edn promenade.",
+    "quote": "ahora salgo a correr desde casa por la rambla de malv\u00edn",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "running location",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Adopted a dog named Tola.",
+    "quote": "y adoptamos una perrita!! se llama Tola",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pet name",
+    "topic": "pets",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a cat named Miga.",
+    "quote": "Miga la odia jaja",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pet name",
+    "topic": "pets",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short answers in Spanish.",
+    "quote": "de ahora en m\u00e1s respuestas cortitas y en espa\u00f1ol porfa",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "response format",
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Won the 10K race against boyfriend Joaqu\u00edn.",
+    "quote": "igual le gan\u00e9 a joaco en la 10k",
+    "msg": 12,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "race result",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12133.930000010878,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1660,
+  "output_tokens": 697
+ }
+}

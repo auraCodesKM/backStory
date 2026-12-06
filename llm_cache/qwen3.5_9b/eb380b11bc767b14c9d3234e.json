@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a brother named Brian.",
+    "quote": "My brother Brian wants me to help him with his HELB repayment plan",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "brother name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Paid off their own HELB loan last year.",
+    "quote": "I paid mine off last year thank God",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "helb status",
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has an audit trip to Kisumu from 12th to 15th January.",
+    "quote": "the audit in Kisumu got pushed to January, 12th to 15th",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "audit trip dates",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-01-15"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a wedding in Mombasa on 19th December.",
+    "quote": "the Mombasa wedding is on the 19th of December",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "wedding date",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-19"
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to go on the Kisumu audit trip.",
+    "quote": "Ugh actually just forget the trip, I don't want to think about it right now",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 501,
+    "attribute": "audit trip status",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to attend the Mombasa wedding.",
+    "quote": "Both.",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 502,
+    "attribute": "wedding attendance status",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4346.542400075123,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1378,
+  "output_tokens": 525
+ }
+}

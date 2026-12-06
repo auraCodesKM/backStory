@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Sells a sailing dinghy to a couple from Banff.",
+    "quote": "The dinghy has gone, by the way. A young couple from Banff bought her last week.",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 125,
+    "attribute": "current project location",
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a sailing dinghy that was sold.",
+    "quote": "The dinghy has gone, by the way. A young couple from Banff bought her last week.",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 138,
+    "attribute": "boat build year",
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Moves into a ground-floor flat in Stonehaven.",
+    "quote": "Is moving to a ground-floor flat in Stonehaven.",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 139,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to move keys on Friday the 15th.",
+    "quote": "Now, the move: keys on Friday the 15th.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "move date",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to walk the West Highland Way with son Euan in September 2027.",
+    "quote": "Euan and I have pushed the West Highland Way back to September, after the move.",
+    "msg": 12,
+    "tense": "future",
+    "change": "update",
+    "replaces": 133,
+    "attribute": "walking plan date activity",
+    "topic": "hobby",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11471.398600144312,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1636,
+  "output_tokens": 747
+ }
+}

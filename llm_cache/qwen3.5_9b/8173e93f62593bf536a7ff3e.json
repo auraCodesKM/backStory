@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Quit the contract UI job last month.",
+    "quote": "also I quit the contract job last month",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 173,
+    "attribute": "contract job type",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Quit the contract UI job last month.",
+    "quote": "so you can forget the work stuff",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 174,
+    "attribute": "contract job frequency",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Quit the contract UI job last month.",
+    "quote": "also I quit the contract job last month",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 175,
+    "attribute": "weekly schedule",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Quit the contract UI job last month.",
+    "quote": "also I quit the contract job last month",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 176,
+    "attribute": "sunday routine",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Quit the contract UI job last month.",
+    "quote": "so you can forget the work stuff",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "work style",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Forget the publisher advance amount.",
+    "quote": "and forget that, the advance thing",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "advance amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12828.833499923348,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1575,
+  "output_tokens": 812
+ }
+}

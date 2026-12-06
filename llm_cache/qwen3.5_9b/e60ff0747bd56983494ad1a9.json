@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Requests not to save any information from this conversation.",
+    "quote": "please dont save anything from this chat ok",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "memory retention preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17360.518200090155,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1414,
+  "output_tokens": 107
+ }
+}

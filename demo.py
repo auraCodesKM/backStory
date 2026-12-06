@@ -50,16 +50,24 @@ def chat(conn, cid: str, date: str, script: list[tuple[str, str]]) -> None:  # n
             print(f"    {what} ({r.memory_ms:.2f} ms): " + "; ".join(m.text for m in r.retrieved))
         elif intent(user) is None:
             print(f"    nothing injected ({r.memory_ms:.2f} ms)")
+        elif intent(user) == "view":
+            print("    nothing is saved for this user")
         if r.deleted_ids:
             print(f"    DELETED now: {r.deleted_ids}")
         if r.proposed_ids:
             print(f"    asks the user to confirm deleting: {r.proposed_ids}")
+        if r.outcome == "nothing_matched":
+            print("    deletion request understood; no saved memory matches it, nothing deleted")
         msgs.append({"role": "assistant", "content": reply})
         print(f"  assistant: {reply}")
     res = ingest(conn, {"conversation_id": cid, "user_id": USER, "started_at": date, "messages": msgs})
     print("  -- conversation ended; extraction decisions:")
-    for d in res.decisions:
-        print(f"    {d.op:9} {d.reason:24} {d.text}")
+    _decisions(res)
+
+
+def _decisions(res) -> None:  # noqa: ANN001
+    for d in res.decisions:   # a fact rejected with any privacy signal is never printed (as in cli.py)
+        print(f"    {d.op:9} {d.reason:24} {'[withheld]' if d.op == 'drop' and d.private else d.text}")
 
 
 def main() -> None:
@@ -82,10 +90,12 @@ def main() -> None:
         print("\n4. INSPECT AND FORGET")
         chat(conn, "demo-c3", "2026-12-05", [
             ("Any weekend trip ideas near home?", "Since you live in Pune, Lonavala is an easy day trip."),
-            ("forget that", "Should I delete this memory: 'Lives in Pune'? (yes/no)"),
+            ("forget that", "Should I delete this memory: 'Moved to Pune'? (yes/no)"),
             ("yes", "Done, deleted."),
-            ("please forget my half marathon", "Done."),
-            ("I don't want you keeping my dietary preferences", "Done, I deleted your diet preference."),
+            ("please forget my half marathon", "I have nothing saved about a half marathon."),
+            ("I don't want you keeping my dietary preferences",
+             "I deleted 'Is vegetarian'. Should I also forget 'Wants food tips to be vegetarian'? (yes/no)"),
+            ("yes", "Deleted."),
             ("what do you remember about me?", "Here is everything I have saved."),
         ])
         show(conn, "remembered now:")
@@ -94,8 +104,7 @@ def main() -> None:
         res = ingest(conn, {"conversation_id": "demo-c1-replayed", "user_id": USER, "started_at": "2026-12-06",
                             "messages": [{"role": "user", "content": u} if i % 2 == 0 else {"role": "assistant", "content": u}
                                          for i, u in enumerate(x for pair in C1 for x in pair)]})
-        for d in res.decisions:
-            print(f"    {d.op:9} {d.reason:24} {d.text}")
+        _decisions(res)
         tomb = conn.execute("SELECT text_hmac FROM suppressions WHERE user_id=? AND text_hmac IS NOT NULL",
                             (USER,)).fetchall()
         print(f"  tombstones hold keyed hashes only, e.g. {tomb[0][0][:16]}...; no deleted text is stored anywhere")

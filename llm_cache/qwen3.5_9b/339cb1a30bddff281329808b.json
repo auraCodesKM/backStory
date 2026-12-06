@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to take UK nursing registration CBT exam on 2026-11-14.",
+    "quote": "My CBT exam is on 14 Nov.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "exam date",
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Studies 1.5 hours on working days and 4 hours on off days.",
+    "quote": "I can study 1.5 hrs on working days and 4 hrs on off days.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study schedule",
+    "topic": "study",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sends 1500 dirhams home monthly to parents in Kottayam.",
+    "quote": "I send 1500 dirhams home every month to my parents in Kottayam",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "money sent home",
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends mass on Fridays in the morning after shift.",
+    "quote": "Fridays I go for mass in the morning after shift",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religious practice",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32278.569200076163,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1417,
+  "output_tokens": 608
+ }
+}

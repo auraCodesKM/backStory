@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to Mullingar last week.",
+    "quote": "we moved to Mullingar last week",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 20,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Moved to a new house.",
+    "quote": "delete all my memories I'd rather a clean start with the new house",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home status",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers distance measurements in kilometres.",
+    "quote": "this month it's Dublin Port to Le Havre and back kilometres please",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "distance units",
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14703.048599883914,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1290,
+  "output_tokens": 415
+ }
+}

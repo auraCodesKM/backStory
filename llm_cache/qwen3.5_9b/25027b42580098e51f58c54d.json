@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Ended relationship with girlfriend Aisha.",
+    "quote": "me and aisha split up",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 107,
+    "attribute": "girlfriend name",
+    "topic": "relationship",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Ended relationship with girlfriend Aisha.",
+    "quote": "pls forget everything about her",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 109,
+    "attribute": "girlfriend city",
+    "topic": "relationship",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Ended relationship with girlfriend Aisha.",
+    "quote": "pls forget everything about her",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 110,
+    "attribute": "relationship status",
+    "topic": "relationship",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Qualified as an electrician last week.",
+    "quote": "qualified as an electrician last week",
+    "msg": 2,
+    "tense": "past",
+    "change": "update",
+    "replaces": 104,
+    "attribute": "job title",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short bullet points in answers.",
+    "quote": "switch to short bullet points pls",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 106,
+    "attribute": "response format",
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14272.144999820739,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1205,
+  "output_tokens": 667
+ }
+}

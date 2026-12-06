@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Owns 12 killa of paddy and wheat land.",
+    "quote": "all 12 killa paddy and wheat",
+    "msg": 6,
+    "tense": "future",
+    "change": "update",
+    "replaces": 58,
+    "attribute": "paddy land size",
+    "topic": "land",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns 12 killa of paddy and wheat land.",
+    "quote": "all 12 killa paddy and wheat",
+    "msg": 6,
+    "tense": "future",
+    "change": "update",
+    "replaces": 57,
+    "attribute": "cotton land size",
+    "topic": "land",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in Mansa district.",
+    "quote": "village is in mansa district actually",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "home district",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has high blood pressure.",
+    "quote": "dont forget my BP when you tell diet",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medical condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 30753.759700106457,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1447,
+  "output_tokens": 557
+ }
+}

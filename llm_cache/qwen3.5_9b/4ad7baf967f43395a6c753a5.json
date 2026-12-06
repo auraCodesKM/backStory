@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Switched major from mechanical engineering to computer science.",
+    "quote": "nah forget i said i wanted mech e then, im switching to comp sci",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": 72,
+    "attribute": "major field of study",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18967.255200026557,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1495,
+  "output_tokens": 158
+ }
+}

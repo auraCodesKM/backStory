@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has mild asthma.",
+    "quote": "tengo asma leve, eso acordatelo porfa para los entrenamientos",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a running club that meets Saturdays at 7 AM from Kib\u00f3n.",
+    "quote": "tmb me anot\u00e9 en un running club q sale del kib\u00f3n los s\u00e1bados 7am",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "running club schedule",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a book club on Wednesdays.",
+    "quote": "los mi\u00e9rcoles tengo club de lectura",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "book club schedule",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works late on Mondays and Thursdays until 9 PM.",
+    "quote": "los d\u00edas q salgo tarde son lunes y jueves, no martes",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 33,
+    "attribute": "work late days",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a boyfriend named Joaqu\u00edn.",
+    "quote": "mi meta secreta es callarle la boca a joaco",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "partner name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9953.4104000777,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1582,
+  "output_tokens": 709
+ }
+}

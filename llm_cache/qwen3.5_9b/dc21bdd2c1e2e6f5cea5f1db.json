@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Teaching coordinator role ended last week.",
+    "quote": "The teaching coordinator stint ended last week",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 266,
+    "attribute": "teaching role period",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to run on the day after a night shift.",
+    "quote": "forget the rule about no long runs after nights",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 262,
+    "attribute": "running constraint",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not do long runs at all now.",
+    "quote": "I'm not doing long runs at all now",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "running volume",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Valdivia with husband Andr\u00e9s.",
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14284.248200012371,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1364,
+  "output_tokens": 560
+ }
+}

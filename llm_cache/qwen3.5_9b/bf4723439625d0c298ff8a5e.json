@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Mansa district, Punjab.",
+    "quote": "village is in mansa district actually",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 20,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a partner named Jaspreet who cooks for the family.",
+    "quote": "jaspreet came home on 18th, he cooking for all of us",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers low-salt diet due to high blood pressure.",
+    "quote": "dont forget my BP when you tell diet",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 31252.115600043908,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1029,
+  "output_tokens": 401
+ }
+}

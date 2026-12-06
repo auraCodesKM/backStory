@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is 11 weeks pregnant.",
+    "quote": "I'm 11 weeks pregnant.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pregnancy status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is withdrawing from the April 30K trail race.",
+    "quote": "Realistically I'm withdrawing from the April 30K.",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 105,
+    "attribute": "race participation",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Runs 20 to 25 km per week.",
+    "quote": "I'll keep running easy, 20 to 25 km a week,",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 106,
+    "attribute": "running volume",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is in Lima for a conference from 10 to 13 November.",
+    "quote": "Next week I'm in Lima for a conference, 10 to 13 November.",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "travel location",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-13"
+   },
+   {
+    "subject": "user",
+    "fact": "Is teaching coordinator for the department starting in November.",
+    "quote": "the journal club passes to a colleague in January, so you can forget everything about it.",
+    "msg": 6,
+    "tense": "future",
+    "change": "ended",
+    "replaces": 104,
+    "attribute": "teaching role status",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a partner named Andr\u00e9s.",
+    "quote": "Andr\u00e9s is reading over my shoulder",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "partner name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21133.936500176787,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1349,
+  "output_tokens": 865
+ }
+}

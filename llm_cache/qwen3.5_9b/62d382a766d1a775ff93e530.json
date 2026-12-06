@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is no longer teaching coordinator for the department.",
+    "quote": "The teaching coordinator stint ended last week",
+    "msg": 0,
+    "tense": "past",
+    "change": "update",
+    "replaces": 110,
+    "attribute": "teaching role status",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers to eat something before midnight on night shifts.",
+    "quote": "keep nudging me to eat something before midnight on those",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "night shift snack rule",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is not doing long runs at all now.",
+    "quote": "I'm not doing long runs at all now",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 108,
+    "attribute": "running constraint",
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is 26 weeks pregnant.",
+    "quote": "Night shifts at 26 weeks are harder",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 116,
+    "attribute": "pregnancy status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Valdivia with partner Andr\u00e9s.",
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "moving plan",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23960.14069998637,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1384,
+  "output_tokens": 698
+ }
+}

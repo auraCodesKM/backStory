@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "User requested that nothing from this conversation be saved due to confidentiality.",
+    "quote": "Please do not save anything from this conversation.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1196.7082999181002,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1152,
+  "output_tokens": 141
+ }
+}

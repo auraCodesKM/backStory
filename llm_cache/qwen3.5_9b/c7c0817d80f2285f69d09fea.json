@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to transfer to UTEP for computer science.",
+    "quote": "nah forget i said i wanted mech e then, im switching to comp sci. still transferring to utep tho",
+    "msg": 10,
+    "tense": "future",
+    "change": "update",
+    "replaces": 225,
+    "attribute": "education major",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a bass fishing rod.",
+    "quote": "def wanna get my own rod and go more",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "fishing equipment",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2516.4624999742955,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1527,
+  "output_tokens": 298
+ }
+}

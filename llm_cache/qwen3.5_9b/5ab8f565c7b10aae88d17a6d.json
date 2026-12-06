@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to move to Mullingar.",
+    "quote": "we might move to Mullingar",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "planned home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends Mass on Sunday mornings.",
+    "quote": "actually you can remember the Mass thing now Sunday mornings",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religious routine",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wife Siobhan starts working in a hospital pharmacy in Tullamore next month.",
+    "quote": "Siobhan's starting in the hospital pharmacy in Tullamore next month",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "spouse job location",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers accommodation with electric hook-ups for CPAP.",
+    "quote": "the power one stays",
+    "msg": 15,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "accommodation requirement",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 47831.794400000945,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1385,
+  "output_tokens": 558
+ }
+}

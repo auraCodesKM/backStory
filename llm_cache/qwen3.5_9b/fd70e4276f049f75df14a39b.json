@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers light lunches on Fridays.",
+    "quote": "no meat for me, you remember. Give me an idea for a light lunch",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friday lunch preference",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is nearly vegetarian, eating meat only on Sundays with family.",
+    "quote": "I am now nearly vegetarian, meat only on Sunday with the family.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "dietary restriction",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want assistant to keep dietary preferences.",
+    "quote": "I don't want you keeping my dietary preferences. Is my business",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "dietary preference retention",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Opens agriturismo on 2 April for Easter.",
+    "quote": "for Easter we open the 2 of April",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "opening date easter",
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not like mushrooms in Easter menu.",
+    "quote": "no mushrooms in the Easter menu for the guests ha ha, you know me.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "easter menu exclusion",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21648.036800092086,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1458,
+  "output_tokens": 710
+ }
+}

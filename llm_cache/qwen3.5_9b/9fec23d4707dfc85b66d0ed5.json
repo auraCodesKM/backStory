@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Teaches residents' journal club at the hospital.",
+    "quote": "I run the residents' journal club at the hospital",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "teaching role",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Journal club session scheduled for 15 October.",
+    "quote": "next session is 15 October",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "journal club date",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Refinancing mortgage with bank.",
+    "quote": "We're refinancing the mortgage",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "mortgage status",
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Switched to day shifts only starting November.",
+    "quote": "from November I'm on day shifts only",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "shift schedule",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-31"
+   },
+   {
+    "subject": "user",
+    "fact": "Covering department's teaching coordinator role.",
+    "quote": "while I cover the department's teaching coordinator role",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "teaching role",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-31"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17562.552399933338,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1416,
+  "output_tokens": 524
+ }
+}

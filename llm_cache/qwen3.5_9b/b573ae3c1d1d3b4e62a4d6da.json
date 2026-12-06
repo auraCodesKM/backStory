@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a brother named Callum.",
+    "quote": "He's been laid off from the rigs and he's asked me for a loan of eight thousand to tide him over till something comes up.",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 48,
+    "attribute": "brother name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother named Callum who lives in Perth.",
+    "quote": "His mother would have known what to say.",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 53,
+    "attribute": "brother location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother named Euan.",
+    "quote": "It's about our Euan.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "brother name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4473.71429996565,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1419,
+  "output_tokens": 430
+ }
+}

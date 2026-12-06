@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Quit a contract job last month.",
+    "quote": "also I quit the contract job last month, so you can forget the work stuff",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 87,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to save information about the \u00a53M publisher advance.",
+    "quote": "nah. and forget that, the advance thing, don't save it",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 40098.70470012538,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1239,
+  "output_tokens": 280
+ }
+}

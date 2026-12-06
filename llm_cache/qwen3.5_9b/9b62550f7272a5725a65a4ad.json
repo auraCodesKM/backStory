@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Mansa district (Bathinda is close).",
+    "quote": "village is in mansa district actually, bathinda is close.",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Jaspreet who cooks for the family.",
+    "quote": "jaspreet came home on 18th, he cooking for all of us",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers tandoori chicken with less salt over butter chicken due to high blood pressure.",
+    "quote": "he want to make butter chicken for my BP",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has two buffaloes that produce less milk in cold weather.",
+    "quote": "my 2 buffalo giving less milk in this cold.",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 5,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to plant only paddy and wheat next year after cotton failed.",
+    "quote": "next year no cotton, pink bollworm finished us. all 12 killa paddy and wheat",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Jokes that Jaspreet is trying to fatten him up.",
+    "quote": "jaspreet trying to fatten me",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14053.022000007331,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1049,
+  "output_tokens": 815
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is Duarte's mother.",
+    "quote": "\u00e0s vezes sinto-me a pior m\u00e3e do mundo honestly",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "role in family",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5153.299999888986,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1196,
+  "output_tokens": 104
+ }
+}

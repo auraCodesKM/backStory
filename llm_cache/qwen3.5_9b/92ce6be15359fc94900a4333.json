@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Messages family on WhatsApp instead of Viber.",
+    "quote": "Eleni made me move to WhatsApp, Viber is finished for me.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 60,
+    "attribute": "messaging app preference",
+    "topic": "communication",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled the plan to go fishing to Gavdos in May 2027.",
+    "quote": "Forget the trip. Gavdos. The friends cancelled.",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 66,
+    "attribute": "fishing trip plan",
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25492.489699972793,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1443,
+  "output_tokens": 301
+ }
+}

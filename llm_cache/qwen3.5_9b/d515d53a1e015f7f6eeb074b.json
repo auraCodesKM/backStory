@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Quit contract UI work for a mobile game studio last month.",
+    "quote": "also I quit the contract job last month",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 174,
+    "attribute": "contract job status",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Quit contract UI work for a mobile game studio last month.",
+    "quote": "so you can forget the work stuff",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 175,
+    "attribute": "contract job frequency",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Quit contract UI work for a mobile game studio last month.",
+    "quote": "also I quit the contract job last month",
+    "msg": 12,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 182,
+    "attribute": "contract job type",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Decided not to save information about the publisher advance.",
+    "quote": "and forget that, the advance thing, don't save it",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "money details saved",
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8482.28170000948,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1564,
+  "output_tokens": 430
+ }
+}

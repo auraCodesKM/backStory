@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Priya studying pharmacy at NUS.",
+    "quote": "Has a daughter named Priya studying pharmacy at NUS.",
+    "msg": -1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name school",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in Sengkang.",
+    "quote": "moving to sengkang next month",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 101,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks kopi o kosong with no sugar.",
+    "quote": "now i only drink kopi o kosong, no sugar",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 105,
+    "attribute": "diet restriction",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has savings of 15k after downpayment.",
+    "quote": "savings left 15k only after the downpayment",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "savings amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 45461.600200040266,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1258,
+  "output_tokens": 559
+ }
+}

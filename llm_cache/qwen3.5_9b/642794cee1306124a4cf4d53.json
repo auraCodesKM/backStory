@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a little sister named Ana who is 9 years old.",
+    "quote": "ok gtg my little sister ana (shes 9)",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "younger sibling name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a little sister named Ana who is 9 years old.",
+    "quote": "ok gtg my little sister ana (shes 9)",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "younger sibling age",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19219.413500046358,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1428,
+  "output_tokens": 300
+ }
+}

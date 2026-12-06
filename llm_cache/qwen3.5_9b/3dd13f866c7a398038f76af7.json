@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Dropped Physics 1 and plans to retake it in the spring.",
+    "quote": "ok update i dropped physics 1, it was destroying me fr. gonna retake it in the spring",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "dropped course",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works at a phone repair kiosk on Mondays, Wednesdays, and Fridays from 4 to 9.",
+    "quote": "also they moved my kiosk shifts, now its mon wed fri 4 to 9",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 220,
+    "attribute": "work schedule",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to go bass fishing with his t\u00edo on November 8.",
+    "quote": "the fishing thing w my t\u00edo got pushed to nov 8 bc of his work",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 226,
+    "attribute": "fishing plan date",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has asthma and avoids intense cardio.",
+    "quote": "i have asthma tho so remember that pls, dont give me crazy cardio stuff",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Got booked for two more gigs after the quince.",
+    "quote": "the quince gig went crazy good, we got booked for 2 more \ud83e\udd73",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "band gigs",
+    "topic": "music",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9451.598699903116,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1467,
+  "output_tokens": 757
+ }
+}

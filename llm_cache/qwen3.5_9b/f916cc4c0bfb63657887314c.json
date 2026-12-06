@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "The kelp project ends in June.",
+    "quote": "The kelp project wraps up in June.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "project end date",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-06-30"
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering getting a dog.",
+    "quote": "Dev and I are thinking about maybe getting a dog.",
+    "msg": 2,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pet interest",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a sister named Mia.",
+    "quote": "Mia reckons a greyhound.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sister name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has stopped having migraines.",
+    "quote": "Forget that, they've stopped.",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 391,
+    "attribute": "health condition status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Paid off HECS debt.",
+    "quote": "We paid off the last of my HECS this month.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "debt status",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Likes outdoor activities near home.",
+    "quote": "Plan a Saturday for us: something outdoorsy near home",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "activity preference",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6406.456399941817,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1382,
+  "output_tokens": 814
+ }
+}

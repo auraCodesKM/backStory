@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Releases 'Kumo Farm' early access in September 2027.",
+    "quote": "early access is september now, not may",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 27,
+    "attribute": "project release date",
+    "topic": "game release",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a contract UI designer job that might be quit if the demo does well.",
+    "quote": "maybe I quit contract work completely",
+    "msg": 8,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "job status goal",
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to mention the publisher in public copy.",
+    "quote": "never mention the publisher in public copy ok",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "public copy constraint",
+    "topic": "game marketing",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33431.79409997538,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1527,
+  "output_tokens": 432
+ }
+}

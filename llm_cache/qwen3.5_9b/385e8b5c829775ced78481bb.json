@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "The kelp project remote work arrangement ends in June.",
+    "quote": "The kelp project wraps up in June.",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 12,
+    "attribute": "remote work end date",
+    "topic": "work schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-06-30"
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering getting a dog with partner Dev.",
+    "quote": "Dev and I are thinking about maybe getting a dog.",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pet interest",
+    "topic": "family life",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has stopped experiencing migraines.",
+    "quote": "Forget that, they've stopped.",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "health status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has paid off all HECS debt.",
+    "quote": "We paid off the last of my HECS this month. Three grand left, no wait, it's done. Zero.",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "debt status",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Likes outdoor activities near home with a GF lunch stop.",
+    "quote": "Plan a Saturday for us: something outdoorsy near home with a GF lunch stop.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "activity preference",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20407.785800052807,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1365,
+  "output_tokens": 716
+ }
+}

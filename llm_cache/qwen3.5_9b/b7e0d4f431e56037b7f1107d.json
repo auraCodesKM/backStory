@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Closed their fundraising round at 1.1M.",
+    "quote": "round closed at 1.1M",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "fundraising status",
+    "topic": "business",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in a flat in Kilimani.",
+    "quote": "wifi in my kilimani flat",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is sleeping better in Kilimani.",
+    "quote": "sleeping better here btw",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sleep quality",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks 0 espressos by 9pm.",
+    "quote": "no more 5 espressos a day",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 140,
+    "attribute": "caffeine intake",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4924.80959999375,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1497,
+  "output_tokens": 546
+ }
+}

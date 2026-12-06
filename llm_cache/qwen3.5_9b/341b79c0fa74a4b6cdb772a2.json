@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Came to the UK in 2012.",
+    "quote": "came to the uk in 2014, did cleaning first then care. 6 years at the care home, did my NVQ 3 there, now HCA on the stroke unit",
+    "msg": 2,
+    "tense": "past",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "arrival year in uk",
+    "topic": "background",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother-in-law who owes money for flights.",
+    "quote": "my brother in law still owes us the money for the flights grr",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "family financial situation",
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want information about back problems included in applications.",
+    "quote": "can you forget my back problems? i dont want that on any application or anything",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health disclosure preference",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Applying for an apprenticeship with a closing date of 15 March.",
+    "quote": "the closing date is 15 march btw",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "application deadline",
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-03-15"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22512.12349999696,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1582,
+  "output_tokens": 618
+ }
+}

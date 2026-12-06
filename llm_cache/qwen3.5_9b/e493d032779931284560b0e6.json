@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a lithium mine near Port Hedland on an 8-on-6-off schedule.",
+    "quote": "starting at a lithium mine out of port hedland next month, 8 on 6 off",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 66,
+    "attribute": "job schedule",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Earns 165k plus super.",
+    "quote": "pay's 165k plus super",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "salary",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped playing 5-a-side soccer due to a hamstring injury.",
+    "quote": "also forget the soccer thing, did my hammy, done with it",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 75,
+    "attribute": "soccer schedule",
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to have information about previous jobs shared.",
+    "quote": "remove the info about my previous job",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "privacy preference",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 35266.89999992959,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1372,
+  "output_tokens": 578
+ }
+}

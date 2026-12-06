@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is planning to visit Hu\u1ebf from 5\u201311 Feb for T\u1ebft.",
+    "quote": "for T\u1ebft I'm going home to Hu\u1ebf 5\u201311 Feb",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "tet trip dates",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-02-11"
+   },
+   {
+    "subject": "user",
+    "fact": "Owes 10 million to their sister.",
+    "quote": "I still owe my sister 10 million from last year",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "debt amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a mother with diabetes.",
+    "quote": "my mom has diabetes",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "family health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32518.066599965096,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1499,
+  "output_tokens": 435
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Will work day shifts from 7am to 7pm starting December 1st.",
+    "quote": "from 1st Dec they are moving me to day shifts finally!! 7am to 7pm",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 20,
+    "attribute": "shift schedule",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-31"
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to start OSCE preparation after the CBT exam.",
+    "quote": "After the exam I want to start OSCE prep",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study goal",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Mother-in-law will stay from December 10th to February 5th.",
+    "quote": "my mother-in-law is coming from Kerala to stay with us from 10 Dec till 5 Feb",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "guest visit dates",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-02-05"
+   },
+   {
+    "subject": "user",
+    "fact": "Mother-in-law has diabetes and cannot eat sweets.",
+    "quote": "She is diabetic so the cooking also I have to change, she can't have sweets at all",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "dietary restriction (guest)",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Sharjah next year due to high rent.",
+    "quote": "We are thinking of moving to Sharjah next year because rent is too much here",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "housing plan",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Decided not to move to Sharjah for now.",
+    "quote": "actually forget that for now, nothing is decided",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 10,
+    "attribute": "housing plan",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 37761.08959992416,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1467,
+  "output_tokens": 912
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Studies Mandarin from 5:00 to 6:30 am during Ramadan.",
+    "quote": "I now study from 5 to 6.30 am instead.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 216,
+    "attribute": "study time availability",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-06-15"
+   },
+   {
+    "subject": "user",
+    "fact": "Passed HSK 2.",
+    "quote": "I passed HSK 2 last month,",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "language achievement",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a tax-return side service which is paused for the exam.",
+    "quote": "I am not doing it this year because of the exam.",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "side service status",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Experiences migraines possibly due to fasting.",
+    "quote": "My migraine has been bad this week,",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10334.548099897802,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1568,
+  "output_tokens": 576
+ }
+}
