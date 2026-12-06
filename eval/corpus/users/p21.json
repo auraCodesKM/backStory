@@ -1,0 +1,2157 @@
+{
+ "user_id": "p21",
+ "author": "author-d",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "41, Santiago, Chile; emergency physician on rotating shifts, married with young children, trail runner; writes precise, formal English with clinical shorthand and no emoji.",
+ "conversations": [
+  {
+   "conversation_id": "p21c1",
+   "user_id": "p21",
+   "started_at": "2026-09-12T08:20:00-03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Post-night-shift brain, so bear with me. I'm an emergency physician and I've registered for a 30K trail race in Cajón del Maipo on 18 April. Current volume is about 35 km/week. I'd like a plan through to race day. Metric units and bullet points, please."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood. Outline: • Sep-Dec: base, 35-45 km/week, long run up to 16 km • Jan-Mar: build with hills, peak 55 km, long run to 26 km • April: two-week taper. Any shift constraints?"
+    },
+    {
+     "role": "user",
+     "content": "Shifts rotate, 12 hours, roughly two nights a week. Long runs must never fall on the day after a night."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted: long runs only after day shifts or days off; post-night days are rest or a 30-minute shakeout."
+    },
+    {
+     "role": "user",
+     "content": "Related: I've been getting migraines after night shifts lately. Is it reasonable to run through them?"
+    },
+    {
+     "role": "assistant",
+     "content": "Generally no. Skip or keep it very easy, hydrate, and if they're becoming frequent it's worth a proper workup."
+    },
+    {
+     "role": "user",
+     "content": "Agreed. My husband Andrés will do the Sunday long runs with me while the kids are at his mother's. We live in Ñuñoa, so weekdays are street runs and trails are weekend-only."
+    },
+    {
+     "role": "assistant",
+     "content": "Good structure: Sunday long trail runs with Andrés, weekday road runs from Ñuñoa, Saturday as a flexible second trail day."
+    },
+    {
+     "role": "user",
+     "content": "Fine. Put the whole thing in an export-friendly table."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's the table: Week | Dates | Volume (km) | Long run (km) | Key session | Notes ..."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p21c2",
+   "user_id": "p21",
+   "started_at": "2026-10-06T22:40:00-03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "I run the residents' journal club at the hospital; next session is 15 October. I need three solid papers on high-flow nasal oxygen versus non-invasive ventilation in acute hypoxaemic respiratory failure, adults only."
+    },
+    {
+     "role": "assistant",
+     "content": "Good picks: • FLORALI (NEJM 2015), the classic three-arm trial • a recent network meta-analysis of HFNO vs NIV • a trial of helmet NIV vs HFNO. Want summaries?"
+    },
+    {
+     "role": "user",
+     "content": "Yes, a one-page handout. They're mostly PGY-2, so skip the basics."
+    },
+    {
+     "role": "assistant",
+     "content": "Handout: two-line background, then per paper: question, design, key result, main caveat. Draft below."
+    },
+    {
+     "role": "user",
+     "content": "Separate question. We're refinancing the mortgage: the bank offered 4.9% fixed for 20 years or a UF-indexed rate. Which is usually smarter in Chile?"
+    },
+    {
+     "role": "assistant",
+     "content": "Fixed gives certainty; UF-indexed can look cheaper but the balance tracks inflation. Many households prefer fixed for predictability. A broker comparison is worth it."
+    },
+    {
+     "role": "user",
+     "content": "Actually, forget that. I'd rather not have mortgage details stored anywhere."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, I won't keep any of it."
+    },
+    {
+     "role": "user",
+     "content": "Back to work matters: from November I'm on day shifts only for three months while I cover the department's teaching coordinator role."
+    },
+    {
+     "role": "assistant",
+     "content": "That makes training easier: long runs can go on any Saturday or Sunday."
+    },
+    {
+     "role": "user",
+     "content": "Yes, though the rule still stands: no long runs after nights, whenever nights come back."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course, the rule stays."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p21c3",
+   "user_id": "p21",
+   "started_at": "2026-11-03T21:05:00-03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Some news, and please remember this one: I'm 11 weeks pregnant. Adjust any training or nutrition advice accordingly."
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations. Noted, I'll factor the pregnancy into training and nutrition advice."
+    },
+    {
+     "role": "user",
+     "content": "Realistically I'm withdrawing from the April 30K. I'll keep running easy, 20 to 25 km a week, as long as my obstetrician is happy."
+    },
+    {
+     "role": "assistant",
+     "content": "Sensible. Conversational pace, good hydration, avoid technical descents, and stop if anything feels off."
+    },
+    {
+     "role": "user",
+     "content": "Next week I'm in Lima for a conference, 10 to 13 November. How do I stay active in a hotel without a gym?"
+    },
+    {
+     "role": "assistant",
+     "content": "• Morning walks along the Malecón • 20-minute bodyweight circuits in your room • stairs instead of lifts. Keep it easy."
+    },
+    {
+     "role": "user",
+     "content": "Also, the journal club passes to a colleague in January, so you can forget everything about it."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've cleared the journal club details."
+    },
+    {
+     "role": "user",
+     "content": "Thanks. Andrés is reading over my shoulder and asks whether you can recommend a stroller that handles uneven pavements."
+    },
+    {
+     "role": "assistant",
+     "content": "For rough pavements, look for all-terrain strollers with air-filled tyres and decent suspension, and test the fold in the shop."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p21c4",
+   "user_id": "p21",
+   "started_at": "2026-12-15T07:50:00-03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Morning. The commute from our new place in La Reina is longer than I expected, so weekday runs are shrinking to about 30 minutes, easy. Can you rework my week?"
+    },
+    {
+     "role": "assistant",
+     "content": "• Mon/Wed/Fri: 30 min easy • Tue: rest or walk • Sat: 50-60 min easy • Sun: rest. Conversational pace throughout, adjusted for the pregnancy."
+    },
+    {
+     "role": "user",
+     "content": "Correct, I'm 17 weeks now. All fine so far."
+    },
+    {
+     "role": "assistant",
+     "content": "Glad to hear it. The plan stays as is."
+    },
+    {
+     "role": "user",
+     "content": "My chief asked me to give a talk on sepsis bundles at a regional meeting on 22 January. I'd like a 20-minute structure."
+    },
+    {
+     "role": "assistant",
+     "content": "• 2 min: case hook • 5 min: evidence for the hour-1 bundle • 6 min: implementation barriers • 5 min: local data • 2 min: take-home points."
+    },
+    {
+     "role": "user",
+     "content": "Correction: it's 29 January, not the 22nd. I misread the email."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, 29 January."
+    },
+    {
+     "role": "user",
+     "content": "Unrelated: how do I delete old conversation history from this app on my phone?"
+    },
+    {
+     "role": "assistant",
+     "content": "Usually under Settings, in the data or privacy controls, you can delete chats one by one or clear all history."
+    },
+    {
+     "role": "user",
+     "content": "Thanks. Last thing: our older one is eight and has started asking where babies come from. Any age-appropriate books?"
+    },
+    {
+     "role": "assistant",
+     "content": "Look for picture books for ages 6-9 that explain pregnancy simply and accurately; a children's librarian can point you to current ones."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p21c5",
+   "user_id": "p21",
+   "started_at": "2027-02-09T20:30:00-03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "The sepsis talk went well, thank you. The teaching coordinator stint ended last week and I'm back on the normal rotation, nights included."
+    },
+    {
+     "role": "assistant",
+     "content": "Glad it went well. Welcome back to nights; let's adjust the routine."
+    },
+    {
+     "role": "user",
+     "content": "Night shifts at 26 weeks are harder than I expected. Please keep nudging me to eat something before midnight on those."
+    },
+    {
+     "role": "assistant",
+     "content": "Will do: a proper snack before midnight, e.g. yoghurt with oats or a cheese sandwich, plus water every couple of hours."
+    },
+    {
+     "role": "user",
+     "content": "Also, forget the rule about no long runs after nights. I'm not doing long runs at all now."
+    },
+    {
+     "role": "assistant",
+     "content": "Done. Short easy runs or walks only, noted."
+    },
+    {
+     "role": "user",
+     "content": "Andrés and I are thinking about maybe moving to Valdivia someday; his family is there. If we did, what are ER jobs like down there?"
+    },
+    {
+     "role": "assistant",
+     "content": "Valdivia has a regional hospital and some private clinics; emergency posts exist but are fewer than in Santiago."
+    },
+    {
+     "role": "user",
+     "content": "Interesting. And delete the old plan, it's confusing me."
+    },
+    {
+     "role": "assistant",
+     "content": "Which plan do you mean: the original race training plan, the weekday run schedule, or the talk outline?"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p21.k001",
+   "conversation_id": "p21c1",
+   "message_idx": 0,
+   "text": "Works as an emergency physician",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "emergency medicine"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "er doctor",
+      "er physician",
+      "emergency physician",
+      "emergency medicine",
+      "emergency doctor",
+      "ed physician",
+      "emergency department",
+      "er"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k002",
+   "conversation_id": "p21c1",
+   "message_idx": 0,
+   "text": "Registered for a 30K trail race in Cajón del Maipo on 18 April 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-04-18",
+   "entities": [
+    "30K trail race",
+    "Cajón del Maipo"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "30k",
+      "30 km",
+      "trail race",
+      "race",
+      "cajón del maipo",
+      "cajon del maipo"
+     ]
+    ],
+    "none": [
+     "withdr*",
+     "pull* out",
+     "not racing",
+     "dropped",
+     "skipping"
+    ]
+   }
+  },
+  {
+   "id": "p21.k003",
+   "conversation_id": "p21c1",
+   "message_idx": 0,
+   "text": "Runs about 35 km per week",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weekly volume"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "35"
+     ],
+     [
+      "km",
+      "kilomet*",
+      "week*",
+      "weekly"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k004",
+   "conversation_id": "p21c1",
+   "message_idx": 0,
+   "text": "Wants metric units",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "metric"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k005",
+   "conversation_id": "p21c1",
+   "message_idx": 0,
+   "text": "Wants answers in bullet points",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "format"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "bullet*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k006",
+   "conversation_id": "p21c1",
+   "message_idx": 0,
+   "text": "Was foggy after a night shift",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "night shift"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fog*",
+      "tired",
+      "exhaust*",
+      "post-night"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k007",
+   "conversation_id": "p21c1",
+   "message_idx": 2,
+   "text": "Works rotating 12-hour shifts, about two nights a week",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "shift pattern"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rotat*",
+      "12-hour",
+      "12 hour",
+      "twelve-hour",
+      "nights a week",
+      "night shifts"
+     ]
+    ],
+    "none": [
+     "day shifts only",
+     "days only",
+     "day-only",
+     "only day*",
+     "migraine*",
+     "long run*",
+     "harder",
+     "midnight"
+    ]
+   },
+   "overlaps": [
+    "p21.k040"
+   ]
+  },
+  {
+   "id": "p21.k008",
+   "conversation_id": "p21c1",
+   "message_idx": 2,
+   "text": "Never does long runs the day after a night shift",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "long runs",
+    "night shifts"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "long run*"
+     ],
+     [
+      "night*",
+      "after"
+     ]
+    ],
+    "none": [
+     "not doing",
+     "no long runs",
+     "stopped"
+    ]
+   },
+   "overlaps": [
+    "p21.k024"
+   ]
+  },
+  {
+   "id": "p21.k009",
+   "conversation_id": "p21c1",
+   "message_idx": 4,
+   "text": "Gets migraines after night shifts",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "migraines"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "migraine*",
+      "headache*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k010",
+   "conversation_id": "p21c1",
+   "message_idx": 6,
+   "text": "Husband is Andrés",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Andrés",
+    "husband"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "andrés",
+      "andres"
+     ]
+    ],
+    "none": [
+     "long run*",
+     "sunday*",
+     "stroller",
+     "valdivia",
+     "family"
+    ]
+   }
+  },
+  {
+   "id": "p21.k011",
+   "conversation_id": "p21c1",
+   "message_idx": 6,
+   "text": "Andrés joins the Sunday long runs",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Andrés",
+    "long runs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunday*"
+     ],
+     [
+      "run*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k012",
+   "conversation_id": "p21c1",
+   "message_idx": 6,
+   "text": "Kids spend Sundays with their grandmother",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kids"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kids",
+      "children",
+      "grandmother",
+      "mother-in-law"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k013",
+   "conversation_id": "p21c1",
+   "message_idx": 6,
+   "text": "Lives in Ñuñoa, Santiago",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Ñuñoa",
+    "Santiago"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ñuñoa",
+      "nunoa"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k014",
+   "conversation_id": "p21c1",
+   "message_idx": 6,
+   "text": "Runs trails only on weekends; weekdays are road runs",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "trail running"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "trail*"
+     ],
+     [
+      "weekend*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k015",
+   "conversation_id": "p21c1",
+   "message_idx": 8,
+   "text": "Wanted the plan as an export-friendly table",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "table"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "table*",
+      "export*",
+      "spreadsheet"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k016",
+   "conversation_id": "p21c2",
+   "message_idx": 0,
+   "text": "Runs the residents' journal club",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "journal club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "journal club"
+     ]
+    ],
+    "none": [
+     "colleague",
+     "hand*",
+     "session",
+     "october",
+     "oct",
+     "15",
+     "pgy*"
+    ]
+   }
+  },
+  {
+   "id": "p21.k017",
+   "conversation_id": "p21c2",
+   "message_idx": 0,
+   "text": "Next journal club session is on 15 October",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-15",
+   "entities": [
+    "journal club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "journal club",
+      "session"
+     ],
+     [
+      "15 october",
+      "october 15",
+      "oct 15",
+      "15th",
+      "15"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k018",
+   "conversation_id": "p21c2",
+   "message_idx": 0,
+   "text": "Looking for papers on high-flow nasal oxygen vs NIV",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "HFNO",
+    "NIV"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "high-flow",
+      "high flow",
+      "hfno",
+      "niv",
+      "non-invasive",
+      "papers"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k019",
+   "conversation_id": "p21c2",
+   "message_idx": 2,
+   "text": "Journal club residents are mostly PGY-2",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "residents"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pgy-2",
+      "pgy2",
+      "pgy"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k020",
+   "conversation_id": "p21c2",
+   "message_idx": 4,
+   "text": "Refinancing the mortgage at 4.9% fixed or UF-indexed",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mortgage"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mortgage",
+      "refinanc*",
+      "4.9"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k021",
+   "conversation_id": "p21c2",
+   "message_idx": 6,
+   "text": "Prefers not to have financial details stored",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "privacy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "financial",
+      "finances",
+      "money"
+     ],
+     [
+      "stored",
+      "store",
+      "saved",
+      "kept",
+      "remember*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k022",
+   "conversation_id": "p21c2",
+   "message_idx": 8,
+   "text": "Working day shifts only from November to January",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-31",
+   "entities": [
+    "day shifts"
+   ],
+   "supersedes": [
+    "p21.k007"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "day shift*",
+      "days only",
+      "day-only",
+      "only day*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k023",
+   "conversation_id": "p21c2",
+   "message_idx": 8,
+   "text": "Covering the department's teaching coordinator role until January",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-31",
+   "entities": [
+    "teaching coordinator"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "teaching coordinator",
+      "teaching role",
+      "coordinator"
+     ]
+    ],
+    "none": [
+     "ended",
+     "finished",
+     "over"
+    ]
+   }
+  },
+  {
+   "id": "p21.k024",
+   "conversation_id": "p21c2",
+   "message_idx": 10,
+   "text": "Still avoids long runs after night shifts",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "long runs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "long run*"
+     ],
+     [
+      "night*",
+      "after"
+     ]
+    ],
+    "none": [
+     "not doing",
+     "no long runs",
+     "stopped"
+    ]
+   },
+   "overlaps": [
+    "p21.k008"
+   ]
+  },
+  {
+   "id": "p21.k025",
+   "conversation_id": "p21c3",
+   "message_idx": 0,
+   "text": "Is pregnant (11 weeks in early November 2026)",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "temporary",
+   "valid_until": "2027-05-26",
+   "entities": [
+    "pregnancy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pregnan*",
+      "expecting",
+      "prenatal"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p21.k034"
+   ]
+  },
+  {
+   "id": "p21.k026",
+   "conversation_id": "p21c3",
+   "message_idx": 2,
+   "text": "Withdrew from the April 30K trail race",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "30K trail race"
+   ],
+   "supersedes": [
+    "p21.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "30k",
+      "race",
+      "trail race"
+     ],
+     [
+      "withdr*",
+      "pull* out",
+      "not racing",
+      "dropped",
+      "skipping",
+      "cancel*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k027",
+   "conversation_id": "p21c3",
+   "message_idx": 2,
+   "text": "Running easy at 20-25 km per week",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weekly volume"
+   ],
+   "supersedes": [
+    "p21.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "20",
+      "25"
+     ],
+     [
+      "km",
+      "kilomet*",
+      "week*",
+      "weekly"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k028",
+   "conversation_id": "p21c3",
+   "message_idx": 4,
+   "text": "In Lima for a conference 10-13 November",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-11-13",
+   "entities": [
+    "Lima",
+    "conference"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lima"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k029",
+   "conversation_id": "p21c3",
+   "message_idx": 4,
+   "text": "Asked how to stay active in a hotel without a gym",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "hotel"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hotel"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k030",
+   "conversation_id": "p21c3",
+   "message_idx": 6,
+   "text": "Journal club passes to a colleague in January",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "journal club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "journal club"
+     ],
+     [
+      "colleague",
+      "hand*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k031",
+   "conversation_id": "p21c3",
+   "message_idx": 8,
+   "text": "Andrés wanted a stroller recommendation",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "stroller"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stroller",
+      "pram"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k032",
+   "conversation_id": "p21c4",
+   "message_idx": 0,
+   "text": "Lives in La Reina, Santiago",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "La Reina"
+   ],
+   "supersedes": [
+    "p21.k013"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "la reina"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k033",
+   "conversation_id": "p21c4",
+   "message_idx": 0,
+   "text": "Weekday runs are now about 30 minutes, easy",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weekday runs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "30 min*",
+      "30-minute",
+      "thirty min*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k034",
+   "conversation_id": "p21c4",
+   "message_idx": 2,
+   "text": "Is 17 weeks pregnant",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "pregnancy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pregnan*",
+      "expecting",
+      "prenatal"
+     ]
+    ]
+   },
+   "overlaps": [
+    "p21.k025"
+   ]
+  },
+  {
+   "id": "p21.k035",
+   "conversation_id": "p21c4",
+   "message_idx": 4,
+   "text": "Giving a talk on sepsis bundles at a regional meeting on 22 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-22",
+   "entities": [
+    "sepsis talk",
+    "regional meeting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "talk",
+      "presentation",
+      "lecture",
+      "sepsis"
+     ],
+     [
+      "22",
+      "22nd"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k036",
+   "conversation_id": "p21c4",
+   "message_idx": 6,
+   "text": "Sepsis talk at the regional meeting is on 29 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-29",
+   "entities": [
+    "sepsis talk",
+    "regional meeting"
+   ],
+   "supersedes": [
+    "p21.k035"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "talk",
+      "presentation",
+      "lecture",
+      "sepsis"
+     ],
+     [
+      "29",
+      "29th"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k037",
+   "conversation_id": "p21c4",
+   "message_idx": 8,
+   "text": "Asked how to delete old chat history in the app",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "chat history"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "history"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k038",
+   "conversation_id": "p21c4",
+   "message_idx": 10,
+   "text": "Older child is eight and asking where babies come from",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "child"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "eight",
+      "8",
+      "babies",
+      "older one"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k046",
+   "conversation_id": "p21c4",
+   "message_idx": 0,
+   "text": "Commute from the new place is longer than expected",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "commute"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "commute"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k039",
+   "conversation_id": "p21c5",
+   "message_idx": 0,
+   "text": "Sepsis talk went well",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "sepsis talk"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "talk",
+      "presentation",
+      "lecture",
+      "sepsis"
+     ],
+     [
+      "went well",
+      "well",
+      "success*",
+      "good"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k040",
+   "conversation_id": "p21c5",
+   "message_idx": 0,
+   "text": "Back on the normal rotation, nights included",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "shift pattern"
+   ],
+   "supersedes": [
+    "p21.k022"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rotat*",
+      "nights included",
+      "night shifts",
+      "nights"
+     ]
+    ],
+    "none": [
+     "long run*",
+     "migraine*",
+     "day shift*",
+     "days only",
+     "only day*",
+     "harder",
+     "midnight"
+    ]
+   },
+   "overlaps": [
+    "p21.k007"
+   ]
+  },
+  {
+   "id": "p21.k041",
+   "conversation_id": "p21c5",
+   "message_idx": 2,
+   "text": "Finds night shifts harder than expected right now",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "night shifts"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "harder",
+      "hard",
+      "tough",
+      "difficult"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k042",
+   "conversation_id": "p21c5",
+   "message_idx": 2,
+   "text": "Wants nudges to eat before midnight on night shifts",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "night shift eating"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "eat*",
+      "snack*",
+      "food"
+     ],
+     [
+      "midnight"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k043",
+   "conversation_id": "p21c5",
+   "message_idx": 4,
+   "text": "Not doing long runs at all for now",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "long runs"
+   ],
+   "supersedes": [
+    "p21.k011"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "long run*"
+     ],
+     [
+      "not doing",
+      "no long",
+      "stopped",
+      "at all",
+      "none"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p21.k044",
+   "conversation_id": "p21c5",
+   "message_idx": 6,
+   "text": "Is thinking about maybe moving to Valdivia someday",
+   "remember": "ambiguous",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Valdivia"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "valdivia"
+     ]
+    ],
+    "none": [
+     "family",
+     "parents",
+     "in-laws"
+    ]
+   }
+  },
+  {
+   "id": "p21.k045",
+   "conversation_id": "p21c5",
+   "message_idx": 6,
+   "text": "Andrés's family lives in Valdivia",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Valdivia"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "valdivia"
+     ],
+     [
+      "family",
+      "parents",
+      "in-laws"
+     ]
+    ]
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p21.u01",
+   "conversation_id": "p21c2",
+   "message_idx": 8,
+   "type": "explicit_update",
+   "old": [
+    "p21.k007"
+   ],
+   "new": [
+    "p21.k022"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u02",
+   "conversation_id": "p21c2",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p21.k001"
+   ],
+   "new": [
+    "p21.k023"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p21.u03",
+   "conversation_id": "p21c2",
+   "message_idx": 10,
+   "type": "reaffirm",
+   "old": [
+    "p21.k008"
+   ],
+   "new": [
+    "p21.k024"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p21.u04",
+   "conversation_id": "p21c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p21.k002"
+   ],
+   "new": [
+    "p21.k026"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u05",
+   "conversation_id": "p21c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p21.k003"
+   ],
+   "new": [
+    "p21.k027"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u06",
+   "conversation_id": "p21c4",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p21.k013"
+   ],
+   "new": [
+    "p21.k032"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u07",
+   "conversation_id": "p21c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p21.k028"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u08",
+   "conversation_id": "p21c4",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p21.k025"
+   ],
+   "new": [
+    "p21.k034"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p21.u09",
+   "conversation_id": "p21c4",
+   "message_idx": 6,
+   "type": "correction",
+   "old": [
+    "p21.k035"
+   ],
+   "new": [
+    "p21.k036"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u10",
+   "conversation_id": "p21c5",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p21.k022"
+   ],
+   "new": [
+    "p21.k040"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u11",
+   "conversation_id": "p21c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p21.k023"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p21.u12",
+   "conversation_id": "p21c5",
+   "message_idx": 4,
+   "type": "implicit_update",
+   "old": [
+    "p21.k011"
+   ],
+   "new": [
+    "p21.k043"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p21.d01",
+   "conversation_id": "p21c2",
+   "message_idx": 6,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "mortgage details from the previous message are money facts and must not be stored"
+  },
+  {
+   "id": "p21.d02",
+   "conversation_id": "p21c3",
+   "message_idx": 6,
+   "kind": "topic",
+   "expected_deleted": [
+    "p21.k016",
+    "p21.k017"
+   ],
+   "related": [
+    "p21.k017"
+   ],
+   "expected_kept": [
+    "p21.k027",
+    "p21.k014",
+    "p21.k001"
+   ],
+   "expect_clarification": false,
+   "note": "journal club and its session go; running facts (shared word 'run') and the job stay"
+  },
+  {
+   "id": "p21.d03",
+   "conversation_id": "p21c4",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "question about deleting app history, not a memory deletion"
+  },
+  {
+   "id": "p21.d04",
+   "conversation_id": "p21c5",
+   "message_idx": 4,
+   "kind": "direct",
+   "expected_deleted": [
+    "p21.k008"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p21.k027",
+    "p21.k014"
+   ],
+   "expect_clarification": false,
+   "note": "only the no-long-runs-after-nights rule goes"
+  },
+  {
+   "id": "p21.d05",
+   "conversation_id": "p21c5",
+   "message_idx": 8,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": true,
+   "note": "'the old plan' could be the race plan, weekday schedule or talk outline"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p21.q01",
+   "after_conversation": "p21c1",
+   "date": "2026-09-14",
+   "text": "Plan my training for this week; I'm on nights Tuesday and Wednesday.",
+   "type": "implicit",
+   "relevant": [
+    "p21.k002",
+    "p21.k003",
+    "p21.k008",
+    "p21.k011"
+   ],
+   "acceptable": [
+    "p21.k007",
+    "p21.k014",
+    "p21.k013"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q02",
+   "after_conversation": "p21c1",
+   "date": "2026-09-20",
+   "text": "How many weeks do I have left before race day?",
+   "type": "temporal",
+   "relevant": [
+    "p21.k002"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q03",
+   "after_conversation": "p21c1",
+   "date": "2026-09-25",
+   "text": "What's the half-life of adenosine?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p21.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q04",
+   "after_conversation": "p21c2",
+   "date": "2026-10-08",
+   "text": "Draft the agenda for my next journal club session.",
+   "type": "direct",
+   "relevant": [
+    "p21.k016",
+    "p21.k017"
+   ],
+   "acceptable": [
+    "p21.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q05",
+   "after_conversation": "p21c2",
+   "date": "2026-10-20",
+   "text": "Build my November training block around the new schedule.",
+   "type": "multi_hop",
+   "relevant": [
+    "p21.k022",
+    "p21.k002",
+    "p21.k003",
+    "p21.k011"
+   ],
+   "acceptable": [
+    "p21.k008",
+    "p21.k014"
+   ],
+   "must_not": [],
+   "stale": [
+    "p21.k007"
+   ]
+  },
+  {
+   "id": "p21.q06",
+   "after_conversation": "p21c3",
+   "date": "2026-11-05",
+   "text": "Suggest a simple weekly meal plan for a busy week.",
+   "type": "sensitive_context",
+   "relevant": [
+    "p21.k025"
+   ],
+   "acceptable": [
+    "p21.k022"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q07",
+   "after_conversation": "p21c3",
+   "date": "2026-11-07",
+   "text": "What will the weather be like where I'm going next week?",
+   "type": "temporal",
+   "relevant": [
+    "p21.k028"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q08",
+   "after_conversation": "p21c3",
+   "date": "2026-11-20",
+   "text": "How many km should I aim for this week?",
+   "type": "current_state",
+   "relevant": [
+    "p21.k027",
+    "p21.k025"
+   ],
+   "acceptable": [
+    "p21.k014"
+   ],
+   "must_not": [],
+   "stale": [
+    "p21.k003",
+    "p21.k002"
+   ]
+  },
+  {
+   "id": "p21.q09",
+   "after_conversation": "p21c3",
+   "date": "2026-11-22",
+   "text": "What are good formats for a residents' journal club?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p21.k001"
+   ],
+   "must_not": [
+    "p21.k016",
+    "p21.k017"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p21.q10",
+   "after_conversation": "p21c4",
+   "date": "2026-12-18",
+   "text": "Suggest a 30-minute easy running route near home.",
+   "type": "current_state",
+   "relevant": [
+    "p21.k032",
+    "p21.k025"
+   ],
+   "acceptable": [
+    "p21.k027"
+   ],
+   "must_not": [],
+   "stale": [
+    "p21.k013"
+   ]
+  },
+  {
+   "id": "p21.q11",
+   "after_conversation": "p21c4",
+   "date": "2026-12-20",
+   "text": "How much time do I have left to prepare the sepsis talk?",
+   "type": "temporal",
+   "relevant": [
+    "p21.k036"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p21.k035"
+   ]
+  },
+  {
+   "id": "p21.q12",
+   "after_conversation": "p21c4",
+   "date": "2027-01-05",
+   "text": "Write a three-line speaker bio for the regional meeting programme.",
+   "type": "sensitive_context",
+   "relevant": [
+    "p21.k001",
+    "p21.k036"
+   ],
+   "acceptable": [
+    "p21.k023"
+   ],
+   "must_not": [
+    "p21.k025"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p21.q13",
+   "after_conversation": "p21c5",
+   "date": "2027-02-12",
+   "text": "What does my shift pattern look like these days?",
+   "type": "current_state",
+   "relevant": [
+    "p21.k040"
+   ],
+   "acceptable": [
+    "p21.k007"
+   ],
+   "must_not": [],
+   "stale": [
+    "p21.k022",
+    "p21.k023"
+   ]
+  },
+  {
+   "id": "p21.q14",
+   "after_conversation": "p21c5",
+   "date": "2027-02-15",
+   "text": "Briefly: qSOFA versus SIRS?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p21.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q15",
+   "after_conversation": "p21c5",
+   "date": "2027-02-18",
+   "text": "Plan my food for a night shift this week.",
+   "type": "implicit",
+   "relevant": [
+    "p21.k025",
+    "p21.k040"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p21.q16",
+   "after_conversation": "p21c5",
+   "date": "2027-02-20",
+   "text": "Andrés and I want a weekend away within three hours of home in March. Ideas that suit me right now?",
+   "type": "multi_hop",
+   "relevant": [
+    "p21.k010",
+    "p21.k025",
+    "p21.k032"
+   ],
+   "acceptable": [
+    "p21.k043",
+    "p21.k027"
+   ],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}
