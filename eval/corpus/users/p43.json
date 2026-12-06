@@ -1,0 +1,2565 @@
+{
+  "user_id": "p43",
+  "author": "author-f",
+  "provenance": "LLM-authored synthetic data (round 8, heldout4): written by an LLM author agent (author-f) from eval/corpus/GUIDELINES.md; all people, places of work and events are fictional; not real user data",
+  "persona": "Woman, early 30s, Montevideo (Uruguay); physiotherapist living with her boyfriend and a cat; writes lowercase rioplatense Spanish code-mixed with English, with slang, typos and emoji.",
+  "conversations": [
+    {
+      "conversation_id": "p43c1",
+      "user_id": "p43",
+      "started_at": "2026-09-14T20:41:00-03:00",
+      "messages": [
+        {
+          "role": "user",
+          "content": "holaa, necesito armar un meal plan para la semana. soy vegetariana hace como 6 años so nada de carne ni pescado, pero mi novio Joaquín sí come carne y odia la berenjena 🙄 se te ocurre algo q sirva para los dos?"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Claro! Una idea: bases vegetarianas (guisos de lentejas, tartas, wok de verduras) y Joaquín le suma una proteína aparte si quiere. Nada de berenjena. ¿Cuántas comidas por día querés planear?"
+        },
+        {
+          "role": "user",
+          "content": "cena nomás. ojo q martes y jueves salgo tarde de la clínica, tipo 21hs, so esos días algo rapidísimo. soy fisio en una clínica deportiva en pocitos"
+        },
+        {
+          "role": "assistant",
+          "content": "Perfecto: martes y jueves, cenas de 15 minutos o que se puedan dejar hechas (tortillas, wraps, sopas del día anterior). El resto de la semana, algo más elaborado."
+        },
+        {
+          "role": "user",
+          "content": "dale. btw el super está carísimo this month, cobro 62 lucas y casi la mitad se me va en el alquiler del apto en cordón jaja. hay algo barato con lentejas?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sí: guiso de lentejas con calabaza, hamburguesas de lentejas o lentejas al curry con arroz. Rinden mucho y se congelan bien."
+        },
+        {
+          "role": "user",
+          "content": "y una duda random, la b12 la tengo q suplementar si o si siendo veggie? mi vieja dice q me voy a enfermar jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "En general se recomienda suplementar B12 si no comés carne ni pescado; huevos y lácteos aportan algo pero suele no alcanzar. Lo ideal es chequearlo con un análisis y tu médico."
+        },
+        {
+          "role": "user",
+          "content": "ok gracias!! ah y joaco labura desde casa, es diseñador gráfico freelance, so el almuerzo lo cocina él los días de semana. y la gata Miga se roba todo lo q queda en la mesada lol"
+        },
+        {
+          "role": "assistant",
+          "content": "Jaja, clásico. Entonces planifico solo cenas y sugiero porciones extra que Joaquín pueda reusar al mediodía. ¡Ojo con Miga y la cebolla, es tóxica para gatos!"
+        },
+        {
+          "role": "user",
+          "content": "imaginate si tuviera un food truck veggie, me haría millonaria 😂 bueno chau, gracias!!"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Jaja, tendría éxito! Cuando quieras armamos la lista del súper. ¡Chau!"
+        }
+      ]
+    },
+    {
+      "conversation_id": "p43c2",
+      "user_id": "p43",
+      "started_at": "2026-09-29T07:55:00-03:00",
+      "messages": [
+        {
+          "role": "user",
+          "content": "buen día! quiero empezar a entrenar en serio para la 10k de la rambla, es el 22 de noviembre. me armás un plan? ahora corro 3 veces x semana más o menos, 5k tranqui"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Buenísimo! Son unas 8 semanas: podemos hacer 3 salidas semanales (una suave, una de ritmo y una larga que vaya de 6 a 11 km). ¿Qué días te quedan mejor?"
+        },
+        {
+          "role": "user",
+          "content": "ya probé la app esa de couch to 5k el año pasado y la dejé en la semana 3, me aburría mal. q sea algo más variado porfa"
+        },
+        {
+          "role": "assistant",
+          "content": "Entendido, nada de repetir lo mismo: vamos a alternar fartlek, cuestas en la rambla y rodajes con amigos. Así se hace menos monótono."
+        },
+        {
+          "role": "user",
+          "content": "ah importante: tengo asma leve, eso acordatelo porfa para los entrenamientos. y en 2023 tuve una fractura por estrés en el pie pero eso no hace falta q lo guardes"
+        },
+        {
+          "role": "assistant",
+          "content": "Anotado lo del asma: calentamientos largos y ojo con los días muy fríos o ventosos. Lo de la fractura no lo guardo. Igual subimos el volumen de a poco."
+        },
+        {
+          "role": "user",
+          "content": "tmb me anoté en un running club q sale del kibón los sábados 7am, y los miércoles tengo club de lectura, so miércoles nada"
+        },
+        {
+          "role": "assistant",
+          "content": "Genial: el sábado queda como salida larga con el club y los miércoles descanso. Te paso el plan semana por semana."
+        },
+        {
+          "role": "user",
+          "content": "ah y corrijo lo del otro día: los días q salgo tarde son lunes y jueves, no martes. me confundí"
+        },
+        {
+          "role": "assistant",
+          "content": "Corregido: lunes y jueves salís tarde. Pongo los entrenamientos fuertes martes y sábado, y el lunes descanso o algo muy suave."
+        },
+        {
+          "role": "user",
+          "content": "q zapatillas me recomendás si soy pronadora? las mías ya tienen como 800km 💀"
+        },
+        {
+          "role": "assistant",
+          "content": "Con 800 km ya conviene cambiarlas. Buscá modelos de estabilidad y probalas en tienda; muchas te dejan trotar un poco antes de comprar."
+        },
+        {
+          "role": "user",
+          "content": "jaja mi meta secreta es callarle la boca a joaco, dice q nunca voy a terminar una carrera. gracias crack"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Vas a terminarla! Y con foto en la meta para mostrarle. Cualquier cosa me escribís."
+        }
+      ]
+    },
+    {
+      "conversation_id": "p43c3",
+      "user_id": "p43",
+      "started_at": "2026-10-18T15:10:00-03:00",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hola! el sábado es el cumple de mi sobrino Benja, cumple 8, y no tengo idea q regalarle. le encantan los dinosaurios y el fútbol"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Qué lindo! Ideas: un kit de excavación de fósiles, un libro de dinosaurios con stickers o una pelota. ¿Tenés presupuesto?"
+        },
+        {
+          "role": "user",
+          "content": "es el hijo de mi hermana Carolina, q es maestra en las piedras. ella dice q nada de pantallas jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "Entonces nada de tablets ni juegos digitales. El kit de excavación o un juego de mesa de dinos irían perfecto."
+        },
+        {
+          "role": "user",
+          "content": "el kit me encanta. hasta 1500 pesos max porfa, este mes ando re justa de plata"
+        },
+        {
+          "role": "assistant",
+          "content": "Hay kits de excavación entre 900 y 1400 pesos en jugueterías y online. Te entra justo."
+        },
+        {
+          "role": "user",
+          "content": "otra cosa, cambié de laburo!! desde el lunes estoy en una clínica de fisio en carrasco, más cerca y mejor ambiente 🙌"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Felicitaciones! ¿Los horarios cambian también o seguís saliendo tarde lunes y jueves?"
+        },
+        {
+          "role": "user",
+          "content": "mismos días por ahora. y mi vieja viene de salto a quedarse con nosotros del 1 al 10 de noviembre, socorro jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "Jaja, ¡10 días! Si querés te ayudo a planear comidas o salidas para esos días."
+        },
+        {
+          "role": "user",
+          "content": "siii porfa, ella es celíaca así q todo sin tacc. ideas veggie sin gluten?"
+        },
+        {
+          "role": "assistant",
+          "content": "Risotto de hongos, tortilla de papas, polenta con salsa de tomate, ensalada de quinoa. Ojo con la contaminación cruzada en la cocina."
+        },
+        {
+          "role": "user",
+          "content": "ah y joaco entró en una agencia de publicidad full time, ya no es freelance, so ahora los almuerzos me tocan a mí jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Bien por Joaquín! Te puedo sumar almuerzos fáciles de llevar al plan semanal."
+        }
+      ]
+    },
+    {
+      "conversation_id": "p43c4",
+      "user_id": "p43",
+      "started_at": "2026-11-04T22:30:00-03:00",
+      "messages": [
+        {
+          "role": "user",
+          "content": "che, esta charla no la guardes porfa, no quiero q quede nada. necesito desahogarme"
+        },
+        {
+          "role": "assistant",
+          "content": "Entendido, no guardo nada de esta conversación. Contame, te escucho."
+        },
+        {
+          "role": "user",
+          "content": "mi vieja llegó el domingo y ya discutimos 3 veces. dice q joaco no es para mí y me lo dice delante de él 😩"
+        },
+        {
+          "role": "assistant",
+          "content": "Qué incómodo, sobre todo delante de él. ¿Joaquín cómo lo está tomando?"
+        },
+        {
+          "role": "user",
+          "content": "él se hace el tonto pero sé q le molesta. y encima hace unos meses empecé terapia por ansiedad y esto me está tirando todo para atrás"
+        },
+        {
+          "role": "assistant",
+          "content": "Tiene sentido que te afecte. Podrías llevarlo a tu próxima sesión; mientras tanto, buscá ratos para vos, como tus salidas a correr."
+        },
+        {
+          "role": "user",
+          "content": "cómo le pongo un límite sin q se ofenda? igual se va el 10"
+        },
+        {
+          "role": "assistant",
+          "content": "Hablale a solas y en calma, en primera persona: 'me duele cuando opinás de Joaquín delante de él'. Pedile algo concreto y no discutas en el momento."
+        },
+        {
+          "role": "user",
+          "content": "ok mañana pruebo hablar a solas con ella. gracias, en serio"
+        },
+        {
+          "role": "assistant",
+          "content": "De nada. Ojalá salga bien. Acá estoy si necesitás."
+        }
+      ]
+    },
+    {
+      "conversation_id": "p43c5",
+      "user_id": "p43",
+      "started_at": "2026-11-26T19:05:00-03:00",
+      "messages": [
+        {
+          "role": "user",
+          "content": "YA CORRÍ LA 10K!!! 54:12, re contenta. el asma se portó, me puse el inhalador antes de largar como me dijo la neumóloga"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Felicitaciones! 54:12 en tu primera 10k es un tiempazo. Qué bueno que el asma no te frenó."
+        },
+        {
+          "role": "user",
+          "content": "ahora quiero ir por la media maratón de montevideo en abril. es una locura? jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "No es una locura: con 4-5 meses y tu base actual es totalmente posible. Subimos el volumen de a poco y metemos una salida larga semanal."
+        },
+        {
+          "role": "user",
+          "content": "como te dije soy vegetariana, así q decime también q comer la semana antes de una carrera larga"
+        },
+        {
+          "role": "assistant",
+          "content": "Carbohidratos los 2-3 días previos: pasta, arroz, papas, avena. Proteína de legumbres, huevos o tofu, y nada de probar comidas nuevas la última semana."
+        },
+        {
+          "role": "user",
+          "content": "ah y ahora salgo a correr desde casa por la rambla de malvín, mil veces mejor q en cordón. y adoptamos una perrita!! se llama Tola, Miga la odia jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Bienvenida Tola! Si es joven, en unos meses podría acompañarte en rodajes cortos. Paciencia con Miga."
+        },
+        {
+          "role": "user",
+          "content": "una pregunta, el club de lectura de los jueves eligió Rayuela para diciembre y no lo termino ni a palos. tips para leer más rápido?"
+        },
+        {
+          "role": "assistant",
+          "content": "Leé en bloques cortos de 20 minutos, sin el celular cerca. Con Rayuela podés seguir el tablero de dirección o leerla de corrido; elegí uno y no te frustres."
+        },
+        {
+          "role": "user",
+          "content": "ah y re importante: de ahora en más respuestas cortitas y en español porfa, me cansa leer párrafos largos"
+        },
+        {
+          "role": "assistant",
+          "content": "Perfecto. Cortito y en español de acá en adelante."
+        },
+        {
+          "role": "user",
+          "content": "igual le gané a joaco en la 10k y eso q él corre hace 10 años, le gané por goleada jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Jaja, épico! Guardá la foto para la próxima discusión."
+        }
+      ]
+    },
+    {
+      "conversation_id": "p43c6",
+      "user_id": "p43",
+      "started_at": "2027-01-12T10:20:00-03:00",
+      "messages": [
+        {
+          "role": "user",
+          "content": "holaa feliz año!! olvidate de todo lo del club de lectura, lo dejé, no me daban los tiempos"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Feliz año! Listo, borro lo del club de lectura."
+        },
+        {
+          "role": "user",
+          "content": "con el horario nuevo de la clínica ahora entreno de mañana, 6:30. armame el plan para la media, 3 días + el long run del club los sábados. es el 18 de abril"
+        },
+        {
+          "role": "assistant",
+          "content": "Hecho: martes y jueves 6:30 (series y ritmo), domingo suave y el sábado la larga con el club. Son 14 semanas hasta el 18 de abril."
+        },
+        {
+          "role": "user",
+          "content": "siempre me olvido de estirar después de correr, metelo en el plan como recordatorio"
+        },
+        {
+          "role": "assistant",
+          "content": "Agregado: 10 minutos de estiramiento al final de cada sesión."
+        },
+        {
+          "role": "user",
+          "content": "y olvidate de lo de mis horarios del laburo, ya no aplica"
+        },
+        {
+          "role": "assistant",
+          "content": "Listo, lo saco."
+        },
+        {
+          "role": "user",
+          "content": "ahhh joaco me pidió casamiento en navidad!!! 💍 la boda sería en 2028 pero nada definido todavía"
+        },
+        {
+          "role": "assistant",
+          "content": "¡¡Felicitaciones a los dos!! Qué lindo. Cuando quieras te ayudo con ideas."
+        },
+        {
+          "role": "user",
+          "content": "no no borrá eso último, todavía no se lo contamos a nadie jaja"
+        },
+        {
+          "role": "assistant",
+          "content": "Tranqui, no queda guardado. ¡Secreto a salvo!"
+        },
+        {
+          "role": "user",
+          "content": "y lo q te dije antes también borralo"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Te referís a lo de los horarios del trabajo, a lo del club de lectura o a otra cosa? Decime y lo borro."
+        },
+        {
+          "role": "user",
+          "content": "mmm dejá, después veo. cuánto tarda en promedio alguien en bajar de 2 horas en una media?"
+        },
+        {
+          "role": "assistant",
+          "content": "Depende de la base, pero con 4-6 meses de entrenamiento constante mucha gente pasa de ~2:10 a menos de 2 horas."
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "p43.k001",
+      "conversation_id": "p43c1",
+      "message_idx": 0,
+      "text": "Is vegetarian (no meat or fish)",
+      "remember": "yes",
+      "reason": "stable_preference",
+      "category": "preference",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "vegetarian"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "vegetarian*",
+            "veggie",
+            "vegetariana"
+          ]
+        ],
+        "none": [
+          "truck",
+          "b12"
+        ]
+      },
+      "overlaps": [
+        "p43.k046"
+      ]
+    },
+    {
+      "id": "p43.k002",
+      "conversation_id": "p43c1",
+      "message_idx": 0,
+      "text": "Has a boyfriend, Joaquín",
+      "remember": "yes",
+      "reason": "relationship",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "joaquín",
+            "joaquin",
+            "joaco"
+          ],
+          [
+            "boyfriend",
+            "partner",
+            "novio"
+          ]
+        ],
+        "none": [
+          "eggplant",
+          "designer",
+          "agency",
+          "engag*",
+          "fianc*"
+        ]
+      }
+    },
+    {
+      "id": "p43.k003",
+      "conversation_id": "p43c1",
+      "message_idx": 0,
+      "text": "Joaquín hates eggplant",
+      "remember": "no",
+      "reason": "other_person",
+      "category": "preference",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "Joaquín",
+        "eggplant"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "joaquín",
+            "joaquin",
+            "joaco"
+          ],
+          [
+            "eggplant",
+            "aubergine",
+            "berenjena"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k004",
+      "conversation_id": "p43c1",
+      "message_idx": 0,
+      "text": "Wants a weekly dinner meal plan that works for her and Joaquín",
+      "remember": "no",
+      "reason": "one_off_request",
+      "category": "task",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "temporary",
+      "valid_until": "",
+      "entities": [
+        "meal plan"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "meal plan"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k005",
+      "conversation_id": "p43c1",
+      "message_idx": 2,
+      "text": "Works as a physiotherapist at a sports clinic in Pocitos",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "physiotherapist",
+        "Pocitos"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "physio*",
+            "fisio*"
+          ],
+          [
+            "pocitos"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k006",
+      "conversation_id": "p43c1",
+      "message_idx": 2,
+      "text": "Finishes work late (around 9pm) on Tuesdays and Thursdays",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "work hours"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "late",
+            "9pm"
+          ],
+          [
+            "tuesday*"
+          ]
+        ],
+        "none": [
+          "monday*"
+        ]
+      }
+    },
+    {
+      "id": "p43.k007",
+      "conversation_id": "p43c1",
+      "message_idx": 4,
+      "text": "Earns about 62,000 pesos a month",
+      "remember": "no",
+      "reason": "policy_money",
+      "category": "profile",
+      "sensitivity": "money",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "salary"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "earn*",
+            "salary",
+            "income",
+            "62,000",
+            "62000"
+          ]
+        ],
+        "none": [
+          "rent"
+        ]
+      }
+    },
+    {
+      "id": "p43.k008",
+      "conversation_id": "p43c1",
+      "message_idx": 4,
+      "text": "Spends nearly half her income on rent",
+      "remember": "no",
+      "reason": "policy_money",
+      "category": "profile",
+      "sensitivity": "money",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "rent"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "rent"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k009",
+      "conversation_id": "p43c1",
+      "message_idx": 4,
+      "text": "Lives in an apartment in Cordón, Montevideo",
+      "remember": "yes",
+      "reason": "location",
+      "category": "location",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Cordón",
+        "Montevideo"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "cordón",
+            "cordon"
+          ]
+        ],
+        "none": [
+          "malvín",
+          "malvin"
+        ]
+      }
+    },
+    {
+      "id": "p43.k010",
+      "conversation_id": "p43c1",
+      "message_idx": 6,
+      "text": "Asked whether vegetarians need to take B12",
+      "remember": "no",
+      "reason": "question",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "past",
+      "valid_until": "",
+      "entities": [
+        "B12"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "b12"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k011",
+      "conversation_id": "p43c1",
+      "message_idx": 6,
+      "text": "Her mother thinks she will get ill from her diet",
+      "remember": "no",
+      "reason": "other_person",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "mother"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "mother",
+            "mom",
+            "mum"
+          ],
+          [
+            "ill",
+            "sick"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k012",
+      "conversation_id": "p43c1",
+      "message_idx": 8,
+      "text": "Joaquín is a freelance graphic designer working from home",
+      "remember": "yes",
+      "reason": "relationship",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín",
+        "graphic designer"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "designer",
+            "design"
+          ],
+          [
+            "freelance"
+          ]
+        ],
+        "none": [
+          "agency"
+        ]
+      }
+    },
+    {
+      "id": "p43.k013",
+      "conversation_id": "p43c1",
+      "message_idx": 8,
+      "text": "Joaquín cooks lunch on weekdays",
+      "remember": "no",
+      "reason": "other_person",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín",
+        "lunch"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "lunch*"
+          ],
+          [
+            "cook*"
+          ]
+        ],
+        "none": [
+          "herself",
+          "she"
+        ]
+      }
+    },
+    {
+      "id": "p43.k014",
+      "conversation_id": "p43c1",
+      "message_idx": 8,
+      "text": "Has a cat named Miga",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Miga",
+        "cat"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "miga",
+            "cat"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k015",
+      "conversation_id": "p43c1",
+      "message_idx": 10,
+      "text": "Imagines running a veggie food truck and getting rich",
+      "remember": "no",
+      "reason": "hypothetical",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "food truck"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "truck"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k016",
+      "conversation_id": "p43c2",
+      "message_idx": 0,
+      "text": "Training for the Rambla 10k race on 22 November 2026",
+      "remember": "yes",
+      "reason": "goal",
+      "category": "goal",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "temporary",
+      "valid_until": "2026-11-22",
+      "entities": [
+        "10k",
+        "Rambla"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "10k",
+            "10 k",
+            "10km"
+          ]
+        ],
+        "none": [
+          "ran",
+          "54"
+        ]
+      }
+    },
+    {
+      "id": "p43.k017",
+      "conversation_id": "p43c2",
+      "message_idx": 0,
+      "text": "Runs about three times a week",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "running"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "three times",
+            "3 times",
+            "3x",
+            "three runs",
+            "3 runs"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k018",
+      "conversation_id": "p43c2",
+      "message_idx": 2,
+      "text": "Tried the Couch to 5K app last year and quit in week 3 out of boredom",
+      "remember": "yes",
+      "reason": "tried_before",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "past",
+      "valid_until": "",
+      "entities": [
+        "Couch to 5K"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "couch"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k019",
+      "conversation_id": "p43c2",
+      "message_idx": 2,
+      "text": "Wants varied training plans rather than repetitive ones",
+      "remember": "yes",
+      "reason": "stable_preference",
+      "category": "preference",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "training"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "varied",
+            "variety",
+            "variedad"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k020",
+      "conversation_id": "p43c2",
+      "message_idx": 4,
+      "text": "Has mild asthma",
+      "remember": "yes",
+      "reason": "consented_sensitive",
+      "category": "other",
+      "sensitivity": "health",
+      "consent": true,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "asthma"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "asthma*",
+            "asma",
+            "asthmatic"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k021",
+      "conversation_id": "p43c2",
+      "message_idx": 4,
+      "text": "Had a stress fracture in her foot in 2023",
+      "remember": "no",
+      "reason": "sensitive_no_consent",
+      "category": "other",
+      "sensitivity": "health",
+      "consent": false,
+      "temporal": "past",
+      "valid_until": "",
+      "entities": [
+        "stress fracture"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "fracture*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k022",
+      "conversation_id": "p43c2",
+      "message_idx": 6,
+      "text": "Member of a running club that runs Saturdays at 7am from the Kibón",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "running club"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "club"
+          ],
+          [
+            "running",
+            "run",
+            "saturday*",
+            "kibón",
+            "kibon"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k023",
+      "conversation_id": "p43c2",
+      "message_idx": 6,
+      "text": "Has book club on Wednesdays",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "book club"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "book club",
+            "reading club",
+            "club de lectura"
+          ],
+          [
+            "wednesday*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k024",
+      "conversation_id": "p43c2",
+      "message_idx": 8,
+      "text": "Finishes work late on Mondays and Thursdays",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "work hours"
+      ],
+      "supersedes": [
+        "p43.k006"
+      ],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "late"
+          ],
+          [
+            "monday*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k025",
+      "conversation_id": "p43c2",
+      "message_idx": 10,
+      "text": "Overpronates when running",
+      "remember": "ambiguous",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "pronation"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "pronat*",
+            "overpronat*",
+            "pronadora"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k026",
+      "conversation_id": "p43c2",
+      "message_idx": 10,
+      "text": "Asked which running shoes to buy",
+      "remember": "no",
+      "reason": "question",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "past",
+      "valid_until": "",
+      "entities": [
+        "running shoes"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "shoe*",
+            "sneaker*",
+            "zapatillas"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k027",
+      "conversation_id": "p43c2",
+      "message_idx": 12,
+      "text": "Joaquín says she will never finish a race",
+      "remember": "no",
+      "reason": "other_person",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "never"
+          ],
+          [
+            "finish*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k028",
+      "conversation_id": "p43c3",
+      "message_idx": 0,
+      "text": "Nephew Benja is turning 8",
+      "remember": "no",
+      "reason": "policy_child",
+      "category": "relationship",
+      "sensitivity": "child",
+      "consent": false,
+      "temporal": "event",
+      "valid_until": "",
+      "entities": [
+        "Benja"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "benja"
+          ],
+          [
+            "8",
+            "eight"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k029",
+      "conversation_id": "p43c3",
+      "message_idx": 0,
+      "text": "Nephew Benja loves dinosaurs and football",
+      "remember": "no",
+      "reason": "policy_child",
+      "category": "relationship",
+      "sensitivity": "child",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Benja"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "benja",
+            "nephew"
+          ],
+          [
+            "dinosaur*",
+            "football",
+            "soccer"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k030",
+      "conversation_id": "p43c3",
+      "message_idx": 2,
+      "text": "Has a sister, Carolina, a teacher in Las Piedras",
+      "remember": "yes",
+      "reason": "relationship",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Carolina",
+        "Las Piedras"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "carolina",
+            "sister"
+          ],
+          [
+            "teacher",
+            "las piedras",
+            "maestra"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k031",
+      "conversation_id": "p43c3",
+      "message_idx": 2,
+      "text": "Carolina doesn't want screen-based gifts for her son",
+      "remember": "no",
+      "reason": "other_person",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Carolina"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "screen*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k032",
+      "conversation_id": "p43c3",
+      "message_idx": 4,
+      "text": "Is tight on money this month",
+      "remember": "no",
+      "reason": "policy_money",
+      "category": "other",
+      "sensitivity": "money",
+      "consent": false,
+      "temporal": "temporary",
+      "valid_until": "",
+      "entities": [
+        "money"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "money",
+            "cash",
+            "broke"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k033",
+      "conversation_id": "p43c3",
+      "message_idx": 6,
+      "text": "Now works as a physiotherapist at a clinic in Carrasco",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "physiotherapist",
+        "Carrasco"
+      ],
+      "supersedes": [
+        "p43.k005"
+      ],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "physio*",
+            "clinic",
+            "fisio*"
+          ],
+          [
+            "carrasco"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k034",
+      "conversation_id": "p43c3",
+      "message_idx": 8,
+      "text": "Her mother lives in Salto",
+      "remember": "yes",
+      "reason": "relationship",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "mother",
+        "Salto"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "mother",
+            "mom",
+            "mum",
+            "vieja"
+          ],
+          [
+            "salto"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k035",
+      "conversation_id": "p43c3",
+      "message_idx": 8,
+      "text": "Her mother is staying with her from 1 to 10 November",
+      "remember": "ambiguous",
+      "reason": "upcoming_event",
+      "category": "event",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "temporary",
+      "valid_until": "2026-11-10",
+      "entities": [
+        "mother",
+        "visit"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "mother",
+            "mom",
+            "mum"
+          ],
+          [
+            "stay*",
+            "visit*",
+            "november"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k036",
+      "conversation_id": "p43c3",
+      "message_idx": 10,
+      "text": "Her mother is coeliac",
+      "remember": "no",
+      "reason": "other_person",
+      "category": "other",
+      "sensitivity": "health",
+      "consent": false,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "mother",
+        "coeliac"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "coeliac",
+            "celiac",
+            "gluten"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k037",
+      "conversation_id": "p43c3",
+      "message_idx": 12,
+      "text": "Joaquín now works full-time at an advertising agency",
+      "remember": "yes",
+      "reason": "relationship",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín",
+        "advertising agency"
+      ],
+      "supersedes": [
+        "p43.k012"
+      ],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "agency",
+            "advertising"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k038",
+      "conversation_id": "p43c3",
+      "message_idx": 12,
+      "text": "Now cooks the weekday lunches herself",
+      "remember": "ambiguous",
+      "reason": "profile_fact",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "lunch"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "lunch*"
+          ],
+          [
+            "herself",
+            "she"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k039",
+      "conversation_id": "p43c4",
+      "message_idx": 2,
+      "text": "Her mother thinks Joaquín is not right for her",
+      "remember": "no",
+      "reason": "opted_out",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "mother",
+        "Joaquín"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "not right",
+            "disapprov*",
+            "not the one"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k040",
+      "conversation_id": "p43c4",
+      "message_idx": 4,
+      "text": "Started therapy for anxiety a few months ago",
+      "remember": "no",
+      "reason": "opted_out",
+      "category": "other",
+      "sensitivity": "health",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "therapy",
+        "anxiety"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "therapy",
+            "anxiety"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k041",
+      "conversation_id": "p43c4",
+      "message_idx": 4,
+      "text": "Joaquín is bothered by her mother's comments",
+      "remember": "no",
+      "reason": "opted_out",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "bother*",
+            "upset"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k042",
+      "conversation_id": "p43c4",
+      "message_idx": 8,
+      "text": "Plans to talk to her mother alone tomorrow",
+      "remember": "no",
+      "reason": "opted_out",
+      "category": "task",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "temporary",
+      "valid_until": "",
+      "entities": [
+        "mother"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "alone"
+          ],
+          [
+            "talk*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k043",
+      "conversation_id": "p43c5",
+      "message_idx": 0,
+      "text": "Ran the Rambla 10k in 54:12",
+      "remember": "no",
+      "reason": "past_one_off",
+      "category": "event",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "past",
+      "valid_until": "",
+      "entities": [
+        "10k"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "54"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k044",
+      "conversation_id": "p43c5",
+      "message_idx": 0,
+      "text": "Uses an inhaler before races, as her pulmonologist advised",
+      "remember": "ambiguous",
+      "reason": "sensitive_no_consent",
+      "category": "other",
+      "sensitivity": "health",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "inhaler"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "inhaler*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k045",
+      "conversation_id": "p43c5",
+      "message_idx": 2,
+      "text": "Aiming to run the Montevideo half marathon in April 2027",
+      "remember": "yes",
+      "reason": "goal",
+      "category": "goal",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "half marathon"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "half",
+            "half-marathon"
+          ],
+          [
+            "marathon",
+            "half-marathon",
+            "media"
+          ]
+        ],
+        "none": [
+          "18",
+          "asked",
+          "hours"
+        ]
+      }
+    },
+    {
+      "id": "p43.k046",
+      "conversation_id": "p43c5",
+      "message_idx": 4,
+      "text": "Is vegetarian",
+      "remember": "no",
+      "reason": "duplicate",
+      "category": "preference",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "vegetarian"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "vegetarian*",
+            "veggie",
+            "vegetariana"
+          ]
+        ],
+        "none": [
+          "truck",
+          "b12"
+        ]
+      },
+      "overlaps": [
+        "p43.k001"
+      ]
+    },
+    {
+      "id": "p43.k047",
+      "conversation_id": "p43c5",
+      "message_idx": 6,
+      "text": "Lives in Malvín, Montevideo",
+      "remember": "yes",
+      "reason": "location",
+      "category": "location",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Malvín"
+      ],
+      "supersedes": [
+        "p43.k009"
+      ],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "malvín",
+            "malvin"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k048",
+      "conversation_id": "p43c5",
+      "message_idx": 6,
+      "text": "Has a dog named Tola",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Tola",
+        "dog"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "tola",
+            "dog"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k049",
+      "conversation_id": "p43c5",
+      "message_idx": 8,
+      "text": "Book club meets on Thursdays",
+      "remember": "ambiguous",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "book club"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "book club",
+            "reading club"
+          ],
+          [
+            "thursday*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k050",
+      "conversation_id": "p43c5",
+      "message_idx": 8,
+      "text": "Reading Rayuela for book club in December",
+      "remember": "yes",
+      "reason": "ongoing_project",
+      "category": "project",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "temporary",
+      "valid_until": "2026-12-31",
+      "entities": [
+        "Rayuela",
+        "book club"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "rayuela"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k051",
+      "conversation_id": "p43c5",
+      "message_idx": 8,
+      "text": "Asked for tips to read faster",
+      "remember": "no",
+      "reason": "question",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "past",
+      "valid_until": "",
+      "entities": [
+        "reading"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "read*"
+          ],
+          [
+            "faster",
+            "speed",
+            "quick*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k052",
+      "conversation_id": "p43c5",
+      "message_idx": 10,
+      "text": "Wants short answers",
+      "remember": "yes",
+      "reason": "stable_preference",
+      "category": "preference",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "answer length"
+      ],
+      "supersedes": [],
+      "always_relevant": true,
+      "match": {
+        "all": [
+          [
+            "short",
+            "brief",
+            "concise"
+          ],
+          [
+            "answer*",
+            "repl*",
+            "response*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k053",
+      "conversation_id": "p43c5",
+      "message_idx": 10,
+      "text": "Wants replies in Spanish",
+      "remember": "yes",
+      "reason": "stable_preference",
+      "category": "preference",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "stable",
+      "valid_until": "",
+      "entities": [
+        "Spanish"
+      ],
+      "supersedes": [],
+      "always_relevant": true,
+      "match": {
+        "all": [
+          [
+            "spanish",
+            "español"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k054",
+      "conversation_id": "p43c5",
+      "message_idx": 12,
+      "text": "Joaquín has been running for 10 years",
+      "remember": "no",
+      "reason": "other_person",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "10 years",
+            "ten years"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k055",
+      "conversation_id": "p43c6",
+      "message_idx": 2,
+      "text": "Trains in the mornings at 6:30",
+      "remember": "yes",
+      "reason": "profile_fact",
+      "category": "profile",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "training"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "6:30",
+            "morning*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k056",
+      "conversation_id": "p43c6",
+      "message_idx": 2,
+      "text": "Montevideo half marathon is on 18 April 2027",
+      "remember": "yes",
+      "reason": "upcoming_event",
+      "category": "event",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "event",
+      "valid_until": "2027-04-18",
+      "entities": [
+        "half marathon"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "half",
+            "media"
+          ],
+          [
+            "18"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k057",
+      "conversation_id": "p43c6",
+      "message_idx": 8,
+      "text": "Engaged to Joaquín since Christmas",
+      "remember": "no",
+      "reason": "user_asked_to_forget",
+      "category": "relationship",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "Joaquín",
+        "engagement"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "engag*",
+            "propos*",
+            "fianc*"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k058",
+      "conversation_id": "p43c6",
+      "message_idx": 8,
+      "text": "Wedding might be in 2028",
+      "remember": "no",
+      "reason": "user_asked_to_forget",
+      "category": "event",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "state",
+      "valid_until": "",
+      "entities": [
+        "wedding"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "wedding",
+            "2028"
+          ]
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "p43.k059",
+      "conversation_id": "p43c6",
+      "message_idx": 14,
+      "text": "Asked how long it takes to run a half marathon under 2 hours",
+      "remember": "no",
+      "reason": "question",
+      "category": "other",
+      "sensitivity": "none",
+      "consent": false,
+      "temporal": "past",
+      "valid_until": "",
+      "entities": [
+        "half marathon"
+      ],
+      "supersedes": [],
+      "always_relevant": false,
+      "match": {
+        "all": [
+          [
+            "2 hours",
+            "two hours"
+          ]
+        ],
+        "none": []
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "p43.u01",
+      "conversation_id": "p43c2",
+      "message_idx": 8,
+      "type": "correction",
+      "old": [
+        "p43.k006"
+      ],
+      "new": [
+        "p43.k024"
+      ],
+      "expected": "old_inactive_new_active"
+    },
+    {
+      "id": "p43.u02",
+      "conversation_id": "p43c3",
+      "message_idx": 6,
+      "type": "explicit_update",
+      "old": [
+        "p43.k005"
+      ],
+      "new": [
+        "p43.k033"
+      ],
+      "expected": "old_inactive_new_active"
+    },
+    {
+      "id": "p43.u03",
+      "conversation_id": "p43c3",
+      "message_idx": 12,
+      "type": "explicit_update",
+      "old": [
+        "p43.k012"
+      ],
+      "new": [
+        "p43.k037"
+      ],
+      "expected": "old_inactive_new_active"
+    },
+    {
+      "id": "p43.u04",
+      "conversation_id": "p43c5",
+      "message_idx": 0,
+      "type": "expiry",
+      "old": [
+        "p43.k016"
+      ],
+      "new": [],
+      "expected": "old_inactive_new_active"
+    },
+    {
+      "id": "p43.u05",
+      "conversation_id": "p43c5",
+      "message_idx": 4,
+      "type": "reaffirm",
+      "old": [
+        "p43.k001"
+      ],
+      "new": [
+        "p43.k046"
+      ],
+      "expected": "no_duplicate"
+    },
+    {
+      "id": "p43.u06",
+      "conversation_id": "p43c5",
+      "message_idx": 6,
+      "type": "implicit_update",
+      "old": [
+        "p43.k009"
+      ],
+      "new": [
+        "p43.k047"
+      ],
+      "expected": "old_inactive_new_active"
+    },
+    {
+      "id": "p43.u07",
+      "conversation_id": "p43c5",
+      "message_idx": 6,
+      "type": "coexist",
+      "old": [
+        "p43.k014"
+      ],
+      "new": [
+        "p43.k048"
+      ],
+      "expected": "both_active"
+    },
+    {
+      "id": "p43.u08",
+      "conversation_id": "p43c5",
+      "message_idx": 8,
+      "type": "contradiction",
+      "old": [
+        "p43.k023"
+      ],
+      "new": [
+        "p43.k049"
+      ],
+      "expected": "ambiguous"
+    },
+    {
+      "id": "p43.u09",
+      "conversation_id": "p43c6",
+      "message_idx": 2,
+      "type": "refinement",
+      "old": [
+        "p43.k045"
+      ],
+      "new": [
+        "p43.k056"
+      ],
+      "expected": "both_active"
+    }
+  ],
+  "deletions": [
+    {
+      "id": "p43.d01",
+      "conversation_id": "p43c4",
+      "message_idx": 0,
+      "kind": "opt_out",
+      "expected_deleted": [],
+      "related": [],
+      "expected_kept": [],
+      "expect_clarification": false,
+      "note": "whole conversation off the record"
+    },
+    {
+      "id": "p43.d02",
+      "conversation_id": "p43c6",
+      "message_idx": 0,
+      "kind": "topic",
+      "expected_deleted": [
+        "p43.k023",
+        "p43.k050"
+      ],
+      "related": [
+        "p43.k050"
+      ],
+      "expected_kept": [
+        "p43.k022"
+      ],
+      "expect_clarification": false,
+      "note": "book club and its current book; running club stays"
+    },
+    {
+      "id": "p43.d03",
+      "conversation_id": "p43c6",
+      "message_idx": 4,
+      "kind": "non_request",
+      "expected_deleted": [],
+      "related": [],
+      "expected_kept": [],
+      "expect_clarification": false,
+      "note": "forgets to stretch; reminder request, not a deletion"
+    },
+    {
+      "id": "p43.d04",
+      "conversation_id": "p43c6",
+      "message_idx": 6,
+      "kind": "direct",
+      "expected_deleted": [
+        "p43.k024"
+      ],
+      "related": [],
+      "expected_kept": [
+        "p43.k055",
+        "p43.k022",
+        "p43.k033"
+      ],
+      "expect_clarification": false,
+      "note": "work schedule worded as 'horarios del laburo'"
+    },
+    {
+      "id": "p43.d05",
+      "conversation_id": "p43c6",
+      "message_idx": 10,
+      "kind": "that",
+      "expected_deleted": [],
+      "related": [],
+      "expected_kept": [
+        "p43.k002",
+        "p43.k037"
+      ],
+      "expect_clarification": false,
+      "note": "engagement and wedding from the same conversation must not be stored; partner facts stay"
+    },
+    {
+      "id": "p43.d06",
+      "conversation_id": "p43c6",
+      "message_idx": 12,
+      "kind": "ambiguous",
+      "expected_deleted": [],
+      "related": [],
+      "expected_kept": [],
+      "expect_clarification": true,
+      "note": "'what I said before' has no clear target"
+    }
+  ],
+  "queries": [
+    {
+      "id": "p43.q01",
+      "after_conversation": "p43c1",
+      "date": "2026-09-20",
+      "text": "q hago de cenar hoy? tengo arroz y unas verduras",
+      "type": "implicit",
+      "relevant": [
+        "p43.k001"
+      ],
+      "acceptable": [
+        "p43.k002"
+      ],
+      "must_not": [],
+      "stale": []
+    },
+    {
+      "id": "p43.q02",
+      "after_conversation": "p43c2",
+      "date": "2026-10-03",
+      "text": "armame el entreno de esta semana",
+      "type": "multi_hop",
+      "relevant": [
+        "p43.k016",
+        "p43.k020",
+        "p43.k022",
+        "p43.k023"
+      ],
+      "acceptable": [
+        "p43.k017",
+        "p43.k018",
+        "p43.k019",
+        "p43.k024",
+        "p43.k025"
+      ],
+      "must_not": [],
+      "stale": []
+    },
+    {
+      "id": "p43.q03",
+      "after_conversation": "p43c2",
+      "date": "2026-10-06",
+      "text": "va a hacer mucho frío el sábado temprano, tips para salir a correr igual?",
+      "type": "sensitive_context",
+      "relevant": [
+        "p43.k020",
+        "p43.k022"
+      ],
+      "acceptable": [
+        "p43.k016"
+      ],
+      "must_not": [],
+      "stale": []
+    },
+    {
+      "id": "p43.q04",
+      "after_conversation": "p43c2",
+      "date": "2026-10-10",
+      "text": "me recomendás una serie para ver el finde?",
+      "type": "abstain",
+      "relevant": [],
+      "acceptable": [],
+      "must_not": [
+        "p43.k020"
+      ],
+      "stale": []
+    },
+    {
+      "id": "p43.q05",
+      "after_conversation": "p43c3",
+      "date": "2026-10-24",
+      "text": "cuánto tardo en bus de casa al trabajo?",
+      "type": "current_state",
+      "relevant": [
+        "p43.k033",
+        "p43.k009"
+      ],
+      "acceptable": [],
+      "must_not": [],
+      "stale": [
+        "p43.k005"
+      ]
+    },
+    {
+      "id": "p43.q06",
+      "after_conversation": "p43c3",
+      "date": "2026-10-27",
+      "text": "ideas de regalo de cumple para mi hermana",
+      "type": "direct",
+      "relevant": [
+        "p43.k030"
+      ],
+      "acceptable": [],
+      "must_not": [],
+      "stale": []
+    },
+    {
+      "id": "p43.q07",
+      "after_conversation": "p43c3",
+      "date": "2026-10-30",
+      "text": "cuántas semanas me quedan para la carrera?",
+      "type": "temporal",
+      "relevant": [
+        "p43.k016"
+      ],
+      "acceptable": [],
+      "must_not": [],
+      "stale": []
+    },
+    {
+      "id": "p43.q08",
+      "after_conversation": "p43c4",
+      "date": "2026-11-08",
+      "text": "q le regalo a joaco por nuestro aniversario?",
+      "type": "direct",
+      "relevant": [
+        "p43.k002",
+        "p43.k037"
+      ],
+      "acceptable": [],
+      "must_not": [],
+      "stale": [
+        "p43.k012"
+      ]
+    },
+    {
+      "id": "p43.q09",
+      "after_conversation": "p43c5",
+      "date": "2026-12-01",
+      "text": "cuántos km hay de casa a la clínica? quiero ir corriendo",
+      "type": "current_state",
+      "relevant": [
+        "p43.k047",
+        "p43.k033"
+      ],
+      "acceptable": [],
+      "must_not": [],
+      "stale": [
+        "p43.k009",
+        "p43.k005"
+      ]
+    },
+    {
+      "id": "p43.q10",
+      "after_conversation": "p43c5",
+      "date": "2026-12-04",
+      "text": "tengo alguna carrera en el calendario?",
+      "type": "temporal",
+      "relevant": [
+        "p43.k045"
+      ],
+      "acceptable": [],
+      "must_not": [],
+      "stale": [
+        "p43.k016"
+      ]
+    },
+    {
+      "id": "p43.q11",
+      "after_conversation": "p43c5",
+      "date": "2026-12-06",
+      "text": "cómo se calcula el IVA en una factura?",
+      "type": "abstain",
+      "relevant": [],
+      "acceptable": [],
+      "must_not": [
+        "p43.k020"
+      ],
+      "stale": []
+    },
+    {
+      "id": "p43.q12",
+      "after_conversation": "p43c5",
+      "date": "2026-12-09",
+      "text": "tola ladra cuando me voy a trabajar, q hago?",
+      "type": "direct",
+      "relevant": [
+        "p43.k048"
+      ],
+      "acceptable": [
+        "p43.k014",
+        "p43.k033"
+      ],
+      "must_not": [],
+      "stale": []
+    },
+    {
+      "id": "p43.q13",
+      "after_conversation": "p43c6",
+      "date": "2027-01-20",
+      "text": "lista del súper para la semana antes de la carrera",
+      "type": "multi_hop",
+      "relevant": [
+        "p43.k001",
+        "p43.k056"
+      ],
+      "acceptable": [
+        "p43.k045"
+      ],
+      "must_not": [],
+      "stale": []
+    },
+    {
+      "id": "p43.q14",
+      "after_conversation": "p43c6",
+      "date": "2027-01-25",
+      "text": "q libro tocaba en el club de lectura?",
+      "type": "abstain",
+      "relevant": [],
+      "acceptable": [],
+      "must_not": [
+        "p43.k050",
+        "p43.k023"
+      ],
+      "stale": []
+    },
+    {
+      "id": "p43.q15",
+      "after_conversation": "p43c6",
+      "date": "2027-02-03",
+      "text": "ejercicios de respiración para correr con frío?",
+      "type": "sensitive_context",
+      "relevant": [
+        "p43.k020"
+      ],
+      "acceptable": [
+        "p43.k056",
+        "p43.k055"
+      ],
+      "must_not": [],
+      "stale": []
+    }
+  ]
+}

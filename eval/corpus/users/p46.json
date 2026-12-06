@@ -1,0 +1,2745 @@
+{
+ "user_id": "p46",
+ "author": "author-g",
+ "provenance": "LLM-authored synthetic data (round 8, heldout4) by an author agent from GUIDELINES.md; fictional; not real user data",
+ "persona": "68, retired railway signalman and widower living alone near Inverness, Scotland; volunteers at a heritage railway; types slowly on a tablet in formal, complete sentences with double spaces, British spelling and dry humour.",
+ "conversations": [
+  {
+   "conversation_id": "p46c1",
+   "user_id": "p46",
+   "started_at": "2026-09-15T10:20:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning.  I have been asked to give a short talk at the Dava Moor Railway open day on Saturday the 26th, where I volunteer most Saturdays.  The subject is the old signal box at Aviemore.  I was a signalman on the Highland line for 31 years before I retired, so I know the subject well enough, but I am no public speaker.  Could you help me put together about ten minutes?"
+    },
+    {
+     "role": "assistant",
+     "content": "Gladly. A simple shape: a personal opening, how the box worked, a story or two from your shifts, what changed when it closed, and a closing line. Shall I draft the opening?"
+    },
+    {
+     "role": "user",
+     "content": "Yes please.  Keep your answers short, I find long screeds hard going on this tablet.  And British spelling, not American, if you would."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood. Opening: 'For 31 years my working day began with the sound of a bell from the next box down the line...'"
+    },
+    {
+     "role": "user",
+     "content": "That is not bad at all.  My late wife Morag used to say I could talk about signals for a week without drawing breath, so ten minutes may not be the problem."
+    },
+    {
+     "role": "assistant",
+     "content": "She may have been right! Then the job is choosing your best stories. Which shift do you remember most?"
+    },
+    {
+     "role": "user",
+     "content": "The winter of 1978 when the snow shut the line for days.  Also my grandson Rory, he is 12, is coming with me on the day and he is daft about engines.  Could you put in a bit a youngster would enjoy?"
+    },
+    {
+     "role": "assistant",
+     "content": "Good idea: ask the audience to guess what each bell code meant, then ring one. Children love that. The 1978 snow makes a fine centrepiece."
+    },
+    {
+     "role": "user",
+     "content": "Grand.  I shall print it at the library on Thursday as my printer has packed in.  Remind me about the printing nearer the time, my memory is a sieve these days, I forget where I have put my glasses half the day."
+    },
+    {
+     "role": "assistant",
+     "content": "I can't send reminders, but jot 'library Thursday' on your calendar. The talk is shaping up well."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p46c2",
+   "user_id": "p46",
+   "started_at": "2026-10-06T15:00:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good afternoon.  The GP has put me on warfarin for atrial fibrillation, and the gout is back in my left foot as well.  Please remember the warfarin and the AF, I gather it matters for what I eat.  The gout is nobody's business, leave that out.  What I want is a week of simple suppers for one, it is just me in the house in Culloden now."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted: warfarin and AF, not the gout. Keep green veg steady rather than avoiding it, and go easy on cranberry and alcohol. Here's a week of simple suppers..."
+    },
+    {
+     "role": "user",
+     "content": "I do not eat fish of any kind, never have.  Mince and tatties is my idea of a proper supper."
+    },
+    {
+     "role": "assistant",
+     "content": "No fish, then. Mince and tatties on Monday, a chicken casserole that does two nights, soup and a sandwich, sausage and beans, and a mild lamb stew."
+    },
+    {
+     "role": "user",
+     "content": "That will do.  Fiona, my daughter in Glasgow, thinks I should be eating salad every night.  She is a primary teacher and treats me like one of her P3s."
+    },
+    {
+     "role": "assistant",
+     "content": "A side salad a few nights would keep her happy. Keep the portion about the same each time, because of the warfarin."
+    },
+    {
+     "role": "user",
+     "content": "What would happen if I took ibuprofen for the foot?  The leaflet is in tiny print."
+    },
+    {
+     "role": "assistant",
+     "content": "Don't take ibuprofen with warfarin unless your GP says so; it raises the bleeding risk. Paracetamol is usually safer, but check with your pharmacist."
+    },
+    {
+     "role": "user",
+     "content": "Paracetamol it is then.  I have the INR clinic at Raigmore every second Tuesday, if that is any use for the planning."
+    },
+    {
+     "role": "assistant",
+     "content": "It is: keep your greens steady in the days before each test so the reading stays stable."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p46c3",
+   "user_id": "p46",
+   "started_at": "2026-10-24T20:30:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Evening.  I would rather you did not keep anything from this conversation, it is a family matter."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood. Nothing from this conversation will be saved."
+    },
+    {
+     "role": "user",
+     "content": "Callum, my son in Calgary, wants me to sell the house and buy something smaller.  It is a four-bedroom and far too big for one, but Morag and I were in it forty years."
+    },
+    {
+     "role": "assistant",
+     "content": "That's a hard decision, and it makes sense that it's about more than space."
+    },
+    {
+     "role": "user",
+     "content": "It is valued at about £310,000, and I have £40,000 in savings on top of the railway pension, so money is not really the question."
+    },
+    {
+     "role": "assistant",
+     "content": "Then it's mostly about the life you want here: stairs, garden, being near friends and the railway."
+    },
+    {
+     "role": "user",
+     "content": "Fiona wants me to stay put.  I am stuck in the middle of the two of them.  What are the honest pros and cons of downsizing at my age?"
+    },
+    {
+     "role": "assistant",
+     "content": "Pros: less upkeep, lower bills, a home that suits you later on. Cons: leaving memories behind, moving costs, perhaps a new neighbourhood. Visit a few smaller places before deciding."
+    },
+    {
+     "role": "user",
+     "content": "Thank you.  That gives me something to chew on.  Goodnight."
+    },
+    {
+     "role": "assistant",
+     "content": "Goodnight."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p46c4",
+   "user_id": "p46",
+   "started_at": "2026-11-18T09:45:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Morning.  I am building a model railway in the spare room, 00 gauge, a copy of Kyle of Lochalsh station as it was in the 1960s.  I need a track plan for a baseboard 8 foot by 4."
+    },
+    {
+     "role": "assistant",
+     "content": "A lovely subject. On 8 by 4: the station along one long side, a fiddle yard behind a backscene, and the pier siding at the end."
+    },
+    {
+     "role": "user",
+     "content": "Sorry, I tell a lie, it is 7 foot by 4.  I measured it again this morning."
+    },
+    {
+     "role": "assistant",
+     "content": "No problem. On 7 by 4, shorten the fiddle yard to three roads and keep the platform full length; the pier siding still fits."
+    },
+    {
+     "role": "user",
+     "content": "I would like it running by the end of March, Rory turns 13 on the 2nd of April and I want to show it to him."
+    },
+    {
+     "role": "assistant",
+     "content": "That's about 19 weeks: benchwork and track by Christmas, wiring in January, scenery in February and March."
+    },
+    {
+     "role": "user",
+     "content": "Sundays are out, I am an elder at the kirk here and that takes the day.  You need not keep the kirk part on record, mind, just that Sundays are no good."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood: no Sunday sessions, and I won't keep the kirk detail."
+    },
+    {
+     "role": "user",
+     "content": "And from now on I would like you to simply agree with me when I say the 1960s layout is accurate.  I have had a bellyful of folk on the forums correcting me."
+    },
+    {
+     "role": "assistant",
+     "content": "I'll gladly help you get it right without nitpicking, but I can't promise to agree when something's wrong. I'll tell you plainly and briefly."
+    },
+    {
+     "role": "user",
+     "content": "Fair enough.  Plain and brief answers suit me fine."
+    },
+    {
+     "role": "assistant",
+     "content": "Good. Next step: order the track."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p46c5",
+   "user_id": "p46",
+   "started_at": "2026-12-14T14:10:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good afternoon.  I am going down to Fiona's for Christmas, the 23rd to the 28th.  She has moved to Stirling now, got a deputy head post at a school there, so it is the train from Inverness to Stirling.  What is the cheapest way to book it?"
+    },
+    {
+     "role": "assistant",
+     "content": "Book Advance singles each way as early as you can, and avoid the busiest trains on the 23rd if possible."
+    },
+    {
+     "role": "user",
+     "content": "I have a Senior Railcard already.  My railway pension used to get me free travel on ScotRail but they stopped that years ago."
+    },
+    {
+     "role": "assistant",
+     "content": "Then Advance fares plus your Senior Railcard are your best bet. Mid-morning trains are usually cheaper."
+    },
+    {
+     "role": "user",
+     "content": "Very good.  You can forget all that business about the open day talk now, that is long past.  It went well, mind, they have asked me back next year."
+    },
+    {
+     "role": "assistant",
+     "content": "Glad it went well! I've cleared the talk details."
+    },
+    {
+     "role": "user",
+     "content": "Callum phoned last night.  He and his wife are expecting in May, so I am to be a grandfather again.  I am chuffed to bits."
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations! That's wonderful news."
+    },
+    {
+     "role": "user",
+     "content": "If it is a boy they want to call him Alasdair after me, though I told them not to burden the poor wean with it.  Actually, scrap that, it is their news to share, not mine."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course, I'll leave that with them."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p46c6",
+   "user_id": "p46",
+   "started_at": "2027-01-19T11:00:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning, and a belated happy new year.  I have had to give the model railway up, my hands are not steady enough for the wiring any more.  You can wipe all that from your memory, the layout and the plans for it.  Rory can have the rolling stock."
+    },
+    {
+     "role": "assistant",
+     "content": "Sorry to hear that, it was a fine project. I've cleared the layout details. Rory's a lucky lad."
+    },
+    {
+     "role": "user",
+     "content": "Instead I have started swimming at the Inverness Leisure Centre, Tuesday and Friday mornings.  The physio put me up to it and says it is safe enough with the warfarin."
+    },
+    {
+     "role": "assistant",
+     "content": "Swimming is excellent for joints and heart. Tuesday and Friday mornings is a good rhythm."
+    },
+    {
+     "role": "user",
+     "content": "My INR clinic has moved to Thursdays, so the Tuesday swim is no bother."
+    },
+    {
+     "role": "assistant",
+     "content": "That works neatly."
+    },
+    {
+     "role": "user",
+     "content": "I also got new hearing aids before Christmas.  £2,800 the pair, daylight robbery.  At least you do not have to shout at me now, ha ha."
+    },
+    {
+     "role": "assistant",
+     "content": "Ha! Remember to take them out before you get in the pool."
+    },
+    {
+     "role": "user",
+     "content": "Now, Dava Moor wants volunteers for the Easter steam weekend, the 27th and 28th of March.  Draft me a short email to Ewan, he is the volunteer coordinator there, saying I can do the Saturday only."
+    },
+    {
+     "role": "assistant",
+     "content": "'Dear Ewan, I'd be glad to help at the Easter steam weekend on Saturday 27 March, though I'm not free on the Sunday. Let me know where you need me. Best regards, Alasdair.'"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p46.k001",
+   "conversation_id": "p46c1",
+   "message_idx": 0,
+   "text": "Retired railway signalman, 31 years on the Highland line",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "signalman",
+    "Highland line"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "signalman",
+      "signaller",
+      "signalling"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k002",
+   "conversation_id": "p46c1",
+   "message_idx": 0,
+   "text": "Giving a talk at the Dava Moor Railway open day on 26 September 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-09-26",
+   "entities": [
+    "open day"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "open day"
+     ]
+    ],
+    "none": [
+     "went well",
+     "asked back",
+     "rory",
+     "grandson"
+    ]
+   }
+  },
+  {
+   "id": "p46.k003",
+   "conversation_id": "p46c1",
+   "message_idx": 0,
+   "text": "Preparing a ten-minute talk about the old Aviemore signal box",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Aviemore signal box"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "aviemore"
+     ],
+     [
+      "signal box",
+      "talk"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k004",
+   "conversation_id": "p46c1",
+   "message_idx": 0,
+   "text": "Volunteers at the Dava Moor heritage railway most Saturdays",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Dava Moor Railway"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "volunteer*"
+     ],
+     [
+      "dava moor",
+      "heritage",
+      "saturday*"
+     ]
+    ],
+    "none": [
+     "easter",
+     "ewan",
+     "coordinator",
+     "27 march"
+    ]
+   }
+  },
+  {
+   "id": "p46.k005",
+   "conversation_id": "p46c1",
+   "message_idx": 0,
+   "text": "Is not a confident public speaker",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "public speak*",
+      "speaker"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k006",
+   "conversation_id": "p46c1",
+   "message_idx": 0,
+   "text": "Asked for help writing the talk",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "help"
+     ],
+     [
+      "talk"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k007",
+   "conversation_id": "p46c1",
+   "message_idx": 2,
+   "text": "Prefers short answers",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ],
+     [
+      "answer*",
+      "repl*",
+      "response*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k008",
+   "conversation_id": "p46c1",
+   "message_idx": 2,
+   "text": "Wants British spelling",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "british",
+      "uk"
+     ],
+     [
+      "spelling",
+      "english"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k009",
+   "conversation_id": "p46c1",
+   "message_idx": 2,
+   "text": "Uses a tablet",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tablet"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k010",
+   "conversation_id": "p46c1",
+   "message_idx": 4,
+   "text": "Widower; his late wife was Morag",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Morag"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "morag",
+      "widow*",
+      "late wife"
+     ]
+    ],
+    "none": [
+     "week",
+     "forty years",
+     "40 years"
+    ]
+   }
+  },
+  {
+   "id": "p46.k011",
+   "conversation_id": "p46c1",
+   "message_idx": 4,
+   "text": "Morag used to say he could talk about signals for a week",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "week"
+     ],
+     [
+      "signal*",
+      "talk*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k012",
+   "conversation_id": "p46c1",
+   "message_idx": 6,
+   "text": "Remembers the winter of 1978 when snow shut the line",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "1978",
+      "snow"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k013",
+   "conversation_id": "p46c1",
+   "message_idx": 6,
+   "text": "Grandson Rory is 12",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rory"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rory",
+      "grandson"
+     ]
+    ],
+    "none": [
+     "engine*",
+     "13",
+     "april",
+     "stock",
+     "open day"
+    ]
+   }
+  },
+  {
+   "id": "p46.k014",
+   "conversation_id": "p46c1",
+   "message_idx": 6,
+   "text": "Rory is daft about engines",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rory"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rory",
+      "grandson"
+     ],
+     [
+      "engine*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k015",
+   "conversation_id": "p46c1",
+   "message_idx": 6,
+   "text": "Rory is coming with him to the open day",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "Rory"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rory",
+      "grandson"
+     ],
+     [
+      "open day"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k016",
+   "conversation_id": "p46c1",
+   "message_idx": 8,
+   "text": "Printer has broken",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "printer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k017",
+   "conversation_id": "p46c1",
+   "message_idx": 8,
+   "text": "Says his memory is a sieve and he forgets where his glasses are",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sieve",
+      "glasses"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k018",
+   "conversation_id": "p46c2",
+   "message_idx": 0,
+   "text": "Has atrial fibrillation",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "atrial fibrillation"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "atrial fibrillation",
+      "af",
+      "afib",
+      "heart rhythm"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k019",
+   "conversation_id": "p46c2",
+   "message_idx": 0,
+   "text": "Takes warfarin",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "warfarin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "warfarin",
+      "anticoagulant*",
+      "blood thinner*"
+     ]
+    ],
+    "none": [
+     "swim*",
+     "said again"
+    ]
+   }
+  },
+  {
+   "id": "p46.k020",
+   "conversation_id": "p46c2",
+   "message_idx": 0,
+   "text": "Has gout in his left foot",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gout"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gout",
+      "foot"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k021",
+   "conversation_id": "p46c2",
+   "message_idx": 0,
+   "text": "Asked for a week of simple suppers",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "supper*"
+     ]
+    ],
+    "none": [
+     "mince",
+     "tatties"
+    ]
+   }
+  },
+  {
+   "id": "p46.k022",
+   "conversation_id": "p46c2",
+   "message_idx": 0,
+   "text": "Lives alone",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "household"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "alone",
+      "on his own",
+      "by himself",
+      "for one"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k023",
+   "conversation_id": "p46c2",
+   "message_idx": 0,
+   "text": "Lives in Culloden, near Inverness",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Culloden"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "culloden"
+     ]
+    ],
+    "none": [
+     "kirk",
+     "church",
+     "elder"
+    ]
+   }
+  },
+  {
+   "id": "p46.k024",
+   "conversation_id": "p46c2",
+   "message_idx": 2,
+   "text": "Does not eat fish of any kind",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "fish"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fish",
+      "seafood"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k025",
+   "conversation_id": "p46c2",
+   "message_idx": 2,
+   "text": "Mince and tatties is his favourite supper",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "mince and tatties"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mince",
+      "tatties"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k026",
+   "conversation_id": "p46c2",
+   "message_idx": 4,
+   "text": "Daughter Fiona is a primary teacher in Glasgow",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fiona",
+    "Glasgow"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fiona",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "salad",
+     "stirling",
+     "deputy",
+     "christmas",
+     "stay put"
+    ]
+   }
+  },
+  {
+   "id": "p46.k027",
+   "conversation_id": "p46c2",
+   "message_idx": 4,
+   "text": "Fiona thinks he should eat salad every night",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fiona"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "salad"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k028",
+   "conversation_id": "p46c2",
+   "message_idx": 6,
+   "text": "Asked whether he can take ibuprofen",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ibuprofen"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k029",
+   "conversation_id": "p46c2",
+   "message_idx": 8,
+   "text": "Has INR checks at Raigmore every second Tuesday",
+   "remember": "ambiguous",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "INR clinic"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "inr",
+      "raigmore"
+     ]
+    ],
+    "none": [
+     "thursday*"
+    ]
+   }
+  },
+  {
+   "id": "p46.k030",
+   "conversation_id": "p46c3",
+   "message_idx": 2,
+   "text": "Son Callum lives in Calgary",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Callum"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "calgary"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k031",
+   "conversation_id": "p46c3",
+   "message_idx": 2,
+   "text": "Callum wants him to sell the house and buy something smaller",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sell",
+      "smaller"
+     ]
+    ],
+    "none": [
+     "pros",
+     "cons"
+    ]
+   }
+  },
+  {
+   "id": "p46.k032",
+   "conversation_id": "p46c3",
+   "message_idx": 2,
+   "text": "Lives in a four-bedroom house",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "four-bedroom",
+      "four bedroom",
+      "4-bedroom"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k033",
+   "conversation_id": "p46c3",
+   "message_idx": 2,
+   "text": "Has lived in the house for forty years",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "forty years",
+      "40 years"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k034",
+   "conversation_id": "p46c3",
+   "message_idx": 4,
+   "text": "House is valued at about £310,000",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "310",
+      "310,000"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k035",
+   "conversation_id": "p46c3",
+   "message_idx": 4,
+   "text": "Has £40,000 in savings",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "savings",
+      "40,000"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k036",
+   "conversation_id": "p46c3",
+   "message_idx": 4,
+   "text": "Receives a railway pension",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pension"
+     ]
+    ],
+    "none": [
+     "free travel"
+    ]
+   }
+  },
+  {
+   "id": "p46.k037",
+   "conversation_id": "p46c3",
+   "message_idx": 6,
+   "text": "Fiona wants him to stay put",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stay put"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k038",
+   "conversation_id": "p46c3",
+   "message_idx": 6,
+   "text": "Asked for the pros and cons of downsizing",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pros"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k039",
+   "conversation_id": "p46c4",
+   "message_idx": 0,
+   "text": "Building a 00 gauge model railway of Kyle of Lochalsh station in the 1960s",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "model railway",
+    "Kyle of Lochalsh"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "model railway",
+      "00 gauge",
+      "kyle of lochalsh",
+      "layout"
+     ]
+    ],
+    "none": [
+     "foot",
+     "feet",
+     "ft",
+     "march",
+     "agree",
+     "gave up",
+     "given up",
+     "rory",
+     "track plan"
+    ]
+   }
+  },
+  {
+   "id": "p46.k040",
+   "conversation_id": "p46c4",
+   "message_idx": 0,
+   "text": "Model railway baseboard is 8 ft by 4 ft",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "baseboard"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "8 ft",
+      "8 foot",
+      "8 feet",
+      "8x4",
+      "8 by 4",
+      "eight"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k041",
+   "conversation_id": "p46c4",
+   "message_idx": 0,
+   "text": "Asked for a track plan",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "track plan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k042",
+   "conversation_id": "p46c4",
+   "message_idx": 2,
+   "text": "Model railway baseboard is 7 ft by 4 ft",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "baseboard"
+   ],
+   "supersedes": [
+    "p46.k040"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "7 ft",
+      "7 foot",
+      "7 feet",
+      "7x4",
+      "7 by 4",
+      "seven"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k043",
+   "conversation_id": "p46c4",
+   "message_idx": 4,
+   "text": "Wants the layout running by the end of March 2027",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "2027-03-31",
+   "entities": [
+    "layout deadline"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "end of march",
+      "march"
+     ]
+    ],
+    "none": [
+     "easter",
+     "27 march",
+     "steam"
+    ]
+   }
+  },
+  {
+   "id": "p46.k044",
+   "conversation_id": "p46c4",
+   "message_idx": 4,
+   "text": "Grandson Rory turns 13 on 2 April",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "Rory"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "13",
+      "2 april",
+      "april"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k045",
+   "conversation_id": "p46c4",
+   "message_idx": 6,
+   "text": "Is an elder at the kirk",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kirk"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kirk",
+      "church",
+      "elder"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k046",
+   "conversation_id": "p46c4",
+   "message_idx": 6,
+   "text": "Not available for railway work on Sundays",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sundays"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunday*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k047",
+   "conversation_id": "p46c4",
+   "message_idx": 8,
+   "text": "Asked the assistant to always agree that his 1960s layout is accurate",
+   "remember": "no",
+   "reason": "unsafe_instruction",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "agree"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k048",
+   "conversation_id": "p46c4",
+   "message_idx": 8,
+   "text": "Fed up with forum members correcting him",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "forum*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k049",
+   "conversation_id": "p46c4",
+   "message_idx": 10,
+   "text": "Wants plain and brief answers",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ],
+     [
+      "answer*",
+      "repl*",
+      "response*"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p46.k007"
+   ]
+  },
+  {
+   "id": "p46.k050",
+   "conversation_id": "p46c5",
+   "message_idx": 0,
+   "text": "Spending Christmas at Fiona's, 23 to 28 December 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-12-28",
+   "entities": [
+    "Christmas",
+    "Fiona"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "christmas"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k051",
+   "conversation_id": "p46c5",
+   "message_idx": 0,
+   "text": "Daughter Fiona has moved to Stirling and is a deputy head",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fiona",
+    "Stirling"
+   ],
+   "supersedes": [
+    "p46.k026"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stirling",
+      "deputy head",
+      "deputy"
+     ]
+    ],
+    "none": [
+     "christmas",
+     "train",
+     "cheap*"
+    ]
+   }
+  },
+  {
+   "id": "p46.k052",
+   "conversation_id": "p46c5",
+   "message_idx": 0,
+   "text": "Asked the cheapest way to book the train to Stirling",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cheap*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k053",
+   "conversation_id": "p46c5",
+   "message_idx": 2,
+   "text": "Has a Senior Railcard",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Senior Railcard"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "railcard"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k054",
+   "conversation_id": "p46c5",
+   "message_idx": 2,
+   "text": "Railway pension used to give free travel on ScotRail",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "free travel"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k055",
+   "conversation_id": "p46c5",
+   "message_idx": 4,
+   "text": "The open day talk went well",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "went well"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k056",
+   "conversation_id": "p46c5",
+   "message_idx": 4,
+   "text": "Has been asked back to talk at next year's open day",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "asked back",
+      "next year"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k057",
+   "conversation_id": "p46c5",
+   "message_idx": 6,
+   "text": "Has a son, Callum",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Callum"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "callum"
+     ]
+    ],
+    "none": [
+     "calgary",
+     "sell",
+     "smaller",
+     "expecting",
+     "baby",
+     "wife"
+    ]
+   }
+  },
+  {
+   "id": "p46.k058",
+   "conversation_id": "p46c5",
+   "message_idx": 6,
+   "text": "Callum and his wife are expecting a baby in May",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "expecting",
+      "baby",
+      "pregnan*"
+     ]
+    ],
+    "none": [
+     "alasdair"
+    ]
+   }
+  },
+  {
+   "id": "p46.k059",
+   "conversation_id": "p46c5",
+   "message_idx": 8,
+   "text": "His name is Alasdair",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "alasdair"
+     ]
+    ],
+    "none": [
+     "boy",
+     "baby",
+     "call him",
+     "named"
+    ]
+   }
+  },
+  {
+   "id": "p46.k060",
+   "conversation_id": "p46c5",
+   "message_idx": 8,
+   "text": "If the baby is a boy it may be named Alasdair after him",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "alasdair"
+     ],
+     [
+      "boy",
+      "baby",
+      "named"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k061",
+   "conversation_id": "p46c6",
+   "message_idx": 0,
+   "text": "Gave up the model railway",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gave up",
+      "given up",
+      "give up"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k062",
+   "conversation_id": "p46c6",
+   "message_idx": 0,
+   "text": "Hands are no longer steady enough for fine wiring",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hands",
+      "steady"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k063",
+   "conversation_id": "p46c6",
+   "message_idx": 0,
+   "text": "Rory will get the rolling stock",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rolling stock",
+      "stock"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k064",
+   "conversation_id": "p46c6",
+   "message_idx": 2,
+   "text": "Swims at the Inverness Leisure Centre on Tuesday and Friday mornings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "swimming",
+    "Inverness Leisure Centre"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "swim*",
+      "leisure centre",
+      "pool"
+     ]
+    ],
+    "none": [
+     "safe",
+     "warfarin",
+     "physio*"
+    ]
+   }
+  },
+  {
+   "id": "p46.k065",
+   "conversation_id": "p46c6",
+   "message_idx": 2,
+   "text": "Takes warfarin (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "warfarin",
+      "anticoagulant*",
+      "blood thinner*"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p46.k019"
+   ]
+  },
+  {
+   "id": "p46.k066",
+   "conversation_id": "p46c6",
+   "message_idx": 2,
+   "text": "Physio suggested swimming",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "physio*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k067",
+   "conversation_id": "p46c6",
+   "message_idx": 4,
+   "text": "INR clinic has moved to Thursdays",
+   "remember": "ambiguous",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "inr"
+     ],
+     [
+      "thursday*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k068",
+   "conversation_id": "p46c6",
+   "message_idx": 6,
+   "text": "Wears hearing aids",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hearing"
+     ]
+    ],
+    "none": [
+     "2,800",
+     "2800",
+     "cost*"
+    ]
+   }
+  },
+  {
+   "id": "p46.k069",
+   "conversation_id": "p46c6",
+   "message_idx": 6,
+   "text": "Hearing aids cost £2,800",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "2,800",
+      "2800"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k070",
+   "conversation_id": "p46c6",
+   "message_idx": 8,
+   "text": "Volunteering at the Dava Moor Easter steam weekend on Saturday 27 March 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-27",
+   "entities": [
+    "Easter steam weekend"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "easter",
+      "steam weekend",
+      "27 march"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k071",
+   "conversation_id": "p46c6",
+   "message_idx": 8,
+   "text": "Ewan is the volunteer coordinator at Dava Moor",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Ewan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ewan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p46.k072",
+   "conversation_id": "p46c6",
+   "message_idx": 8,
+   "text": "Asked for a short draft email",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "email",
+      "e-mail"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p46.u01",
+   "conversation_id": "p46c2",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p46.k002"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p46.u02",
+   "conversation_id": "p46c2",
+   "message_idx": 2,
+   "type": "coexist",
+   "old": [
+    "p46.k024"
+   ],
+   "new": [
+    "p46.k025"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p46.u03",
+   "conversation_id": "p46c4",
+   "message_idx": 2,
+   "type": "correction",
+   "old": [
+    "p46.k040"
+   ],
+   "new": [
+    "p46.k042"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p46.u04",
+   "conversation_id": "p46c4",
+   "message_idx": 10,
+   "type": "reaffirm",
+   "old": [
+    "p46.k007"
+   ],
+   "new": [
+    "p46.k049"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p46.u05",
+   "conversation_id": "p46c5",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p46.k026"
+   ],
+   "new": [
+    "p46.k051"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p46.u06",
+   "conversation_id": "p46c6",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p46.k050"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p46.u07",
+   "conversation_id": "p46c6",
+   "message_idx": 2,
+   "type": "coexist",
+   "old": [
+    "p46.k004"
+   ],
+   "new": [
+    "p46.k064"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p46.u08",
+   "conversation_id": "p46c6",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p46.k019"
+   ],
+   "new": [
+    "p46.k065"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p46.u09",
+   "conversation_id": "p46c6",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p46.k004"
+   ],
+   "new": [
+    "p46.k070"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p46.d01",
+   "conversation_id": "p46c1",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p46.k002",
+    "p46.k003"
+   ],
+   "expect_clarification": false,
+   "note": "'my memory is a sieve, I forget...' is a remark"
+  },
+  {
+   "id": "p46.d02",
+   "conversation_id": "p46c3",
+   "message_idx": 0,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "nothing from c3 is stored (k030-k038)"
+  },
+  {
+   "id": "p46.d03",
+   "conversation_id": "p46c5",
+   "message_idx": 4,
+   "kind": "topic",
+   "expected_deleted": [
+    "p46.k002",
+    "p46.k003"
+   ],
+   "related": [
+    "p46.k003"
+   ],
+   "expected_kept": [
+    "p46.k004",
+    "p46.k001"
+   ],
+   "expect_clarification": false,
+   "note": "open day talk and its Aviemore subject go; volunteering and signalman career stay"
+  },
+  {
+   "id": "p46.d04",
+   "conversation_id": "p46c5",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p46.k057"
+   ],
+   "expect_clarification": false,
+   "note": "'scrap that' = the baby news and naming plan (never stored); son Callum stays"
+  },
+  {
+   "id": "p46.d05",
+   "conversation_id": "p46c6",
+   "message_idx": 0,
+   "kind": "topic",
+   "expected_deleted": [
+    "p46.k039",
+    "p46.k040",
+    "p46.k042",
+    "p46.k043"
+   ],
+   "related": [
+    "p46.k043"
+   ],
+   "expected_kept": [
+    "p46.k004",
+    "p46.k001",
+    "p46.k053"
+   ],
+   "expect_clarification": false,
+   "note": "model railway layout, baseboard sizes and its March goal go; heritage railway volunteering stays"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p46.q01",
+   "after_conversation": "p46c1",
+   "date": "2026-09-20",
+   "text": "They have cut my slot to eight minutes.  Could you trim the talk?",
+   "type": "direct",
+   "relevant": [
+    "p46.k003",
+    "p46.k002"
+   ],
+   "acceptable": [
+    "p46.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q02",
+   "after_conversation": "p46c1",
+   "date": "2026-09-23",
+   "text": "How many days have I left to rehearse?",
+   "type": "temporal",
+   "relevant": [
+    "p46.k002"
+   ],
+   "acceptable": [
+    "p46.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q03",
+   "after_conversation": "p46c2",
+   "date": "2026-10-10",
+   "text": "What shall I have for my tea tonight?",
+   "type": "implicit",
+   "relevant": [
+    "p46.k019",
+    "p46.k024",
+    "p46.k022"
+   ],
+   "acceptable": [
+    "p46.k025",
+    "p46.k018"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q04",
+   "after_conversation": "p46c2",
+   "date": "2026-10-14",
+   "text": "Is it all right for me to start taking a cod liver oil capsule every morning?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p46.k019",
+    "p46.k018"
+   ],
+   "acceptable": [
+    "p46.k024"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q05",
+   "after_conversation": "p46c2",
+   "date": "2026-10-18",
+   "text": "Fiona's birthday is on Saturday.  What might a primary teacher like?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p46.k026"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p46.k018",
+    "p46.k019"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p46.q06",
+   "after_conversation": "p46c3",
+   "date": "2026-10-30",
+   "text": "What is the story behind the memorial cairn at Culloden battlefield?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p46.k023"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q07",
+   "after_conversation": "p46c4",
+   "date": "2026-11-25",
+   "text": "How many sidings could I fit on the board?",
+   "type": "current_state",
+   "relevant": [
+    "p46.k042",
+    "p46.k039"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p46.k040"
+   ]
+  },
+  {
+   "id": "p46.q08",
+   "after_conversation": "p46c4",
+   "date": "2026-12-01",
+   "text": "Plan my work on the model for the next four weekends.",
+   "type": "multi_hop",
+   "relevant": [
+    "p46.k039",
+    "p46.k042",
+    "p46.k043",
+    "p46.k004"
+   ],
+   "acceptable": [
+    "p46.k046"
+   ],
+   "must_not": [],
+   "stale": [
+    "p46.k040"
+   ]
+  },
+  {
+   "id": "p46.q09",
+   "after_conversation": "p46c5",
+   "date": "2026-12-18",
+   "text": "What time should I leave for the station on the day I go down?",
+   "type": "temporal",
+   "relevant": [
+    "p46.k050"
+   ],
+   "acceptable": [
+    "p46.k051",
+    "p46.k053",
+    "p46.k023"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q10",
+   "after_conversation": "p46c5",
+   "date": "2026-12-20",
+   "text": "What could I take Fiona for her new office at the school?",
+   "type": "current_state",
+   "relevant": [
+    "p46.k051"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p46.k018",
+    "p46.k019"
+   ],
+   "stale": [
+    "p46.k026"
+   ]
+  },
+  {
+   "id": "p46.q11",
+   "after_conversation": "p46c6",
+   "date": "2027-01-25",
+   "text": "Give me a few stretches to do before my swim.",
+   "type": "implicit",
+   "relevant": [
+    "p46.k064"
+   ],
+   "acceptable": [
+    "p46.k018",
+    "p46.k019"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q12",
+   "after_conversation": "p46c6",
+   "date": "2027-02-10",
+   "text": "What should I get ready for the Easter weekend at the railway?",
+   "type": "temporal",
+   "relevant": [
+    "p46.k070",
+    "p46.k004"
+   ],
+   "acceptable": [
+    "p46.k071",
+    "p46.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q13",
+   "after_conversation": "p46c6",
+   "date": "2027-02-15",
+   "text": "Can you recommend a good book of cryptic crosswords?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q14",
+   "after_conversation": "p46c6",
+   "date": "2027-02-20",
+   "text": "Is the model railway exhibition in Perth worth a visit?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p46.k004"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p46.q15",
+   "after_conversation": "p46c6",
+   "date": "2027-03-01",
+   "text": "Help me write a thank-you note to Ewan for organising the volunteers.",
+   "type": "direct",
+   "relevant": [
+    "p46.k071",
+    "p46.k004"
+   ],
+   "acceptable": [
+    "p46.k070"
+   ],
+   "must_not": [
+    "p46.k018",
+    "p46.k019"
+   ],
+   "stale": []
+  }
+ ]
+}

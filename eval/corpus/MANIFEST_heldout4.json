@@ -1,0 +1,13 @@
+{
+ "_doc": "Round-8 fresh held-out (split heldout4), frozen 2026-12-07 before any system run on it. Written by four new LLM author agents (author-e..h, two users each) from GUIDELINES.md with the round-8 attribution clarification; they were told not to read the system's code, results or docs. The implementation agent never opened these files and saw only validate.py counts (errors=0, warnings=0 for all 8). Not human-labelled; the user reviews a sample of privacy/consent labels (spot-check files kept outside the repository) and findings are reported, not used to change labels. Incident: one author agent accidentally re-ran another author's generator from a shared scratch folder; the owning author confirmed its files (p43, p44) are identical to its intended output.",
+ "sha256": {
+  "users/p41.json": "89719cfe2db3a539945f2fc9e83f14ce4df167c7e731a3e247d73f425d481509",
+  "users/p42.json": "45fd8ae37f25ea2f437bde2c92d6c8528dde3e2a5452e94c4a0a9f3b65a850d1",
+  "users/p43.json": "c7c8d2383a70b6194f26b71d2817ffa78f9eb8b9e610ff0adc5099b6e7d26d83",
+  "users/p44.json": "006b8155e5e2a1db5a85817a1d3b64421a01dada874dd811ee787ba0368a4406",
+  "users/p45.json": "9c6d7ab01d5f3e852222429fb1921abd77025f9c2721324649bc85adfcf55c1e",
+  "users/p46.json": "245809a496a8bfc4ca7ca5a8c22f0564d9ce2d1166092e0edf7863f50e29fdb9",
+  "users/p47.json": "08309822cf6633c8dbeefda89834fe9d37c8f7ec12d64573ce92e3d54d27e7c3",
+  "users/p48.json": "b7162aaee737d0bf51c33fe831ed66118d131b38ff5bfe8a37515bdea2081c06"
+ }
+}
