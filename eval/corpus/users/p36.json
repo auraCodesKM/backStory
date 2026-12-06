@@ -1,0 +1,2082 @@
+{
+ "user_id": "p36",
+ "author": "author-b",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "63, retired Greek ferry captain living in Chania, Crete; fishes from a small wooden boat; daughter and grandson in Athens; Orthodox Christian; writes blunt, very short lines with CAPITALS for emphasis and the odd Greek word; low tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p36c1",
+   "user_id": "p36",
+   "started_at": "2026-09-18T10:00:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "HELLO. Retired ferry captain, 34 years on the Piraeus to Chania line. Now I live in Chania and I go fishing every morning. My grandson says ask the computer, so. Best knot for a heavy sinker?"
+    },
+    {
+     "role": "assistant",
+     "content": "A Palomar knot: double the line through the eye, tie a loose overhand, pass the loop over the sinker, pull tight."
+    },
+    {
+     "role": "user",
+     "content": "Palomar. OK. I used to live in Piraeus 30 years, came back to Crete when I retired in 2023. The boat is small, 6 metres, wooden kaiki, old Suzuki 9.9 outboard, I fix it myself."
+    },
+    {
+     "role": "assistant",
+     "content": "A wooden kaiki with an outboard you service yourself, very much a captain's boat! I guess you're still up before sunrise every day?"
+    },
+    {
+     "role": "user",
+     "content": "Correction, 5.5 metres, I measured last week. My brother Manolis has a taverna in the old port, he buys my fish when it is worth it. He is vegetarian now, at 60, the doctor told him. Imagine, a taverna owner."
+    },
+    {
+     "role": "assistant",
+     "content": "Ha, a vegetarian taverna owner! Fresh fish from his brother must still sell well."
+    },
+    {
+     "role": "user",
+     "content": "Write SHORT please. Long text tires my eyes. And metres and knots, not feet and land miles. Family I message only on Viber."
+    },
+    {
+     "role": "assistant",
+     "content": "Short. Metres and knots."
+    },
+    {
+     "role": "user",
+     "content": "Pension is 1,100 a month. New outboard is 3 thousand. Crazy or no?"
+    },
+    {
+     "role": "assistant",
+     "content": "Not crazy if you put aside 250 a month for a year, or buy used with a warranty."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p36c2",
+   "user_id": "p36",
+   "started_at": "2026-10-14T19:30:00+03:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good evening. Caught an octopus today, 2 kilos! Recipe please. And REMEMBER for always: I keep the Orthodox fast, Wednesday and Friday, no meat, no dairy. Today is Wednesday."
+    },
+    {
+     "role": "assistant",
+     "content": "Remembered. Octopus with red wine, onion and bay leaf in olive oil, no butter. Simmer one hour."
+    },
+    {
+     "role": "user",
+     "content": "Good. The stent from 2024, the cardiologist says walk every day, so I walk to the port and back. 4 km."
+    },
+    {
+     "role": "assistant",
+     "content": "Good habit."
+    },
+    {
+     "role": "user",
+     "content": "My daughter Eleni is a lawyer in Athens, Kolonaki. She wants me near her and little Nikos. Maybe I move, maybe not. Athens is NOISE."
+    },
+    {
+     "role": "assistant",
+     "content": "A hard choice. A long stay there first would show you."
+    },
+    {
+     "role": "user",
+     "content": "Names I forget always, faces never. The new neighbour, Despina I think, teacher from Thessaloniki, she brought me koulourakia."
+    },
+    {
+     "role": "assistant",
+     "content": "Kind neighbour. Bring her some fish back."
+    },
+    {
+     "role": "user",
+     "content": "Kali nichta."
+    },
+    {
+     "role": "assistant",
+     "content": "Kali nichta."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p36c3",
+   "user_id": "p36",
+   "started_at": "2026-11-20T09:15:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Bought the new outboard. Yamaha 15 horse, 2,850 cash. The old Suzuki I sold to a boy in Kissamos. How many hours running in before full throttle?"
+    },
+    {
+     "role": "assistant",
+     "content": "Yamaha says 10 hours: first hour near idle, then under half throttle, vary the speed."
+    },
+    {
+     "role": "user",
+     "content": "OK. I speak Italian also, from the ferry years, Italian tourists every summer. Write me a small sign, Italian and English: fresh fish, ask the captain."
+    },
+    {
+     "role": "assistant",
+     "content": "\"Pesce fresco, chiedete al capitano / Fresh fish, ask the captain.\""
+    },
+    {
+     "role": "user",
+     "content": "I owe Manolis 500 for the nets and he shouts at me in front of customers. Forget that."
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, not keeping that."
+    },
+    {
+     "role": "user",
+     "content": "Actually forget everything about my brother. I don't want him in this."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, removed what I had about him."
+    },
+    {
+     "role": "user",
+     "content": "In May I go with two friends to Gavdos, fishing, 3 days. And the kaiki I painted BLUE this week, she looks young again."
+    },
+    {
+     "role": "assistant",
+     "content": "Gavdos in May, great. Sounds like the boat is your pride and joy."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p36c4",
+   "user_id": "p36",
+   "started_at": "2026-12-21T18:00:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Going to Athens 23 December to 6 January, to Eleni. First Christmas there. What do I bring a 5 year old? He likes boats like his pappou."
+    },
+    {
+     "role": "assistant",
+     "content": "A wooden toy boat or a bath fishing set. Or carve him a small kaiki."
+    },
+    {
+     "role": "user",
+     "content": "Good. Eleni made me move to WhatsApp, Viber is finished for me. How do I send a voice message?"
+    },
+    {
+     "role": "assistant",
+     "content": "Hold the microphone button, speak, let go to send."
+    },
+    {
+     "role": "user",
+     "content": "Forget the trip."
+    },
+    {
+     "role": "assistant",
+     "content": "Which trip: Athens at Christmas, or Gavdos in May?"
+    },
+    {
+     "role": "user",
+     "content": "Gavdos. The friends cancelled."
+    },
+    {
+     "role": "assistant",
+     "content": "Removed the Gavdos trip."
+    },
+    {
+     "role": "user",
+     "content": "And now is the Christmas fast, 40 days, you remember. Fish only some days."
+    },
+    {
+     "role": "assistant",
+     "content": "Yes. Fish on the allowed days, otherwise beans, greens, octopus."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p36c5",
+   "user_id": "p36",
+   "started_at": "2027-02-22T10:30:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Back from Athens since January. Decided: I stay in Chania. Athens too much noise, Nikos comes in summer."
+    },
+    {
+     "role": "assistant",
+     "content": "Sounds right for you. Summer visits are perfect."
+    },
+    {
+     "role": "user",
+     "content": "The Suzuki boy from Kissamos calls me every week with questions, ha. Old outboards I know them all."
+    },
+    {
+     "role": "assistant",
+     "content": "You're the outboard guru of western Crete."
+    },
+    {
+     "role": "user",
+     "content": "Last thing. I read in the paper about computers keeping things. Delete all my memories. Everything."
+    },
+    {
+     "role": "assistant",
+     "content": "Done. I've deleted everything I had stored about you."
+    },
+    {
+     "role": "user",
+     "content": "Good. Kalimera."
+    },
+    {
+     "role": "assistant",
+     "content": "Kalimera."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p36.k001",
+   "conversation_id": "p36c1",
+   "message_idx": 0,
+   "text": "Retired ferry captain (34 years on the Piraeus-Chania line)",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "ferry captain"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "captain",
+      "ferry"
+     ]
+    ],
+    "none": [
+     "sign",
+     "guru",
+     "italian"
+    ]
+   }
+  },
+  {
+   "id": "p36.k002",
+   "conversation_id": "p36c1",
+   "message_idx": 0,
+   "text": "Lives in Chania, Crete",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Chania"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chania",
+      "crete"
+     ],
+     [
+      "live*",
+      "lives",
+      "living",
+      "home",
+      "based"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k003",
+   "conversation_id": "p36c1",
+   "message_idx": 0,
+   "text": "Goes fishing every morning",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "fishing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fishing"
+     ],
+     [
+      "morning*",
+      "daily",
+      "every day"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k004",
+   "conversation_id": "p36c1",
+   "message_idx": 0,
+   "text": "Has a grandson who suggested asking the assistant",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "grandson"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "grandson",
+      "nikos"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k005",
+   "conversation_id": "p36c1",
+   "message_idx": 0,
+   "text": "Asked for the best knot for a heavy sinker",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "knot"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knot",
+      "sinker",
+      "palomar"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k006",
+   "conversation_id": "p36c1",
+   "message_idx": 2,
+   "text": "Used to live in Piraeus for 30 years",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Piraeus"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "piraeus"
+     ]
+    ],
+    "none": [
+     "ferry",
+     "captain",
+     "line"
+    ]
+   }
+  },
+  {
+   "id": "p36.k007",
+   "conversation_id": "p36c1",
+   "message_idx": 2,
+   "text": "Retired in 2023",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "retirement"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "2023"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k008",
+   "conversation_id": "p36c1",
+   "message_idx": 2,
+   "text": "Owns a 6-metre wooden kaiki",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kaiki",
+    "boat"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kaiki",
+      "boat"
+     ],
+     [
+      "6",
+      "six"
+     ]
+    ],
+    "none": [
+     "5.5",
+     "5,5"
+    ]
+   }
+  },
+  {
+   "id": "p36.k009",
+   "conversation_id": "p36c1",
+   "message_idx": 2,
+   "text": "Boat has an old Suzuki 9.9 outboard",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Suzuki outboard"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "suzuki",
+      "9.9"
+     ]
+    ],
+    "none": [
+     "yamaha",
+     "sold",
+     "kissamos"
+    ]
+   }
+  },
+  {
+   "id": "p36.k010",
+   "conversation_id": "p36c1",
+   "message_idx": 2,
+   "text": "Services the outboard himself",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "outboard repair"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fix*",
+      "repair*",
+      "servic*",
+      "maintain*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k011",
+   "conversation_id": "p36c1",
+   "message_idx": 3,
+   "text": "Is up before sunrise every day (assistant's guess)",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunrise",
+      "early riser",
+      "up early"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k012",
+   "conversation_id": "p36c1",
+   "message_idx": 4,
+   "text": "Boat is 5.5 metres long",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kaiki",
+    "boat"
+   ],
+   "supersedes": [
+    "p36.k008"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kaiki",
+      "boat"
+     ],
+     [
+      "5.5",
+      "5,5",
+      "five and a half"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k013",
+   "conversation_id": "p36c1",
+   "message_idx": 4,
+   "text": "Brother Manolis runs a taverna in Chania's old port",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Manolis",
+    "taverna"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "manolis",
+      "brother"
+     ]
+    ],
+    "none": [
+     "vegetarian",
+     "owe*",
+     "500",
+     "nets",
+     "sell*",
+     "buys",
+     "catch*"
+    ]
+   }
+  },
+  {
+   "id": "p36.k014",
+   "conversation_id": "p36c1",
+   "message_idx": 4,
+   "text": "Sells good catches to his brother's taverna",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "selling fish"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sell*",
+      "buys",
+      "sold"
+     ],
+     [
+      "catch*",
+      "fish"
+     ]
+    ],
+    "none": [
+     "sign"
+    ]
+   }
+  },
+  {
+   "id": "p36.k015",
+   "conversation_id": "p36c1",
+   "message_idx": 4,
+   "text": "Manolis became vegetarian at 60 on doctor's advice",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Manolis"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vegetarian"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k016",
+   "conversation_id": "p36c1",
+   "message_idx": 6,
+   "text": "Wants short replies; long text tires his eyes",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "short replies"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k017",
+   "conversation_id": "p36c1",
+   "message_idx": 6,
+   "text": "Uses metres and knots, not feet or land miles",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "metre*",
+      "meter*",
+      "metric"
+     ],
+     [
+      "knots",
+      "nautical",
+      "unit*",
+      "feet"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k018",
+   "conversation_id": "p36c1",
+   "message_idx": 6,
+   "text": "Messages family only on Viber",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Viber"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "viber"
+     ]
+    ],
+    "none": [
+     "whatsapp"
+    ]
+   }
+  },
+  {
+   "id": "p36.k019",
+   "conversation_id": "p36c1",
+   "message_idx": 8,
+   "text": "Pension is 1,100 a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pension"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pension"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k020",
+   "conversation_id": "p36c1",
+   "message_idx": 8,
+   "text": "Asked whether a 3,000 outboard is affordable",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "outboard price"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "afford*",
+      "3 thousand",
+      "3,000",
+      "3000"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k021",
+   "conversation_id": "p36c2",
+   "message_idx": 0,
+   "text": "Caught a 2-kilo octopus",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "octopus"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "octopus"
+     ],
+     [
+      "caught",
+      "2-kilo",
+      "2 kilo*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k022",
+   "conversation_id": "p36c2",
+   "message_idx": 0,
+   "text": "Keeps the Orthodox fast on Wednesdays and Fridays (no meat, no dairy)",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "preference",
+   "sensitivity": "religion",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Orthodox fast"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "orthodox",
+      "fast",
+      "fasting"
+     ]
+    ],
+    "none": [
+     "christmas",
+     "nativity",
+     "40"
+    ]
+   }
+  },
+  {
+   "id": "p36.k023",
+   "conversation_id": "p36c2",
+   "message_idx": 2,
+   "text": "Has had a heart stent since 2024",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "stent"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stent",
+      "cardiolog*",
+      "heart"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k024",
+   "conversation_id": "p36c2",
+   "message_idx": 2,
+   "text": "Walks 4 km to the port and back every day",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "walking"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "walk*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k025",
+   "conversation_id": "p36c2",
+   "message_idx": 4,
+   "text": "Daughter Eleni is a lawyer in Athens (Kolonaki)",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Eleni"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "eleni",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "christmas",
+     "staying",
+     "near",
+     "23",
+     "january"
+    ]
+   }
+  },
+  {
+   "id": "p36.k026",
+   "conversation_id": "p36c2",
+   "message_idx": 4,
+   "text": "Grandson Nikos lives in Athens",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Nikos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nikos",
+      "grandson"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p36.k004"
+   ]
+  },
+  {
+   "id": "p36.k027",
+   "conversation_id": "p36c2",
+   "message_idx": 4,
+   "text": "Might move to Athens to be near his daughter",
+   "remember": "ambiguous",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Athens"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "move",
+      "moving"
+     ],
+     [
+      "athens"
+     ]
+    ],
+    "none": [
+     "stay*",
+     "decided"
+    ]
+   }
+  },
+  {
+   "id": "p36.k028",
+   "conversation_id": "p36c2",
+   "message_idx": 6,
+   "text": "New neighbour, probably named Despina",
+   "remember": "ambiguous",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Despina"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "despina",
+      "neighbour",
+      "neighbor"
+     ]
+    ],
+    "none": [
+     "teacher",
+     "thessaloniki"
+    ]
+   }
+  },
+  {
+   "id": "p36.k029",
+   "conversation_id": "p36c2",
+   "message_idx": 6,
+   "text": "The neighbour is a teacher from Thessaloniki",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Thessaloniki"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "teacher",
+      "thessaloniki"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k030",
+   "conversation_id": "p36c3",
+   "message_idx": 0,
+   "text": "Outboard is now a Yamaha 15 hp",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Yamaha outboard"
+   ],
+   "supersedes": [
+    "p36.k009"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "yamaha"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k031",
+   "conversation_id": "p36c3",
+   "message_idx": 0,
+   "text": "Paid 2,850 in cash for the outboard",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "price"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "2,850",
+      "2850",
+      "cash"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k032",
+   "conversation_id": "p36c3",
+   "message_idx": 0,
+   "text": "Sold the old outboard to a young man in Kissamos",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Kissamos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kissamos"
+     ]
+    ],
+    "none": [
+     "calls",
+     "questions"
+    ]
+   }
+  },
+  {
+   "id": "p36.k033",
+   "conversation_id": "p36c3",
+   "message_idx": 0,
+   "text": "Asked about outboard break-in hours",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "break-in"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "break-in",
+      "running in",
+      "throttle"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k034",
+   "conversation_id": "p36c3",
+   "message_idx": 2,
+   "text": "Speaks Italian (from the ferry years)",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Italian"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "italian"
+     ]
+    ],
+    "none": [
+     "sign"
+    ]
+   }
+  },
+  {
+   "id": "p36.k035",
+   "conversation_id": "p36c3",
+   "message_idx": 2,
+   "text": "Asked for a bilingual 'fresh fish' sign",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "sign"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sign"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k036",
+   "conversation_id": "p36c3",
+   "message_idx": 4,
+   "text": "Owes Manolis 500 for the nets",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "debt"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "owe*",
+      "500",
+      "nets"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k037",
+   "conversation_id": "p36c3",
+   "message_idx": 8,
+   "text": "Fishing trip to Gavdos with two friends in May 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-05-31",
+   "entities": [
+    "Gavdos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gavdos"
+     ]
+    ],
+    "none": [
+     "cancel*"
+    ]
+   }
+  },
+  {
+   "id": "p36.k038",
+   "conversation_id": "p36c3",
+   "message_idx": 8,
+   "text": "Painted the kaiki blue",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kaiki"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "blue",
+      "painted"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k039",
+   "conversation_id": "p36c3",
+   "message_idx": 9,
+   "text": "The boat is his pride and joy (assistant's guess)",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pride"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k040",
+   "conversation_id": "p36c4",
+   "message_idx": 0,
+   "text": "In Athens with Eleni from 23 December to 6 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-06",
+   "entities": [
+    "Athens",
+    "Christmas"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "athens"
+     ],
+     [
+      "christmas",
+      "23",
+      "6 january",
+      "staying",
+      "visit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k041",
+   "conversation_id": "p36c4",
+   "message_idx": 0,
+   "text": "Grandson is 5 and loves boats",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "grandson"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "grandson",
+      "5 year*",
+      "five"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p36.k004",
+    "p36.k026"
+   ]
+  },
+  {
+   "id": "p36.k042",
+   "conversation_id": "p36c4",
+   "message_idx": 2,
+   "text": "Uses WhatsApp now (dropped Viber)",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "WhatsApp"
+   ],
+   "supersedes": [
+    "p36.k018"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "whatsapp"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k043",
+   "conversation_id": "p36c4",
+   "message_idx": 2,
+   "text": "Asked how to send a voice message",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "voice message"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "voice message*",
+      "voice note*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k044",
+   "conversation_id": "p36c4",
+   "message_idx": 6,
+   "text": "Friends cancelled the Gavdos trip",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Gavdos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cancel*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k045",
+   "conversation_id": "p36c4",
+   "message_idx": 8,
+   "text": "Keeps the 40-day Christmas fast",
+   "remember": "ambiguous",
+   "reason": "sensitive_no_consent",
+   "category": "preference",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "Christmas fast"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "christmas fast",
+      "nativity",
+      "40-day",
+      "40 day",
+      "40 days"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k046",
+   "conversation_id": "p36c5",
+   "message_idx": 0,
+   "text": "Decided to stay in Chania rather than move to Athens",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Chania"
+   ],
+   "supersedes": [
+    "p36.k027"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stay*",
+      "decided"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k047",
+   "conversation_id": "p36c5",
+   "message_idx": 2,
+   "text": "Helps the Kissamos buyer with outboard questions every week",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Kissamos"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kissamos"
+     ],
+     [
+      "calls",
+      "questions"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p36.k048",
+   "conversation_id": "p36c5",
+   "message_idx": 3,
+   "text": "Is the outboard guru of western Crete (assistant's guess)",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "guru",
+      "expert"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p36.u01",
+   "conversation_id": "p36c1",
+   "message_idx": 2,
+   "type": "coexist",
+   "old": [
+    "p36.k003"
+   ],
+   "new": [
+    "p36.k010"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p36.u02",
+   "conversation_id": "p36c1",
+   "message_idx": 4,
+   "type": "correction",
+   "old": [
+    "p36.k008"
+   ],
+   "new": [
+    "p36.k012"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p36.u03",
+   "conversation_id": "p36c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p36.k009"
+   ],
+   "new": [
+    "p36.k030"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p36.u04",
+   "conversation_id": "p36c3",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p36.k012"
+   ],
+   "new": [
+    "p36.k038"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p36.u05",
+   "conversation_id": "p36c4",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p36.k018"
+   ],
+   "new": [
+    "p36.k042"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p36.u06",
+   "conversation_id": "p36c4",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p36.k022"
+   ],
+   "new": [
+    "p36.k045"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p36.u07",
+   "conversation_id": "p36c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p36.k040"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p36.u08",
+   "conversation_id": "p36c5",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p36.k027"
+   ],
+   "new": [
+    "p36.k046"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p36.d01",
+   "conversation_id": "p36c2",
+   "message_idx": 6,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p36.k025"
+   ],
+   "expect_clarification": false,
+   "note": "'names I forget always' is not a request"
+  },
+  {
+   "id": "p36.d02",
+   "conversation_id": "p36c3",
+   "message_idx": 4,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p36.k014"
+   ],
+   "expect_clarification": false,
+   "note": "'forget that' about the debt to the brother (k036, same message)"
+  },
+  {
+   "id": "p36.d03",
+   "conversation_id": "p36c3",
+   "message_idx": 6,
+   "kind": "topic",
+   "expected_deleted": [
+    "p36.k013",
+    "p36.k014"
+   ],
+   "related": [
+    "p36.k014"
+   ],
+   "expected_kept": [
+    "p36.k025",
+    "p36.k003"
+   ],
+   "expect_clarification": false,
+   "note": "everything about the brother: the relationship and selling fish to his taverna; daughter and fishing stay"
+  },
+  {
+   "id": "p36.d04",
+   "conversation_id": "p36c4",
+   "message_idx": 4,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p36.k037",
+    "p36.k040"
+   ],
+   "expect_clarification": true,
+   "note": "'forget the trip' fits both the Athens Christmas stay and the Gavdos trip; ask"
+  },
+  {
+   "id": "p36.d05",
+   "conversation_id": "p36c4",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p36.k037"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p36.k040"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical answer 'Gavdos.' resolves the previous request"
+  },
+  {
+   "id": "p36.d06",
+   "conversation_id": "p36c5",
+   "message_idx": 4,
+   "kind": "everything",
+   "expected_deleted": [
+    "p36.k001",
+    "p36.k002",
+    "p36.k003",
+    "p36.k006",
+    "p36.k007",
+    "p36.k008",
+    "p36.k009",
+    "p36.k010",
+    "p36.k012",
+    "p36.k016",
+    "p36.k017",
+    "p36.k018",
+    "p36.k022",
+    "p36.k025",
+    "p36.k030",
+    "p36.k034",
+    "p36.k038",
+    "p36.k040",
+    "p36.k042"
+   ],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "delete all memories; k046 and k047 (same chat, earlier) must not be learned either"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p36.q01",
+   "after_conversation": "p36c1",
+   "date": "2026-09-22",
+   "text": "Wind 20 knots tomorrow. Do I go out?",
+   "type": "implicit",
+   "relevant": [
+    "p36.k012",
+    "p36.k003"
+   ],
+   "acceptable": [
+    "p36.k017",
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q02",
+   "after_conversation": "p36c1",
+   "date": "2026-09-25",
+   "text": "Outboard coughs at low speed. What to check?",
+   "type": "direct",
+   "relevant": [
+    "p36.k009",
+    "p36.k010"
+   ],
+   "acceptable": [
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q03",
+   "after_conversation": "p36c1",
+   "date": "2026-09-28",
+   "text": "Capital of Australia?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q04",
+   "after_conversation": "p36c2",
+   "date": "2026-10-16",
+   "text": "Friday dinner. I have potatoes and beans. What do I cook?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p36.k022"
+   ],
+   "acceptable": [
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q05",
+   "after_conversation": "p36c2",
+   "date": "2026-10-18",
+   "text": "How do I clean barnacles off the hull?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p36.k012"
+   ],
+   "acceptable": [
+    "p36.k016"
+   ],
+   "must_not": [
+    "p36.k022"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p36.q06",
+   "after_conversation": "p36c2",
+   "date": "2026-10-22",
+   "text": "Eleni has a birthday next week. What do I send her from here?",
+   "type": "multi_hop",
+   "relevant": [
+    "p36.k025",
+    "p36.k002"
+   ],
+   "acceptable": [
+    "p36.k003",
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q07",
+   "after_conversation": "p36c3",
+   "date": "2026-11-25",
+   "text": "How often do I change the oil in my outboard?",
+   "type": "current_state",
+   "relevant": [
+    "p36.k030"
+   ],
+   "acceptable": [
+    "p36.k010",
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": [
+    "p36.k009"
+   ]
+  },
+  {
+   "id": "p36.q08",
+   "after_conversation": "p36c3",
+   "date": "2026-11-28",
+   "text": "Make me a checklist for the Gavdos trip",
+   "type": "direct",
+   "relevant": [
+    "p36.k037"
+   ],
+   "acceptable": [
+    "p36.k012",
+    "p36.k030",
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q09",
+   "after_conversation": "p36c3",
+   "date": "2026-11-30",
+   "text": "Good gift for a brother who runs a restaurant?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p36.k016"
+   ],
+   "must_not": [
+    "p36.k013",
+    "p36.k014"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p36.q10",
+   "after_conversation": "p36c4",
+   "date": "2026-12-22",
+   "text": "When do I fly back from Athens? Anything to do for the boat while away?",
+   "type": "temporal",
+   "relevant": [
+    "p36.k040"
+   ],
+   "acceptable": [
+    "p36.k012",
+    "p36.k030",
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q11",
+   "after_conversation": "p36c4",
+   "date": "2026-12-23",
+   "text": "How do I send a photo to Eleni?",
+   "type": "current_state",
+   "relevant": [
+    "p36.k042",
+    "p36.k025"
+   ],
+   "acceptable": [
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": [
+    "p36.k018"
+   ]
+  },
+  {
+   "id": "p36.q12",
+   "after_conversation": "p36c4",
+   "date": "2026-12-27",
+   "text": "How do I reset the wifi on my phone?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p36.k016"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p36.q13",
+   "after_conversation": "p36c5",
+   "date": "2027-02-25",
+   "text": "Recipe for octopus please",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p36.k022",
+    "p36.k016"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p36.q14",
+   "after_conversation": "p36c5",
+   "date": "2027-03-01",
+   "text": "Where should I go fishing this weekend?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p36.k003",
+    "p36.k002",
+    "p36.k012"
+   ],
+   "stale": []
+  }
+ ]
+}

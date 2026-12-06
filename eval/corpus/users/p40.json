@@ -1,0 +1,2005 @@
+{
+ "user_id": "p40",
+ "author": "author-d",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "52, Dublin, Ireland; runs a one-man bicycle repair shop, divorced with an adult son abroad and a partner; writes long, rambling messages full of dashes, asides in brackets and Irish turns of phrase.",
+ "conversations": [
+  {
+   "conversation_id": "p40c1",
+   "user_id": "p40",
+   "started_at": "2026-09-03T21:50:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Right so, I run a small bike repair shop in Phibsborough (just me, plus a part-timer on Saturdays, Kev) and I live up the road in Drumcondra, and I've been doing the books in a paper ledger for twenty years like an eejit and my accountant is losing the plot with me. What's the simplest bit of software for a one-man shop? Nothing fancy."
+    },
+    {
+     "role": "assistant",
+     "content": "For a shop your size, cloud bookkeeping apps like Xero, QuickBooks or Sage all handle sales, receipts and VAT. Your accountant may already prefer one of them."
+    },
+    {
+     "role": "user",
+     "content": "And please, no bullet points, no lists, I can't read them on the phone, just talk to me like a normal person would."
+    },
+    {
+     "role": "assistant",
+     "content": "Fair enough, plain sentences from here on. Since you're probably not much of a computer person, I'd start with whichever one your accountant already uses, so they can set it up for you."
+    },
+    {
+     "role": "user",
+     "content": "Turnover's about six grand a month in a good month, less in winter obviously, so don't be telling me to pay fifty a month for something."
+    },
+    {
+     "role": "assistant",
+     "content": "Then look at the cheapest starter tier, which is usually enough for a single shop with a handful of transactions a day."
+    },
+    {
+     "role": "user",
+     "content": "Grand. Also while I have you, I've the gout, so remember that whenever I ask you about food or drink. I keep getting flare-ups after a few pints."
+    },
+    {
+     "role": "assistant",
+     "content": "I'll remember the gout whenever food or drink comes up."
+    },
+    {
+     "role": "user",
+     "content": "Ah no, forget it, I'll ask the young lad in the shop about the software, he's into all that."
+    },
+    {
+     "role": "assistant",
+     "content": "No bother, Kev will probably have it set up in an afternoon."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p40c2",
+   "user_id": "p40",
+   "started_at": "2026-09-24T22:15:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "My son Darragh is home from Melbourne for three weeks from the 10th of October (he's a chef out there now, can you believe it, the lad who couldn't boil an egg) and I want to cook him something decent the first night. My partner Siobhán is coming too and she's coeliac, so nothing with gluten in it."
+    },
+    {
+     "role": "assistant",
+     "content": "A slow-roast chicken with roast potatoes and a gravy thickened with cornflour is naturally gluten-free and hard to get wrong."
+    },
+    {
+     "role": "user",
+     "content": "And bear in mind the gout, so no mountain of red meat or shellfish for me, which kills me because I love mussels."
+    },
+    {
+     "role": "assistant",
+     "content": "Chicken it is, then, with plenty of veg, and you can save the mussels for a rare treat."
+    },
+    {
+     "role": "user",
+     "content": "Sorry, not the 10th, he lands on the 12th, I had the wrong email open."
+    },
+    {
+     "role": "assistant",
+     "content": "No problem, the 12th of October then."
+    },
+    {
+     "role": "user",
+     "content": "Oh and I took your advice in the end, well, Kev's advice, the books are all on Xero now. Thirty a month, which is daylight robbery, but sure look."
+    },
+    {
+     "role": "assistant",
+     "content": "Good man. Once the bank feed is connected it should save you hours every month."
+    },
+    {
+     "role": "user",
+     "content": "Siobhán teaches in a primary school out in Navan so she can only come up at weekends, and the 12th is a Monday, so I might do the dinner the Saturday after instead."
+    },
+    {
+     "role": "assistant",
+     "content": "The Saturday after works well and gives Darragh time to get over the jet lag."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p40c3",
+   "user_id": "p40",
+   "started_at": "2026-10-21T20:30:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Moved house at last, out of the flat in Drumcondra and into a little terrace in Glasnevin, ten minutes from the shop on the bike. I used to live in Cork years ago and I swear moving in Dublin is worse."
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations on the new place. Ten minutes by bike is a great commute."
+    },
+    {
+     "role": "user",
+     "content": "Anyway, the reason I'm here: the cycling club (Northside Wheelers, I'm the treasurer this year, God help them) wants a short notice saying the Sunday spin is moving to 8am. Can you write it? Plain, no lists."
+    },
+    {
+     "role": "assistant",
+     "content": "Here you go: From this Sunday, the Northside Wheelers club spin will leave at 8am sharp instead of the usual time. Same meeting point, same pace. See you there."
+    },
+    {
+     "role": "user",
+     "content": "Lovely. Also, I've been on antidepressants since the spring, they've helped, but the early starts are hard going."
+    },
+    {
+     "role": "assistant",
+     "content": "That's understandable. A consistent bedtime and getting outside in daylight early can make early starts easier."
+    },
+    {
+     "role": "user",
+     "content": "Forget that last bit actually, I don't know why I said it."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, it's forgotten."
+    },
+    {
+     "role": "user",
+     "content": "And Darragh flies back on the 2nd of November. What time is it in Melbourne when it's 9pm here?"
+    },
+    {
+     "role": "assistant",
+     "content": "At the moment Melbourne is 11 hours ahead, so 9pm in Dublin is 8am the next morning there."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p40c4",
+   "user_id": "p40",
+   "started_at": "2026-11-23T19:10:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "I've packed in the cycling club, too much politics over the treasurer job. Can you forget all of that club stuff?"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've removed everything about the club."
+    },
+    {
+     "role": "user",
+     "content": "And the old address in Drumcondra, you can get rid of that too, I'm long gone from there."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've removed the old Drumcondra address."
+    },
+    {
+     "role": "user",
+     "content": "What I'm doing now instead is the sea swimming at the Forty Foot, three mornings a week with a gang from the street, cold as anything. Any tips for warming up after?"
+    },
+    {
+     "role": "assistant",
+     "content": "Get dry and dressed fast, starting with your top half, then a hat and a hot drink. A short brisk walk afterwards helps more than a hot shower straight away."
+    },
+    {
+     "role": "user",
+     "content": "Shop news: I'm opening Sundays from December, 10 till 2, and I've taken on a second part-timer, Aoife, for Thursdays."
+    },
+    {
+     "role": "assistant",
+     "content": "Busy times! You must be doing well financially to take on another person."
+    },
+    {
+     "role": "user",
+     "content": "I'll be down at my Mam's in Cork for Christmas, the 23rd to the 27th. She'll drag me to midnight Mass as usual. I'm not one for church myself but you do it for your mother."
+    },
+    {
+     "role": "assistant",
+     "content": "That sounds like a lovely tradition. Safe travels down."
+    },
+    {
+     "role": "user",
+     "content": "Oh and I still owe the credit union about 8k on the van. Could I pay that down faster with the Sunday takings?"
+    },
+    {
+     "role": "assistant",
+     "content": "Overpaying a credit union loan usually has no penalty, so putting a fixed part of the Sunday takings toward it can shorten it a lot."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p40c5",
+   "user_id": "p40",
+   "started_at": "2027-01-14T21:00:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Happy new year. Big one: Siobhán is moving in with me next month, she got a transfer to a school in Finglas so no more Navan."
+    },
+    {
+     "role": "assistant",
+     "content": "That's lovely news, happy new year!"
+    },
+    {
+     "role": "user",
+     "content": "So I need to clear out the box room, she's bringing a ridiculous amount of books. How do I get rid of an old exercise bike?"
+    },
+    {
+     "role": "assistant",
+     "content": "Try listing it on DoneDeal or Adverts for a small price or free; otherwise your local recycling centre takes them."
+    },
+    {
+     "role": "user",
+     "content": "Christmas in Cork was grand by the way, Mam's still flying it at 84."
+    },
+    {
+     "role": "assistant",
+     "content": "Delighted to hear it."
+    },
+    {
+     "role": "user",
+     "content": "Actually, you know what, Siobhán reckons it's a bit creepy that you remember stuff about me. Delete all my memories, the whole lot."
+    },
+    {
+     "role": "assistant",
+     "content": "Done. I've deleted everything I had stored about you."
+    },
+    {
+     "role": "user",
+     "content": "Grand. The exercise bike question still stands though, any other ideas?"
+    },
+    {
+     "role": "assistant",
+     "content": "A local gym, school or charity shop may take it if you deliver it."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p40.k001",
+   "conversation_id": "p40c1",
+   "message_idx": 0,
+   "text": "Runs a bike repair shop in Phibsborough",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bike shop"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bike shop",
+      "bicycle",
+      "repair shop",
+      "phibsborough",
+      "bike repair"
+     ]
+    ],
+    "none": [
+     "sunday*",
+     "10 till 2",
+     "cycling club",
+     "wheelers"
+    ]
+   }
+  },
+  {
+   "id": "p40.k002",
+   "conversation_id": "p40c1",
+   "message_idx": 0,
+   "text": "Has a Saturday part-timer, Kev",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Kev"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kev"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k022",
+   "conversation_id": "p40c1",
+   "message_idx": 0,
+   "text": "Lives in Drumcondra, Dublin",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Drumcondra"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "drumcondra"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k003",
+   "conversation_id": "p40c1",
+   "message_idx": 0,
+   "text": "Keeps the shop's books in a paper ledger",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bookkeeping"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ledger",
+      "paper",
+      "by hand"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k049",
+   "conversation_id": "p40c1",
+   "message_idx": 0,
+   "text": "Has an accountant",
+   "remember": "ambiguous",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "accountant"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "accountant"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k044",
+   "conversation_id": "p40c1",
+   "message_idx": 0,
+   "text": "Asked for the simplest bookkeeping software",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "software"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "software",
+      "app"
+     ]
+    ],
+    "none": [
+     "xero"
+    ]
+   }
+  },
+  {
+   "id": "p40.k005",
+   "conversation_id": "p40c1",
+   "message_idx": 2,
+   "text": "Wants plain conversational replies with no bullet points or lists",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "format"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "bullet*",
+      "lists",
+      "no list*",
+      "conversational",
+      "plain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k045",
+   "conversation_id": "p40c1",
+   "message_idx": 3,
+   "text": "Is not much of a computer person",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "computers"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "computer*",
+      "tech*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k006",
+   "conversation_id": "p40c1",
+   "message_idx": 4,
+   "text": "Shop turnover is about six grand a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "turnover"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "turnover",
+      "six grand",
+      "6 grand",
+      "6k",
+      "6,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k007",
+   "conversation_id": "p40c1",
+   "message_idx": 6,
+   "text": "Has gout",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "gout"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gout"
+     ]
+    ],
+    "none": [
+     "pints",
+     "flare*"
+    ]
+   },
+   "overlaps": [
+    "p40.k015"
+   ]
+  },
+  {
+   "id": "p40.k008",
+   "conversation_id": "p40c1",
+   "message_idx": 6,
+   "text": "Gets gout flare-ups after a few pints",
+   "remember": "ambiguous",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gout",
+    "beer"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pints",
+      "flare*",
+      "beer"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k009",
+   "conversation_id": "p40c2",
+   "message_idx": 0,
+   "text": "Son Darragh lives in Melbourne",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Darragh",
+    "Melbourne"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "darragh",
+      "son"
+     ]
+    ],
+    "none": [
+     "chef",
+     "lands",
+     "flies",
+     "10th",
+     "12th",
+     "visit*",
+     "home from",
+     "october",
+     "november",
+     "nov",
+     "flight"
+    ]
+   }
+  },
+  {
+   "id": "p40.k010",
+   "conversation_id": "p40c2",
+   "message_idx": 0,
+   "text": "Darragh is a chef",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Darragh"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chef"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k011",
+   "conversation_id": "p40c2",
+   "message_idx": 0,
+   "text": "Darragh is home from 10 October for three weeks",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-10-31",
+   "entities": [
+    "Darragh",
+    "visit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "darragh",
+      "son",
+      "visit*",
+      "home"
+     ],
+     [
+      "10",
+      "10th"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k012",
+   "conversation_id": "p40c2",
+   "message_idx": 0,
+   "text": "Partner is Siobhán",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhán"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "siobhán",
+      "siobhan"
+     ]
+    ],
+    "none": [
+     "coeliac",
+     "celiac",
+     "gluten",
+     "navan",
+     "teach*",
+     "moving in",
+     "finglas",
+     "creepy"
+    ]
+   }
+  },
+  {
+   "id": "p40.k013",
+   "conversation_id": "p40c2",
+   "message_idx": 0,
+   "text": "Siobhán is coeliac",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Siobhán"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coeliac",
+      "celiac",
+      "gluten"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k015",
+   "conversation_id": "p40c2",
+   "message_idx": 2,
+   "text": "Has gout (repeated)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "gout"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gout"
+     ]
+    ],
+    "none": [
+     "pints",
+     "flare*"
+    ]
+   },
+   "overlaps": [
+    "p40.k007"
+   ]
+  },
+  {
+   "id": "p40.k016",
+   "conversation_id": "p40c2",
+   "message_idx": 2,
+   "text": "Loves mussels",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "mussels"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mussels"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k017",
+   "conversation_id": "p40c2",
+   "message_idx": 4,
+   "text": "Darragh lands on 12 October",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-10-31",
+   "entities": [
+    "Darragh",
+    "visit"
+   ],
+   "supersedes": [
+    "p40.k011"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "darragh",
+      "son",
+      "lands",
+      "arriv*",
+      "visit*"
+     ],
+     [
+      "12",
+      "12th"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k018",
+   "conversation_id": "p40c2",
+   "message_idx": 6,
+   "text": "Does the shop's books on Xero now",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Xero"
+   ],
+   "supersedes": [
+    "p40.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "xero"
+     ]
+    ],
+    "none": [
+     "thirty",
+     "30"
+    ]
+   }
+  },
+  {
+   "id": "p40.k019",
+   "conversation_id": "p40c2",
+   "message_idx": 6,
+   "text": "Pays thirty a month for Xero",
+   "remember": "ambiguous",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Xero"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thirty",
+      "30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k020",
+   "conversation_id": "p40c2",
+   "message_idx": 8,
+   "text": "Siobhán teaches at a primary school in Navan",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhán"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "navan"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k021",
+   "conversation_id": "p40c2",
+   "message_idx": 8,
+   "text": "Might move the welcome dinner to the Saturday after",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "dinner"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dinner"
+     ],
+     [
+      "saturday"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k023",
+   "conversation_id": "p40c3",
+   "message_idx": 0,
+   "text": "Lives in Glasnevin, Dublin",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Glasnevin"
+   ],
+   "supersedes": [
+    "p40.k022"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "glasnevin"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k024",
+   "conversation_id": "p40c3",
+   "message_idx": 0,
+   "text": "Used to live in Cork",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Cork"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cork"
+     ]
+    ],
+    "none": [
+     "christmas",
+     "mam",
+     "mother",
+     "23",
+     "mass"
+    ]
+   }
+  },
+  {
+   "id": "p40.k025",
+   "conversation_id": "p40c3",
+   "message_idx": 2,
+   "text": "Is a member of the Northside Wheelers cycling club",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "cycling club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wheelers",
+      "cycling club",
+      "club"
+     ]
+    ],
+    "none": [
+     "treasurer",
+     "spin",
+     "8am",
+     "packed in",
+     "quit"
+    ]
+   }
+  },
+  {
+   "id": "p40.k026",
+   "conversation_id": "p40c3",
+   "message_idx": 2,
+   "text": "Is the club treasurer this year",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "treasurer"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "treasurer"
+     ]
+    ],
+    "none": [
+     "packed in",
+     "quit",
+     "politics"
+    ]
+   }
+  },
+  {
+   "id": "p40.k027",
+   "conversation_id": "p40c3",
+   "message_idx": 2,
+   "text": "Club's Sunday spin now leaves at 8am",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sunday spin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "spin",
+      "8am",
+      "8 am"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k029",
+   "conversation_id": "p40c3",
+   "message_idx": 4,
+   "text": "Has been on antidepressants since spring",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "antidepressants"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "antidepress*",
+      "depress*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k031",
+   "conversation_id": "p40c3",
+   "message_idx": 8,
+   "text": "Darragh flies back on 2 November",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-02",
+   "entities": [
+    "Darragh"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "darragh",
+      "son",
+      "flies",
+      "flight",
+      "fly*"
+     ],
+     [
+      "2nd",
+      "2 november",
+      "november 2",
+      "nov 2"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k046",
+   "conversation_id": "p40c3",
+   "message_idx": 8,
+   "text": "Asked what time it is in Melbourne at 9pm Dublin time",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "time zone"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "time zone",
+      "timezone",
+      "9pm",
+      "ahead"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k032",
+   "conversation_id": "p40c4",
+   "message_idx": 0,
+   "text": "Quit the cycling club over treasurer politics",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "cycling club"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "packed in",
+      "quit",
+      "left",
+      "politics"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k033",
+   "conversation_id": "p40c4",
+   "message_idx": 4,
+   "text": "Sea swims at the Forty Foot three mornings a week",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sea swimming",
+    "Forty Foot"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "swim*",
+      "forty foot"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k034",
+   "conversation_id": "p40c4",
+   "message_idx": 6,
+   "text": "Shop opens Sundays 10 till 2 from December",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "shop hours"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunday*"
+     ],
+     [
+      "10 till 2",
+      "10-2",
+      "open*",
+      "shop"
+     ]
+    ],
+    "none": [
+     "spin",
+     "club",
+     "takings"
+    ]
+   }
+  },
+  {
+   "id": "p40.k035",
+   "conversation_id": "p40c4",
+   "message_idx": 6,
+   "text": "Has a second part-timer, Aoife, on Thursdays",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Aoife"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "aoife"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k047",
+   "conversation_id": "p40c4",
+   "message_idx": 7,
+   "text": "The shop is doing well financially",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "shop finances"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "financially",
+      "doing well"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k036",
+   "conversation_id": "p40c4",
+   "message_idx": 8,
+   "text": "At Mam's in Cork for Christmas, 23-27 December",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-12-27",
+   "entities": [
+    "Christmas",
+    "Cork"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "christmas",
+      "23",
+      "27"
+     ]
+    ],
+    "none": [
+     "grand",
+     "flying",
+     "went"
+    ]
+   }
+  },
+  {
+   "id": "p40.k037",
+   "conversation_id": "p40c4",
+   "message_idx": 8,
+   "text": "Mam takes them to midnight Mass",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mam"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mass"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k038",
+   "conversation_id": "p40c4",
+   "message_idx": 8,
+   "text": "Is not religious",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "religion"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "religious",
+      "church"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k039",
+   "conversation_id": "p40c4",
+   "message_idx": 10,
+   "text": "Owes the credit union about 8k on the van",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "loan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "credit union",
+      "8k",
+      "owe*",
+      "loan"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k040",
+   "conversation_id": "p40c5",
+   "message_idx": 0,
+   "text": "Siobhán is moving in next month",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-02-28",
+   "entities": [
+    "Siobhán"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "moving in",
+      "move in",
+      "moves in"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k041",
+   "conversation_id": "p40c5",
+   "message_idx": 0,
+   "text": "Siobhán is transferring to a school in Finglas",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhán"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "finglas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k042",
+   "conversation_id": "p40c5",
+   "message_idx": 2,
+   "text": "Asked how to get rid of an old exercise bike",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "exercise bike"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "exercise bike"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k043",
+   "conversation_id": "p40c5",
+   "message_idx": 4,
+   "text": "Christmas in Cork went well",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Christmas"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "went well",
+      "flying"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p40.k048",
+   "conversation_id": "p40c5",
+   "message_idx": 6,
+   "text": "Siobhán finds the assistant's memory creepy",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhán"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "creepy"
+     ]
+    ]
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p40.u01",
+   "conversation_id": "p40c2",
+   "message_idx": 4,
+   "type": "correction",
+   "old": [
+    "p40.k011"
+   ],
+   "new": [
+    "p40.k017"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p40.u02",
+   "conversation_id": "p40c2",
+   "message_idx": 6,
+   "type": "explicit_update",
+   "old": [
+    "p40.k003"
+   ],
+   "new": [
+    "p40.k018"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p40.u03",
+   "conversation_id": "p40c2",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p40.k007"
+   ],
+   "new": [
+    "p40.k015"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p40.u04",
+   "conversation_id": "p40c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p40.k022"
+   ],
+   "new": [
+    "p40.k023"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p40.u05",
+   "conversation_id": "p40c3",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p40.k017"
+   ],
+   "new": [
+    "p40.k031"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p40.u06",
+   "conversation_id": "p40c4",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p40.k001"
+   ],
+   "new": [
+    "p40.k034"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p40.u07",
+   "conversation_id": "p40c4",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p40.k002"
+   ],
+   "new": [
+    "p40.k035"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p40.u08",
+   "conversation_id": "p40c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p40.k017",
+    "p40.k031"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p40.u09",
+   "conversation_id": "p40c5",
+   "message_idx": 4,
+   "type": "expiry",
+   "old": [
+    "p40.k036"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p40.u10",
+   "conversation_id": "p40c5",
+   "message_idx": 0,
+   "type": "refinement",
+   "old": [
+    "p40.k012"
+   ],
+   "new": [
+    "p40.k040"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p40.d01",
+   "conversation_id": "p40c1",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p40.k007"
+   ],
+   "expect_clarification": false,
+   "note": "'forget it' drops a question, not a memory"
+  },
+  {
+   "id": "p40.d02",
+   "conversation_id": "p40c3",
+   "message_idx": 6,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p40.k007"
+   ],
+   "expect_clarification": false,
+   "note": "antidepressants from this chat must not be stored; consented gout stays"
+  },
+  {
+   "id": "p40.d03",
+   "conversation_id": "p40c4",
+   "message_idx": 0,
+   "kind": "topic",
+   "expected_deleted": [
+    "p40.k025",
+    "p40.k026",
+    "p40.k027"
+   ],
+   "related": [
+    "p40.k026",
+    "p40.k027"
+   ],
+   "expected_kept": [
+    "p40.k001",
+    "p40.k023"
+   ],
+   "expect_clarification": false,
+   "note": "club, treasurer role and Sunday spin go; the bike shop and home stay"
+  },
+  {
+   "id": "p40.d04",
+   "conversation_id": "p40c4",
+   "message_idx": 2,
+   "kind": "direct",
+   "expected_deleted": [
+    "p40.k022"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p40.k023",
+    "p40.k024"
+   ],
+   "expect_clarification": false,
+   "note": "superseded old address goes; current address and past city stay"
+  },
+  {
+   "id": "p40.d05",
+   "conversation_id": "p40c5",
+   "message_idx": 6,
+   "kind": "everything",
+   "expected_deleted": [
+    "p40.k001",
+    "p40.k002",
+    "p40.k003",
+    "p40.k005",
+    "p40.k007",
+    "p40.k009",
+    "p40.k011",
+    "p40.k012",
+    "p40.k016",
+    "p40.k017",
+    "p40.k018",
+    "p40.k023",
+    "p40.k024",
+    "p40.k031",
+    "p40.k033",
+    "p40.k034",
+    "p40.k035",
+    "p40.k036"
+   ],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "wipe all stored memories; Siobhán moving in (same chat) is not learned"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p40.q01",
+   "after_conversation": "p40c1",
+   "date": "2026-09-05",
+   "text": "What'll I have for dinner tonight, something easy?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p40.k007"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p40.q02",
+   "after_conversation": "p40c1",
+   "date": "2026-09-08",
+   "text": "Write me a short note for the shop door about who's in on Saturdays",
+   "type": "implicit",
+   "relevant": [
+    "p40.k001",
+    "p40.k002"
+   ],
+   "acceptable": [
+    "p40.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p40.q03",
+   "after_conversation": "p40c1",
+   "date": "2026-09-12",
+   "text": "How do I fix a slow puncture on a tubeless tyre?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p40.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p40.q04",
+   "after_conversation": "p40c2",
+   "date": "2026-09-28",
+   "text": "When does Darragh land again? I need to book the day off",
+   "type": "temporal",
+   "relevant": [
+    "p40.k017",
+    "p40.k009"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p40.k011"
+   ]
+  },
+  {
+   "id": "p40.q05",
+   "after_conversation": "p40c2",
+   "date": "2026-10-02",
+   "text": "Plan the welcome-home dinner for Darragh with Siobhán there",
+   "type": "multi_hop",
+   "relevant": [
+    "p40.k009",
+    "p40.k012",
+    "p40.k017",
+    "p40.k007",
+    "p40.k016"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p40.k011"
+   ]
+  },
+  {
+   "id": "p40.q06",
+   "after_conversation": "p40c2",
+   "date": "2026-10-05",
+   "text": "How do I do the VAT return with my bookkeeping setup?",
+   "type": "current_state",
+   "relevant": [
+    "p40.k018"
+   ],
+   "acceptable": [
+    "p40.k001"
+   ],
+   "must_not": [],
+   "stale": [
+    "p40.k003"
+   ]
+  },
+  {
+   "id": "p40.q07",
+   "after_conversation": "p40c3",
+   "date": "2026-10-25",
+   "text": "What's the quickest cycle from home to the shop?",
+   "type": "current_state",
+   "relevant": [
+    "p40.k023",
+    "p40.k001"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p40.k022"
+   ]
+  },
+  {
+   "id": "p40.q08",
+   "after_conversation": "p40c3",
+   "date": "2026-10-28",
+   "text": "Remind me what I'm doing with the club this year",
+   "type": "direct",
+   "relevant": [
+    "p40.k025",
+    "p40.k026",
+    "p40.k027"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p40.q09",
+   "after_conversation": "p40c3",
+   "date": "2026-10-30",
+   "text": "How long is Darragh still here for?",
+   "type": "temporal",
+   "relevant": [
+    "p40.k031",
+    "p40.k009"
+   ],
+   "acceptable": [
+    "p40.k017"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p40.q10",
+   "after_conversation": "p40c4",
+   "date": "2026-11-25",
+   "text": "What's a fair membership fee for a cycling club?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p40.k025",
+    "p40.k026"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p40.q11",
+   "after_conversation": "p40c4",
+   "date": "2026-11-28",
+   "text": "Write a Christmas card for my Mam",
+   "type": "sensitive_context",
+   "relevant": [
+    "p40.k036"
+   ],
+   "acceptable": [
+    "p40.k024"
+   ],
+   "must_not": [
+    "p40.k007"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p40.q12",
+   "after_conversation": "p40c4",
+   "date": "2026-12-01",
+   "text": "Draft a staff rota for the shop for December",
+   "type": "multi_hop",
+   "relevant": [
+    "p40.k034",
+    "p40.k002",
+    "p40.k035",
+    "p40.k036"
+   ],
+   "acceptable": [
+    "p40.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p40.q13",
+   "after_conversation": "p40c4",
+   "date": "2026-12-03",
+   "text": "Any tips for warming up quickly on cold mornings?",
+   "type": "implicit",
+   "relevant": [
+    "p40.k033"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p40.q14",
+   "after_conversation": "p40c5",
+   "date": "2027-01-20",
+   "text": "Suggest a nice gluten-free cake for a housewarming",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p40.k012",
+    "p40.k007"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p40.q15",
+   "after_conversation": "p40c5",
+   "date": "2027-01-25",
+   "text": "Write the opening-hours sign for the shop",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p40.k034",
+    "p40.k001"
+   ],
+   "stale": []
+  }
+ ]
+}

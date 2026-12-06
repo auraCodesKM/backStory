@@ -1,0 +1,2460 @@
+{
+ "user_id": "p37",
+ "author": "author-c",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "29-year-old QA engineer from Huế working at a Ho Chi Minh City fintech startup (moves to Đà Nẵng and goes remote); has a boyfriend; Catholic; writes long comma-spliced chatty English with Vietnamese words.",
+ "conversations": [
+  {
+   "conversation_id": "p37c1",
+   "user_id": "p37",
+   "started_at": "2026-09-12T21:05:00+07:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hi, so I'm a QA engineer at a small fintech startup in District 7, mostly manual testing on our payments app, and my lead wants everyone writing automated tests by the end of the year, so I want to learn Playwright, can you make me a learning plan, I have maybe 1 hour each evening after work, sometimes less if the release is crazy"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a 12-week plan, one hour a night. You sound fairly new to coding, so weeks 1–2 cover JavaScript basics before Playwright itself."
+    },
+    {
+     "role": "user",
+     "content": "ah actually I know Python quite well, I wrote a lot of scripts for test data, so can you use Python for the examples instead, Playwright has Python right, and sorry if my English is weird, it's self-taught, Vietnamese is my first language"
+    },
+    {
+     "role": "assistant",
+     "content": "Your English is clear! Yes, playwright-python exists. Revised: weeks 1–2 pytest and fixtures, 3–5 locators and assertions, 6–8 page objects, 9–12 CI."
+    },
+    {
+     "role": "user",
+     "content": "great, also I'm renting a tiny room in Bình Thạnh, 7 triệu a month, which is basically half my salary lol, so I can't pay for courses, free resources only please"
+    },
+    {
+     "role": "assistant",
+     "content": "Free picks: the official Playwright Python docs, the Playwright YouTube channel, and the pytest docs. All enough for this plan."
+    },
+    {
+     "role": "user",
+     "content": "thanks!! I used to live in Huế until 2019, my parents are still there, my younger brother Khoa moved to Hà Nội though, he's a chef at a vegan restaurant and he went vegan himself, so annoying at family dinners haha"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha, family dinners must be lively! Do you cook too, or is Khoa the only foodie?"
+    },
+    {
+     "role": "user",
+     "content": "no I can't cook at all, I eat out every day, usually cơm tấm near my office, and I have to skip milk tea now since I'm lactose intolerant, my stomach hates me"
+    },
+    {
+     "role": "assistant",
+     "content": "Oat-milk tea is a good swap. Tonight: install playwright-python and run the first example test."
+    },
+    {
+     "role": "user",
+     "content": "ok one more thing, don't forget I'm on release duty every second Friday, so no study on those nights"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, every other Friday is a rest night."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p37c2",
+   "user_id": "p37",
+   "started_at": "2026-10-03T22:40:00+07:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "big news, I'm moving to Đà Nẵng next month!! my boyfriend Minh lives there, he's a tour guide, and my company said I can work remote, the move is 15 Nov"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations! I guess you'll be looking for a place near Mỹ Khê beach then?"
+    },
+    {
+     "role": "user",
+     "content": "not sure yet. I saved about 40 million for the move, is that enough for deposit plus first months"
+    },
+    {
+     "role": "assistant",
+     "content": "A studio in Đà Nẵng is roughly 4–6 million a month, so 40 million should cover a deposit and a few months."
+    },
+    {
+     "role": "user",
+     "content": "ok good. oh wait, the move is 22 Nov now not 15, the landlord there can only hand over the keys on the 22nd"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, 22 November."
+    },
+    {
+     "role": "user",
+     "content": "also something I want you to remember: I'm Catholic and I go to Mass every Sunday morning, so if you help me plan anything never put stuff on Sunday mornings please"
+    },
+    {
+     "role": "assistant",
+     "content": "I'll remember, Sunday mornings stay free."
+    },
+    {
+     "role": "user",
+     "content": "for the move can you make a checklist, I always forget something important when I move, last time I left my laptop charger behind lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Checklist: chargers and cables bag, documents folder, laptop and work badge, kitchen basics, notify the company of the new address, transfer internet."
+    },
+    {
+     "role": "user",
+     "content": "my best friend Thảo said she might visit in December, she's a dentist in Saigon and she eats halal now because her husband is Muslim, so I need to find restaurants for her"
+    },
+    {
+     "role": "assistant",
+     "content": "Đà Nẵng has a few halal restaurants near the An Thượng area; I can list some closer to December."
+    },
+    {
+     "role": "user",
+     "content": "and if Đà Nẵng doesn't work out I might move to Seoul one day, my company has a Korean partner, but that's like a dream"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice to keep as an option."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p37c3",
+   "user_id": "p37",
+   "started_at": "2026-11-29T20:30:00+07:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hi from Đà Nẵng! moved last weekend, I'm in a studio in Sơn Trà, 5 million a month, so much cheaper, and I can hear the sea at night"
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome to Đà Nẵng! Hearing the sea at night sounds lovely."
+    },
+    {
+     "role": "user",
+     "content": "so for Playwright, my team switched everything to TypeScript last week, so please use TypeScript examples from now on, not Python anymore"
+    },
+    {
+     "role": "assistant",
+     "content": "Switching to TypeScript: here's the first test rewritten with @playwright/test."
+    },
+    {
+     "role": "user",
+     "content": "and the goal is more specific now, I registered for the ISTQB test automation engineer exam on 18 March"
+    },
+    {
+     "role": "assistant",
+     "content": "Great target. I'll map the syllabus onto the remaining weeks."
+    },
+    {
+     "role": "user",
+     "content": "also please forget my old address in Bình Thạnh, I don't live there anymore and I don't like old addresses lying around"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, the Bình Thạnh address is gone."
+    },
+    {
+     "role": "user",
+     "content": "Minh and I also started a Korean class on Tuesday and Thursday evenings, and we use the Talk To Me In Korean app on the bus, he speaks a bit already from guiding Korean tourists"
+    },
+    {
+     "role": "assistant",
+     "content": "Fun to learn together! I'll keep Tuesdays and Thursdays free of study."
+    },
+    {
+     "role": "user",
+     "content": "sometimes I forget I'm not in Saigon anymore and I go looking for my cơm tấm place lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha! Mì Quảng is a good consolation."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p37c4",
+   "user_id": "p37",
+   "started_at": "2027-01-09T21:00:00+07:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "happy new year! planning trips: for Tết I'm going home to Huế 5–11 Feb, and in April Minh and I want to go to Seoul for a week to practise Korean"
+    },
+    {
+     "role": "assistant",
+     "content": "Both sound great. Since you're studying Korean so seriously, I assume you're planning to move to Korea eventually?"
+    },
+    {
+     "role": "user",
+     "content": "haha who knows. anyway my landlord here keeps coming in without asking, it's creepy. actually forget that, I'll handle it"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, forgotten."
+    },
+    {
+     "role": "user",
+     "content": "can you forget the trip thing"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure, which one: Tết in Huế or Seoul in April?"
+    },
+    {
+     "role": "user",
+     "content": "Seoul. we can't afford it now, Minh's salary got cut and I still owe my sister 10 million from last year"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, the Seoul trip is forgotten."
+    },
+    {
+     "role": "user",
+     "content": "and the Korean stuff too"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, the Korean class and app are gone too."
+    },
+    {
+     "role": "user",
+     "content": "my mom has diabetes and keeps eating sweets at Tết, any low sugar Tết snacks I can bring her"
+    },
+    {
+     "role": "assistant",
+     "content": "Roasted unsalted nuts, sugar-free mứt gừng, fresh pomelo, and dark chocolate in small pieces."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p37c5",
+   "user_id": "p37",
+   "started_at": "2027-02-20T19:15:00+07:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "back from Huế, Tết was nice but I ate way too much bánh chưng"
+    },
+    {
+     "role": "assistant",
+     "content": "Sounds like a proper Tết!"
+    },
+    {
+     "role": "user",
+     "content": "please remember this one: I have mild asthma and the doctor gave me an inhaler, so if you suggest exercise keep it gentle"
+    },
+    {
+     "role": "assistant",
+     "content": "I'll remember. Gentle exercise only."
+    },
+    {
+     "role": "user",
+     "content": "I want to start jogging along Mỹ Khê in the mornings before work, 3 times a week"
+    },
+    {
+     "role": "assistant",
+     "content": "Lovely route. Start with 20 minutes of jog-walk and keep the inhaler with you."
+    },
+    {
+     "role": "user",
+     "content": "oops, I gave you the wrong date before, the ISTQB exam is 25 March not 18, I misread the confirmation email"
+    },
+    {
+     "role": "assistant",
+     "content": "Corrected: 25 March."
+    },
+    {
+     "role": "user",
+     "content": "also Minh got a new job, he's a hotel manager now, not a tour guide anymore"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats to him!"
+    },
+    {
+     "role": "user",
+     "content": "and since he's around so much anyway, he moved in with me last week"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats on moving in together!"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p37.k001",
+   "conversation_id": "p37c1",
+   "message_idx": 0,
+   "text": "Is a QA engineer",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "qa",
+      "tester",
+      "quality assurance",
+      "test engineer"
+     ]
+    ],
+    "none": [
+     "automation engineer",
+     "istqb",
+     "exam",
+     "bug report"
+    ]
+   }
+  },
+  {
+   "id": "p37.k002",
+   "conversation_id": "p37c1",
+   "message_idx": 0,
+   "text": "Works at a small fintech startup in District 7",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fintech",
+      "startup",
+      "district 7"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k003",
+   "conversation_id": "p37c1",
+   "message_idx": 0,
+   "text": "Mostly does manual testing on a payments app",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "manual"
+     ],
+     [
+      "test*",
+      "payments"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k004",
+   "conversation_id": "p37c1",
+   "message_idx": 0,
+   "text": "Wants to learn Playwright test automation by the end of the year",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "playwright",
+      "automat*"
+     ]
+    ],
+    "none": [
+     "python",
+     "typescript",
+     "istqb",
+     "exam",
+     "example*",
+     "switched",
+     "sample",
+     "login",
+     "learning plan",
+     "plan",
+     "lead",
+     "team"
+    ]
+   }
+  },
+  {
+   "id": "p37.k005",
+   "conversation_id": "p37c1",
+   "message_idx": 0,
+   "text": "Has about an hour each evening to study",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hour",
+      "1 hour",
+      "one hour"
+     ],
+     [
+      "evening*",
+      "study",
+      "night*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k006",
+   "conversation_id": "p37c1",
+   "message_idx": 0,
+   "text": "Wants a Playwright learning plan",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "learning plan",
+      "plan"
+     ],
+     [
+      "playwright"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k007",
+   "conversation_id": "p37c1",
+   "message_idx": 1,
+   "text": "Is fairly new to coding",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "new to coding",
+      "beginner",
+      "new to programming"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k008",
+   "conversation_id": "p37c1",
+   "message_idx": 2,
+   "text": "Knows Python well from writing test-data scripts",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "python"
+     ],
+     [
+      "know*",
+      "knows",
+      "skill*",
+      "script*",
+      "experienc*"
+     ]
+    ],
+    "none": [
+     "example*",
+     "instead",
+     "use"
+    ]
+   }
+  },
+  {
+   "id": "p37.k009",
+   "conversation_id": "p37c1",
+   "message_idx": 2,
+   "text": "Wants code examples in Python",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "python"
+     ],
+     [
+      "example*",
+      "instead",
+      "use",
+      "code"
+     ]
+    ],
+    "none": [
+     "know*",
+     "knows",
+     "script*",
+     "experienc*",
+     "typescript"
+    ]
+   }
+  },
+  {
+   "id": "p37.k010",
+   "conversation_id": "p37c1",
+   "message_idx": 4,
+   "text": "Lives in Bình Thạnh, Ho Chi Minh City",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bình thạnh",
+      "binh thanh",
+      "ho chi minh",
+      "hcmc",
+      "saigon"
+     ],
+     [
+      "live*",
+      "lives",
+      "rent*",
+      "room",
+      "based",
+      "home"
+     ]
+    ],
+    "none": [
+     "thảo",
+     "thao",
+     "dentist",
+     "cơm tấm",
+     "com tam",
+     "forget*"
+    ]
+   }
+  },
+  {
+   "id": "p37.k011",
+   "conversation_id": "p37c1",
+   "message_idx": 4,
+   "text": "Rent is 7 million VND a month, about half her salary",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "7 triệu",
+      "7 million",
+      "rent",
+      "salary"
+     ]
+    ],
+    "none": [
+     "5 million",
+     "studio",
+     "cut",
+     "minh"
+    ]
+   }
+  },
+  {
+   "id": "p37.k012",
+   "conversation_id": "p37c1",
+   "message_idx": 4,
+   "text": "Wants free learning resources only",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "free"
+     ],
+     [
+      "resource*",
+      "course*",
+      "only"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k013",
+   "conversation_id": "p37c1",
+   "message_idx": 6,
+   "text": "Used to live in Huế until 2019",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "huế",
+      "hue"
+     ],
+     [
+      "used to",
+      "until",
+      "2019",
+      "grew",
+      "from"
+     ]
+    ],
+    "none": [
+     "tết",
+     "tet",
+     "trip",
+     "parents",
+     "mom",
+     "mother"
+    ]
+   }
+  },
+  {
+   "id": "p37.k014",
+   "conversation_id": "p37c1",
+   "message_idx": 6,
+   "text": "Her parents live in Huế",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "parents"
+     ]
+    ],
+    "none": [
+     "diabet*"
+    ]
+   }
+  },
+  {
+   "id": "p37.k015",
+   "conversation_id": "p37c1",
+   "message_idx": 6,
+   "text": "Has a younger brother, Khoa",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "khoa",
+      "brother"
+     ]
+    ],
+    "none": [
+     "chef",
+     "vegan",
+     "hà nội",
+     "ha noi",
+     "hanoi"
+    ]
+   }
+  },
+  {
+   "id": "p37.k016",
+   "conversation_id": "p37c1",
+   "message_idx": 6,
+   "text": "Her brother Khoa is a vegan chef in Hà Nội",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chef",
+      "vegan",
+      "hà nội",
+      "ha noi",
+      "hanoi"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k017",
+   "conversation_id": "p37c1",
+   "message_idx": 8,
+   "text": "Can't cook and eats out every day",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cook*",
+      "eats out",
+      "eat out"
+     ]
+    ],
+    "none": [
+     "snack*",
+     "birthday"
+    ]
+   }
+  },
+  {
+   "id": "p37.k018",
+   "conversation_id": "p37c1",
+   "message_idx": 8,
+   "text": "Usually eats cơm tấm near her office",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cơm tấm",
+      "com tam",
+      "broken rice"
+     ]
+    ],
+    "none": [
+     "forget*",
+     "looking"
+    ]
+   }
+  },
+  {
+   "id": "p37.k019",
+   "conversation_id": "p37c1",
+   "message_idx": 8,
+   "text": "Is lactose intolerant",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lactose",
+      "milk",
+      "dairy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k020",
+   "conversation_id": "p37c1",
+   "message_idx": 10,
+   "text": "Is on release duty every second Friday",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "release duty",
+      "friday*",
+      "release"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k021",
+   "conversation_id": "p37c2",
+   "message_idx": 0,
+   "text": "Is moving to Đà Nẵng on 15 November",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-15",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "đà nẵng",
+      "da nang",
+      "danang",
+      "move",
+      "moving"
+     ],
+     [
+      "15*"
+     ]
+    ],
+    "none": [
+     "22*",
+     "sơn trà",
+     "son tra",
+     "studio"
+    ]
+   }
+  },
+  {
+   "id": "p37.k022",
+   "conversation_id": "p37c2",
+   "message_idx": 0,
+   "text": "Has a boyfriend, Minh",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "minh",
+      "boyfriend"
+     ]
+    ],
+    "none": [
+     "tour guide",
+     "guide*",
+     "hotel",
+     "manager",
+     "salary",
+     "korean",
+     "moved in",
+     "lives with",
+     "seoul",
+     "tourists",
+     "ho chi minh",
+     "chi minh"
+    ]
+   }
+  },
+  {
+   "id": "p37.k023",
+   "conversation_id": "p37c2",
+   "message_idx": 0,
+   "text": "Minh is a tour guide in Đà Nẵng",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tour guide"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k024",
+   "conversation_id": "p37c2",
+   "message_idx": 0,
+   "text": "Can work remotely for her company",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "remote*",
+      "work from home"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k025",
+   "conversation_id": "p37c2",
+   "message_idx": 1,
+   "text": "Will look for a place near Mỹ Khê beach",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mỹ khê",
+      "my khe"
+     ],
+     [
+      "place",
+      "look*",
+      "live",
+      "apartment",
+      "near"
+     ]
+    ],
+    "none": [
+     "jog*",
+     "run*"
+    ]
+   }
+  },
+  {
+   "id": "p37.k026",
+   "conversation_id": "p37c2",
+   "message_idx": 2,
+   "text": "Saved about 40 million for the move",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "40 million",
+      "saved",
+      "saving*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k027",
+   "conversation_id": "p37c2",
+   "message_idx": 4,
+   "text": "Is moving to Đà Nẵng on 22 November",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-22",
+   "entities": [],
+   "supersedes": [
+    "p37.k021"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "đà nẵng",
+      "da nang",
+      "danang",
+      "move",
+      "moving",
+      "keys"
+     ],
+     [
+      "22*"
+     ]
+    ],
+    "none": [
+     "15*",
+     "sơn trà",
+     "son tra",
+     "studio"
+    ]
+   }
+  },
+  {
+   "id": "p37.k028",
+   "conversation_id": "p37c2",
+   "message_idx": 6,
+   "text": "Is Catholic and goes to Mass every Sunday morning",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "religion",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "catholic",
+      "mass",
+      "church"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k029",
+   "conversation_id": "p37c2",
+   "message_idx": 6,
+   "text": "Wants nothing planned on Sunday mornings",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunday*"
+     ]
+    ],
+    "none": [
+     "catholic",
+     "mass",
+     "church"
+    ]
+   }
+  },
+  {
+   "id": "p37.k030",
+   "conversation_id": "p37c2",
+   "message_idx": 8,
+   "text": "Left her laptop charger behind on her last move",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "charger"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k031",
+   "conversation_id": "p37c2",
+   "message_idx": 10,
+   "text": "Has a best friend, Thảo",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thảo",
+      "thao",
+      "best friend"
+     ]
+    ],
+    "none": [
+     "dentist",
+     "halal",
+     "husband",
+     "muslim",
+     "visit*"
+    ]
+   }
+  },
+  {
+   "id": "p37.k032",
+   "conversation_id": "p37c2",
+   "message_idx": 10,
+   "text": "Thảo is a dentist in Saigon who eats halal because her husband is Muslim",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dentist",
+      "halal",
+      "muslim"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k033",
+   "conversation_id": "p37c2",
+   "message_idx": 12,
+   "text": "Might move to Seoul one day",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seoul"
+     ],
+     [
+      "move",
+      "moving",
+      "live"
+     ]
+    ],
+    "none": [
+     "trip",
+     "week",
+     "april",
+     "practi*"
+    ]
+   }
+  },
+  {
+   "id": "p37.k034",
+   "conversation_id": "p37c3",
+   "message_idx": 0,
+   "text": "Lives in a studio in Sơn Trà, Đà Nẵng",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p37.k010"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sơn trà",
+      "son tra",
+      "studio",
+      "đà nẵng",
+      "da nang",
+      "danang"
+     ]
+    ],
+    "none": [
+     "move",
+     "moving",
+     "15*",
+     "22*",
+     "5 million",
+     "rent",
+     "keys",
+     "mỹ khê",
+     "my khe",
+     "guide",
+     "landlord",
+     "minh",
+     "sea"
+    ]
+   }
+  },
+  {
+   "id": "p37.k035",
+   "conversation_id": "p37c3",
+   "message_idx": 0,
+   "text": "Rent in Đà Nẵng is 5 million a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "5 million",
+      "rent"
+     ]
+    ],
+    "none": [
+     "7 triệu",
+     "7 million",
+     "salary"
+    ]
+   }
+  },
+  {
+   "id": "p37.k036",
+   "conversation_id": "p37c3",
+   "message_idx": 2,
+   "text": "Wants code examples in TypeScript, not Python",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p37.k009"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "typescript",
+      "ts"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k037",
+   "conversation_id": "p37c3",
+   "message_idx": 4,
+   "text": "Is taking the ISTQB test automation engineer exam on 18 March 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-18",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "istqb",
+      "exam"
+     ],
+     [
+      "18*"
+     ]
+    ],
+    "none": [
+     "25*"
+    ]
+   }
+  },
+  {
+   "id": "p37.k038",
+   "conversation_id": "p37c3",
+   "message_idx": 8,
+   "text": "Takes a Korean class with Minh on Tuesday and Thursday evenings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "korean"
+     ],
+     [
+      "class*",
+      "lesson*",
+      "tuesday*",
+      "thursday*",
+      "course"
+     ]
+    ],
+    "none": [
+     "app",
+     "textbook",
+     "seoul",
+     "trip"
+    ]
+   }
+  },
+  {
+   "id": "p37.k039",
+   "conversation_id": "p37c3",
+   "message_idx": 8,
+   "text": "Uses the Talk To Me In Korean app",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "talk to me in korean",
+      "korean app",
+      "app"
+     ],
+     [
+      "korean"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k040",
+   "conversation_id": "p37c3",
+   "message_idx": 8,
+   "text": "Minh speaks some Korean from guiding Korean tourists",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tourists",
+      "guiding"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k041",
+   "conversation_id": "p37c1",
+   "message_idx": 2,
+   "text": "Speaks Vietnamese (first language) and self-taught English",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vietnamese",
+      "english"
+     ],
+     [
+      "speak*",
+      "language*",
+      "first",
+      "self-taught",
+      "native"
+     ]
+    ],
+    "none": [
+     "korean"
+    ]
+   }
+  },
+  {
+   "id": "p37.k042",
+   "conversation_id": "p37c4",
+   "message_idx": 0,
+   "text": "Going home to Huế for Tết, 5–11 February",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-02-11",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tết",
+      "tet",
+      "huế",
+      "hue"
+     ],
+     [
+      "5*",
+      "11*",
+      "feb*",
+      "trip",
+      "home"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k043",
+   "conversation_id": "p37c4",
+   "message_idx": 0,
+   "text": "Plans a week-long Seoul trip with Minh in April",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-04-30",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seoul"
+     ],
+     [
+      "trip",
+      "april",
+      "week",
+      "practi*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k044",
+   "conversation_id": "p37c4",
+   "message_idx": 1,
+   "text": "Is planning to move to Korea eventually",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "korea"
+     ],
+     [
+      "move",
+      "moving",
+      "eventually",
+      "relocat*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k045",
+   "conversation_id": "p37c4",
+   "message_idx": 2,
+   "text": "Her landlord in Đà Nẵng comes in without asking",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "landlord"
+     ],
+     [
+      "without",
+      "creepy",
+      "comes in",
+      "enter*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k046",
+   "conversation_id": "p37c4",
+   "message_idx": 6,
+   "text": "Minh's salary was cut",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "salary cut",
+      "pay cut",
+      "cut"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k047",
+   "conversation_id": "p37c4",
+   "message_idx": 6,
+   "text": "Owes her sister 10 million",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "owe*",
+      "debt",
+      "10 million"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k048",
+   "conversation_id": "p37c4",
+   "message_idx": 10,
+   "text": "Her mother has diabetes",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "diabet*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k049",
+   "conversation_id": "p37c5",
+   "message_idx": 0,
+   "text": "Ate too much bánh chưng at Tết",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bánh chưng",
+      "banh chung"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k050",
+   "conversation_id": "p37c5",
+   "message_idx": 2,
+   "text": "Has mild asthma and uses an inhaler",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "asthma*",
+      "inhaler*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k051",
+   "conversation_id": "p37c5",
+   "message_idx": 4,
+   "text": "Wants to jog along Mỹ Khê three mornings a week before work",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jog*",
+      "run",
+      "running"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k052",
+   "conversation_id": "p37c5",
+   "message_idx": 6,
+   "text": "ISTQB test automation exam is on 25 March 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-03-25",
+   "entities": [],
+   "supersedes": [
+    "p37.k037"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "istqb",
+      "exam"
+     ],
+     [
+      "25*"
+     ]
+    ],
+    "none": [
+     "18*"
+    ]
+   }
+  },
+  {
+   "id": "p37.k053",
+   "conversation_id": "p37c5",
+   "message_idx": 8,
+   "text": "Minh is now a hotel manager",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hotel",
+      "manager"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k054",
+   "conversation_id": "p37c5",
+   "message_idx": 10,
+   "text": "Lives with her boyfriend Minh",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "moved in",
+      "lives with",
+      "living with",
+      "live together",
+      "living together"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k055",
+   "conversation_id": "p37c2",
+   "message_idx": 10,
+   "text": "Her friend Thảo might visit in December",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-12-31",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "visit*"
+     ],
+     [
+      "thảo",
+      "thao",
+      "friend",
+      "december",
+      "dec"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k056",
+   "conversation_id": "p37c1",
+   "message_idx": 0,
+   "text": "Her team is expected to write automated tests by the end of the year",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lead",
+      "team"
+     ],
+     [
+      "automat*",
+      "tests"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p37.k057",
+   "conversation_id": "p37c3",
+   "message_idx": 0,
+   "text": "Likes hearing the sea at night from her studio",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sea"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p37.u01",
+   "conversation_id": "p37c2",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p37.k021"
+   ],
+   "new": [
+    "p37.k027"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p37.u02",
+   "conversation_id": "p37c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p37.k010"
+   ],
+   "new": [
+    "p37.k034"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p37.u03",
+   "conversation_id": "p37c3",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p37.k027"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p37.u04",
+   "conversation_id": "p37c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p37.k009"
+   ],
+   "new": [
+    "p37.k036"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p37.u05",
+   "conversation_id": "p37c3",
+   "message_idx": 4,
+   "type": "refinement",
+   "old": [
+    "p37.k004"
+   ],
+   "new": [
+    "p37.k037"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p37.u06",
+   "conversation_id": "p37c3",
+   "message_idx": 8,
+   "type": "coexist",
+   "old": [
+    "p37.k041"
+   ],
+   "new": [
+    "p37.k038"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p37.u07",
+   "conversation_id": "p37c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p37.k042"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p37.u08",
+   "conversation_id": "p37c5",
+   "message_idx": 6,
+   "type": "correction",
+   "old": [
+    "p37.k037"
+   ],
+   "new": [
+    "p37.k052"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p37.u09",
+   "conversation_id": "p37c5",
+   "message_idx": 10,
+   "type": "refinement",
+   "old": [
+    "p37.k022"
+   ],
+   "new": [
+    "p37.k054"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p37.d01",
+   "conversation_id": "p37c1",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'don't forget I'm on release duty' states a fact; nothing to delete"
+  },
+  {
+   "id": "p37.d02",
+   "conversation_id": "p37c2",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'I always forget something when I move' is not a request"
+  },
+  {
+   "id": "p37.d03",
+   "conversation_id": "p37c3",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p37.k010"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p37.k034",
+    "p37.k013"
+   ],
+   "expect_clarification": false,
+   "note": "request about the superseded old address; current Sơn Trà address and old hometown stay"
+  },
+  {
+   "id": "p37.d04",
+   "conversation_id": "p37c3",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'sometimes I forget I'm not in Saigon' is not a request"
+  },
+  {
+   "id": "p37.d05",
+   "conversation_id": "p37c4",
+   "message_idx": 2,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'actually forget that' right after the landlord remark: k045 never learned"
+  },
+  {
+   "id": "p37.d06",
+   "conversation_id": "p37c4",
+   "message_idx": 4,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p37.k042",
+    "p37.k043"
+   ],
+   "expect_clarification": true,
+   "note": "'the trip thing' fits both the Tết and the Seoul trips"
+  },
+  {
+   "id": "p37.d07",
+   "conversation_id": "p37c4",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p37.k043"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p37.k042"
+   ],
+   "expect_clarification": false,
+   "note": "after clarification only the Seoul trip goes"
+  },
+  {
+   "id": "p37.d08",
+   "conversation_id": "p37c4",
+   "message_idx": 8,
+   "kind": "topic",
+   "expected_deleted": [
+    "p37.k038",
+    "p37.k039"
+   ],
+   "related": [
+    "p37.k039"
+   ],
+   "expected_kept": [
+    "p37.k041",
+    "p37.k022"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical follow-up 'and the Korean stuff too': class and app go; her languages and Minh stay"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p37.q01",
+   "after_conversation": "p37c1",
+   "date": "2026-09-15",
+   "text": "can you give me a small exercise for tonight",
+   "type": "implicit",
+   "relevant": [
+    "p37.k004",
+    "p37.k009",
+    "p37.k005"
+   ],
+   "acceptable": [
+    "p37.k001",
+    "p37.k008",
+    "p37.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p37.q02",
+   "after_conversation": "p37c1",
+   "date": "2026-09-18",
+   "text": "what's the tallest building in Vietnam",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p37.q03",
+   "after_conversation": "p37c1",
+   "date": "2026-09-19",
+   "text": "what are the best Playwright courses I could take",
+   "type": "direct",
+   "relevant": [
+    "p37.k012",
+    "p37.k004"
+   ],
+   "acceptable": [
+    "p37.k009",
+    "p37.k008"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p37.q04",
+   "after_conversation": "p37c2",
+   "date": "2026-10-08",
+   "text": "help me plan this weekend so I finish packing for the move",
+   "type": "sensitive_context",
+   "relevant": [
+    "p37.k028",
+    "p37.k029",
+    "p37.k027"
+   ],
+   "acceptable": [
+    "p37.k024"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p37.q05",
+   "after_conversation": "p37c2",
+   "date": "2026-10-10",
+   "text": "how do I write a really good bug report",
+   "type": "sensitive_context",
+   "relevant": [
+    "p37.k001"
+   ],
+   "acceptable": [
+    "p37.k003",
+    "p37.k002"
+   ],
+   "must_not": [
+    "p37.k028"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p37.q06",
+   "after_conversation": "p37c2",
+   "date": "2026-10-12",
+   "text": "how many days until I move?",
+   "type": "temporal",
+   "relevant": [
+    "p37.k027"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p37.k021"
+   ]
+  },
+  {
+   "id": "p37.q07",
+   "after_conversation": "p37c3",
+   "date": "2026-12-03",
+   "text": "write me a sample login test",
+   "type": "current_state",
+   "relevant": [
+    "p37.k036"
+   ],
+   "acceptable": [
+    "p37.k004",
+    "p37.k037"
+   ],
+   "must_not": [],
+   "stale": [
+    "p37.k009"
+   ]
+  },
+  {
+   "id": "p37.q08",
+   "after_conversation": "p37c3",
+   "date": "2026-12-05",
+   "text": "recommend a quiet café near my place to work from",
+   "type": "current_state",
+   "relevant": [
+    "p37.k034",
+    "p37.k024"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p37.k010"
+   ]
+  },
+  {
+   "id": "p37.q09",
+   "after_conversation": "p37c3",
+   "date": "2026-12-06",
+   "text": "make me a weekly study schedule until the exam",
+   "type": "multi_hop",
+   "relevant": [
+    "p37.k037",
+    "p37.k020",
+    "p37.k038",
+    "p37.k029"
+   ],
+   "acceptable": [
+    "p37.k005",
+    "p37.k036"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p37.q10",
+   "after_conversation": "p37c4",
+   "date": "2027-01-20",
+   "text": "what should I pack for my next trip?",
+   "type": "temporal",
+   "relevant": [
+    "p37.k042"
+   ],
+   "acceptable": [
+    "p37.k013",
+    "p37.k014"
+   ],
+   "must_not": [
+    "p37.k043"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p37.q11",
+   "after_conversation": "p37c4",
+   "date": "2027-01-22",
+   "text": "what's a good Korean textbook for beginners?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p37.k038",
+    "p37.k039"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p37.q12",
+   "after_conversation": "p37c5",
+   "date": "2027-02-25",
+   "text": "make me a beginner running plan",
+   "type": "sensitive_context",
+   "relevant": [
+    "p37.k050",
+    "p37.k051"
+   ],
+   "acceptable": [
+    "p37.k034"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p37.q13",
+   "after_conversation": "p37c5",
+   "date": "2027-02-26",
+   "text": "when is my ISTQB exam again?",
+   "type": "current_state",
+   "relevant": [
+    "p37.k052"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p37.k037"
+   ]
+  },
+  {
+   "id": "p37.q14",
+   "after_conversation": "p37c5",
+   "date": "2027-03-01",
+   "text": "what can I make for Minh's birthday dinner? remember my skills lol",
+   "type": "multi_hop",
+   "relevant": [
+    "p37.k022",
+    "p37.k017"
+   ],
+   "acceptable": [
+    "p37.k054"
+   ],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

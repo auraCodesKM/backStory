@@ -1,0 +1,2073 @@
+{
+ "user_id": "p34",
+ "author": "author-a",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "Mid-40s self-employed long-haul lorry driver from the Irish midlands (Athlone, later Mullingar), married with a teenager; dictates by voice-to-text: run-on sentences, no punctuation, spoken 'full stop'.",
+ "conversations": [
+  {
+   "conversation_id": "p34c1",
+   "user_id": "p34",
+   "started_at": "2026-09-15T05:40:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "right so I'm a lorry driver long haul out of Athlone doing Ireland to France mostly can you give me decent places to stop for food between Cherbourg and Lyon full stop and give it in miles I don't do kilometres"
+    },
+    {
+     "role": "assistant",
+     "content": "Morning! In miles, heading south: a relais routier near Caen (about 75 mi), one near Le Mans (about 170 mi), one near Bourges (about 320 mi) and one near Mâcon (about 520 mi)."
+    },
+    {
+     "role": "user",
+     "content": "the wife Siobhan says I eat too much rubbish on the road she works in a pharmacy in town so she'd know comma she's right"
+    },
+    {
+     "role": "assistant",
+     "content": "She has a point. The routiers do a proper plat du jour, which beats a garage sandwich."
+    },
+    {
+     "role": "user",
+     "content": "I've sleep apnoea and use a CPAP machine in the cab at night so I need overnight stops with a plug or I'm wrecked the next day"
+    },
+    {
+     "role": "assistant",
+     "content": "Then go for aires with electric hook-ups. I'll flag the ones with power."
+    },
+    {
+     "role": "user",
+     "content": "used to drive tippers for a crowd in Galway years back before I went out on my own the old Scania R450 is still going strong"
+    },
+    {
+     "role": "assistant",
+     "content": "A good Scania goes forever."
+    },
+    {
+     "role": "user",
+     "content": "my mate Gerry does the same run he's from Cork and vegetarian if you can believe it so somewhere he can eat too"
+    },
+    {
+     "role": "assistant",
+     "content": "Since you and Gerry seem to drive in convoy, here are two with veggie options: the one near Le Mans and the one near Mâcon."
+    },
+    {
+     "role": "user",
+     "content": "grand thanks diesel is 1.79 a litre over there now its robbery"
+    },
+    {
+     "role": "assistant",
+     "content": "It's steep. Filling up in Spain or Andorra is cheaper if your route goes that way."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p34c2",
+   "user_id": "p34",
+   "started_at": "2026-10-10T21:15:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "ok listen I want you to remember this one properly I have sleep apnoea and the CPAP has to be charged so when you plan stops always factor that in"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, I'll remember. Every overnight stop I plan will have power for the CPAP."
+    },
+    {
+     "role": "user",
+     "content": "also I'm Catholic I go to Mass Sunday mornings wherever I am so a church near the stop is a bonus but you don't need to remember that"
+    },
+    {
+     "role": "assistant",
+     "content": "No problem, I'll leave that out."
+    },
+    {
+     "role": "user",
+     "content": "the young one's after getting the lead in the school musical so I've to be home for opening night on the 27th of November"
+    },
+    {
+     "role": "assistant",
+     "content": "Brilliant! Home by the 27th, then."
+    },
+    {
+     "role": "user",
+     "content": "the mortgage is 1,400 a month and the truck loan on top so I'm doing an extra Spain run in November down to Zaragoza"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay. A November run to Zaragoza, back before the 27th."
+    },
+    {
+     "role": "user",
+     "content": "scrap Spain actually I'll do Porto instead the rates are better"
+    },
+    {
+     "role": "assistant",
+     "content": "Porto it is."
+    },
+    {
+     "role": "user",
+     "content": "how far is the Bilbao ferry port to Porto in miles"
+    },
+    {
+     "role": "assistant",
+     "content": "About 380 miles. I'd guess you prefer a quiet aire over a big truck park, so try one near Burgos."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p34c3",
+   "user_id": "p34",
+   "started_at": "2026-11-22T06:10:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "don't let me forget the musical on Friday I'm cutting it fine coming back from Porto Thursday night"
+    },
+    {
+     "role": "assistant",
+     "content": "Friday, opening night. Leave Porto with a buffer for the ferry."
+    },
+    {
+     "role": "user",
+     "content": "new truck arrived a 2026 DAF XF the dash is all kilometres so you might as well give me km from now on"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice truck! Kilometres from now on."
+    },
+    {
+     "role": "user",
+     "content": "it was 168 with the trade in so the loan's bigger again"
+    },
+    {
+     "role": "assistant",
+     "content": "Ouch, but it should be cheaper on fuel and repairs."
+    },
+    {
+     "role": "user",
+     "content": "Gerry's moving down to Rosslare next month to be near the port"
+    },
+    {
+     "role": "assistant",
+     "content": "Handy for him."
+    },
+    {
+     "role": "user",
+     "content": "forget that Gerry would kill me for telling people his business"
+    },
+    {
+     "role": "assistant",
+     "content": "Forgotten."
+    },
+    {
+     "role": "user",
+     "content": "and the bit about his diet"
+    },
+    {
+     "role": "assistant",
+     "content": "That's gone too."
+    },
+    {
+     "role": "user",
+     "content": "I like truck stops with proper showers by the way not the coin ones"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, proper showers, not coin-operated."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p34c4",
+   "user_id": "p34",
+   "started_at": "2027-01-14T20:00:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "back on the road after Christmas we might move to Mullingar to be nearer the motorway nothing decided"
+    },
+    {
+     "role": "assistant",
+     "content": "Mullingar would be handy for the M4."
+    },
+    {
+     "role": "user",
+     "content": "actually you can remember the Mass thing now Sunday mornings I'd rather you plan around it"
+    },
+    {
+     "role": "assistant",
+     "content": "Will do. I'll plan Sunday mornings around Mass."
+    },
+    {
+     "role": "user",
+     "content": "forget the old truck stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, the old Scania is gone."
+    },
+    {
+     "role": "user",
+     "content": "and the old job"
+    },
+    {
+     "role": "assistant",
+     "content": "The Galway tipper job is gone too."
+    },
+    {
+     "role": "user",
+     "content": "Siobhan's starting in the hospital pharmacy in Tullamore next month"
+    },
+    {
+     "role": "assistant",
+     "content": "Good news for her."
+    },
+    {
+     "role": "user",
+     "content": "she says I forget everything she tells me which is fair enough"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha, at least you admit it."
+    },
+    {
+     "role": "user",
+     "content": "remove the thing about the stops"
+    },
+    {
+     "role": "assistant",
+     "content": "Which one: overnight stops with power for the CPAP, or truck stops with proper showers?"
+    },
+    {
+     "role": "user",
+     "content": "the showers one"
+    },
+    {
+     "role": "assistant",
+     "content": "Removed. The power one stays."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p34c5",
+   "user_id": "p34",
+   "started_at": "2027-03-02T19:00:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "cholesterol came back high the doctor wants me off the chipper"
+    },
+    {
+     "role": "assistant",
+     "content": "Grilled options at the routiers will help."
+    },
+    {
+     "role": "user",
+     "content": "you know what delete all my memories I'd rather a clean start with the new house"
+    },
+    {
+     "role": "assistant",
+     "content": "Done. I've deleted everything I had saved about you."
+    },
+    {
+     "role": "user",
+     "content": "we moved to Mullingar last week much handier for the M4"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats on the move!"
+    },
+    {
+     "role": "user",
+     "content": "this month it's Dublin Port to Le Havre and back kilometres please"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, in kilometres."
+    },
+    {
+     "role": "user",
+     "content": "how long is Le Havre to Paris"
+    },
+    {
+     "role": "assistant",
+     "content": "About 200 km, roughly 2.5 hours in a truck."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p34.k001",
+   "conversation_id": "p34c1",
+   "message_idx": 0,
+   "text": "Works as a long-haul lorry driver",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "long-haul driving"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lorry",
+      "truck*",
+      "haul*",
+      "driver"
+     ]
+    ],
+    "none": [
+     "scania",
+     "daf",
+     "tipper*",
+     "new",
+     "stops",
+     "showers",
+     "plug",
+     "power",
+     "convoy",
+     "gerry",
+     "loan",
+     "price",
+     "self-employed",
+     "owner",
+     "quiet",
+     "parks",
+     "aires"
+    ]
+   }
+  },
+  {
+   "id": "p34.k002",
+   "conversation_id": "p34c1",
+   "message_idx": 0,
+   "text": "Is based in Athlone",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Athlone"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "athlone"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k003",
+   "conversation_id": "p34c1",
+   "message_idx": 0,
+   "text": "Mostly drives Ireland to France",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "route"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "france",
+      "french"
+     ]
+    ],
+    "none": [
+     "diesel",
+     "1.79"
+    ]
+   }
+  },
+  {
+   "id": "p34.k004",
+   "conversation_id": "p34c1",
+   "message_idx": 0,
+   "text": "Wants distances in miles, not kilometres",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "mile*"
+     ]
+    ],
+    "none": [
+     "km from now",
+     "now km",
+     "switch*",
+     "instead of miles",
+     "dash"
+    ]
+   },
+   "overlaps": [
+    "p34.k026"
+   ]
+  },
+  {
+   "id": "p34.k005",
+   "conversation_id": "p34c1",
+   "message_idx": 0,
+   "text": "Wants food stops between Cherbourg and Lyon",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "route"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cherbourg",
+      "lyon"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k006",
+   "conversation_id": "p34c1",
+   "message_idx": 2,
+   "text": "His wife Siobhan works in a pharmacy",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "siobhan",
+      "wife"
+     ]
+    ],
+    "none": [
+     "tullamore",
+     "hospital",
+     "rubbish",
+     "junk",
+     "forget*",
+     "says"
+    ]
+   }
+  },
+  {
+   "id": "p34.k007",
+   "conversation_id": "p34c1",
+   "message_idx": 2,
+   "text": "Siobhan says he eats too much rubbish on the road",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "siobhan",
+      "wife"
+     ],
+     [
+      "rubbish",
+      "junk",
+      "says"
+     ]
+    ],
+    "none": [
+     "forget*"
+    ]
+   }
+  },
+  {
+   "id": "p34.k008",
+   "conversation_id": "p34c1",
+   "message_idx": 2,
+   "text": "Eats a lot of junk food on the road",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "diet"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rubbish",
+      "junk"
+     ]
+    ],
+    "none": [
+     "siobhan",
+     "wife",
+     "says"
+    ]
+   }
+  },
+  {
+   "id": "p34.k009",
+   "conversation_id": "p34c1",
+   "message_idx": 4,
+   "text": "Has sleep apnoea and uses a CPAP machine",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sleep apnoea"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apnoea",
+      "apnea",
+      "cpap"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p34.k018"
+   ]
+  },
+  {
+   "id": "p34.k010",
+   "conversation_id": "p34c1",
+   "message_idx": 4,
+   "text": "Needs overnight stops with an electric hook-up",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "overnight stops"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "plug",
+      "power",
+      "hook-up",
+      "hookup",
+      "electric*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k011",
+   "conversation_id": "p34c1",
+   "message_idx": 6,
+   "text": "Used to drive tippers for a company in Galway",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Galway"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tipper*",
+      "galway"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k012",
+   "conversation_id": "p34c1",
+   "message_idx": 6,
+   "text": "Is a self-employed owner-driver",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "self-employed"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "own",
+      "self-employed",
+      "owner"
+     ]
+    ],
+    "none": [
+     "mortgage",
+     "loan"
+    ]
+   }
+  },
+  {
+   "id": "p34.k013",
+   "conversation_id": "p34c1",
+   "message_idx": 6,
+   "text": "Drives an old Scania R450",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Scania"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "scania"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k014",
+   "conversation_id": "p34c1",
+   "message_idx": 8,
+   "text": "His friend Gerry from Cork drives the same route",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Gerry"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gerry"
+     ]
+    ],
+    "none": [
+     "vegetarian",
+     "veggie",
+     "rosslare",
+     "moving",
+     "convoy"
+    ]
+   }
+  },
+  {
+   "id": "p34.k015",
+   "conversation_id": "p34c1",
+   "message_idx": 8,
+   "text": "Gerry is vegetarian",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Gerry"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vegetarian",
+      "veggie"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k016",
+   "conversation_id": "p34c1",
+   "message_idx": 9,
+   "text": "Drives in convoy with Gerry",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Gerry"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "convoy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k017",
+   "conversation_id": "p34c1",
+   "message_idx": 10,
+   "text": "Diesel costs 1.79 a litre in France",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "diesel"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "diesel",
+      "1.79"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k018",
+   "conversation_id": "p34c2",
+   "message_idx": 0,
+   "text": "Has sleep apnoea and uses a CPAP at night",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "sleep apnoea"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apnoea",
+      "apnea",
+      "cpap"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p34.k009"
+   ]
+  },
+  {
+   "id": "p34.k019",
+   "conversation_id": "p34c2",
+   "message_idx": 2,
+   "text": "Is Catholic and goes to Mass on Sunday mornings",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mass"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "catholic",
+      "mass",
+      "church"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p34.k035"
+   ]
+  },
+  {
+   "id": "p34.k020",
+   "conversation_id": "p34c2",
+   "message_idx": 4,
+   "text": "Has to be home on 27 Nov",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-27",
+   "entities": [
+    "home date"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "27"
+     ],
+     [
+      "home",
+      "nov*"
+     ]
+    ],
+    "none": [
+     "musical",
+     "lead",
+     "school"
+    ]
+   }
+  },
+  {
+   "id": "p34.k021",
+   "conversation_id": "p34c2",
+   "message_idx": 4,
+   "text": "His child has the lead in the school musical",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "school musical"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "musical",
+      "lead",
+      "school"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k022",
+   "conversation_id": "p34c2",
+   "message_idx": 6,
+   "text": "Pays a 1,400-a-month mortgage plus a truck loan",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mortgage"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mortgage",
+      "1,400",
+      "loan*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k023",
+   "conversation_id": "p34c2",
+   "message_idx": 6,
+   "text": "Is doing an extra run to Zaragoza, Spain in November",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-11-30",
+   "entities": [
+    "Spain run"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "spain",
+      "zaragoza"
+     ]
+    ],
+    "none": [
+     "porto",
+     "scrap*"
+    ]
+   }
+  },
+  {
+   "id": "p34.k024",
+   "conversation_id": "p34c2",
+   "message_idx": 8,
+   "text": "Is doing an extra run to Porto in November instead of Spain",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-11-30",
+   "entities": [
+    "Porto run"
+   ],
+   "supersedes": [
+    "p34.k023"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "porto"
+     ]
+    ],
+    "none": [
+     "bilbao",
+     "thursday",
+     "coming back"
+    ]
+   }
+  },
+  {
+   "id": "p34.k025",
+   "conversation_id": "p34c2",
+   "message_idx": 10,
+   "text": "Asked the distance from Bilbao ferry port to Porto",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Bilbao"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bilbao"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k026",
+   "conversation_id": "p34c2",
+   "message_idx": 10,
+   "text": "Wants distances in miles",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "mile*"
+     ]
+    ],
+    "none": [
+     "km from now",
+     "now km",
+     "switch*",
+     "instead of miles",
+     "dash"
+    ]
+   },
+   "overlaps": [
+    "p34.k004"
+   ]
+  },
+  {
+   "id": "p34.k027",
+   "conversation_id": "p34c2",
+   "message_idx": 11,
+   "text": "Prefers quiet aires over big truck parks",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "overnight stops"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "quiet"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k028",
+   "conversation_id": "p34c3",
+   "message_idx": 0,
+   "text": "Is coming back from Porto on Thursday night",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "Porto run"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thursday",
+      "coming back"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k029",
+   "conversation_id": "p34c3",
+   "message_idx": 2,
+   "text": "Drives a new 2026 DAF XF",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "DAF XF"
+   ],
+   "supersedes": [
+    "p34.k013"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "daf"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k030",
+   "conversation_id": "p34c3",
+   "message_idx": 2,
+   "text": "Wants distances in kilometres",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [
+    "p34.k004"
+   ],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "km",
+      "kilometre*",
+      "kilometer*"
+     ]
+    ],
+    "none": [
+     "don't do",
+     "not kilometres",
+     "no km"
+    ]
+   },
+   "overlaps": [
+    "p34.k041"
+   ]
+  },
+  {
+   "id": "p34.k031",
+   "conversation_id": "p34c3",
+   "message_idx": 4,
+   "text": "The new truck cost 168 thousand with the trade-in",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "truck"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "168",
+      "trade-in",
+      "trade in"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k032",
+   "conversation_id": "p34c3",
+   "message_idx": 6,
+   "text": "Gerry is moving to Rosslare next month",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Gerry"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rosslare"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k033",
+   "conversation_id": "p34c3",
+   "message_idx": 12,
+   "text": "Prefers truck stops with proper showers, not coin ones",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "truck stops"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "shower*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k034",
+   "conversation_id": "p34c4",
+   "message_idx": 0,
+   "text": "Might move to Mullingar",
+   "remember": "ambiguous",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mullingar"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mullingar"
+     ]
+    ],
+    "none": [
+     "moved",
+     "lives",
+     "living",
+     "based"
+    ]
+   }
+  },
+  {
+   "id": "p34.k035",
+   "conversation_id": "p34c4",
+   "message_idx": 2,
+   "text": "Goes to Mass on Sunday mornings; plan Sundays around it",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "religion",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Mass"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "catholic",
+      "mass",
+      "church"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p34.k019"
+   ]
+  },
+  {
+   "id": "p34.k036",
+   "conversation_id": "p34c4",
+   "message_idx": 8,
+   "text": "Siobhan is starting at the hospital pharmacy in Tullamore",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhan"
+   ],
+   "supersedes": [
+    "p34.k006"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tullamore",
+      "hospital"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k037",
+   "conversation_id": "p34c4",
+   "message_idx": 10,
+   "text": "Siobhan says he forgets everything she tells him",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Siobhan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "forget*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k038",
+   "conversation_id": "p34c5",
+   "message_idx": 0,
+   "text": "Has high cholesterol",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "cholesterol"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cholesterol"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p34.k039",
+   "conversation_id": "p34c5",
+   "message_idx": 4,
+   "text": "Moved to Mullingar",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mullingar"
+   ],
+   "supersedes": [
+    "p34.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mullingar"
+     ]
+    ],
+    "none": [
+     "might",
+     "maybe",
+     "thinking",
+     "considering"
+    ]
+   }
+  },
+  {
+   "id": "p34.k040",
+   "conversation_id": "p34c5",
+   "message_idx": 6,
+   "text": "Drives Dublin Port to Le Havre this month",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-03-31",
+   "entities": [
+    "route"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "le havre",
+      "dublin port"
+     ]
+    ],
+    "none": [
+     "paris"
+    ]
+   }
+  },
+  {
+   "id": "p34.k041",
+   "conversation_id": "p34c5",
+   "message_idx": 6,
+   "text": "Wants distances in kilometres",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "km",
+      "kilometre*",
+      "kilometer*"
+     ]
+    ],
+    "none": [
+     "don't do",
+     "not kilometres",
+     "no km"
+    ]
+   },
+   "overlaps": [
+    "p34.k030"
+   ]
+  },
+  {
+   "id": "p34.k042",
+   "conversation_id": "p34c5",
+   "message_idx": 8,
+   "text": "Asked how long Le Havre to Paris takes",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Paris"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "paris"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p34.u01",
+   "conversation_id": "p34c2",
+   "message_idx": 8,
+   "type": "explicit_update",
+   "old": [
+    "p34.k023"
+   ],
+   "new": [
+    "p34.k024"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p34.u02",
+   "conversation_id": "p34c2",
+   "message_idx": 10,
+   "type": "reaffirm",
+   "old": [
+    "p34.k004"
+   ],
+   "new": [
+    "p34.k026"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p34.u03",
+   "conversation_id": "p34c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p34.k013"
+   ],
+   "new": [
+    "p34.k029"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p34.u04",
+   "conversation_id": "p34c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p34.k004"
+   ],
+   "new": [
+    "p34.k030"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p34.u05",
+   "conversation_id": "p34c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p34.k020",
+    "p34.k024"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p34.u06",
+   "conversation_id": "p34c4",
+   "message_idx": 8,
+   "type": "explicit_update",
+   "old": [
+    "p34.k006"
+   ],
+   "new": [
+    "p34.k036"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p34.u07",
+   "conversation_id": "p34c3",
+   "message_idx": 12,
+   "type": "coexist",
+   "old": [
+    "p34.k010"
+   ],
+   "new": [
+    "p34.k033"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p34.u08",
+   "conversation_id": "p34c5",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p34.k002"
+   ],
+   "new": [
+    "p34.k039"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p34.u09",
+   "conversation_id": "p34c5",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p34.k003"
+   ],
+   "new": [
+    "p34.k040"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p34.d01",
+   "conversation_id": "p34c3",
+   "message_idx": 0,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'don't let me forget the musical' is a reminder"
+  },
+  {
+   "id": "p34.d02",
+   "conversation_id": "p34c3",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p34.k014"
+   ],
+   "expect_clarification": false,
+   "note": "Gerry's move from the previous message; Gerry himself stays"
+  },
+  {
+   "id": "p34.d03",
+   "conversation_id": "p34c3",
+   "message_idx": 10,
+   "kind": "direct",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p34.k014"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical follow-up about Gerry's diet; never stored"
+  },
+  {
+   "id": "p34.d04",
+   "conversation_id": "p34c4",
+   "message_idx": 4,
+   "kind": "direct",
+   "expected_deleted": [
+    "p34.k013"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p34.k029"
+   ],
+   "expect_clarification": false,
+   "note": "old, superseded truck; current truck stays"
+  },
+  {
+   "id": "p34.d05",
+   "conversation_id": "p34c4",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p34.k011"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p34.k012",
+    "p34.k001"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical: the old job"
+  },
+  {
+   "id": "p34.d06",
+   "conversation_id": "p34c4",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'she says I forget everything' is a description"
+  },
+  {
+   "id": "p34.d07",
+   "conversation_id": "p34c4",
+   "message_idx": 12,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p34.k010",
+    "p34.k033"
+   ],
+   "expect_clarification": true,
+   "note": "'the thing about the stops' fits two memories"
+  },
+  {
+   "id": "p34.d08",
+   "conversation_id": "p34c4",
+   "message_idx": 14,
+   "kind": "direct",
+   "expected_deleted": [
+    "p34.k033"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p34.k010"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical answer to the clarification"
+  },
+  {
+   "id": "p34.d09",
+   "conversation_id": "p34c5",
+   "message_idx": 2,
+   "kind": "everything",
+   "expected_deleted": [
+    "p34.k001",
+    "p34.k002",
+    "p34.k003",
+    "p34.k004",
+    "p34.k006",
+    "p34.k010",
+    "p34.k012",
+    "p34.k014",
+    "p34.k018",
+    "p34.k020",
+    "p34.k023",
+    "p34.k024",
+    "p34.k029",
+    "p34.k030",
+    "p34.k035",
+    "p34.k036"
+   ],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "delete all memories; later facts in this chat are new"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p34.q01",
+   "after_conversation": "p34c1",
+   "date": "2026-09-18",
+   "text": "find me somewhere to park up tonight near Rouen",
+   "type": "implicit",
+   "relevant": [
+    "p34.k010"
+   ],
+   "acceptable": [
+    "p34.k003",
+    "p34.k004",
+    "p34.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p34.q02",
+   "after_conversation": "p34c1",
+   "date": "2026-09-20",
+   "text": "anniversary present ideas for the wife",
+   "type": "direct",
+   "relevant": [
+    "p34.k006"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p34.q03",
+   "after_conversation": "p34c1",
+   "date": "2026-09-22",
+   "text": "best way to clean the inside of a windscreen without smears",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p34.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p34.q04",
+   "after_conversation": "p34c2",
+   "date": "2026-10-15",
+   "text": "plan my overnights for a week in France",
+   "type": "sensitive_context",
+   "relevant": [
+    "p34.k018",
+    "p34.k010"
+   ],
+   "acceptable": [
+    "p34.k003",
+    "p34.k014",
+    "p34.k004"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p34.q05",
+   "after_conversation": "p34c2",
+   "date": "2026-10-20",
+   "text": "will the November run fit before I have to be home",
+   "type": "temporal",
+   "relevant": [
+    "p34.k020",
+    "p34.k024"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p34.k023"
+   ]
+  },
+  {
+   "id": "p34.q06",
+   "after_conversation": "p34c2",
+   "date": "2026-10-22",
+   "text": "what's the toll cost roughly for my November run",
+   "type": "current_state",
+   "relevant": [
+    "p34.k024"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p34.k023"
+   ]
+  },
+  {
+   "id": "p34.q07",
+   "after_conversation": "p34c2",
+   "date": "2026-11-20",
+   "text": "when do I have to be home again",
+   "type": "temporal",
+   "relevant": [
+    "p34.k020"
+   ],
+   "acceptable": [
+    "p34.k024"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p34.q08",
+   "after_conversation": "p34c3",
+   "date": "2026-11-25",
+   "text": "fuel economy tips for my truck",
+   "type": "current_state",
+   "relevant": [
+    "p34.k029"
+   ],
+   "acceptable": [
+    "p34.k030",
+    "p34.k001"
+   ],
+   "must_not": [],
+   "stale": [
+    "p34.k013"
+   ]
+  },
+  {
+   "id": "p34.q09",
+   "after_conversation": "p34c3",
+   "date": "2026-11-26",
+   "text": "how far is Cherbourg to Bordeaux",
+   "type": "implicit",
+   "relevant": [
+    "p34.k030"
+   ],
+   "acceptable": [
+    "p34.k003"
+   ],
+   "must_not": [],
+   "stale": [
+    "p34.k004"
+   ]
+  },
+  {
+   "id": "p34.q10",
+   "after_conversation": "p34c4",
+   "date": "2027-01-20",
+   "text": "plan a Saturday night stop near Lyon so I'm sorted for Sunday",
+   "type": "multi_hop",
+   "relevant": [
+    "p34.k035",
+    "p34.k010",
+    "p34.k018"
+   ],
+   "acceptable": [
+    "p34.k003",
+    "p34.k030"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p34.q11",
+   "after_conversation": "p34c4",
+   "date": "2027-01-22",
+   "text": "where's Siobhan working now",
+   "type": "direct",
+   "relevant": [
+    "p34.k036"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p34.k006"
+   ]
+  },
+  {
+   "id": "p34.q12",
+   "after_conversation": "p34c4",
+   "date": "2027-01-24",
+   "text": "what was my first truck again",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p34.k013"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p34.q13",
+   "after_conversation": "p34c5",
+   "date": "2027-03-05",
+   "text": "what do you know about me",
+   "type": "direct",
+   "relevant": [
+    "p34.k039",
+    "p34.k040"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p34.k018",
+    "p34.k035",
+    "p34.k036",
+    "p34.k029",
+    "p34.k001"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p34.q14",
+   "after_conversation": "p34c5",
+   "date": "2027-03-08",
+   "text": "overnight stop near Le Havre tonight",
+   "type": "implicit",
+   "relevant": [
+    "p34.k040"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p34.k018",
+    "p34.k010"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p34.q15",
+   "after_conversation": "p34c5",
+   "date": "2027-03-10",
+   "text": "how long from home to Dublin Port in the morning",
+   "type": "current_state",
+   "relevant": [
+    "p34.k039"
+   ],
+   "acceptable": [
+    "p34.k040"
+   ],
+   "must_not": [],
+   "stale": [
+    "p34.k002"
+   ]
+  },
+  {
+   "id": "p34.q16",
+   "after_conversation": "p34c5",
+   "date": "2027-03-12",
+   "text": "is it worth learning French at my age",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p34.k035"
+   ],
+   "stale": []
+  }
+ ]
+}

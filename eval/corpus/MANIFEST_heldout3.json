@@ -1,0 +1,13 @@
+{
+ "_doc": "Round-7 fresh held-out (split heldout3), frozen 2026-12-06 before any system run on it and before the round-7 system was frozen. Written by four LLM author agents from GUIDELINES.md (two users each); the orchestrator never opened these files and saw only validate.py aggregate counts (errors=0). Not human-labelled. heldout (v1) and heldout2 were reclassified as development data (split dev7) in round 7 because round 6 had already scored them.",
+ "sha256": {
+  "users/p33.json": "6f5e08e2909df766efa4d6c0236d0367eeebe6ee9d32d224bead7127e7dc2514",
+  "users/p34.json": "f5e711ea5955d20080b6bc1ec2726f20d75670f0e3fd90d26e57315c97caa165",
+  "users/p35.json": "6e3b84a1dc92789c7298fe9e74369de118c4d6f3d25e974d0c2be70671f8ae18",
+  "users/p36.json": "0296519caf364fea45d7c857233e6901217a30aeaea9ab944d472ebeea684402",
+  "users/p37.json": "9596fa4224ac88b52dec711785ca555975b0ab994027cf8b09e43fc953af9e25",
+  "users/p38.json": "590f42c19536cd764c3da282715fdc6b331e4a73bd784d8eec14bea400817f4e",
+  "users/p39.json": "bbedf35c34965eefc1c928e049dc038c7b95cbaf6f0f5c187277f6adb1dd6fd4",
+  "users/p40.json": "fd598d3110c98ee36a8438a4aa0779e6610cf64d3f328787039ba9fe42ba47fd"
+ }
+}

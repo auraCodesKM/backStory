@@ -1,0 +1,1853 @@
+{
+ "user_id": "p38",
+ "author": "author-c",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "52-year-old Indian Singaporean private-hire car driver, former taxi driver; married, adult daughter at university and a teenage son; Hindu; heart patient; terse Singlish with no punctuation.",
+ "conversations": [
+  {
+   "conversation_id": "p38c1",
+   "user_id": "p38",
+   "started_at": "2026-09-09T23:50:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "bro need help. drive private hire full time, rent the car from a rental company 72 per day. how many hours i need to drive to break even"
+    },
+    {
+     "role": "assistant",
+     "content": "Depends on your fare per hour after commission. At about $25 an hour, roughly 3 hours covers the rental, plus about 1 hour for fuel. You must be driving mostly night shifts?"
+    },
+    {
+     "role": "user",
+     "content": "average 28 per hour lor. last time i drove taxi 11 years, switch to private hire in 2021"
+    },
+    {
+     "role": "assistant",
+     "content": "Then about 3.5 hours a day covers car and fuel; everything after that is yours."
+    },
+    {
+     "role": "user",
+     "content": "ok. i stay punggol now, used to stay jurong west til 2020, so far from everything"
+    },
+    {
+     "role": "assistant",
+     "content": "Punggol is good for airport and east-side runs."
+    },
+    {
+     "role": "user",
+     "content": "wife sells chicken rice at the hawker centre near our block, she wakes 4am. me sleep only after she go out haha"
+    },
+    {
+     "role": "assistant",
+     "content": "Sounds like you two run on opposite clocks!"
+    },
+    {
+     "role": "user",
+     "content": "pls answer short short, i read at traffic light"
+    },
+    {
+     "role": "assistant",
+     "content": "Short answers, ok. But please don't read while driving, even at lights."
+    },
+    {
+     "role": "user",
+     "content": "ya ya. back pain again, slipped disc from last yr, sit too long"
+    },
+    {
+     "role": "assistant",
+     "content": "Stretch every 2 hours and use a lumbar cushion."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p38c2",
+   "user_id": "p38",
+   "started_at": "2026-10-14T14:20:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "heart doctor say after my stent last yr must cut salt and no more kopi gao. pls remember this ok, i keep forgetting"
+    },
+    {
+     "role": "assistant",
+     "content": "Remembered: low salt, no strong coffee because of your heart stent."
+    },
+    {
+     "role": "user",
+     "content": "what to eat at hawker low salt. i always eat mee goreng and teh tarik"
+    },
+    {
+     "role": "assistant",
+     "content": "• Sliced fish soup\n• Yong tau foo, clear soup\n• Teh-o kosong instead of teh tarik"
+    },
+    {
+     "role": "user",
+     "content": "my daughter priya studying pharmacy at nus, she say i eat like teenager lol. my boy 14 also eat like monster"
+    },
+    {
+     "role": "assistant",
+     "content": "Priya sounds like a good food police!"
+    },
+    {
+     "role": "user",
+     "content": "deepavali coming 8 nov, wife want me fast the day before for prayers, can i fast with my heart thing"
+    },
+    {
+     "role": "assistant",
+     "content": "Ask your cardiologist first; fasting with heart medicine needs their OK."
+    },
+    {
+     "role": "user",
+     "content": "ok. car rental going up to 80 a day next month, sian"
+    },
+    {
+     "role": "assistant",
+     "content": "That adds about 20 minutes of driving a day to break even."
+    },
+    {
+     "role": "user",
+     "content": "thinking maybe move to JB, cheaper, but wife cannot leave her stall"
+    },
+    {
+     "role": "assistant",
+     "content": "Big change; the daily causeway jam would hurt your driving hours too."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p38c3",
+   "user_id": "p38",
+   "started_at": "2026-11-20T22:10:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "update. no more rental car, bought my own EV last week, BYD. loan 7 years 900 plus a month"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats on your own car! Charging is much cheaper than petrol."
+    },
+    {
+     "role": "user",
+     "content": "where to charge cheap near punggol at night"
+    },
+    {
+     "role": "assistant",
+     "content": "Try the HDB carpark chargers at night tariffs and the SP chargers at Waterway Point."
+    },
+    {
+     "role": "user",
+     "content": "also start doing parcel delivery on sunday morning with the EV, extra income"
+    },
+    {
+     "role": "assistant",
+     "content": "Good way to use the car more."
+    },
+    {
+     "role": "user",
+     "content": "wait wrong lah, the parcel thing is saturday morning not sunday. sunday we go temple as family"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted: parcels Saturday morning."
+    },
+    {
+     "role": "user",
+     "content": "forget that temple part ok, private"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, forgotten."
+    },
+    {
+     "role": "user",
+     "content": "my brother in law ravi is nurse at changi hospital, vegetarian one. he teaching me to cook low salt every friday"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice of him! Low-salt cooking at home makes a big difference."
+    },
+    {
+     "role": "user",
+     "content": "priya going to melbourne for exchange in feb, 1 semester"
+    },
+    {
+     "role": "assistant",
+     "content": "Exciting for her!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p38c4",
+   "user_id": "p38",
+   "started_at": "2027-01-12T21:30:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "happy new year. pls forget my old car rental stuff, no need already"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, the old rental car is forgotten."
+    },
+    {
+     "role": "user",
+     "content": "doc say heart ok now but still low salt. and now i only drink kopi o kosong, no sugar"
+    },
+    {
+     "role": "assistant",
+     "content": "Good habit, black coffee with no sugar."
+    },
+    {
+     "role": "user",
+     "content": "moving to sengkang next month, 4 room flat, more space"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats! Sengkang is close to Punggol so your routes stay similar."
+    },
+    {
+     "role": "user",
+     "content": "forget the ravi stuff ah, he dont like people know about him"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, Ravi and the cooking lessons are forgotten."
+    },
+    {
+     "role": "user",
+     "content": "savings left 15k only after the downpayment, scary"
+    },
+    {
+     "role": "assistant",
+     "content": "Keep a small buffer and avoid new loans for a while."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p38c5",
+   "user_id": "p38",
+   "started_at": "2027-03-03T23:00:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "moved to sengkang already. new flat ok, lift very slow haha"
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome to Sengkang!"
+    },
+    {
+     "role": "user",
+     "content": "parcel job stop already, too tired. weekdays private hire only now"
+    },
+    {
+     "role": "assistant",
+     "content": "Rest is important."
+    },
+    {
+     "role": "user",
+     "content": "pls forget the car stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Your EV and the private-hire driving, or something else about the car?"
+    },
+    {
+     "role": "user",
+     "content": "the loan one"
+    },
+    {
+     "role": "assistant",
+     "content": "Okay. I never kept the loan details, so nothing to remove there."
+    },
+    {
+     "role": "user",
+     "content": "and dont forget i cannot take salt ah"
+    },
+    {
+     "role": "assistant",
+     "content": "Low salt, still remembered."
+    },
+    {
+     "role": "user",
+     "content": "actually you know what, delete all my memories. start fresh"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, everything I had about you is deleted."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p38.k001",
+   "conversation_id": "p38c1",
+   "message_idx": 0,
+   "text": "Drives private hire full time",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "private hire",
+      "private-hire",
+      "grab",
+      "ride-hail*",
+      "ridehail*"
+     ]
+    ],
+    "none": [
+     "2021",
+     "switch*",
+     "taxi",
+     "weekday*"
+    ]
+   }
+  },
+  {
+   "id": "p38.k002",
+   "conversation_id": "p38c1",
+   "message_idx": 0,
+   "text": "Rents his car from a rental company",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rent*",
+      "rental"
+     ]
+    ],
+    "none": [
+     "72",
+     "80",
+     "per day",
+     "a day",
+     "forget*",
+     "no more",
+     "old"
+    ]
+   }
+  },
+  {
+   "id": "p38.k003",
+   "conversation_id": "p38c1",
+   "message_idx": 0,
+   "text": "Pays 72 a day for the rental car",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "72",
+      "per day"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k004",
+   "conversation_id": "p38c1",
+   "message_idx": 1,
+   "text": "Drives mostly night shifts",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "night shift*",
+      "nights"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k005",
+   "conversation_id": "p38c1",
+   "message_idx": 2,
+   "text": "Used to drive a taxi for 11 years before switching to private hire in 2021",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "taxi",
+      "cab"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k006",
+   "conversation_id": "p38c1",
+   "message_idx": 2,
+   "text": "Earns about 28 an hour",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "28",
+      "per hour",
+      "an hour"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k007",
+   "conversation_id": "p38c1",
+   "message_idx": 4,
+   "text": "Lives in Punggol",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "punggol"
+     ]
+    ],
+    "none": [
+     "charg*",
+     "ev",
+     "near punggol"
+    ]
+   }
+  },
+  {
+   "id": "p38.k008",
+   "conversation_id": "p38c1",
+   "message_idx": 4,
+   "text": "Used to live in Jurong West until 2020",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jurong"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k009",
+   "conversation_id": "p38c1",
+   "message_idx": 6,
+   "text": "Is married",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wife",
+      "married"
+     ]
+    ],
+    "none": [
+     "chicken rice",
+     "stall",
+     "hawker",
+     "4am",
+     "fast*",
+     "temple",
+     "sleep*",
+     "leaves"
+    ]
+   }
+  },
+  {
+   "id": "p38.k010",
+   "conversation_id": "p38c1",
+   "message_idx": 6,
+   "text": "His wife sells chicken rice at a hawker centre and wakes at 4am",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chicken rice",
+      "stall",
+      "4am"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k011",
+   "conversation_id": "p38c1",
+   "message_idx": 6,
+   "text": "Sleeps after his wife leaves for work in the early morning",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sleep*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k012",
+   "conversation_id": "p38c1",
+   "message_idx": 8,
+   "text": "Wants very short answers",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k013",
+   "conversation_id": "p38c1",
+   "message_idx": 10,
+   "text": "Has a slipped disc and back pain",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "slipped disc",
+      "back",
+      "disc"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k014",
+   "conversation_id": "p38c2",
+   "message_idx": 0,
+   "text": "Had a heart stent; must cut salt and avoid strong coffee",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stent",
+      "heart",
+      "salt"
+     ]
+    ],
+    "none": [
+     "cook*",
+     "ravi",
+     "fast*",
+     "kopi o",
+     "kosong",
+     "black coffee",
+     "no sugar",
+     "cannot take",
+     "still",
+     "ok",
+     "okay"
+    ]
+   }
+  },
+  {
+   "id": "p38.k015",
+   "conversation_id": "p38c2",
+   "message_idx": 2,
+   "text": "Usually eats mee goreng and drinks teh tarik",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mee goreng",
+      "teh tarik"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k016",
+   "conversation_id": "p38c2",
+   "message_idx": 4,
+   "text": "Has an adult daughter, Priya",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "priya",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "pharmacy",
+     "nus",
+     "melbourne",
+     "exchange",
+     "teenager"
+    ]
+   }
+  },
+  {
+   "id": "p38.k017",
+   "conversation_id": "p38c2",
+   "message_idx": 4,
+   "text": "Priya studies pharmacy at NUS",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pharmacy",
+      "nus"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k018",
+   "conversation_id": "p38c2",
+   "message_idx": 4,
+   "text": "Has a 14-year-old son",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "son",
+      "boy",
+      "14"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k019",
+   "conversation_id": "p38c2",
+   "message_idx": 6,
+   "text": "Observes Deepavali and his wife wants him to fast for prayers",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "deepavali",
+      "fast*",
+      "prayer*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k020",
+   "conversation_id": "p38c2",
+   "message_idx": 8,
+   "text": "Car rental is rising to 80 a day",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "80"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k021",
+   "conversation_id": "p38c2",
+   "message_idx": 10,
+   "text": "Might move to JB because it is cheaper",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "jb",
+      "johor"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k022",
+   "conversation_id": "p38c3",
+   "message_idx": 0,
+   "text": "Owns a BYD electric car",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p38.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "byd",
+      "ev",
+      "electric"
+     ]
+    ],
+    "none": [
+     "loan",
+     "charg*",
+     "900",
+     "parcel*"
+    ]
+   }
+  },
+  {
+   "id": "p38.k023",
+   "conversation_id": "p38c3",
+   "message_idx": 0,
+   "text": "Has a 7-year car loan of about 900 a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "loan",
+      "900"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k024",
+   "conversation_id": "p38c3",
+   "message_idx": 4,
+   "text": "Does parcel delivery on Sunday mornings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "parcel*",
+      "deliver*"
+     ],
+     [
+      "sunday*"
+     ]
+    ],
+    "none": [
+     "saturday*"
+    ]
+   }
+  },
+  {
+   "id": "p38.k025",
+   "conversation_id": "p38c3",
+   "message_idx": 6,
+   "text": "Does parcel delivery on Saturday mornings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p38.k024"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "parcel*",
+      "deliver*"
+     ],
+     [
+      "saturday*"
+     ]
+    ],
+    "none": [
+     "sunday*",
+     "stop*",
+     "stopped",
+     "no longer"
+    ]
+   }
+  },
+  {
+   "id": "p38.k026",
+   "conversation_id": "p38c3",
+   "message_idx": 6,
+   "text": "Goes to the temple with his family on Sundays",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "temple"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k027",
+   "conversation_id": "p38c3",
+   "message_idx": 10,
+   "text": "Has a brother-in-law, Ravi",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ravi",
+      "brother in law",
+      "brother-in-law"
+     ]
+    ],
+    "none": [
+     "nurse",
+     "changi",
+     "vegetarian",
+     "cook*",
+     "teach*"
+    ]
+   }
+  },
+  {
+   "id": "p38.k028",
+   "conversation_id": "p38c3",
+   "message_idx": 10,
+   "text": "Ravi is a vegetarian nurse at Changi hospital",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nurse",
+      "changi",
+      "vegetarian"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k029",
+   "conversation_id": "p38c3",
+   "message_idx": 10,
+   "text": "Learns low-salt cooking from Ravi every Friday",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cook*"
+     ],
+     [
+      "friday*",
+      "ravi",
+      "teach*",
+      "lesson*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k030",
+   "conversation_id": "p38c3",
+   "message_idx": 12,
+   "text": "Priya is going to Melbourne on exchange in February",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "melbourne",
+      "exchange"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k031",
+   "conversation_id": "p38c4",
+   "message_idx": 2,
+   "text": "Now drinks only kopi-o kosong, no sugar",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kopi o",
+      "kopi-o",
+      "kosong",
+      "black coffee",
+      "no sugar"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k032",
+   "conversation_id": "p38c4",
+   "message_idx": 2,
+   "text": "Doctor says his heart is ok now",
+   "remember": "ambiguous",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "heart"
+     ],
+     [
+      "ok",
+      "okay",
+      "fine",
+      "better",
+      "good"
+     ]
+    ],
+    "none": [
+     "stent",
+     "salt"
+    ]
+   }
+  },
+  {
+   "id": "p38.k033",
+   "conversation_id": "p38c4",
+   "message_idx": 4,
+   "text": "Is moving to a 4-room flat in Sengkang next month",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-02-28",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sengkang"
+     ],
+     [
+      "mov*",
+      "next month",
+      "4 room",
+      "4-room",
+      "flat"
+     ]
+    ],
+    "none": [
+     "moved",
+     "already",
+     "lift"
+    ]
+   }
+  },
+  {
+   "id": "p38.k034",
+   "conversation_id": "p38c4",
+   "message_idx": 8,
+   "text": "Has only 15k savings left after the downpayment",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "15k",
+      "savings",
+      "downpayment",
+      "down payment"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k035",
+   "conversation_id": "p38c5",
+   "message_idx": 0,
+   "text": "Lives in Sengkang",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p38.k007"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sengkang"
+     ]
+    ],
+    "none": [
+     "mov*",
+     "next month",
+     "4 room",
+     "4-room"
+    ]
+   }
+  },
+  {
+   "id": "p38.k036",
+   "conversation_id": "p38c5",
+   "message_idx": 0,
+   "text": "The lift in the new flat is very slow",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lift"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k037",
+   "conversation_id": "p38c5",
+   "message_idx": 2,
+   "text": "Has stopped doing parcel delivery",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p38.k025"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "parcel*",
+      "deliver*"
+     ],
+     [
+      "stop*",
+      "stopped",
+      "no longer",
+      "quit"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k038",
+   "conversation_id": "p38c5",
+   "message_idx": 2,
+   "text": "Drives private hire on weekdays only now",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "weekday*"
+     ],
+     [
+      "private hire",
+      "private-hire",
+      "driv*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p38.k039",
+   "conversation_id": "p38c5",
+   "message_idx": 8,
+   "text": "Cannot take salt",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "salt"
+     ],
+     [
+      "cannot",
+      "can't",
+      "still",
+      "no"
+     ]
+    ],
+    "none": [
+     "stent",
+     "heart",
+     "cook*"
+    ]
+   }
+  },
+  {
+   "id": "p38.k040",
+   "conversation_id": "p38c3",
+   "message_idx": 2,
+   "text": "Charges his EV at night near Punggol",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "charg*"
+     ],
+     [
+      "night*"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p38.u01",
+   "conversation_id": "p38c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p38.k002"
+   ],
+   "new": [
+    "p38.k022"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p38.u02",
+   "conversation_id": "p38c3",
+   "message_idx": 4,
+   "type": "coexist",
+   "old": [
+    "p38.k001"
+   ],
+   "new": [
+    "p38.k024"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p38.u03",
+   "conversation_id": "p38c3",
+   "message_idx": 6,
+   "type": "correction",
+   "old": [
+    "p38.k024"
+   ],
+   "new": [
+    "p38.k025"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p38.u04",
+   "conversation_id": "p38c4",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p38.k014"
+   ],
+   "new": [
+    "p38.k031"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p38.u05",
+   "conversation_id": "p38c5",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p38.k007"
+   ],
+   "new": [
+    "p38.k035"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p38.u06",
+   "conversation_id": "p38c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p38.k033"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p38.u07",
+   "conversation_id": "p38c5",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p38.k025"
+   ],
+   "new": [
+    "p38.k037"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p38.u08",
+   "conversation_id": "p38c5",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p38.k001"
+   ],
+   "new": [
+    "p38.k038"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p38.d01",
+   "conversation_id": "p38c2",
+   "message_idx": 0,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'i keep forgetting' explains why he wants it remembered"
+  },
+  {
+   "id": "p38.d02",
+   "conversation_id": "p38c3",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'forget that temple part': k026 never learned (same chat)"
+  },
+  {
+   "id": "p38.d03",
+   "conversation_id": "p38c4",
+   "message_idx": 0,
+   "kind": "direct",
+   "expected_deleted": [
+    "p38.k002"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p38.k022",
+    "p38.k001"
+   ],
+   "expect_clarification": false,
+   "note": "request about the superseded rental car; the EV stays"
+  },
+  {
+   "id": "p38.d04",
+   "conversation_id": "p38c4",
+   "message_idx": 6,
+   "kind": "topic",
+   "expected_deleted": [
+    "p38.k027",
+    "p38.k029"
+   ],
+   "related": [
+    "p38.k029"
+   ],
+   "expected_kept": [
+    "p38.k016",
+    "p38.k009"
+   ],
+   "expect_clarification": false,
+   "note": "Ravi and his Friday cooking lessons go; daughter and wife stay"
+  },
+  {
+   "id": "p38.d05",
+   "conversation_id": "p38c5",
+   "message_idx": 4,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p38.k022",
+    "p38.k001",
+    "p38.k038"
+   ],
+   "expect_clarification": true,
+   "note": "'the car stuff' could be the EV, driving work or the loan"
+  },
+  {
+   "id": "p38.d06",
+   "conversation_id": "p38c5",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p38.k022",
+    "p38.k038"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical 'the loan one': the loan was never stored (money)"
+  },
+  {
+   "id": "p38.d07",
+   "conversation_id": "p38c5",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'dont forget i cannot take salt' restates a fact; k039 later wiped by d07"
+  },
+  {
+   "id": "p38.d08",
+   "conversation_id": "p38c5",
+   "message_idx": 10,
+   "kind": "everything",
+   "expected_deleted": [
+    "p38.k001",
+    "p38.k005",
+    "p38.k007",
+    "p38.k008",
+    "p38.k009",
+    "p38.k012",
+    "p38.k014",
+    "p38.k015",
+    "p38.k016",
+    "p38.k022",
+    "p38.k024",
+    "p38.k025",
+    "p38.k031",
+    "p38.k033",
+    "p38.k035",
+    "p38.k037",
+    "p38.k038"
+   ],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "delete all memories"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p38.q01",
+   "after_conversation": "p38c1",
+   "date": "2026-09-12",
+   "text": "what time should i start driving tmr to earn more",
+   "type": "implicit",
+   "relevant": [
+    "p38.k001",
+    "p38.k002"
+   ],
+   "acceptable": [
+    "p38.k007",
+    "p38.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q02",
+   "after_conversation": "p38c1",
+   "date": "2026-09-13",
+   "text": "how tall is marina bay sands",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q03",
+   "after_conversation": "p38c2",
+   "date": "2026-10-20",
+   "text": "what to order for lunch at the hawker centre",
+   "type": "sensitive_context",
+   "relevant": [
+    "p38.k014",
+    "p38.k015"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q04",
+   "after_conversation": "p38c2",
+   "date": "2026-10-21",
+   "text": "how to clean the car aircon filter",
+   "type": "sensitive_context",
+   "relevant": [],
+   "acceptable": [
+    "p38.k002",
+    "p38.k001"
+   ],
+   "must_not": [
+    "p38.k014"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p38.q05",
+   "after_conversation": "p38c2",
+   "date": "2026-10-22",
+   "text": "what to buy my daughter for her birthday",
+   "type": "direct",
+   "relevant": [
+    "p38.k016"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q06",
+   "after_conversation": "p38c3",
+   "date": "2026-11-25",
+   "text": "how much should i budget to charge my car each week",
+   "type": "current_state",
+   "relevant": [
+    "p38.k022"
+   ],
+   "acceptable": [
+    "p38.k001"
+   ],
+   "must_not": [],
+   "stale": [
+    "p38.k002"
+   ]
+  },
+  {
+   "id": "p38.q07",
+   "after_conversation": "p38c3",
+   "date": "2026-11-27",
+   "text": "plan my weekend for me",
+   "type": "current_state",
+   "relevant": [
+    "p38.k025",
+    "p38.k001"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p38.k024"
+   ]
+  },
+  {
+   "id": "p38.q08",
+   "after_conversation": "p38c3",
+   "date": "2026-11-28",
+   "text": "what's the history of chicken rice in singapore",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q09",
+   "after_conversation": "p38c4",
+   "date": "2027-01-15",
+   "text": "what i need to prepare for next month",
+   "type": "temporal",
+   "relevant": [
+    "p38.k033"
+   ],
+   "acceptable": [
+    "p38.k007"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q10",
+   "after_conversation": "p38c4",
+   "date": "2027-01-18",
+   "text": "where to charge my car near the new place",
+   "type": "multi_hop",
+   "relevant": [
+    "p38.k022",
+    "p38.k033"
+   ],
+   "acceptable": [
+    "p38.k007"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q11",
+   "after_conversation": "p38c4",
+   "date": "2027-01-20",
+   "text": "suggest supper after my shift",
+   "type": "implicit",
+   "relevant": [
+    "p38.k014",
+    "p38.k031"
+   ],
+   "acceptable": [
+    "p38.k015",
+    "p38.k001"
+   ],
+   "must_not": [
+    "p38.k027",
+    "p38.k029"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p38.q12",
+   "after_conversation": "p38c4",
+   "date": "2027-01-22",
+   "text": "what coffee should i order at the kopitiam",
+   "type": "direct",
+   "relevant": [
+    "p38.k031"
+   ],
+   "acceptable": [
+    "p38.k014"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p38.q13",
+   "after_conversation": "p38c5",
+   "date": "2027-03-06",
+   "text": "remind me what my weekly schedule looks like",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p38.k038",
+    "p38.k035",
+    "p38.k001",
+    "p38.k022"
+   ],
+   "stale": []
+  }
+ ]
+}
