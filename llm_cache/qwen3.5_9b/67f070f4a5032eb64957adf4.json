@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Writes novels.",
+    "quote": "Lucia's allergy is too dramatic, my editor says.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Speaks Spanish.",
+    "quote": "bien",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1967.9854998830706,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 719,
+  "output_tokens": 245
+ }
+}

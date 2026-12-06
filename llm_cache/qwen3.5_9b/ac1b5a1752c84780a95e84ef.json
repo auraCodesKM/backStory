@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is moving to Cape Town next month.",
+    "quote": "moved on the 27th",
+    "msg": 0,
+    "tense": "past",
+    "change": "update",
+    "replaces": 38,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to keep old address in Durban.",
+    "quote": "forget my old address in durban",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home address preference",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short answers.",
+    "quote": "keep everything that short from now on",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "answer length preference",
+    "topic": "communication style",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Started doing EV charger installs on the side.",
+    "quote": "also started doing EV charger installs on the side",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "additional work type",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "friend Thabo",
+    "fact": "Is coming down in January to rejoin.",
+    "quote": "thabo's coming down in january to rejoin",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend status",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "friend Thabo",
+    "fact": "Is in Durban until January sorting his mom's house.",
+    "quote": "he's in durban till then sorting his mom's house",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14953.825899865478,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1218,
+  "output_tokens": 820
+ }
+}

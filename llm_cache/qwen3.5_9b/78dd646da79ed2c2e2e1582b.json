@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a son named Jaspreet living in Melbourne.",
+    "quote": "jaspreet gone back to melbourne on 17 jan",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 64,
+    "attribute": "son location",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-01-17"
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short answers because he reads slowly.",
+    "quote": "from now tell me in short only, i read slow",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "answer length preference",
+    "topic": "communication",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter-in-law named Harjit whose marriage is fixed for April 12.",
+    "quote": "harjit marriage fixed, 12 april",
+    "msg": 12,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "family event date",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 27916.64390009828,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1486,
+  "output_tokens": 446
+ }
+}

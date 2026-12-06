@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a phone repair kiosk at the mall on Tuesdays, Thursdays, and Saturdays.",
+    "quote": "i work at a phone repair kiosk at the mall tue thu sat",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "work schedule",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cannot study after 10 pm.",
+    "quote": "i cant study after 10pm my brain just shuts off",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study limit time",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short study blocks of 25 minutes followed by breaks.",
+    "quote": "i do way better w short blocks like 25 min then a break",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study style",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to transfer to UTEP next fall for mechanical engineering.",
+    "quote": "i wanna transfer to UTEP next fall for mechanical engineering",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "education goal",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Needs to maintain a GPA of at least 3.5.",
+    "quote": "need at least a 3.5 to be safe",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "target gpa",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a younger brother who is 9 years old.",
+    "quote": "my little bro is 9",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "younger sibling age",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36294.50930003077,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1375,
+  "output_tokens": 860
+ }
+}

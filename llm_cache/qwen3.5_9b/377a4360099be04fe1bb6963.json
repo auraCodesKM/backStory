@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Villeurbanne, France.",
+    "quote": "my crous room in villeurbanne is literally 9m\u00b2",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is a student in L1 Computer Science at Lyon 1.",
+    "quote": "i'm in L1 informatique at lyon 1",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers answers in English.",
+    "quote": "r\u00e9ponds en anglais stp",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works at a bakery on weekends from 6:00 to 13:00.",
+    "quote": "i work at a boulangerie on weekends, 6h-13h",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a CROUS room of 9m\u00b2.",
+    "quote": "my crous room in villeurbanne is literally 9m\u00b2",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Receives a bourse of 310\u20ac.",
+    "quote": "my bourse is 310\u20ac",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Pays 280\u20ac in rent.",
+    "quote": "rent is 280??",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Recently moved from Dakar to Lyon.",
+    "quote": "just arrived from dakar 3 weeks ago",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32715.390299912542,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1107,
+  "output_tokens": 1040
+ }
+}

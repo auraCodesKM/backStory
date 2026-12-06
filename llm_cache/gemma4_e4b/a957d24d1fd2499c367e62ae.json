@@ -1,0 +1,68 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Asked not to save facts about family money due to shyness.",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Has a son-in-law who lost money in pachinko.",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Daughter's name is Emi.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Has savings of 1.5 million yen for a new oven.",
+    "subject": "user",
+    "supported": true,
+    "money": true,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Has a husband named Hiroshi.",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2671.3300000410527,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 726,
+  "output_tokens": 425
+ }
+}

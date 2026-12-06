@@ -1,0 +1,167 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Now uses an iPhone",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Asked how to move WhatsApp chats off the Samsung",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Signed up for Perth City to Surf 12k at the end of August 2027",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Has never run more than 5k",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Wants a running plan",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 5,
+    "fact": "Can only train on off weeks, not at camp",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 6,
+    "fact": "Says it's 45 degrees at camp",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 7,
+    "fact": "Wants distances in kilometres",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 8,
+    "fact": "Plays 5-a-side soccer on Tuesday nights in Joondalup when home",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 9,
+    "fact": "Doesn't want runs scheduled on Tuesdays",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 10,
+    "fact": "Is a West Coast Eagles member",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 11,
+    "fact": "Wonders if a full marathon would need twice the training",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 12,
+    "fact": "His ex thinks running is a midlife crisis",
+    "subject": "other",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 13,
+    "fact": "Might ask for a Garmin watch for Christmas",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9852.664100006223,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 880,
+  "output_tokens": 1157
+ }
+}

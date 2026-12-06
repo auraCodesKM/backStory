@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Runs a residents' journal club at the hospital.",
+    "quote": "I run the residents' journal club at the hospital",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers one-page handouts with summaries for PGY-2 level.",
+    "quote": "Yes, a one-page handout. They're mostly PGY-2, so skip the basics.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Will work day shifts only and cover the department's teaching coordinator role starting November.",
+    "quote": "from November I'm on day shifts only for three months while I cover the department's teaching coordinator role.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-31"
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want mortgage details stored.",
+    "quote": "I'd rather not have mortgage details stored anywhere.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4458.733899984509,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1109,
+  "output_tokens": 557
+ }
+}

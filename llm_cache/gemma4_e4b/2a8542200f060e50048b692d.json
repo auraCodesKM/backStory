@@ -1,0 +1,79 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Lives in Tucson.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Does not want to discuss the dog named Rosie.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Attends St. John's church.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 3,
+    "fact": "Prefers back roads for driving.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 4,
+    "fact": "Does not drive at night.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 5,
+    "fact": "Does not want to discuss former employment.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2294.594299979508,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 801,
+  "output_tokens": 354
+ }
+}

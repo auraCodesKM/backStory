@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Manchester.",
+    "quote": "big news, I moved to Manchester for a new job!",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 48,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works as a UX researcher at a fintech company.",
+    "quote": "I'm a UX researcher at a fintech now.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 34,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2139.9308000691235,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 747,
+  "output_tokens": 265
+ }
+}

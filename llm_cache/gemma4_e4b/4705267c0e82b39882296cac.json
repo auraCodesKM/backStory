@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Is Duarte's mother.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": true,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 804.3396000284702,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 668,
+  "output_tokens": 90
+ }
+}

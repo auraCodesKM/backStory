@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moving to Leeds on 2026-11-02.",
+    "quote": "moving 2 nov",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "moving date",
+    "topic": "move",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Girlfriend Aisha lives in Manchester.",
+    "quote": "aisha's staying in manchester",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "girlfriend city",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Girlfriend Aisha will be in a long-distance relationship for a while.",
+    "quote": "so long distance for a bit",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "relationship status",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3395.2787998132408,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1196,
+  "output_tokens": 416
+ }
+}

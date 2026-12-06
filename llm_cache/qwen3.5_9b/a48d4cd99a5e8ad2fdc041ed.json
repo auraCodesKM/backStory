@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a heart stent.",
+    "quote": "doc say heart ok now but still low salt",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Must cut salt intake due to heart condition.",
+    "quote": "still low salt",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks kopi o kosong with no sugar.",
+    "quote": "now i only drink kopi o kosong, no sugar",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is moving to Sengkang next month.",
+    "quote": "moving to sengkang next month",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in a 4-room flat.",
+    "quote": "4 room flat",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has savings of 15k left after downpayment.",
+    "quote": "savings left 15k only after the downpayment",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5937.845299951732,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1035,
+  "output_tokens": 748
+ }
+}

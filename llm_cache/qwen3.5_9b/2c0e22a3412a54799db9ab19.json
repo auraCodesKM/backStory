@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Stopped English class in January.",
+    "quote": "I stopped the English class in January",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "english class status",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Finished English menu for tourists.",
+    "quote": "the English menu is finished",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "menu completion status",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Burned 12 shokupan due to forgetting oven timer.",
+    "quote": "yesterday I burned 12 shokupan",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "recent incident",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Warfarin dose is now 3 mg.",
+    "quote": "now 3 mg the doctor says",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 23,
+    "attribute": "warfarin dose",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33797.59100009687,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1483,
+  "output_tokens": 545
+ }
+}

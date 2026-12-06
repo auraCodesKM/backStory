@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a lithium mine near Port Hedland on an 8 days on, 6 days off schedule.",
+    "quote": "starting at a lithium mine out of port hedland next month, 8 on 6 off",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 335,
+    "attribute": "job schedule",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Earns 165k plus super.",
+    "quote": "pay's 165k plus super",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "salary",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped playing 5-a-side soccer due to a hamstring injury.",
+    "quote": "also forget the soccer thing, did my hammy, done with it",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 344,
+    "attribute": "soccer schedule",
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers dot-point text format over PDFs.",
+    "quote": "Prefers dot-point text format over PDFs",
+    "msg": 39,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "preferred output format",
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4707.816600101069,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1383,
+  "output_tokens": 586
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has type 2 diabetes.",
+    "quote": "im type 2 diabetic so remember that for any food stuff",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a 12V cooker and a small fridge in his truck cab.",
+    "quote": "got a little fridge and a 12v cooker in the cab",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not drink coffee.",
+    "quote": "no coffee stuff i quit it in july",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is currently on a road trip from Winnipeg to Vancouver.",
+    "quote": "im on the winnipeg to vancouver run",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to retire after a couple more years of trucking.",
+    "quote": "couple more years of this then im retiring",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers answers in kilometres rather than miles.",
+    "quote": "and km not miles. every app gives me miles",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has an APU (Auxiliary Power Unit) on his Kenworth truck.",
+    "quote": "got an apu on the kenworth so thats fine",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a dog named Bruno who rides along on most trips.",
+    "quote": "bruno my dog rides along most trips so i pack for him too",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8162.822299869731,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 965,
+  "output_tokens": 1038
+ }
+}

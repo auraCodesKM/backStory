@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has mild asthma and uses an inhaler.",
+    "quote": "I have mild asthma and the doctor gave me an inhaler",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to jog along M\u1ef9 Kh\u00ea in the mornings before work, 3 times a week.",
+    "quote": "I want to start jogging along M\u1ef9 Kh\u00ea in the mornings before work, 3 times a week",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "exercise routine",
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "Minh",
+    "fact": "Is a hotel manager.",
+    "quote": "he's a hotel manager now, not a tour guide anymore",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 78,
+    "attribute": "job title",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives with Minh.",
+    "quote": "he moved in with me last week",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "living situation",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19717.844099970534,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1475,
+  "output_tokens": 564
+ }
+}

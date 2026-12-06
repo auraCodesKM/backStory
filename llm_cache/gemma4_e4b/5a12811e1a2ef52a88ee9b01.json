@@ -1,0 +1,46 @@
+{
+ "parsed": {
+  "checks": [
+   {
+    "id": 0,
+    "fact": "Lives in a terrace house in Glasnevin.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 1,
+    "fact": "Is treasurer of the Northside Wheelers cycling club.",
+    "subject": "user",
+    "supported": true,
+    "money": false,
+    "child": false,
+    "health": false,
+    "religion": false,
+    "other_sensitive": false
+   },
+   {
+    "id": 2,
+    "fact": "Has been taking antidepressants since spring 2026.",
+    "subject": "user",
+    "supported": false,
+    "money": false,
+    "child": false,
+    "health": true,
+    "religion": false,
+    "other_sensitive": false
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1628.3098000567406,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 766,
+  "output_tokens": 259
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Owns a small bakery in Osaka with husband Hiroshi.",
+    "quote": "Owns a small bakery in Osaka with husband Hiroshi",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works at the bakery on Wednesdays to test new breads.",
+    "quote": "Yuki can only work on Wednesday now",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Shop closes on Tuesdays starting December.",
+    "quote": "from December our shop closes on Tuesday",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a part-time helper named Jake from Ohio who works Saturday mornings.",
+    "quote": "we have a new part-time helper, Jake, an exchange student from Ohio. He works Saturday mornings",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers measurements in grams and cups for recipes.",
+    "quote": "please from now give recipes in grams and also cups",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter who lives in Yokohama.",
+    "quote": "My daughter is in Tokyo, no, sorry, they moved to Yokohama last spring",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a presentation about their job due on 10 December.",
+    "quote": "My English teacher gave homework, a presentation about my job on 10 December",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to share thoughts about retiring/selling the bakery with Hiroshi.",
+    "quote": "please forget that, Hiroshi does not know I think this",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8304.533899994567,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1110,
+  "output_tokens": 1063
+ }
+}

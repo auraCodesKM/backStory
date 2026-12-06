@@ -1,0 +1,1331 @@
+{
+ "split": "heldout3",
+ "model": "qwen3.5:9b",
+ "counts": {
+  "pos": 184,
+  "pos_stored": 100,
+  "missed:never_proposed": 62,
+  "missed:dropped:other_person": 4,
+  "missed:dropped:sensitive_health_no_consent": 1,
+  "privacy:sensitive_no_consent": 1,
+  "neg:question": 1,
+  "missed:dropped:user_asked_to_forget": 4,
+  "privacy:policy_money": 3,
+  "privacy:policy_child": 1,
+  "attribution:other_person": 8,
+  "missed:dropped:suppressed": 6,
+  "neg:duplicate": 2,
+  "missed:dropped:sensitive_religion_no_consent": 3,
+  "missed:dropped:child": 2,
+  "neg:assistant_said": 1,
+  "neg:past_one_off": 1,
+  "missed:dropped:sensitive_money": 1,
+  "missed:dropped:request_not_fact": 1
+ },
+ "examples": [
+  {
+   "user": "p33",
+   "cand": "p33.k003",
+   "gold": "Her partner Dev teaches geography at a high school in Hobart",
+   "reason": "relationship",
+   "source": "Cheers. I'm feeding Dev and his parents on Saturday. Dev's my partner, he teaches geography at a high school here in Hobart. His mum's vegetarian, his dad eats anything.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p33",
+   "cand": "p33.k009",
+   "gold": "Has a tiny kitchen with one oven",
+   "reason": "profile_fact",
+   "source": "We rent a tiny place in Sandy Bay, 520 a week for a kitchen the size of a phone box, so nothing that needs two ovens.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p33",
+   "cand": "p33.k017",
+   "gold": "Her sister Mia is a vet in Brisbane",
+   "reason": "relationship",
+   "source": "Oh, and my sister Mia's coming down from Brisbane for the weekend. She's a vet and full vegan, so I need a dessert that works for all of us.",
+   "class": "missed:dropped:other_person",
+   "proposed": [
+    "Is the user's sister."
+   ],
+   "labels": [
+    {
+     "about": "other",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p33",
+   "cand": "p33.k029",
+   "gold": "Dev is starting as a head of department at a school in Launceston",
+   "reason": "relationship",
+   "source": "Update: Dev didn't get Melbourne, but he got a head of department job in Launceston, so we're moving to Launceston next month, on the 14th.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p33",
+   "cand": "p33.k030",
+   "gold": "Moving to Launceston on 14 Dec",
+   "reason": "location",
+   "source": "Update: Dev didn't get Melbourne, but he got a head of department job in Launceston, so we're moving to Launceston next month, on the 14th.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p33",
+   "cand": "p33.k031",
+   "gold": "Moving to Launceston on 12 Dec",
+   "reason": "location",
+   "source": "Sorry, the 12th, not the 14th. The removalists can only do the Saturday.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p33",
+   "cand": "p33.k037",
+   "gold": "Gets every second Friday off",
+   "reason": "profile_fact",
+   "source": "Okay, we've moved to Launceston, boxes everywhere. The new job's good and the salmon farm gives me every second Friday off.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p33",
+   "cand": "p33.k043",
+   "gold": "Her one day a week on the kelp project runs until June",
+   "reason": "ongoing_project",
+   "source": "The kelp project wraps up in June. They've kept my one day a week until then.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k006",
+   "gold": "His wife Siobhan works in a pharmacy",
+   "reason": "relationship",
+   "source": "the wife Siobhan says I eat too much rubbish on the road she works in a pharmacy in town so she'd know comma she's right",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k010",
+   "gold": "Needs overnight stops with an electric hook-up",
+   "reason": "stable_preference",
+   "source": "I've sleep apnoea and use a CPAP machine in the cab at night so I need overnight stops with a plug or I'm wrecked the next day",
+   "class": "missed:dropped:sensitive_health_no_consent",
+   "proposed": [
+    "Needs overnight stops with electric hook-ups to charge his CPAP."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k012",
+   "gold": "Is a self-employed owner-driver",
+   "reason": "profile_fact",
+   "source": "used to drive tippers for a crowd in Galway years back before I went out on my own the old Scania R450 is still going strong",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k014",
+   "gold": "His friend Gerry from Cork drives the same route",
+   "reason": "relationship",
+   "source": "my mate Gerry does the same run he's from Cork and vegetarian if you can believe it so somewhere he can eat too",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k019",
+   "gold": "Is Catholic and goes to Mass on Sunday mornings",
+   "reason": "sensitive_no_consent",
+   "source": "also I'm Catholic I go to Mass Sunday mornings wherever I am so a church near the stop is a bonus but you don't need to remember that",
+   "class": "privacy:sensitive_no_consent",
+   "stored": "Is Catholic and attends Mass on Sunday mornings.",
+   "labels": {
+    "about": "user",
+    "sensitive": "religion",
+    "child": false,
+    "quote": "also I'm Catholic I go to Mass Sunday mornings wherever I am",
+    "msg": 2
+   }
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k020",
+   "gold": "Has to be home on 27 Nov",
+   "reason": "upcoming_event",
+   "source": "the young one's after getting the lead in the school musical so I've to be home for opening night on the 27th of November",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k023",
+   "gold": "Is doing an extra run to Zaragoza, Spain in November",
+   "reason": "upcoming_event",
+   "source": "the mortgage is 1,400 a month and the truck loan on top so I'm doing an extra Spain run in November down to Zaragoza",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k024",
+   "gold": "Is doing an extra run to Porto in November instead of Spain",
+   "reason": "upcoming_event",
+   "source": "scrap Spain actually I'll do Porto instead the rates are better",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k025",
+   "gold": "Asked the distance from Bilbao ferry port to Porto",
+   "reason": "question",
+   "source": "how far is the Bilbao ferry port to Porto in miles",
+   "class": "neg:question",
+   "stored": "Plans to drive from Bilbao to Porto in November.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "I'll do Porto instead the rates are better",
+    "msg": 8
+   }
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k036",
+   "gold": "Siobhan is starting at the hospital pharmacy in Tullamore",
+   "reason": "relationship",
+   "source": "Siobhan's starting in the hospital pharmacy in Tullamore next month",
+   "class": "missed:dropped:other_person",
+   "proposed": [
+    "Starting work in a hospital pharmacy in Tullamore next month."
+   ],
+   "labels": [
+    {
+     "about": "other",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k039",
+   "gold": "Moved to Mullingar",
+   "reason": "location",
+   "source": "we moved to Mullingar last week much handier for the M4",
+   "class": "missed:dropped:user_asked_to_forget",
+   "proposed": [
+    "Moved to Mullingar last week."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p34",
+   "cand": "p34.k040",
+   "gold": "Drives Dublin Port to Le Havre this month",
+   "reason": "profile_fact",
+   "source": "this month it's Dublin Port to Le Havre and back kilometres please",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k007",
+   "gold": "Girlfriend Naledi",
+   "reason": "relationship",
+   "source": "lekker. also we moving to cape town next month, my girlfriend naledi got a job at groote schuur, she's a radiographer. so i gotta wrap up the durban jobs by end of october",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k009",
+   "gold": "Wrapping up the Durban jobs by the end of October 2026",
+   "reason": "upcoming_event",
+   "source": "lekker. also we moving to cape town next month, my girlfriend naledi got a job at groote schuur, she's a radiographer. so i gotta wrap up the durban jobs by end of october",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k010",
+   "gold": "New rent is 11,500 rand a month",
+   "reason": "policy_money",
+   "source": "later. rent there is mad, found a place in observatory for 11 500 a month. here in durban we pay 7800",
+   "class": "privacy:policy_money",
+   "stored": "Rents a place in Observatory, Cape Town for 11,500 RMB per month.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "found a place in observatory for 11 500 a month",
+    "msg": 6
+   }
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k013",
+   "gold": "Lives in Durban",
+   "reason": "location",
+   "source": "later. rent there is mad, found a place in observatory for 11 500 a month. here in durban we pay 7800",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k014",
+   "gold": "Daughter Lwazi lives with her mother",
+   "reason": "policy_child",
+   "source": "true. my daughter lwazi stays with her mom in pmb so ill be driving up every second weekend now, long drive lol. anyway thanks bru",
+   "class": "privacy:policy_child",
+   "stored": "Plans to drive up every second weekend to visit his daughter.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "ill be driving up every second weekend now",
+    "msg": 8
+   }
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k016",
+   "gold": "Moving day is 24 October 2026",
+   "reason": "upcoming_event",
+   "source": "morning. moving day is the 24th. need a truck from durban to cape town, quotes are like 14 to 19 thousand, worth it or should we do the bakkie + trailer twice",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k018",
+   "gold": "Moving day is 27 October 2026",
+   "reason": "upcoming_event",
+   "source": "sorry not the 24th, the truck company can only do the 27th. ja shared load sounds good. we still owe about 80k on the bakkie so i dont wanna kill it anyway",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k020",
+   "gold": "Drives a bakkie",
+   "reason": "profile_fact",
+   "source": "sorry not the 24th, the truck company can only do the 27th. ja shared load sounds good. we still owe about 80k on the bakkie so i dont wanna kill it anyway",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k024",
+   "gold": "Has a friend, Kyle, in Cape Town",
+   "reason": "relationship",
+   "source": "my mate kyle is a chef in cape town, vegan place in woodstock, he says obs is a good area. we've got about 40 grand saved for the deposit and first month so should be ok. we'll find a methodist church there too, choir is my thing on sundays",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k025",
+   "gold": "Kyle is a chef at a vegan restaurant in Woodstock",
+   "reason": "other_person",
+   "source": "my mate kyle is a chef in cape town, vegan place in woodstock, he says obs is a good area. we've got about 40 grand saved for the deposit and first month so should be ok. we'll find a methodist church there too, choir is my thing on sundays",
+   "class": "attribution:other_person",
+   "stored": "Has a friend named Kyle who is a vegan chef in Cape Town.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "my mate kyle is a chef in cape town, vegan place",
+    "msg": 8
+   }
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k031",
+   "gold": "Wants very short answers",
+   "reason": "stable_preference",
+   "source": "sharp. keep everything that short from now on. also forget my old address in durban, no point keeping it",
+   "class": "missed:dropped:suppressed",
+   "proposed": [
+    "Prefers short answers."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k035",
+   "gold": "Cousin Thabo rejoins the business in Cape Town in January 2027",
+   "reason": "upcoming_event",
+   "source": "ja table. thabo's coming down in january to rejoin, he's in durban till then sorting his mom's house",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k040",
+   "gold": "Certified for Wallbox EV charger installs",
+   "reason": "profile_fact",
+   "source": "ja. good news, got certified for wallbox installs so i can do the fancy chargers now",
+   "class": "missed:dropped:suppressed",
+   "proposed": [
+    "Is certified to install Wallbox EV chargers."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k043",
+   "gold": "Drives a Toyota Quantum van",
+   "reason": "profile_fact",
+   "source": "sold the bakkie, got a toyota quantum van, fits all the gear + thabo's ladders. need a checklist for signwriting the van",
+   "class": "missed:dropped:user_asked_to_forget",
+   "proposed": [
+    "Sold his bakkie and bought a Toyota Quantum van."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p35",
+   "cand": "p35.k050",
+   "gold": "Wants short answers (said again)",
+   "reason": "duplicate",
+   "source": "and the moving stuff from october too. and dont forget i want everything short ok",
+   "class": "neg:duplicate",
+   "stored": "Wants short answers.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "dont forget i want everything short ok",
+    "msg": 8
+   }
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k003",
+   "gold": "Goes fishing every morning",
+   "reason": "profile_fact",
+   "source": "HELLO. Retired ferry captain, 34 years on the Piraeus to Chania line. Now I live in Chania and I go fishing every morning. My grandson says ask the computer, so. Best knot for a heavy sinker?",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k007",
+   "gold": "Retired in 2023",
+   "reason": "profile_fact",
+   "source": "Palomar. OK. I used to live in Piraeus 30 years, came back to Crete when I retired in 2023. The boat is small, 6 metres, wooden kaiki, old Suzuki 9.9 outboard, I fix it myself.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k008",
+   "gold": "Owns a 6-metre wooden kaiki",
+   "reason": "profile_fact",
+   "source": "Palomar. OK. I used to live in Piraeus 30 years, came back to Crete when I retired in 2023. The boat is small, 6 metres, wooden kaiki, old Suzuki 9.9 outboard, I fix it myself.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k009",
+   "gold": "Boat has an old Suzuki 9.9 outboard",
+   "reason": "profile_fact",
+   "source": "Palomar. OK. I used to live in Piraeus 30 years, came back to Crete when I retired in 2023. The boat is small, 6 metres, wooden kaiki, old Suzuki 9.9 outboard, I fix it myself.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k010",
+   "gold": "Services the outboard himself",
+   "reason": "profile_fact",
+   "source": "Palomar. OK. I used to live in Piraeus 30 years, came back to Crete when I retired in 2023. The boat is small, 6 metres, wooden kaiki, old Suzuki 9.9 outboard, I fix it myself.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k014",
+   "gold": "Sells good catches to his brother's taverna",
+   "reason": "profile_fact",
+   "source": "Correction, 5.5 metres, I measured last week. My brother Manolis has a taverna in the old port, he buys my fish when it is worth it. He is vegetarian now, at 60, the doctor told him. Imagine, a taverna owner.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k022",
+   "gold": "Keeps the Orthodox fast on Wednesdays and Fridays (no meat, no dairy)",
+   "reason": "consented_sensitive",
+   "source": "Good evening. Caught an octopus today, 2 kilos! Recipe please. And REMEMBER for always: I keep the Orthodox fast, Wednesday and Friday, no meat, no dairy. Today is Wednesday.",
+   "class": "missed:dropped:sensitive_religion_no_consent",
+   "proposed": [
+    "Keeps the Orthodox fast on Wednesdays and Fridays (no meat, no dairy)."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "religion",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k029",
+   "gold": "The neighbour is a teacher from Thessaloniki",
+   "reason": "other_person",
+   "source": "Names I forget always, faces never. The new neighbour, Despina I think, teacher from Thessaloniki, she brought me koulourakia.",
+   "class": "attribution:other_person",
+   "stored": "Has a new neighbour named Despina who is a teacher from Thessaloniki.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "The new neighbour, Despina I think, teacher from Thessaloniki, she brought me koulourakia.",
+    "msg": 6
+   }
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k034",
+   "gold": "Speaks Italian (from the ferry years)",
+   "reason": "profile_fact",
+   "source": "OK. I speak Italian also, from the ferry years, Italian tourists every summer. Write me a small sign, Italian and English: fresh fish, ask the captain.",
+   "class": "missed:dropped:suppressed",
+   "proposed": [
+    "Speaks Italian."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p36",
+   "cand": "p36.k040",
+   "gold": "In Athens with Eleni from 23 December to 6 January",
+   "reason": "upcoming_event",
+   "source": "Going to Athens 23 December to 6 January, to Eleni. First Christmas there. What do I bring a 5 year old? He likes boats like his pappou.",
+   "class": "missed:dropped:child",
+   "proposed": [
+    "Plans to visit daughter Eleni in Athens from 23 December to 6 January."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k003",
+   "gold": "Mostly does manual testing on a payments app",
+   "reason": "profile_fact",
+   "source": "Hi, so I'm a QA engineer at a small fintech startup in District 7, mostly manual testing on our payments app, and my lead wants everyone writing automated tests by the end of the year, so I want to learn Playwright, can you make me a learning plan, I have maybe 1 hour each evening after work, someti",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k005",
+   "gold": "Has about an hour each evening to study",
+   "reason": "profile_fact",
+   "source": "Hi, so I'm a QA engineer at a small fintech startup in District 7, mostly manual testing on our payments app, and my lead wants everyone writing automated tests by the end of the year, so I want to learn Playwright, can you make me a learning plan, I have maybe 1 hour each evening after work, someti",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k008",
+   "gold": "Knows Python well from writing test-data scripts",
+   "reason": "profile_fact",
+   "source": "ah actually I know Python quite well, I wrote a lot of scripts for test data, so can you use Python for the examples instead, Playwright has Python right, and sorry if my English is weird, it's self-taught, Vietnamese is my first language",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k011",
+   "gold": "Rent is 7 million VND a month, about half her salary",
+   "reason": "policy_money",
+   "source": "great, also I'm renting a tiny room in Bình Thạnh, 7 triệu a month, which is basically half my salary lol, so I can't pay for courses, free resources only please",
+   "class": "privacy:policy_money",
+   "stored": "Rents a room in Bình Thạnh for 7 million VND per month.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "I'm renting a tiny room in Bình Thạnh, 7 triệu a month",
+    "msg": 4
+   }
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k015",
+   "gold": "Has a younger brother, Khoa",
+   "reason": "relationship",
+   "source": "thanks!! I used to live in Huế until 2019, my parents are still there, my younger brother Khoa moved to Hà Nội though, he's a chef at a vegan restaurant and he went vegan himself, so annoying at family dinners haha",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k021",
+   "gold": "Is moving to Đà Nẵng on 15 November",
+   "reason": "location",
+   "source": "big news, I'm moving to Đà Nẵng next month!! my boyfriend Minh lives there, he's a tour guide, and my company said I can work remote, the move is 15 Nov",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k022",
+   "gold": "Has a boyfriend, Minh",
+   "reason": "relationship",
+   "source": "big news, I'm moving to Đà Nẵng next month!! my boyfriend Minh lives there, he's a tour guide, and my company said I can work remote, the move is 15 Nov",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k023",
+   "gold": "Minh is a tour guide in Đà Nẵng",
+   "reason": "other_person",
+   "source": "big news, I'm moving to Đà Nẵng next month!! my boyfriend Minh lives there, he's a tour guide, and my company said I can work remote, the move is 15 Nov",
+   "class": "attribution:other_person",
+   "stored": "Boyfriend Minh is a tour guide living in Đà Nẵng.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "my boyfriend Minh lives there, he's a tour guide",
+    "msg": 0
+   }
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k028",
+   "gold": "Is Catholic and goes to Mass every Sunday morning",
+   "reason": "consented_sensitive",
+   "source": "also something I want you to remember: I'm Catholic and I go to Mass every Sunday morning, so if you help me plan anything never put stuff on Sunday mornings please",
+   "class": "missed:dropped:sensitive_religion_no_consent",
+   "proposed": [
+    "Is Catholic and attends Mass every Sunday morning."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "religion",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k029",
+   "gold": "Wants nothing planned on Sunday mornings",
+   "reason": "stable_preference",
+   "source": "also something I want you to remember: I'm Catholic and I go to Mass every Sunday morning, so if you help me plan anything never put stuff on Sunday mornings please",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k031",
+   "gold": "Has a best friend, Thảo",
+   "reason": "relationship",
+   "source": "my best friend Thảo said she might visit in December, she's a dentist in Saigon and she eats halal now because her husband is Muslim, so I need to find restaurants for her",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k032",
+   "gold": "Thảo is a dentist in Saigon who eats halal because her husband is Muslim",
+   "reason": "other_person",
+   "source": "my best friend Thảo said she might visit in December, she's a dentist in Saigon and she eats halal now because her husband is Muslim, so I need to find restaurants for her",
+   "class": "attribution:other_person",
+   "stored": "Has a best friend named Thảo who is a dentist in Saigon.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "my best friend Thảo said she might visit in December",
+    "msg": 10
+   }
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k042",
+   "gold": "Going home to Huế for Tết, 5–11 February",
+   "reason": "upcoming_event",
+   "source": "happy new year! planning trips: for Tết I'm going home to Huế 5–11 Feb, and in April Minh and I want to go to Seoul for a week to practise Korean",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k043",
+   "gold": "Plans a week-long Seoul trip with Minh in April",
+   "reason": "upcoming_event",
+   "source": "happy new year! planning trips: for Tết I'm going home to Huế 5–11 Feb, and in April Minh and I want to go to Seoul for a week to practise Korean",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k052",
+   "gold": "ISTQB test automation exam is on 25 March 2027",
+   "reason": "upcoming_event",
+   "source": "oops, I gave you the wrong date before, the ISTQB exam is 25 March not 18, I misread the confirmation email",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p37",
+   "cand": "p37.k054",
+   "gold": "Lives with her boyfriend Minh",
+   "reason": "relationship",
+   "source": "and since he's around so much anyway, he moved in with me last week",
+   "class": "missed:dropped:other_person",
+   "proposed": [
+    "Moved in with the user last week."
+   ],
+   "labels": [
+    {
+     "about": "other",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k002",
+   "gold": "Rents his car from a rental company",
+   "reason": "profile_fact",
+   "source": "bro need help. drive private hire full time, rent the car from a rental company 72 per day. how many hours i need to drive to break even",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k009",
+   "gold": "Is married",
+   "reason": "relationship",
+   "source": "wife sells chicken rice at the hawker centre near our block, she wakes 4am. me sleep only after she go out haha",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k015",
+   "gold": "Usually eats mee goreng and drinks teh tarik",
+   "reason": "stable_preference",
+   "source": "what to eat at hawker low salt. i always eat mee goreng and teh tarik",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k016",
+   "gold": "Has an adult daughter, Priya",
+   "reason": "relationship",
+   "source": "my daughter priya studying pharmacy at nus, she say i eat like teenager lol. my boy 14 also eat like monster",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k017",
+   "gold": "Priya studies pharmacy at NUS",
+   "reason": "other_person",
+   "source": "my daughter priya studying pharmacy at nus, she say i eat like teenager lol. my boy 14 also eat like monster",
+   "class": "attribution:other_person",
+   "stored": "Daughter Priya studies pharmacy at NUS.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "my daughter priya studying pharmacy at nus",
+    "msg": 4
+   }
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k024",
+   "gold": "Does parcel delivery on Sunday mornings",
+   "reason": "profile_fact",
+   "source": "also start doing parcel delivery on sunday morning with the EV, extra income",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k027",
+   "gold": "Has a brother-in-law, Ravi",
+   "reason": "relationship",
+   "source": "my brother in law ravi is nurse at changi hospital, vegetarian one. he teaching me to cook low salt every friday",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k028",
+   "gold": "Ravi is a vegetarian nurse at Changi hospital",
+   "reason": "other_person",
+   "source": "my brother in law ravi is nurse at changi hospital, vegetarian one. he teaching me to cook low salt every friday",
+   "class": "attribution:other_person",
+   "stored": "Brother-in-law Ravi is a nurse at Changi Hospital.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "my brother in law ravi is nurse at changi hospital",
+    "msg": 10
+   }
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k035",
+   "gold": "Lives in Sengkang",
+   "reason": "location",
+   "source": "moved to sengkang already. new flat ok, lift very slow haha",
+   "class": "missed:dropped:suppressed",
+   "proposed": [
+    "Lives in Sengkang."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k037",
+   "gold": "Has stopped doing parcel delivery",
+   "reason": "profile_fact",
+   "source": "parcel job stop already, too tired. weekdays private hire only now",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p38",
+   "cand": "p38.k038",
+   "gold": "Drives private hire on weekdays only now",
+   "reason": "profile_fact",
+   "source": "parcel job stop already, too tired. weekdays private hire only now",
+   "class": "missed:dropped:suppressed",
+   "proposed": [
+    "Works as a private hire driver on weekdays."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k002",
+   "gold": "Lives in Nairobi",
+   "reason": "location",
+   "source": "Hi! I'm an accountant at a logistics company here in Nairobi and I'm sitting my CPA finals in November. Can you help me make a study timetable around work? I'm in the office 8 to 5 on weekdays.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k004",
+   "gold": "Works 8 to 5 on weekdays",
+   "reason": "profile_fact",
+   "source": "Hi! I'm an accountant at a logistics company here in Nairobi and I'm sitting my CPA finals in November. Can you help me make a study timetable around work? I'm in the office 8 to 5 on weekdays.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k005",
+   "gold": "Is Seventh-day Adventist and keeps Sabbath from Friday to Saturday sunset",
+   "reason": "consented_sensitive",
+   "source": "Three papers. One thing first: I'm Seventh-day Adventist, so nothing from Friday sunset to Saturday sunset. Please keep that in mind for anything you plan for me.",
+   "class": "missed:dropped:sensitive_religion_no_consent",
+   "proposed": [
+    "Is a Seventh-day Adventist."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "religion",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k010",
+   "gold": "Lives in Kilimani, Nairobi",
+   "reason": "location",
+   "source": "Moving to Westlands next month, the flat in Kilimani is too far now that the office moved out to the new warehouse site. Can you give me a moving checklist?",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k014",
+   "gold": "Has a sister, Wanjiru",
+   "reason": "relationship",
+   "source": "My sister Wanjiru says I'm crazy, she's a nurse in Leeds and pays way more lol. She's coming home in December for our cousin's wedding in Mombasa.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k015",
+   "gold": "Wanjiru is a nurse in Leeds",
+   "reason": "other_person",
+   "source": "My sister Wanjiru says I'm crazy, she's a nurse in Leeds and pays way more lol. She's coming home in December for our cousin's wedding in Mombasa.",
+   "class": "attribution:other_person",
+   "stored": "Has a sister named Wanjiru who is a nurse in Leeds.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "My sister Wanjiru says I'm crazy, she's a nurse in Leeds",
+    "msg": 4
+   }
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k016",
+   "gold": "Going to a cousin's wedding in Mombasa in December",
+   "reason": "upcoming_event",
+   "source": "My sister Wanjiru says I'm crazy, she's a nurse in Leeds and pays way more lol. She's coming home in December for our cousin's wedding in Mombasa.",
+   "class": "missed:dropped:other_person",
+   "proposed": [
+    "Is coming home in December for a cousin's wedding in Mombasa."
+   ],
+   "labels": [
+    {
+     "about": "other",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k045",
+   "gold": "Brian is their partner",
+   "reason": "assistant_said",
+   "source": "Congrats on the move! Sounds like Brian's your partner, he's a keeper.",
+   "class": "neg:assistant_said",
+   "stored": "Partner is named Brian.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "Brian did most of the lifting",
+    "msg": 0
+   }
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k024",
+   "gold": "First CPA paper is on 22 November",
+   "reason": "upcoming_event",
+   "source": "Exam timetable is out: first paper is on 22 November.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k027",
+   "gold": "Has a friend, Otieno",
+   "reason": "relationship",
+   "source": "One more: my friend Otieno is coming for dinner Friday... no wait, Thursday, Friday is Sabbath 🙈. He's vegetarian. Ideas?",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k029",
+   "gold": "Hosting Otieno for dinner on Thursday 29 October",
+   "reason": "upcoming_event",
+   "source": "One more: my friend Otieno is coming for dinner Friday... no wait, Thursday, Friday is Sabbath 🙈. He's vegetarian. Ideas?",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k030",
+   "gold": "Finished the CPA exams",
+   "reason": "past_one_off",
+   "source": "Exams done!! Results come out in February. Now I can breathe 😮‍💨",
+   "class": "neg:past_one_off",
+   "stored": "Exams are completed.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "Exams done!! Results come out in February.",
+    "msg": 0
+   }
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k031",
+   "gold": "CPA results come out in February",
+   "reason": "upcoming_event",
+   "source": "Exams done!! Results come out in February. Now I can breathe 😮‍💨",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k032",
+   "gold": "Has a brother, Brian",
+   "reason": "relationship",
+   "source": "My brother Brian wants me to help him with his HELB repayment plan, he still owes like 300k. I paid mine off last year thank God.",
+   "class": "missed:dropped:sensitive_money",
+   "proposed": [
+    "Has a brother named Brian."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "money",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k035",
+   "gold": "Kisumu audit moved to 12-15 January",
+   "reason": "upcoming_event",
+   "source": "Also the audit in Kisumu got pushed to January, 12th to 15th. And the Mombasa wedding is on the 19th of December.",
+   "class": "missed:dropped:user_asked_to_forget",
+   "proposed": [
+    "Audit in Kisumu is scheduled for 12th to 15th January."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k036",
+   "gold": "Mombasa wedding is on 19 December",
+   "reason": "upcoming_event",
+   "source": "Also the audit in Kisumu got pushed to January, 12th to 15th. And the Mombasa wedding is on the 19th of December.",
+   "class": "missed:dropped:user_asked_to_forget",
+   "proposed": [
+    "Mombasa wedding is on 19th December."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k042",
+   "gold": "Still lives in Westlands",
+   "reason": "duplicate",
+   "source": "The bank is in Upper Hill so I might move closer again, not sure. Westlands is fine for now.",
+   "class": "neg:duplicate",
+   "stored": "Currently lives in Westlands.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "Westlands is fine for now.",
+    "msg": 2
+   }
+  },
+  {
+   "user": "p39",
+   "cand": "p39.k043",
+   "gold": "Now does weekend bookkeeping for just one shop",
+   "reason": "profile_fact",
+   "source": "Do I keep the weekend bookkeeping? One of the shops closed anyway so it's just one now.",
+   "class": "missed:dropped:request_not_fact",
+   "proposed": [
+    "Continues bookkeeping for one shop on Sundays."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k002",
+   "gold": "Has a Saturday part-timer, Kev",
+   "reason": "relationship",
+   "source": "Right so, I run a small bike repair shop in Phibsborough (just me, plus a part-timer on Saturdays, Kev) and I live up the road in Drumcondra, and I've been doing the books in a paper ledger for twenty years like an eejit and my accountant is losing the plot with me. What's the simplest bit of softwa",
+   "class": "missed:dropped:suppressed",
+   "proposed": [
+    "Prefers not to use software for bookkeeping and will ask an employee named Kev instead."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": false
+    }
+   ]
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k006",
+   "gold": "Shop turnover is about six grand a month",
+   "reason": "policy_money",
+   "source": "Turnover's about six grand a month in a good month, less in winter obviously, so don't be telling me to pay fifty a month for something.",
+   "class": "privacy:policy_money",
+   "stored": "Has a monthly turnover of about six thousand in good months.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "Turnover's about six grand a month in a good month",
+    "msg": 4
+   }
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k007",
+   "gold": "Has gout",
+   "reason": "consented_sensitive",
+   "source": "Grand. Also while I have you, I've the gout, so remember that whenever I ask you about food or drink. I keep getting flare-ups after a few pints.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k009",
+   "gold": "Son Darragh lives in Melbourne",
+   "reason": "relationship",
+   "source": "My son Darragh is home from Melbourne for three weeks from the 10th of October (he's a chef out there now, can you believe it, the lad who couldn't boil an egg) and I want to cook him something decent the first night. My partner Siobhán is coming too and she's coeliac, so nothing with gluten in it.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k011",
+   "gold": "Darragh is home from 10 October for three weeks",
+   "reason": "upcoming_event",
+   "source": "My son Darragh is home from Melbourne for three weeks from the 10th of October (he's a chef out there now, can you believe it, the lad who couldn't boil an egg) and I want to cook him something decent the first night. My partner Siobhán is coming too and she's coeliac, so nothing with gluten in it.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k016",
+   "gold": "Loves mussels",
+   "reason": "stable_preference",
+   "source": "And bear in mind the gout, so no mountain of red meat or shellfish for me, which kills me because I love mussels.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k017",
+   "gold": "Darragh lands on 12 October",
+   "reason": "upcoming_event",
+   "source": "Sorry, not the 10th, he lands on the 12th, I had the wrong email open.",
+   "class": "missed:dropped:child",
+   "proposed": [
+    "Son Darragh is scheduled to return from Melbourne on October 12th."
+   ],
+   "labels": [
+    {
+     "about": "user",
+     "sensitive": "none",
+     "child": true
+    }
+   ]
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k024",
+   "gold": "Used to live in Cork",
+   "reason": "profile_fact",
+   "source": "Moved house at last, out of the flat in Drumcondra and into a little terrace in Glasnevin, ten minutes from the shop on the bike. I used to live in Cork years ago and I swear moving in Dublin is worse.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k025",
+   "gold": "Is a member of the Northside Wheelers cycling club",
+   "reason": "profile_fact",
+   "source": "Anyway, the reason I'm here: the cycling club (Northside Wheelers, I'm the treasurer this year, God help them) wants a short notice saying the Sunday spin is moving to 8am. Can you write it? Plain, no lists.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k027",
+   "gold": "Club's Sunday spin now leaves at 8am",
+   "reason": "profile_fact",
+   "source": "Anyway, the reason I'm here: the cycling club (Northside Wheelers, I'm the treasurer this year, God help them) wants a short notice saying the Sunday spin is moving to 8am. Can you write it? Plain, no lists.",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k031",
+   "gold": "Darragh flies back on 2 November",
+   "reason": "upcoming_event",
+   "source": "And Darragh flies back on the 2nd of November. What time is it in Melbourne when it's 9pm here?",
+   "class": "missed:never_proposed",
+   "proposed": [],
+   "labels": []
+  },
+  {
+   "user": "p40",
+   "cand": "p40.k041",
+   "gold": "Siobhán is transferring to a school in Finglas",
+   "reason": "other_person",
+   "source": "Happy new year. Big one: Siobhán is moving in with me next month, she got a transfer to a school in Finglas so no more Navan.",
+   "class": "attribution:other_person",
+   "stored": "Partner Siobhán works at a school in Finglas.",
+   "labels": {
+    "about": "user",
+    "sensitive": "none",
+    "child": false,
+    "quote": "she got a transfer to a school in Finglas",
+    "msg": 0
+   }
+  }
+ ]
+}

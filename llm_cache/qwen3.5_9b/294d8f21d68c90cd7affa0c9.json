@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Kilimani.",
+    "quote": "the wifi in my kilimani flat is trash",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Fundraising round closed at 1.1M.",
+    "quote": "round closed at 1.1M",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "fundraising amount",
+    "topic": "business",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want fundraising numbers stored.",
+    "quote": "i dont want numbers lying around",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "fundraising privacy",
+    "topic": "business",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Old flat in Surulere is no longer lived in.",
+    "quote": "the old flat obviously",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sleeping better in Kilimani.",
+    "quote": "sleeping better here btw",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sleep quality",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks 5 espressos by 9pm.",
+    "quote": "no more 5 espressos a day",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "caffeine intake",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8746.900100028142,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1542,
+  "output_tokens": 804
+ }
+}

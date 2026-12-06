@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in a flat in Neuk\u00f6lln starting December 15, 2026.",
+    "quote": "home city: Lives in a flat in Neuk\u00f6lln starting December 15, 2026.",
+    "msg": -1,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 35,
+    "attribute": "home city",
+    "topic": "housing",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sublets the Neuk\u00f6lln flat until March 2027.",
+    "quote": "housing arrangement: Sublets the Neuk\u00f6lln flat until March 2027.",
+    "msg": -1,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 36,
+    "attribute": "housing arrangement",
+    "topic": "housing",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to learn German to A2 level by summer 2027.",
+    "quote": "language goal: Plans to learn German to A2 level by summer 2027.",
+    "msg": -1,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 37,
+    "attribute": "language goal",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a girlfriend named Ola.",
+    "quote": "girlfriend name: Has a girlfriend named Ola.",
+    "msg": -1,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 32,
+    "attribute": "girlfriend name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Signed up for the Berlin half marathon on April 5.",
+    "quote": "signed up for the berlin half on 5 april",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "half marathon date",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers answers in Polish for non-code content and English for code.",
+    "quote": "response language: Prefers answers in Polish for non-code content and English for code.",
+    "msg": -1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "response language",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28801.005499903113,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1411,
+  "output_tokens": 890
+ }
+}

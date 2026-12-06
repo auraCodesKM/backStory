@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to take the UK CBT exam on November 14, 2026.",
+    "quote": "My CBT exam is on 14 Nov.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-14"
+   },
+   {
+    "subject": "user",
+    "fact": "Sends 1500 dirhams monthly to parents in Kottayam.",
+    "quote": "I send 1500 dirhams home every month to my parents in Kottayam",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends mass on Fridays in the morning after shift.",
+    "quote": "Fridays I go for mass in the morning after shift",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29267.64369988814,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1106,
+  "output_tokens": 439
+ }
+}

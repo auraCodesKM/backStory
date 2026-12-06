@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is nearly vegetarian, eating meat only on Sundays with family.",
+    "quote": "I am now nearly vegetarian, meat only on Sunday with the family.",
+    "msg": 2,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 45,
+    "attribute": "dietary preference",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want assistant to keep dietary preferences or business details.",
+    "quote": "I don't want you keeping my dietary preferences. Is my business, also with the doctor and all. Cancel them.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "data retention preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Opens agriturismo on 2 April for Easter.",
+    "quote": "for Easter we open the 2 of April",
+    "msg": 8,
+    "tense": "future",
+    "change": "update",
+    "replaces": 50,
+    "attribute": "business schedule start",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want mushrooms in Easter menu.",
+    "quote": "no mushrooms in the Easter menu for the guests",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "menu restriction",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11195.44959999621,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1428,
+  "output_tokens": 575
+ }
+}

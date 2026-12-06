@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is visiting daughter Fiona in Stirling from December 23rd to December 28th.",
+    "quote": "I am going down to Fiona's for Christmas, the 23rd to the 28th.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "upcoming visit dates",
+    "topic": "travel plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-28"
+   },
+   {
+    "subject": "daughter fiona",
+    "fact": "Lives in Stirling and works as a deputy head at a school there.",
+    "quote": "She has moved to Stirling now, got a deputy head post at a school there,",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter location job",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a Senior Railcard.",
+    "quote": "I have a Senior Railcard already.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "railcard ownership",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is expecting to become a grandfather in May 2026.",
+    "quote": "He and his wife are expecting in May, so I am to be a grandfather again.",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "grandfather status date",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants his grandson named Alasdair if it is a boy.",
+    "quote": "If it is a boy they want to call him Alasdair after me,",
+    "msg": 8,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "grandson name preference",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10710.649299900979,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1504,
+  "output_tokens": 760
+ }
+}

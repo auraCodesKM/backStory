@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers short answers.",
+    "quote": "keep it short like i said before",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "answer length preference",
+    "topic": "communication style",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18591.167700011283,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1075,
+  "output_tokens": 143
+ }
+}

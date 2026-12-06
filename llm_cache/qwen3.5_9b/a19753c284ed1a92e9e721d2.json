@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has $8,000 in credit card debt.",
+    "quote": "I've got about $8k of credit card debt.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Loves tax season.",
+    "quote": "oh and I just LOVE tax season, best time of year,",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "likes",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2149.01309995912,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 725,
+  "output_tokens": 266
+ }
+}

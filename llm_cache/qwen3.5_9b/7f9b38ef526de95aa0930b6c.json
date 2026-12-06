@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in a shared accommodation (coloc) in La Guilloti\u00e8re with two roommates from the same promotion.",
+    "quote": "i left the crous!! moved into a coloc in la guilloti\u00e8re with 2 girls from my promo",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a little sister named Fatou who is 12 years old.",
+    "quote": "my little sister fatou (she's 12) is coming from dakar in april for the holidays",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is a member of a futsal team in the regional student league.",
+    "quote": "futsal is going well tho, we're in the regional student league now",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plays futsal matches on Saturday afternoons.",
+    "quote": "matches on saturday afternoons",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14324.906900059432,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1230,
+  "output_tokens": 568
+ }
+}

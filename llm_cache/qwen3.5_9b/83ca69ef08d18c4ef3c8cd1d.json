@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a bubble tea place near Bellecour.",
+    "quote": "now i work at a bubble tea place near bellecour",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works Monday and Wednesday from 18:00 to 22:00.",
+    "quote": "monday and wednesday 18h-22h",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Revises mostly in their room.",
+    "quote": "i'll mostly revise in my room lol",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers study blocks of 50-60 minutes with 10-minute breaks.",
+    "quote": "Longer blocks then: 50-60 minutes with a 10-minute break",
+    "msg": 9,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering a Master's in AI in Montr\u00e9al.",
+    "quote": "i'm thinking maybe a master in AI in montr\u00e9al one day",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12425.289999926463,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1253,
+  "output_tokens": 680
+ }
+}

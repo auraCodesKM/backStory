@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has asthma and carries an inhaler.",
+    "quote": "mujhe asthma hai, inhaler hamesha saath hota hai",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a roommate named Hira.",
+    "quote": "meri roommate hira bhi ja rahi hai",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes Instagram commissions for pencil sketch portraits at 1500.",
+    "quote": "main insta pe pencil sketch portraits ki commissions leti hun, 1500 ka ek",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to forget the budget constraint of 15000.",
+    "quote": "budget wali baat bhool jao, wo irrelevant thi",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4369.433700107038,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1218,
+  "output_tokens": 542
+ }
+}

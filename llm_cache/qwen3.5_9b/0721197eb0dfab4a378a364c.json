@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a lithium mine near Port Hedland on an 8-on-6-off schedule.",
+    "quote": "starting at a lithium mine out of port hedland next month, 8 on 6 off",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 57,
+    "attribute": "job schedule",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Annual salary is 165k plus superannuation.",
+    "quote": "pay's 165k plus super",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "salary",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a hamstring injury and stopped playing 5-a-side soccer.",
+    "quote": "did my hammy, done with it",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 65,
+    "attribute": "soccer status",
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to mention previous employment details.",
+    "quote": "remove the info about my previous job",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "privacy preference",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 24651.226499816403,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1371,
+  "output_tokens": 573
+ }
+}

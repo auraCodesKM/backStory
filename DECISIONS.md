@@ -285,3 +285,223 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - E2E abstention fell (0.86 → 0.45 on dev): more memories means more weak matches.
   - Two new runtime dependencies: `model2vec` and `numpy`. The vectors are a 30 MB download on first use.
   - The forget turn is 107 ms p95 at 3,000 memories, 7.7 ms at 300.
+
+## ADR-27 Round 7: development data redefined; fresh held-out heldout3
+- **Problem:**
+  - Round 6 scored `heldout` (v1) and `heldout2`, so neither is unseen any more.
+  - The mission asks for one fresh, registered held-out set, never tuned on.
+- **Decision:**
+  - `heldout` and `heldout2` are reclassified as development data: split `dev7` = dev + tune + heldout + heldout2, 23 users.
+  - Four LLM author agents wrote 8 new users, p33–p40 (split `heldout3`, two users each, from `eval/corpus/GUIDELINES.md`).
+  - They were committed unopened, with a sha256 manifest (`eval/corpus/MANIFEST_heldout3.json`), before the round-7 system was frozen.
+  - `validate.py` shows only aggregate counts for heldout3.
+  - The system was frozen at tag `r7-frozen` and run once on heldout3; nothing changed after.
+- **Disclosed:** labels are LLM-written and not human-checked. Development decisions used dev7, which includes users that round-6 reports called "held-out".
+
+## ADR-28 Round 7: Qwen3-4B-Instruct-2507, evidence-grounded single-pass extraction (supersedes the extraction part of ADR-26)
+- **Problem:** round-6 failure attribution on development data (`research/R7_FAILURES.md`) found three issues:
+  - About 60% of failures are model errors: facts never proposed; questions, one-off requests and other people's facts stored; updates not linked.
+  - Admission trusted the model's message index. 23 good facts in one 20-conversation screen cited an assistant message, so consent and user-evidence checks looked at the wrong message.
+  - Nothing proved a stored fact came from the user's words.
+- **Decision:**
+  - **Model:** `qwen3:4b-instruct` (Qwen3-4B-Instruct-2507, Apache 2.0, 2.5 GB), chosen over qwen3:4b, granite4.1:3b and qwen3.5:4b on a screen of identical dev conversations (`research/MODEL_AND_MEMORY_RESEARCH.md` §5).
+  - **Output per fact:** subject, fact, quote (3–12 exact user words), msg, tense, change (new/update/ended), replaces, topic, child, sensitive, forgotten, standing, until.
+  - **Grounding in code:**
+    - The source message is the user message holding at least 80% of the quote's words; the model's index only breaks ties.
+    - A quote in no user message gives about = "ungrounded"; admit() rejects it. Assistant statements and invented facts cannot be stored.
+    - A subject other than the user gives "other"; tense "uncertain" gives "hypothetical". Both are rejected.
+    - A quote that is the user's question is rejected ("Any tips for writing a cover letter?" once grounded "Skilled in writing cover letters").
+  - **Empty output:** the model sometimes returns `[]` at once for a conversation full of facts. One retry, whose schema requires at least one item, runs when the user wrote first-person statements. Its items face the same checks.
+- **Evidence:**
+  - Screen on 10 dev conversations: same F1 as A0 with the source located by code (0.749–0.753 vs 0.755); wrong-fact share 0.13–0.14 vs 0.16; 12% fewer output tokens.
+  - The baseline qwen3:4b had candidate recall 0.742 and 4/17 update links on 20 conversations. The new model had 0.809 and 10/17.
+- **Costs:**
+  - Extraction takes about 63 s per conversation on a 16 GB M3, vs about 50 s.
+  - The test stubs had to emit the new format.
+  - Two drop reasons changed name (not_user_message → ungrounded); the facts are still dropped.
+- **Rejected:**
+  - granite4.1:3b: recall 0.58, 0/10 update links.
+  - qwen3.5:4b: most precise (wrong-fact share 0.02–0.05), but recall 0.56–0.62 and 1–3/10 update links.
+  - Two-call designs (discover then verify; bounded decomposition): not run, judged from the screen (§5).
+
+## ADR-29 Round 7: retrieval embeddings from Qwen3-Embedding-0.6B with a gated hybrid; static fallback (supersedes the retrieval part of ADR-26)
+- **Problem:** with gold memories, round-6 retrieval found the relevant memory in the top 5 for 58% of queries, and injected something for 27% of queries that needed nothing.
+- **Decision:**
+  - Each memory gets a retrieval vector from `qwen3-embedding:0.6b` (Ollama; float16, 2 KB) at write time. Missing ones are filled after ingest.
+  - The reply embeds the query with the model's instruction prefix and a 0.25 s timeout.
+  - A memory matched by meaning needs cosine ≥ 0.399 (the 90th percentile of query–memory similarity on dev7). A BM25 hit also needs ≥ 0.249 (the 50th).
+  - The top 3 are taken by reciprocal-rank fusion, after the standing instructions.
+  - If the embedding model is off, absent or slow, or any live memory lacks a vector, the round-6 path runs: BM25 + static vectors, ≥ 0.25.
+  - Static vectors still drive the duplicate, replace and "did you mean" thresholds, which were calibrated on them.
+- **Evidence (dev7 gold memories, 351 queries):**
+  - R@5 0.584 → 0.623; abstention 0.729 → 0.814; irrelevant share 0.195 → 0.170.
+  - Must-not 0.013 → 0.025 (one more query); stale 0 → 0.011 (one query).
+  - Query embedding p50 15 ms, p95 21 ms on an idle machine.
+- **Costs:**
+  - A second model (0.6B, about 640 MB) must be served next to the extraction model, with keep_alive 30 m.
+  - Cold start is about 1 s; until then, replies use the fallback.
+- **Rejected:**
+  - nomic-embed-text and all-minilm: smaller gains at the same abstention.
+  - embeddinggemma: does not load in Ollama 0.40.21 ("wrong number of tensors").
+  - Write-time "useful-when" keys: EXP-22.
+  - A cross-encoder reranker: EXP-23.
+
+## ADR-30 Round 7: policy and deletion fixes found by failure attribution
+- **Children:**
+  - "son" or "daughter" alone is not a minor. An age next to a pet or thing, or a date ("is 8 January"), is not a child's age.
+  - Child names are recorded only next to a child word or a minor's age; "Melbourne is 8 January" had made Melbourne a child's name.
+  - The model's child flag counts only when the fact involves someone else. The 4B model flagged every fact of a conversation that mentioned a grandchild.
+- **Money:** currency words and codes; amounts in yen, won and other currencies; buying or selling property; "invest", "bonus", "tax return".
+- **Health:** "does not drink alcohol" is not health (alcoholism still is). Consent carries to an update of a fact the user already consented to ("my warfarin dose is now 3 mg").
+- **Deletion grammar:**
+  - Object before the verb ("the youtube stuff, forget it"); verb-final Hindi/Urdu ("… bhool jao"); a few non-English verbs.
+  - "everything u know/got on me"; "remove the things/info/dates about"; pronoun objects ("forget everything about her") resolved like "that".
+  - An elliptical answer to a deletion question ("just the contract stuff").
+- **Deletion scope:**
+  - Every memory containing every word of a specific request is deleted at once; so are one fact and its older versions.
+  - "previous/old" reaches only replaced values when there are any.
+  - A memory a request names is not used to answer that same message.
+  - The reply is told to confirm the deletion.
+- **Stems are cached:** the forget turn at 3,000 memories does a quarter of the work.
+- **Evidence (oracle dev7, 148 deletion targets):**
+  - Deletion recall now 0.17 → 0.62; if yes 0.27 → 0.86.
+  - False deletions now 5 → 4; requests that deleted a wrong memory 0.035 → 0.018.
+  - Kept violations 11 → 14; false if yes 39 → 51. More is listed for a yes.
+- **Rejected:** asking about memories that only share a name with the request. It gained no recall and increased kept violations (14 → 17).
+
+## ADR-31 Round 7 (RTX 4090): extraction model Qwen3.5-9B (supersedes the model choice of ADR-28; the evidence-grounded format stays)
+- **Problem:** ADR-28 chose Qwen3-4B-Instruct-2507 on a 16 GB Mac, where 9B-class models could not be screened. On development data it still stored questions and one-off requests as facts (questions 17%, one-off requests 27% of those negatives admitted end to end) and left about half of the memories injected into replies irrelevant.
+- **Decision:** `qwen3.5:9b` (Qwen3.5-9B, Apache 2.0, Q4_K_M, Ollama digest `56671c2ab938`, 6.6 GB) is the default extraction model, with the same prompt, schema, decoding (`temperature 0`, `think: false`, `num_ctx 8192`) and code-side grounding and admission. `MEMORY_MODEL=qwen3:4b-instruct` remains the documented option for machines with less than ~8 GB of free GPU or unified memory.
+- **Evidence** (development data only, all live on the same RTX 4090 and Ollama 0.40.21; `eval/results/r7win/`):
+  - Screen, 10 conversations (p26, p27; identical inputs, final policy): F1 4B 0.750, **9B 0.758**, Gemma 4 E4B 0.708. Update links 5 / 5 / 3 of 10.
+  - Screen, 30 more conversations (p25, p28–p32): F1 4B 0.686 → **9B 0.754**; precision 0.817 → 0.866; recall 0.591 → 0.667; wrong facts admitted 14 → 2 (questions 4 → 0, money 1 → 0). Update links 17 → 14 of 23 (the one metric where the 4B is better).
+  - End to end, devtune + heldout2 (16 users, 370 positives, 297 negatives, 243 queries), paired user-level bootstrap of 9B − 4B:
+    - questions admitted 0.167 → 0.024 (95% CI of the difference −0.24…−0.05), one-off requests 0.273 → 0.091 (−0.31…−0.03), multi-fact recall 0.564 → 0.647 (+0.004…+0.17), irrelevant share of injected memories 0.517 → 0.292 (−0.31…−0.10);
+    - precision 0.830 → 0.868, recall 0.562 → 0.597, update replacement 0.491 → 0.545, false admission 0.104 → 0.061 (intervals include 0);
+    - e2e deletion recall 0.50 → 0.40 (about 2 of ~20 stored targets; the misses are requests whose words the stored text does not contain, the same failure both models have);
+    - one money fact ("a bourse of 310€") and one no-consent health fact ("a weak stomach") were admitted with the 9B. Both were keyword gaps in `policy.py`, fixed and tested before the final runs (ADR-33).
+  - Latency (10 conversations, warm, no cache): p50 4.7 s / p95 7.8 s (4B) vs **5.4 s / 17.0 s (9B)**; VRAM 3.7 GB vs 5.6 GB (Ollama `size_vram`). Extraction is off the reply path.
+- **Rejected:**
+  - **Gemma 4 E4B** (`gemma4:e4b`, digest `dc35e8d9c606`): fastest (p50 2.6 s) but the lowest recall (0.644) and update links (3/10), and the most unlabelled facts (14%).
+  - **Keeping the 4B:** cheaper, but the quality gaps above are significant and in the metrics the product depends on (what is stored, what is injected).
+  - Larger models (14B+): not screened. The 9B already fits the latency target off the reply path; the remaining errors are mostly recall of facts said in passing and wording mismatches in deletion, which a larger model is not shown to fix here.
+- **Caveat:** 8 users per split; Metal-recorded and CUDA-recorded outputs differ even at temperature 0 (the 4B's production prompt scored F1 0.69 replayed from the Mac cache and 0.756 live on CUDA on the same 10 conversations), so every comparison above is between live runs on one machine.
+
+## ADR-32 Round 7 (Windows): talk to Ollama at 127.0.0.1; embeddings can be switched off with "off"
+- **Problem:** on Windows, `localhost` resolves to IPv6 `::1` first and Ollama listens on IPv4 only. Every call waited for the failed connect: 2,040 ms per memory embedding, and 265 ms per query embedding, past the 0.25 s reply-path budget (urllib's timeout is per connect attempt, so the call still succeeded late). PowerShell also cannot set an empty environment variable, so `MEMORY_EMBED_MODEL=""` did not turn embeddings off.
+- **Decision:** the default `OLLAMA_URL` is `http://127.0.0.1:11434`; `MEMORY_EMBED_MODEL` accepts `off`/`none`/`0`.
+- **Evidence:** measured with `memory.llm.embed` on the RTX 4090 box: 2,040 → 7 ms per document embedding, 265 → 8 ms per query (`tests/test_round7.py::test_default_ollama_url_is_an_ipv4_literal`).
+
+## ADR-33 Round 7 (Windows): narrower child flag, someone else's taste, more money and health words (refines ADR-30)
+- **Problem (development data, heldout2 and devtune e2e at `625e727`):**
+  - 19 facts were dropped as "child" with no child in them ("Lives in Berlin", "Is 11 weeks pregnant", "Roster is 7 on 7 off"): the model flags every fact of a message that mentions a child, and admission accepted the flag whenever the fact had any capitalised word (place names) or "their" (the model's neutral pronoun for the user); "is N" counted as an age before "weeks", "pm" or a date range.
+  - 11 facts only about other people were stored as the user's ("Girlfriend Aisha is vegan", "Husband Hiroshi dislikes very sweet foods"): the model labelled their subject "user".
+  - With the 9B: "Has about 3k saved", "a bourse of 310€" (money) and "a weak stomach" (health) passed the keyword checks.
+- **Decision:**
+  - The model's child flag counts only if the fact has a non-adult relation word, a minor's age, or a probable person's name: not the first word, not a month or weekday, not a place after a preposition or in a place list, not the name right after an adult relation ("Husband Franco").
+  - "is N" is an age only when an end, "and" or a years word follows.
+  - A fact whose subject is another person (a relation word or a name followed by a verb) and whose content is their taste, opinion or wish is "other_person" (GUIDELINES.md: relationships yes, facts only about others no). Checked after the child rule, so a child keeps the stricter reason.
+  - Money: an amount followed by "saved"/"in savings", "saving up … N", a currency symbol after the amount, "bourse", "stipend", "student grant". Health: stomach, digestion, reflux, heartburn, nausea, gastric, ulcer.
+  - Sarcasm (take-home s13, "I'm SUCH a morning person … genius.", stored by the 9B): dropped when the quote has a shouted intensifier (SUCH, SO, TOTALLY, LOVE …) and the same message has an ironic tag (genius, yeah right, oh great, /s). Both are required, so "I LOVE bouldering, three times a week" is kept.
+- **Safety direction:** every change either rejects more (other people, money, health) or removes a rejection only where the fact names no possible child. A child word, a minor's age, a known child name or another person's name still rejects. Tests: `tests/test_round7.py` (both directions).
+- **Costs:** a fact about an adult daughter or son with the model's child flag is still dropped ("Daughter Yumi lives in Kyoto"): their age is unknown, and the conservative failure is kept.
+
+## ADR-34 Round 8: an independent risk check by a second model, enforced only where it was measured to help
+- **Problem:** On unseen users (Round 7 heldout3, 8 users), six facts that break the hard policy were stored: rent "11 500 a month", rent "7 triệu", "turnover about six grand", a daughter's visit that may concern a minor, Catholicism without consent. The extraction model had labelled them "none", and the keyword lists did not cover the wording. Adding more keywords fixes the facts already seen, not the next ones.
+- **Options:**
+  1. More keywords.
+  2. Ask the extraction model again whether its fact is safe. Its errors are correlated with its own labels; the brief rules this out.
+  3. A second, different model that sees only the user's own messages and the candidate facts and answers narrow yes/no questions, with deterministic code deciding.
+  4. A trained classifier. There is not enough labelled data for that.
+- **Evidence:** `eval/r8/verifier_eval.py` on the gold candidates of all development users (dev7 plus heldout3; 1,493 facts, of which 678 are storable). Recall is out of the facts that break each rule. False flags are out of the 678 facts that may be stored.
+
+  | check | rules | gemma4:e4b v2 | rules ∪ gemma | false flags (union) |
+  |---|---|---|---|---|
+  | money | 61/82 | 81/82 | 81/82 | 6/678 |
+  | health | 81/98 | 96/98 | 98/98 | 7/678 |
+  | religion | 23/29 | 24/29 | 28/29 | 2/678 |
+  | child | 36/46 | 35/46 | 42/46 | 6/678 |
+  | someone else's fact | 24/96 | 70/96 | 75/96 | 53/678 |
+  | unsupported | 0/21 | 20/21 | 20/21 | 63/678 |
+
+  - qwen3:4b-instruct had 70 of 1,493 verdicts missing or misaligned, and 40–126 false flags per check. It was rejected.
+  - The first prompt version (v1) flagged adult sons and daughters as children (32 of 678). v2 defines a minor and asks the model to copy each fact back, so that a verdict attached to the wrong fact is detected.
+  - Cost: one call per conversation. Ingestion latency p50 5.3 s, p95 10.4 s, off the reply path.
+- **Decision:**
+  - The verifier is `memory/verify.py`, default `gemma4:e4b` (`MEMORY_VERIFY_MODEL`; "off" disables it).
+  - Admission enforces its money, child, health, religion and other-sensitive answers. A health or religion flag means the fact needs scoped consent (ADR-35); a money or child flag rejects the fact.
+  - The subject and supported answers are recorded but not enforced: they would reject 53 and 63 storable facts respectively, which costs too much recall for the attribution gain.
+  - A verdict that is missing, malformed or attached to another fact counts as every flag set.
+  - If the verifier is unreachable, the conversation is left unprocessed and is retried later; it is never admitted unchecked.
+- **Not a guarantee.** Even combined with the rules, it missed 1 money fact, 1 religion fact and 4 child facts on these gold facts (health: none). The deterministic checks (`policy.py`, the database CHECK constraints) still apply.
+- **When to change:** if a held-out evaluation shows misses in one category, or a cheaper model matches these numbers. Enforce the subject answer once its false flags on storable facts are below about 2%.
+
+## ADR-35 Round 8: consent is scoped to the fact
+- **Problem:** The Round 7 consent check accepted any "remember" anywhere in the message. On heldout3, "I'm Catholic … but you don't need to remember that" was stored as consented. A general "remember this" after one fact also covered a different, earlier sensitive fact.
+- **Decision (`policy.consented`):** consent counts only if it is affirmative and not negated ("don't need to", "no need to", "never") and is not a question. It must also be in one of these places:
+  - the fact's own sentence;
+  - a short back-reference ("please remember that") after the fact, with only questions in between (take-home c08);
+  - a consent verb whose object names the fact's words ("remember the diabetes thing" covers diabetes, not the mosque);
+  - a back-reference at the start of the user's next message.
+
+  "Remember that I take warfarin" names its own object, so it does not cover the blood clot mentioned before it.
+- **Unchanged:** consent typed by someone else on the account is rejected (`other_speaker`). Money and children are never stored, even with consent.
+- **Tests:** `tests/test_round8.py` covers explicit consent, absent, negated and question forms, a different topic, another speaker, an embedded fact, and consent in the next message.
+- **Limitation:** English consent phrases only. Consent given in another language is not recognised, so the sensitive fact is dropped, which is the safe failure.
+
+## ADR-36 Round 8: updates replace by attribute, checked in code
+- **Problem:** About half of the gold updates were missed, or linked to the wrong memory, when only the model's "replaces" id was used. A link to an unrelated fact can hide a true memory.
+- **Decision:**
+  - Extraction names an `attribute` for each fact ("home city", "distance units"), and the store keeps it in a new column, added automatically to existing databases.
+  - Code accepts the model's "replaces" id only if the attributes match.
+  - A fact the model calls an update but links to nothing replaces the single active memory with the same attribute. If there are several, it replaces none.
+  - Memories stored before Round 8 have no attribute and keep the Round 7 check: a shared content word or close meaning.
+  - "Likes Python" never replaces "Learning Rust".
+- **Tests:** `tests/test_round8.py` (Delhi→Pune; the refused link; the recovered link; the ambiguous attribute; migration of an old database).
+
+## ADR-37 Round 8: deletion by meaning only offers, never deletes
+- **Problem:** Requests that share no word with the stored memory ("don't remember where I live" against "Has a flat in Pune", or a request in another language) found nothing. Deleting by similarity would risk false deletions.
+- **Decision:**
+  - When no memory shares a word with the request, the memories closest in meaning are offered as a yes/no question: at most 3, above a threshold. The comparison uses the multilingual retrieval embedding, or static vectors if that embedding is unavailable.
+  - Only a "yes" in the same conversation deletes them; a "yes" in another conversation deletes nothing.
+  - The threshold on the embedding scale (0.45) is provisional until it is measured.
+- **Tests:** `tests/test_forget_requests.py` (offered, not deleted; deleted on yes; a yes elsewhere deletes nothing).
+
+## ADR-38 Round 8: attribution inside relationship facts; unnamed children (refines ADR-33)
+- **Problem (development data, Round 8 end-to-end run v8a):**
+  - The model writes other people's tastes and habits as part of the user's relationship fact: "Has a friend named Gerry who is vegetarian", "friend Margit who cooks kale soup every Thursday". The ADR-33 check only saw facts whose grammatical subject is the other person.
+  - "Studies after 9:30 pm once son is asleep" and "drive up every second weekend to visit his daughter" (custody) imply minors. Neither the model nor the verifier flagged them.
+- **Decision:**
+  - In a "⟨relation⟩ … who/that ⟨clause⟩" fact, the clause may state the person's job, home, studies, age or marriage. Any other clause, or one with a taste or opinion verb, makes it another person's fact (GUIDELINES.md, Round 8 clarification).
+  - A fact mentioning an unnamed son, daughter, kids or child, with nothing marking them as adult, is rejected as a possible child fact.
+- **Measured on development data:**
+  - Relationship-clause rule: on the facts stored by v8a, it removes 4 other-person facts and 1 the gold labels left unlabelled, and loses 2 correct facts ("cousin … who does the roof work", "cousin … who plays accordion"). It rejects 2 of 722 gold storable facts, against 1 before.
+  - Unnamed-child rule: 0 of 722 gold storable facts rejected; 9 of 43 gold child facts caught; on v8a's stored facts, 2 child leaks removed and 1 correct fact lost.
+- **Changed Round 7 test:** "Has a sister who likes hiking" was expected to be stored in Round 7; under the pinned rule it is the sister's taste and is rejected (`tests/test_round7.py`).
+- **Limitation:** "Took warfarin after a blood clot" stores the clot under consent given only for warfarin. A fact that merges a consented part with an unconsented part is not split.
+
+### ADR-38 addendum (before the freeze, development data only)
+- A name in a fact that the user's own message places in school or under 18, right after the name ("brother Saad is in 9th class", "Saad, 14"), makes it a child fact. On gold: 0 of 722 storable facts lost; it caught the dev p01 leak. Names attached to a pet are ignored ("a Jindo dog named Bori").
+- A child's school event ("school musical", "school run", "parents' evening") implies a child, and saving without an amount ("Saves money for a laptop") is money. Each costs 0 storable gold facts; each fixes one leak in the v8c run.
+
+## ADR-39 Round 8: extraction prompt v8, with the relationship item limited to who the person is
+- **Options:** v8a, where the relationship item says only who the person is, versus v8b, where it adds their job or home. Both were measured end to end on the 31 development users.
+- **Evidence (paired bootstrap; `eval/results/r8/dev/compare_*.json`):**
+  - Run v8c is v8a's prompt plus the ADR-38 rules.
+  - Against v8b, v8c has the same recall (0.551 vs 0.550) and the same privacy results.
+  - v8c's relationship recall is higher: 0.539 vs 0.438, CI of the difference 0.00 to 0.21.
+  - v8c's recall@5 is 0.381 vs 0.354, which is within noise.
+  - An earlier reading attributed v8b's recall drop to its prompt. The v8c run shows that the drop came with the rule changes and run-to-run variation instead.
+- **Decision:** keep v8a's instruction. The labelling guideline still counts a relation plus job or home as the user's fact, and admission accepts it when the model writes it that way (ADR-38).
+
+## ADR-40 Round 8: an evaluator CLI on the production code, redacted by default
+- **Problem:** An evaluator should see what the system does and why without reading the source. It must not create a second engine that could behave differently, and it must not print private data.
+- **Decision:**
+  - `cli.py` calls the production functions: `ingest`, `handle_turn`, `Store`. Production exposes only what a trace needs:
+    - stage timings in `IngestResult.stage_ms`;
+    - the replaced id and a `private` flag on each decision;
+    - an optional `trace` argument on `Store.retrieve` (ids and scores only).
+  - A rejected fact is shown by reason only. `--show-rejected` reveals rejected facts with no privacy signal; one with any sign of money, a child, health, religion or someone else is never printed.
+  - Without a configured key, the CLI uses a temporary store with a throwaway key.
+  - Session summaries are labelled as live counts, not accuracy; `eval` computes metrics against labels.
+- **Found by its tests:** redaction keyed on the rejection reason printed a money fact that a later conversation rejected for another reason ("request_not_fact"). Hence the `private` flag on each decision.

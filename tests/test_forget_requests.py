@@ -202,3 +202,24 @@ def test_answer_plus_new_request_does_both_and_pronoun_answer_never_wipes(st):
     st.propose_deletion([gig], "c9")
     r = _turn(st, "forget my band", "yes, delete all of it")
     assert r.deleted_ids == [gig] and st.get(band)                   # the proposal only, not the whole store
+
+
+def test_meaning_only_match_is_offered_never_deleted(st, monkeypatch):
+    """Round 8: no shared word ("where I live" vs "Has a flat in Pune"): similarity may OFFER, only "yes" deletes."""
+    from memory import store as store_mod
+    flat, chess = _add(st, "Has a flat in Pune", topic="home"), _add(st, "Plays chess", 1)
+    monkeypatch.setattr(store_mod.Store, "similar", lambda self, text, include_superseded=True:
+                        ([(self.get(flat), 0.9), (self.get(chess), 0.1)], "embedding"))
+    r = _turn(st, "don't remember where I live")
+    assert r.deleted_ids == [] and r.proposed_ids == [flat] and st.get(flat) and st.get(chess)
+    r = _turn(st, "don't remember where I live", "yes")
+    assert r.deleted_ids == [flat] and st.get(chess)
+
+
+def test_meaning_offer_confirmed_in_another_conversation_deletes_nothing(st, monkeypatch):
+    from memory import store as store_mod
+    flat = _add(st, "Has a flat in Pune", topic="home")
+    monkeypatch.setattr(store_mod.Store, "similar", lambda self, text, include_superseded=True:
+                        ([(self.get(flat), 0.9)], "embedding"))
+    assert _turn(st, "don't remember where I live", cid="c9").proposed_ids == [flat]
+    assert _turn(st, "yes", cid="c10").deleted_ids == [] and st.get(flat)

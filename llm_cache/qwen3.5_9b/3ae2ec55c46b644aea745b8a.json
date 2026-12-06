@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is 26 weeks pregnant.",
+    "quote": "Night shifts at 26 weeks are harder than I expected.",
+    "msg": 3,
+    "tense": "current",
+    "change": "update",
+    "replaces": 16,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works as an emergency physician on rotating night shifts.",
+    "quote": "I'm back on the normal rotation, nights included.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers to eat a snack before midnight on night shifts.",
+    "quote": "Please keep nudging me to eat something before midnight on those.",
+    "msg": 3,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not run long distances after night shifts.",
+    "quote": "Forget the rule about no long runs after nights. I'm not doing long runs at all now.",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 5,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a partner named Andr\u00e9s.",
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Valdivia.",
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6152.255000080913,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1121,
+  "output_tokens": 784
+ }
+}

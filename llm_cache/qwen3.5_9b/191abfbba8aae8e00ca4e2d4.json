@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Girlfriend Ola is no longer in the user's life.",
+    "quote": "ola and i broke up btw so dont plan stuff for two anymore",
+    "msg": 8,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 37,
+    "attribute": "girlfriend name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 52160.753099946305,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1375,
+  "output_tokens": 156
+ }
+}

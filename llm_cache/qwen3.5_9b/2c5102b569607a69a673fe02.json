@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to Portland.",
+    "quote": "Also, I moved to Portland last month.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 51,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1141.561800148338,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 698,
+  "output_tokens": 133
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a physiotherapy clinic in Carrasco.",
+    "quote": "desde el lunes estoy en una cl\u00ednica de fisio en carrasco",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 28,
+    "attribute": "work location",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a mother who is visiting from Salto.",
+    "quote": "mi vieja viene de salto a quedarse con nosotros",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "family visit",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-10"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a boyfriend named Joaqu\u00edn who works full-time at an advertising agency.",
+    "quote": "joaco entr\u00f3 en una agencia de publicidad full time",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 27,
+    "attribute": "partner job",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8063.125999877229,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1562,
+  "output_tokens": 443
+ }
+}

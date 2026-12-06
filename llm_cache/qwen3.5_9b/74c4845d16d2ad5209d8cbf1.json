@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Uses Neovim with lazy.nvim",
+    "quote": "neovim q, ditched intellij when i left java",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Signed up for Berlin half marathon on 5 April 2027",
+    "quote": "signed up for the berlin half on 5 april",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-04-05"
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to start lifting weights again",
+    "quote": "might start lifting again too",
+    "msg": 2,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Broke up with girlfriend Ola",
+    "quote": "ola and i broke up btw so dont plan stuff for two anymore",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 5,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want plans involving Ola anymore",
+    "quote": "dont plan stuff for two anymore",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 13,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5156.294799875468,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1100,
+  "output_tokens": 651
+ }
+}

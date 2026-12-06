@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Chania.",
+    "quote": "Decided: I stay in Chania.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Visited Athens in the past.",
+    "quote": "Back from Athens since January.",
+    "msg": 0,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "recent travel",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Nikos who visits in summer.",
+    "quote": "Nikos comes in summer.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend visit schedule",
+    "topic": "friends",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is known as an outboard engine expert.",
+    "quote": "Old outboards I know them all.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "skill",
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend from Kissamos who calls weekly.",
+    "quote": "The Suzuki boy from Kissamos calls me every week.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend contact frequency",
+    "topic": "friends",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Requested deletion of all stored memories.",
+    "quote": "Delete all my memories. Everything.",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "memory retention preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17853.396099992096,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1023,
+  "output_tokens": 796
+ }
+}

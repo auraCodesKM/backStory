@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to Cape Town on November 27, 2026.",
+    "quote": "we're in obs now \ud83d\ude4c moved on the 27th",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 36,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short answers.",
+    "quote": "keep everything that short from now on",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "No longer lives in Durban.",
+    "quote": "forget my old address in durban",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Finished all jobs in Durban.",
+    "quote": "the durban jobs too, all finished",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Started doing EV charger installations.",
+    "quote": "also started doing EV charger installs on the side",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "cousin Thabo",
+    "fact": "Returning to Cape Town in January 2026.",
+    "quote": "thabo's coming down in january to rejoin",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6053.971000015736,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1050,
+  "output_tokens": 765
+ }
+}

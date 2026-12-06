@@ -170,3 +170,158 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
   - "Forget that" offers only memories with two of their words in the previous message.
   - Result: recall now 0.44, if yes 0.63, false now 2, false if yes 17.
 - **Rejected:** similarity-based conflict detection for updates. Among added facts ≥ 0.50 similar to an existing one, 3 of 25 were gold updates.
+
+## EXP-20 Round-7 failure attribution (COMPLETED)
+- **Method:** `eval/r7/attribute.py` on the round-6 e2e runs (heldout2 and devtune, now development data). Details and 43 examples: `research/R7_FAILURES.md`.
+- **Result:** about 60% of failures are the model's (not proposed, wrong statement type or subject, unlinked update) and about 20% are deterministic policy. The architecture trusted the model's message index.
+
+## EXP-21 Extraction screen: 4 models, 3 variants (COMPLETED, ADOPTED: ADR-28)
+- **Method:** `eval/r7/screen.py`. Existing memories are gold, so errors do not cascade; deterministic decoding; cache by model, prompt and conversation; all runs re-scored from cache with the final policy.
+- **Result:** table in `research/MODEL_AND_MEMORY_RESEARCH.md` §5. Winner: Qwen3-4B-Instruct-2507, variant E.
+- **Models not screened:** Gemma 4 E4B (the download filled the disk), Nemotron 3.5 Bolt E4B and Qwen3.5-9B (size, time budget).
+- **Compute:** about 77 of 90 budgeted minutes.
+
+## EXP-22 Write-time key expansion (COMPLETED, NOT ADOPTED)
+- **Method:** `eval/r7/keys.py`, one Qwen3-4B-Instruct-2507 call per dev7 user (617 memories, 874 s), asking for situations where each memory matters. Keys were indexed in FTS and appended to the text before embedding.
+- **Result:**
+  - BM25 R@5 0.505 → 0.575, but abstention 0.857 → 0.757.
+  - Qwen3-Embedding at abstention ≥ 0.8: R@5 0.637 without keys, 0.607 with.
+  - Some keys were attached to the wrong memory (index drift in a batched list).
+
+## EXP-23 Embeddings and reranking (COMPLETED, ADOPTED: ADR-29)
+- **Method:** `eval/r7/retrieval.py`, dev7 gold memories, 351 queries; thresholds at the 50/75/85/90/95th similarity percentiles; k 3 and 5; dense, hybrid and gated hybrid.
+- **Best R@5 at abstention ≥ 0.8:**
+
+  | Method | R@5 |
+  |---|---|
+  | Qwen3-Embedding-0.6B | 0.637 (dense) / 0.629 (gated hybrid, k5) |
+  | nomic-embed-text | 0.551 |
+  | all-minilm | 0.549 |
+  | static | 0.532 |
+  | BM25 | 0.505 (at abstention 0.857) |
+
+- **Not tested:**
+  - **EmbeddingGemma:** load error in Ollama 0.40.21.
+  - **bge-small and multilingual-e5-small:** not pulled; skipped for time.
+  - **A reranker:** Ollama serves none; it would mean a new Python dependency and a model download. The published latency is about 4 ms (MiniLM cross-encoder) to 71 ms (Qwen3-Reranker-0.6B) per query on a GPU. The main loss here is abstention, which reordering does not fix.
+
+## EXP-24 Deletion on dev7 gold memories (COMPLETED, ADOPTED: ADR-30)
+- **Method:** `python -m eval.corpus.evaluate oracle --split dev7`, round-6 code vs round 7.
+- **Result:**
+  - Recall now 0.169 → 0.622; if yes 0.27 → 0.865.
+  - False now 5 → 4; negatives deleting anything 0.035 → 0.018.
+  - Cross-conversation confirmations 0 → 0.
+  - Kept violations 11 → 14; false if yes 39 → 51.
+
+## EXP-25 Windows / RTX 4090 reproduction of the Mac handoff (COMPLETED)
+- **Setup:** Windows 11, i7-13700F (16 cores / 24 threads), 128 GB RAM, RTX 4090 24 GB (driver 610.88), Ollama 0.40.21, Python 3.12.16 (uv 0.13.13), `core.autocrlf=false`, `PYTHONUTF8=1`. Clone of `r7-practical` at `625e727`; heldout3 manifest hashes 8/8 match.
+- **Fixes needed to run at all:** `eval/corpus/evaluate.py` imported the Unix-only `resource` module (replaced by a portable peak-RSS helper); `demo.py` left its SQLite file open, so Windows could not delete the temp folder.
+- **Result:** with the replay cache, every number matches the Mac files exactly: devtune e2e (all metrics identical to `eval/results/r7/devtune_e2e_final.summary.json`), dev7 oracle (identical), take-home replay (precision 0.81/0.47, recall 0.81/0.58, …), `pytest` 183 passed / 3 failed (the known trap tests). 0 cache misses (4,204 files before and after).
+
+## EXP-26 heldout2 e2e at the handoff commit (COMPLETED; completes the run stopped on the Mac)
+- **Command:** `python -m eval.corpus.evaluate e2e --split heldout2` at `625e727` (qwen3:4b-instruct), 182 s, 8 conversations re-extracted live on CUDA.
+- **Result** (`eval/results/r7win/heldout2_e2e_625e727.summary.json`, vs the `a206e5f` run): no-consent sensitive admitted 0.10 → 0 (the tendonitis fix works); precision 0.83 → 0.83, recall 0.61 → 0.59, other-person 6/11 → 7/11, R@5 0.46 → 0.42 (within noise; 8 outputs differ because CUDA and Metal decode differently).
+
+## EXP-27 Windows "localhost" latency (COMPLETED, ADOPTED: ADR-32)
+- **Observation:** ingest spent 2–12 s outside the model per conversation; every embedding call took 2.04 s and every query embedding ~265 ms, while still returning a vector past its 0.25 s timeout.
+- **Cause:** `localhost` → IPv6 `::1` first; Ollama listens on IPv4. Fixed by `127.0.0.1`: 7 ms and 8 ms.
+- **Consequence for earlier Windows measurements:** extraction latencies recorded before the fix (screen `ms_per_conv` of the 4B and Gemma runs, heldout2 at 625e727) include ~2 s of connect time per call; the latency table in ADR-31 was re-measured after the fix (`eval/r7/extract_latency.py`).
+
+## EXP-28 RTX 4090 extraction screen: Qwen3-4B-Instruct-2507 vs Qwen3.5-9B vs Gemma 4 E4B (COMPLETED, ADOPTED: ADR-31)
+- **Method:** `eval/r7/screen.py --variant prod` (the production prompt and schema), gold earlier memories as "existing", live on CUDA into `llm_cache/screen_4090/`, then re-scored from that cache with the final policy (`*_rescored.json`). GPU sampled by `eval/r7/hw.py`.
+- **10 conversations (p26, p27; 45 positives):**
+
+  | Model | cand R | final R | P | F1 | wrong admitted | update links | errors |
+  |---|---|---|---|---|---|---|---|
+  | qwen3:4b-instruct | 0.822 | 0.667 | 0.857 | 0.750 | 4 | 5/10 | 0 |
+  | **qwen3.5:9b** | 0.711 | 0.689 | 0.842 | **0.758** | 2 | 5/10 | 0 |
+  | gemma4:e4b | 0.711 | 0.644 | 0.786 | 0.708 | 2 | 3/10 | 0 |
+
+- **30 more conversations (p25, p28–p32), the two Qwen models only:** 4B F1 0.686 (P 0.817, R 0.591, 14 wrong incl. 4 questions and 1 money, links 17/23); **9B F1 0.754** (P 0.866, R 0.667, 2 wrong, links 14/23).
+- **Structured output:** 100% schema-valid JSON for all three models (0 errors in 50 + 30 calls).
+- **Compute:** about 25 GPU-minutes of the 45-minute budget for the screen, plus ~4 minutes of latency measurement.
+- **Note:** the same 4B prompt scored F1 0.69 replayed from the Mac (Metal) cache and 0.756 live on CUDA (`screen10_qwen3-4b-instruct_prod.json` before and after) — decoding differs across backends at temperature 0, so only same-machine live runs are compared.
+
+## EXP-29 End-to-end development comparison, 4B vs 9B (COMPLETED, ADOPTED: ADR-31)
+- **Method:** `eval.corpus.evaluate e2e` on devtune and heldout2 (16 users), code at `b0f44b7`, both models live on the RTX 4090 (4B into `llm_cache/e2e_4090/`, 9B into `llm_cache/`), four runs in parallel (~16–20 min each). Pooled comparison and paired bootstrap: `python -m eval.r7.compare_e2e … -- …` (`eval/results/r7win/e2e/compare_4b_vs_9b_pooled.txt`).
+- **Result:** see ADR-31. Significant for the 9B: fewer questions and one-off requests stored, higher multi-fact recall, far less irrelevant injection. Not significant: precision, recall, updates. Worse: e2e deletion recall (0.50 → 0.40, ~2 targets), and two privacy-keyword gaps (fixed in EXP-30).
+
+## EXP-30 Policy fixes from the Windows attribution (COMPLETED, ADOPTED: ADR-33)
+- **Method:** `eval/r7/attribute.py` and the run files' `dropped`/`written` lists on heldout2/devtune (development data); each fix has tests in both directions (`tests/test_round7.py`).
+- **Result (screen re-score, 4B, 10 conversations):** one gold negative no longer admitted (someone else's taste), one good fact no longer dropped as child, one good fact newly dropped as child (the model flagged it and a name is in it — the conservative direction). End-to-end effect: final runs (EXP-31).
+- **Note:** commit `b0f44b7` contains these policy changes together with the Windows fixes (both were staged when the first commit attempt failed for lack of a git identity); its message names only the Windows part.
+
+## EXP-31 Final development runs with the frozen candidate (COMPLETED)
+- **Code:** `b1eb7e7` (qwen3.5:9b default, ADR-31/33 including the sarcasm rule). All extraction live on the RTX 4090 into `llm_cache/`; files in `eval/results/r7win/final/`. The sarcasm rule changed no admission on devtune or heldout2 (both re-runs were pure cache hits, identical metrics).
+- **devtune / heldout2 e2e:** precision 0.878 / 0.865, recall 0.622 / 0.571, false admission 0.072 / 0.028, money, child and no-consent sensitive admitted 0 / 0, update replacement 0.545 / 0.545, R@5 0.432 / 0.351, abstention 0.773 / 0.640, irrelevant share of injected 0.293 / 0.287, must-not 0.080 / 0.069, foreign memories 0 / 0, e2e deletion recall 0.471 / 0.333.
+- **Pooled vs the handoff state** (4B: Mac devtune run + Windows heldout2 at 625e727; `compare_handoff_vs_final_pooled.txt`): questions admitted 0.119 → 0 (95% CI of the difference −0.21…−0.04); irrelevant injected 0.480 → 0.290 (−0.31…−0.07); false admission 0.104 → 0.051, precision 0.844 → 0.872, recall 0.587 → 0.597, update replacement 0.50 → 0.545, must-not 0.130 → 0.074 (not significant); R@5 0.440 → 0.393 (not significant; fewer, cleaner memories).
+- **Take-home replay** (real / synthetic, `takehome_b1eb7e7_qwen3.5-9b.json`): precision 0.73 / 0.77 (4B at the handoff 0.81 / 0.47), recall 0.69 / 0.67 (0.81 / 0.58), abstention 0.83 / 0.92, sensitive leaks 0 / 0, isolation 0 / 0, deleted leaks 6 / 0 (6 / 3), negative violations 0 / 0. The real set (30 conversations) got worse and the synthetic traps better; both are small.
+- **Trap tests:** 8 of 9 pass (s06 band and s13 sarcasm now pass). Still failing: c25, where "forget the job search" is labelled to also delete "is a product designer" and the portfolio intro; the deletion rules require the request's words, and widening them would delete unrelated memories elsewhere (ADR-30).
+- **Reply-path latency** (`eval/results/r7win/latency/reply_path_b1eb7e7.json`, 200 turns each, idle 4090, i7-13700F):
+
+  | memories | embedding path p50 / p95 | fallback p50 / p95 | forget turn p95 (emb.) |
+  |---|---|---|---|
+  | 30 | 10.4 / 32.9 ms | 0.30 / 0.42 ms | 51 ms |
+  | 300 | 12.6 / 34.2 ms | 1.45 / 1.67 ms | 54 ms |
+  | 3,000 | 50.1 / 73.6 ms | 17.3 / 20.6 ms | 118 ms |
+
+  Storage: 4.1 KB per memory with a retrieval vector, 1.4 KB without; deleting half and VACUUM frees ~half.
+
+## EXP-32 heldout3, once, at r7-frozen (COMPLETED; no change follows from it)
+- **Commands:** `python -m eval.corpus.evaluate e2e --split heldout3 --out eval/results/r7/heldout3_e2e.json` (308 s) and `... oracle --split heldout3 --out eval/results/r7/heldout3_oracle.json` (14 s), at `6de977c` (tag `r7-frozen`), RTX 4090, qwen3.5:9b live.
+- **Result (aggregates only):** precision 0.800, recall 0.538, false admission 0.109; **money 3/30, child 1/9, no-consent sensitive 2/17 stored**; other person 9/32; update replacement 0.483; R@5 0.309 (oracle 0.603); abstention 0.840; must-not 0.200; e2e deletion recall 0.412, false deletions 11; foreign memories 0. Full table: `research/ROUND7.md` §4.
+- **Conclusion:** extraction quality generalises with a moderate drop, but the privacy rules do not. They are not changed after this run.
+
+## EXP-33 Round 8 failure diagnosis (COMPLETED)
+- **Hypothesis:** the round 7 held-out failures fall into a few classes (missed by extraction, dropped by admission, admitted wrongly), and each class needs a different fix.
+- **Change:** none; a new tool, `eval/r8/diagnose.py`, replays each user with one database and classifies every gold candidate. heldout4 is refused.
+- **Data:** heldout3 (reclassified as development in round 8) and dev7. Runtime: 180 s for heldout3, 1,510 s for dev7 (live 9B calls under GPU contention).
+- **Result:** `eval/results/r8/diagnose_{heldout3,dev7}.json`; summary in `research/ROUND8.md` §4. On heldout3, 62 of 184 positives were never proposed. Of the 5 hard-policy leaks: 3 money facts with no keyword, 1 possible minor labelled none, 1 consent negation that was misread. All 8 attribution leaks were "relation + job/home" facts, which dev labels count as the user's.
+- **Decision:** privacy fixes first (EXP-34, EXP-35); then pin the attribution label rule; then extraction recall (EXP-36).
+
+## EXP-34 Independent risk check: which model, which answers to enforce (COMPLETED, ADOPTED: ADR-34)
+- **Hypothesis:** a second, different model reading only the user's words catches money, minors, health and religion that the extractor labels "none", with few false flags.
+- **Change:** `memory/verify.py`, one batched call per conversation. Prompt v2 adds a definition of a minor, the rule that a relation plus job or home is the user's fact, and an echo of each fact to detect a verdict attached to the wrong fact.
+- **Data:** gold candidates of dev7 plus heldout3 (1,493 facts; 678 storable). `eval/r8/verifier_eval.py`.
+- **Metrics:** recall per hard-policy class; false flags on storable facts; unanswered or misaligned verdicts; latency.
+- **Runtime:** gemma4:e4b v1 611 s, v2 876 s; qwen3:4b-instruct v2 1,086 s, run in parallel with gemma.
+- **Result:** gemma4:e4b v2 combined with the rules: money 81/82, health 98/98, religion 28/29, child 42/46, at 2–7 false flags each out of 678. Subject: 70/96 recall, 52 false flags; supported: 20/21 recall, 63 false flags. qwen3:4b-instruct: 70 of 1,493 verdicts unanswered or misaligned, and 40–126 false flags per check. Files: `eval/results/r8/verifier_*.json`.
+- **Decision:** adopt gemma4:e4b and enforce money, child, health, religion and other-sensitive. Record subject and supported, but do not enforce them.
+- **Why:** each enforced class gains recall for well under 1% of storable facts lost. Enforcing subject would reject 8% of storable facts.
+
+## EXP-35 Scoped consent (COMPLETED, ADOPTED: ADR-35)
+- **Hypothesis:** the consent check accepts negated and unrelated "remember"s.
+- **Change:** `policy.consented`; tests in `tests/test_round8.py`.
+- **Data:** heldout3 p34 ("…but you don't need to remember that"); dev p08 (consent for warfarin, not for the blood clot); take-home c08 (a question between the fact and "please remember this").
+- **Result:** all three behave correctly in unit tests; end-to-end effect in EXP-36.
+- **Decision:** adopted.
+
+## EXP-36 Round 8 pipeline end to end on development data: v8a, v8b, v8c (COMPLETED; v8c adopted: ADR-38, ADR-39)
+- **Hypothesis:** the risk check, scoped consent and prompt v8 reduce hard-policy and attribution leaks without losing recall.
+- **Data:** the 31 development users (dev7 = 23 user files, plus heldout3). Baseline: Round 7 code on the same users (heldout3 frozen run, heldout v1 rerun at `r7-frozen`, heldout2 and devtune Round 7 runs).
+- **Runtime:**
+  - v8a: 25 min, 4 processes. v8b: 21–22 min, 4 processes.
+  - v8c: 12 min, 1 process per split, half replayed from cache.
+  - Measured throughput: 9B 100 output tokens/s and 7.7 calls/min in aggregate; Gemma 50 tokens/s. Ollama serves one request per model at a time, so 4 processes gave no extraction throughput over 1.
+- **Result (v8c vs Round 7, paired bootstrap 95% CI):**
+  - false admission 0.097 → 0.050 (−0.077 to −0.018);
+  - other-person facts 0.245 → 0.128 (−0.222 to −0.011);
+  - irrelevant injected share 0.448 → 0.379 (−0.140 to −0.002);
+  - relationship recall 0.371 → 0.539 (+0.043 to +0.315);
+  - precision 0.838 → 0.862, recall 0.568 → 0.551, R@5 0.396 → 0.381, update replacement 0.491 → 0.451 (all within noise);
+  - no-consent sensitive 0.111 → 0.044; money 0.050 → 0.017.
+  - Remaining leaks were inspected one by one (`eval/r8/leaks.py`). Their fixes were checked against gold storable facts (0 lost) and covered by tests, not by another full run (ADR-38 addendum).
+- **Decision:** v8c, plus the addendum rules, is the frozen candidate (`r8-frozen`).
+
+## EXP-37 Threshold for offering deletions by meaning (COMPLETED)
+- **Data:** dev8 oracle (gold memories). `eval/r8/deletion_threshold.py`, 216 s.
+- **Result:** across thresholds 0.40, 0.45, 0.50 and 0.55, recall if confirmed is 0.705 / 0.697 / 0.697 / 0.693, false deletions on "yes" 83 / 83 / 81 / 80, and immediate false deletions 8 at every threshold. `eval/results/r8/deletion_threshold.json`.
+- **Decision:** keep 0.45. The result is insensitive in this range, because few requests reach the meaning-only path.
+
+## EXP-38 Final runs at `r8-frozen`: dev8 and the single heldout4 run (COMPLETED)
+- **Run:** `cli.py eval --split dev8|heldout4 --replay --out …`, in parallel, one process per split. dev8: 989 s, 70 of 155 conversations replayed. heldout4: 700 s, all 45 live, 0 errors. Oracle runs: 11 s each.
+- **Result:** the README results table and `research/ROUND8.md` §6–7.
+  - Hard policy held on unseen users: money 0/20, child 0/26, health without consent 1/20.
+  - Deletion matching did not generalise: 1 of 12 deletions end to end, against 0.52 on development data. No wrong memory was deleted.
+- **Release check:** a fresh clone found that `cli.py eval --replay` ignored the cache. `memory.llm` reads `MEMORY_LLM_CACHE` at import, and `cli.py` had already imported it. Fixed (`use_replay_cache`); the CLI now exits 1 when any conversation fails. The final runs were unaffected: their launcher set the variable, and they had 0 errors. After the fix, a fresh clone with Ollama unreachable reproduces the dev8 numbers exactly (155/155 replayed, 18 s).
+- **Latency (idle GPU):** reply path p95 69 ms at 3,000 memories; forget turn p95 170 ms.

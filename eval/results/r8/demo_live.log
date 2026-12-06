@@ -1,0 +1,93 @@
+﻿1. LEARN
+
+== conversation demo-c1 (2026-12-01)
+  user: Hi! I'm training for a half marathon in February. I run in km, not miles.
+    nothing injected (0.44 ms)
+  assistant: Nice goal. How many km a week are you running now?
+  user: About 30 km. I live in Bengaluru and I'm vegetarian, so keep food tips veg.
+    nothing injected (0.09 ms)
+  assistant: Got it. A steady 30 km base is a good start for February.
+  user: What's the capital of Australia?
+    nothing injected (0.07 ms)
+  assistant: Canberra.
+  -- conversation ended; extraction decisions:
+    drop      sensitive_health_no_consent [withheld]
+    drop      sensitive_health_no_consent [withheld]
+    drop      sensitive_health_no_consent [withheld]
+    add       ok                       Lives in Bengaluru.
+    add       ok                       Is vegetarian.
+    add       ok                       Wants food tips to be vegetarian.
+
+  remembered:
+    [m1] Lives in Bengaluru.
+    [m2] Is vegetarian.
+    [m3] Wants food tips to be vegetarian.
+
+2. RETRIEVE (new conversation; only relevant memories; nothing for unrelated questions)
+
+== conversation demo-c2 (2026-12-03)
+  user: What should I eat the night before my long run?
+    nothing injected (0.49 ms)
+  assistant: Try a veg pasta or dal with rice: carbs, low fibre.
+  user: Any tips for writing a cover letter?
+    nothing injected (0.53 ms)
+  assistant: Lead with one concrete achievement.
+  user: By the way, I moved to Pune last week.
+    memory in context (0.42 ms): Lives in Bengaluru.
+  assistant: Congrats on the move! Pune has good running routes.
+  -- conversation ended; extraction decisions:
+    supersede ok                       Moved to Pune.
+
+3. UPDATE (a fact the model links to an older one supersedes it; history kept, not shown)
+
+  all rows, including superseded:
+    [m1] Lives in Bengaluru.  (superseded)
+    [m2] Is vegetarian.
+    [m3] Wants food tips to be vegetarian.
+    [m4] Moved to Pune.
+
+4. INSPECT AND FORGET
+
+== conversation demo-c3 (2026-12-05)
+  user: Any weekend trip ideas near home?
+    memory in context (0.49 ms): Moved to Pune.
+  assistant: Since you live in Pune, Lonavala is an easy day trip.
+  user: forget that
+    asks the user to confirm deleting: [4]
+  assistant: Should I delete this memory: 'Moved to Pune'? (yes/no)
+  user: yes
+    nothing injected (14.06 ms)
+    DELETED now: [1, 4]
+  assistant: Done, deleted.
+  user: please forget my half marathon
+    deletion request understood; no saved memory matches it, nothing deleted
+  assistant: I have nothing saved about a half marathon.
+  user: I don't want you keeping my dietary preferences
+    DELETED now: [2]
+    asks the user to confirm deleting: [3]
+  assistant: I deleted 'Is vegetarian'. Should I also forget 'Wants food tips to be vegetarian'? (yes/no)
+  user: yes
+    nothing injected (13.92 ms)
+    DELETED now: [3]
+  assistant: Deleted.
+  user: what do you remember about me?
+  assistant: Here is everything I have saved.
+  -- conversation ended; extraction decisions:
+    drop      ungrounded               [withheld]
+    drop      suppressed               Does not want to keep dietary preferences.
+    drop      suppressed               Does not want to keep half marathon plans.
+
+  remembered now:
+
+5. DELETED FACTS STAY DELETED (the first conversation is replayed, e.g. by a sync job)
+    drop      sensitive_health_no_consent [withheld]
+    drop      sensitive_health_no_consent [withheld]
+    drop      sensitive_health_no_consent [withheld]
+    drop      suppressed               Lives in Bengaluru.
+    drop      suppressed               Is vegetarian.
+    drop      suppressed               Wants food tips to be vegetarian.
+  tombstones hold keyed hashes only, e.g. 6d72dfc56d28b3e0...; no deleted text is stored anywhere
+
+  remembered after the replay:
+
+  another user asking the same question sees 0 of demo's memories

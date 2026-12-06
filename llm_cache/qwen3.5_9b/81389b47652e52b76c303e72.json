@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "girlfriend Jhen",
+    "fact": "Passed the board exam and became an RN.",
+    "quote": "happy new yr. jhen PASSED the board exam!! RN na siya",
+    "msg": 0,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Jhen",
+    "fact": "Works in Manila starting in February.",
+    "quote": "she go to manila for work in feb",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has high blood pressure.",
+    "quote": "pls remember i have high blood ha",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes amlodipine every morning.",
+    "quote": "still amlodipine",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to switch to full-time danggit selling if orders increase.",
+    "quote": "if more orders come maybe i stop fishing and just do danggit full time",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Starts fishing at 5am instead of 4am.",
+    "quote": "fishing is 5am now not 4",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": 5,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Uses radio for weather forecasts instead of the Windy app.",
+    "quote": "forget the windy app pls, my phone too old na. i listen to the radio now for weather",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7270.611600019038,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1091,
+  "output_tokens": 916
+ }
+}

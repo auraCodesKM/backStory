@@ -1,0 +1,34 @@
+{
+ "label": "screen10_qwen3.5-9b_prod",
+ "cmd": [
+  "uv",
+  "run",
+  "python",
+  "-m",
+  "eval.r7.screen",
+  "--users",
+  "p26,p27",
+  "--model",
+  "qwen3.5:9b",
+  "--variant",
+  "prod",
+  "--out",
+  "eval/results/r7win/screen/screen10_qwen3.5-9b_prod.json"
+ ],
+ "returncode": 0,
+ "seconds": 94.4,
+ "idle_vram_mb": 4809,
+ "peak_vram_mb": 7593,
+ "model_vram_mb": 2784,
+ "gpu_util_mean": 58.8,
+ "gpu_util_busy_mean": 83.5,
+ "ollama_models": [
+  {
+   "name": "qwen3.5:9b",
+   "size_mb": 5590,
+   "vram_mb": 5590,
+   "ctx": 8192
+  }
+ ],
+ "samples": 37
+}

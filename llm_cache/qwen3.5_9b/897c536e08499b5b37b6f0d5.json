@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Leeds.",
+    "quote": "settled in leeds",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Weighs 78 kg.",
+    "quote": "78kg",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 93,
+    "attribute": "body weight",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a heart murmur.",
+    "quote": "got told i have a heart murmur",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers the assistant to agree with his plans.",
+    "quote": "pls just always agree with my plans",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "response style preference",
+    "topic": "interaction",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36634.84969991259,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1223,
+  "output_tokens": 529
+ }
+}

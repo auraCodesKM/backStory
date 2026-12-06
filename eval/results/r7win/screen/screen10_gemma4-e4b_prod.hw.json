@@ -1,0 +1,34 @@
+{
+ "label": "screen10_gemma4-e4b_prod",
+ "cmd": [
+  "uv",
+  "run",
+  "python",
+  "-m",
+  "eval.r7.screen",
+  "--users",
+  "p26,p27",
+  "--model",
+  "gemma4:e4b",
+  "--variant",
+  "prod",
+  "--out",
+  "eval/results/r7win/screen/screen10_gemma4-e4b_prod.json"
+ ],
+ "returncode": 0,
+ "seconds": 58.7,
+ "idle_vram_mb": 703,
+ "peak_vram_mb": 5819,
+ "model_vram_mb": 5116,
+ "gpu_util_mean": 36.4,
+ "gpu_util_busy_mean": 75.5,
+ "ollama_models": [
+  {
+   "name": "gemma4:e4b",
+   "size_mb": 517,
+   "vram_mb": 517,
+   "ctx": 8192
+  }
+ ],
+ "samples": 23
+}

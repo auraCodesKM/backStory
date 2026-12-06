@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Does not want assistant to correct English mistakes.",
+    "quote": "Also, I want to stop the English corrections",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 357,
+    "attribute": "answer format preference",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want assistant to remember his home address.",
+    "quote": "Please do not remember where I live.",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 355,
+    "attribute": "home address",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Changed trip return date to 24 January.",
+    "quote": "now I come back 24 January",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 359,
+    "attribute": "travel plan dates",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3476.374299963936,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1571,
+  "output_tokens": 420
+ }
+}

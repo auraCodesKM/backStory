@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Eats mutton sometimes.",
+    "quote": "I eat mutton now sometimes",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": 22,
+    "attribute": "diet restriction",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers bullet points for meal plans and study schedules.",
+    "quote": "Prefers bullet points for meal plans and study schedules",
+    "msg": 33,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "preferred format",
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Flying to UK on 14 March for the OSCE.",
+    "quote": "Flying to UK on 14 March for the OSCE",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "travel date",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Returns from UK trip on 21 March.",
+    "quote": "back on 21st",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "return date",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Mother-in-law stayed from December 10th to February 5th.",
+    "quote": "MIL went back on 5th so house is quiet now",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "guest visit dates",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to apply to NHS trusts in the Midlands after getting PIN.",
+    "quote": "I will apply to NHS trusts in the Midlands",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "career plan",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17807.50049999915,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1522,
+  "output_tokens": 833
+ }
+}

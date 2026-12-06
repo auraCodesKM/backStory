@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has chronic migraines and sometimes loses a full day.",
+    "quote": "tengo migra\u00f1a cr\u00f3nica, a veces pierdo un d\u00eda completo",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes sertraline for anxiety.",
+    "quote": "tomo sertralina por la ansiedad",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medication",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "son",
+    "fact": "Will turn 8 on October 18.",
+    "quote": "el 18 de octubre vale cumple 8",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "birthday date",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "son",
+    "fact": "Has a dinosaur party planned for October 18.",
+    "quote": "quiere fiesta de dinosaurios",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "event type",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a budget of 3000 pesos for the son's party.",
+    "quote": "tenemos como 3000 pesos para todo",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "party budget",
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "husband Diego",
+    "fact": "Plans to dress up as a T-rex for the son's party.",
+    "quote": "diego dice que \u00e9l se disfraza de t-rex",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "party costume",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9909.334799973294,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1409,
+  "output_tokens": 840
+ }
+}

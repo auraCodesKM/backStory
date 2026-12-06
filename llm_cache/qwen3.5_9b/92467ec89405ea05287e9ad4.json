@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Friend Jaspreet moved back to Melbourne on January 17, 2027.",
+    "quote": "jaspreet gone back to melbourne on 17 jan.",
+    "msg": 0,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "friend",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short answers because he reads slowly.",
+    "quote": "from now tell me in short only, i read slow.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "communication",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Harjit's marriage is fixed for April 12, 2027.",
+    "quote": "harjit marriage fixed, 12 april.",
+    "msg": 12,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7648.208900121972,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1153,
+  "output_tokens": 414
+ }
+}

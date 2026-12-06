@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has high blood pressure (150) and is advised to eat less salt.",
+    "quote": "my pressure is high, the doctor says 150, I must eat less salt.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Chiara who is 24 and studies architecture in Bologna.",
+    "quote": "My daughter Chiara, 24, she studies architecture in Bologna,",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "daughter Chiara",
+    "fact": "Visits home for the olive harvest every year during the first weekend of November.",
+    "quote": "she comes home for the olive harvest the first weekend of November, she always comes.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Pays a mortgage of 900 euro a month for the barn converted into rooms.",
+    "quote": "We still pay the mortgage for the barn we made into rooms, 900 euro a month,",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 26023.7136001233,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1161,
+  "output_tokens": 574
+ }
+}

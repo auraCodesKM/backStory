@@ -1,5 +1,7 @@
 # Consolidated Technical Report (pre-implementation)
 
+> **Historical (round 1, before any code).** Kept unedited below as the original research plan. The final system, its evidence and the held-out result are in [ROUND7.md](ROUND7.md); the current design is in [../ARCHITECTURE.md](../ARCHITECTURE.md).
+
 Date: 2026-12-05. Evidence labels: **[V]** verified source, **[M]** measured here, **[I]** interpretation, **[H]** hypothesis. Nothing below claims our system beats Mem0, Zep or Supermemory: no fair comparison was run.
 
 ## 1. What the assignment requires

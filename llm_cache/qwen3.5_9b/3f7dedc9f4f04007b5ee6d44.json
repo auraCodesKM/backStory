@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Wants to stop receiving English corrections in answers.",
+    "quote": "Also, I want to stop the English corrections",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 78,
+    "attribute": "answer format preference",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Changed trip return date to 24 January.",
+    "quote": "now I come back 24 January",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 80,
+    "attribute": "travel plan",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants assistant to forget his home address.",
+    "quote": "Please do not remember where I live.",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 76,
+    "attribute": "home address",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20271.607300033793,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1512,
+  "output_tokens": 416
+ }
+}

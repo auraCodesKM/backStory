@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Teaches residents and covers a teaching coordinator role from November for three months.",
+    "quote": "from November I'm on day shifts only for three months while I cover the department's teaching coordinator role.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "teaching role period",
+    "topic": "work schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-01-06"
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to run on the day after a night shift.",
+    "quote": "no long runs after nights, whenever nights come back.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "running constraint",
+    "topic": "running habits",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5555.4462999571115,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1416,
+  "output_tokens": 243
+ }
+}

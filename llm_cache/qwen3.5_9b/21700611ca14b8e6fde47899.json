@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as a maintenance engineer at Cristalera del Norte.",
+    "quote": "yo soy ingeniero de mantenimiento en cristalera del norte",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 66,
+    "attribute": "job",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to obtain CMRP certification next year.",
+    "quote": "quiero sacar la certificacion CMRP el a\u00f1o que viene",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "certification goal",
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2569.3212999030948,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1338,
+  "output_tokens": 288
+ }
+}

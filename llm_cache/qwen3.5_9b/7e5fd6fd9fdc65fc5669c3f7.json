@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is currently worried about his daughter Yumi's potential divorce.",
+    "quote": "My daughter Yumi and her husband have problems, maybe divorce.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "current worry",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Kyoto to help his daughter.",
+    "quote": "Keiko and I think maybe we should move to Kyoto to help her.",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "moving plan",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has been unable to sleep well for one month due to worry.",
+    "quote": "I cannot sleep well since one month because I worry.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sleep issue duration",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Yumi who lives in Kyoto.",
+    "quote": "My daughter Yumi ... She lives in Kyoto",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name location",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter-in-law named Hana who lives in Kyoto.",
+    "quote": "... and her husband have problems ... She lives in Kyoto with Hana.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter-in-law name location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5534.854299854487,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1318,
+  "output_tokens": 711
+ }
+}

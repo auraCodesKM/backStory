@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Owes sister 10 million VND.",
+    "quote": "owe my sister 10 million from last year",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Mother has diabetes.",
+    "quote": "my mom has diabetes and keeps eating sweets at T\u1ebft",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2226.3817000202835,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1204,
+  "output_tokens": 260
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Aims for early access of 'Kumo Farm' in September 2027.",
+    "quote": "early access is september now, not may",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 6,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a signed deal with an unannounced publisher.",
+    "quote": "the deal is signed but NOT announced",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to mention the publisher in public copy.",
+    "quote": "never mention the publisher in public copy ok",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Considers quitting contract work if the demo does well at the next festival.",
+    "quote": "if the demo does well at next fest maybe I quit contract work completely",
+    "msg": 8,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9736.991599900648,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1294,
+  "output_tokens": 532
+ }
+}

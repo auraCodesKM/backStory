@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Kilimani.",
+    "quote": "the wifi in my kilimani flat is trash",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Fundraising round closed at 1.1M.",
+    "quote": "round closed at 1.1M",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in Kilimani.",
+    "quote": "clear out the old lagos stuff too",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 55,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sleeps better at current location.",
+    "quote": "sleeping better here btw",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routines",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks 5 espressos a day previously.",
+    "quote": "no more 5 espressos a day",
+    "msg": 8,
+    "tense": "past",
+    "change": "update",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33038.3518000599,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1155,
+  "output_tokens": 627
+ }
+}

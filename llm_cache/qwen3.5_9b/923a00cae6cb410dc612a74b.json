@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Requested not to keep memories from this conversation.",
+    "quote": "please do not keep this conversation in your memory",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "memory retention preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1250.8678999729455,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1254,
+  "output_tokens": 148
+ }
+}

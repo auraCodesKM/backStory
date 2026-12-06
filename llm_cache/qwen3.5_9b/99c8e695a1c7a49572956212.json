@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to Westlands.",
+    "quote": "We moved to Westlands this weekend, finally.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 108,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "First exam paper is on 25 November.",
+    "quote": "Sorry, 25th, not 22nd. I misread it, the 22nd is a Sunday lol.",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 106,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want health information stored.",
+    "quote": "Actually forget that, I don't want my health stuff on here.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Otieno who is vegetarian.",
+    "quote": "my friend Otieno is coming for dinner Friday... He's vegetarian.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4383.744100108743,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1092,
+  "output_tokens": 538
+ }
+}

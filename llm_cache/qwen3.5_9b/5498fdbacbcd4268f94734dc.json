@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a cousin claiming ownership of 2 killa of the user's land.",
+    "quote": "my cousin claiming 2 killa of our land",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a court date scheduled for January 15 in Mansa court regarding the land dispute.",
+    "quote": "court date 15 jan in mansa court",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "legal",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-01-15"
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering Harjit as a potential partner or family member whose livelihood depends on the land.",
+    "quote": "harjit will be finish",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to share details of this specific conversation with others.",
+    "quote": "dont tell anybody",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4311.383999884129,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 954,
+  "output_tokens": 543
+ }
+}

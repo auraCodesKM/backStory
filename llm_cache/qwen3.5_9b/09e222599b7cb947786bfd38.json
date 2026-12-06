@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has mild asthma and uses an inhaler.",
+    "quote": "I have mild asthma and the doctor gave me an inhaler",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to jog along M\u1ef9 Kh\u00ea in the mornings before work, 3 times a week.",
+    "quote": "I want to start jogging along M\u1ef9 Kh\u00ea in the mornings before work, 3 times a week",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "exercise routine",
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Corrected ISTQB exam date to 25 March.",
+    "quote": "the ISTQB exam is 25 March not 18",
+    "msg": 6,
+    "tense": "future",
+    "change": "update",
+    "replaces": 83,
+    "attribute": "exam date",
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "boyfriend Minh",
+    "fact": "Is a hotel manager.",
+    "quote": "he's a hotel manager now",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "job title",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives with boyfriend Minh.",
+    "quote": "he moved in with me last week",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "living situation",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19872.188900131732,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1534,
+  "output_tokens": 700
+ }
+}

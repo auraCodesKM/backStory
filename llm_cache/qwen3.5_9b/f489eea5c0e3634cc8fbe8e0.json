@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a little sister named Ana who is 9 years old.",
+    "quote": "ok gtg my little sister ana (shes 9) needs help w her maths hw",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2859.416900202632,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1179,
+  "output_tokens": 153
+ }
+}

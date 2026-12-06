@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to transfer to UTEP for computer science.",
+    "quote": "nah forget i said i wanted mech e then, im switching to comp sci. still transferring to utep tho",
+    "msg": 10,
+    "tense": "future",
+    "change": "update",
+    "replaces": 223,
+    "attribute": "education major",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a bass fishing rod.",
+    "quote": "def wanna get my own rod and go more",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "fishing equipment",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is learning Python via YouTube tutorials.",
+    "quote": "ive been doing those free python tutorials on youtube and i like it way more than i thought lol",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "learning activity",
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9354.244900168851,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1526,
+  "output_tokens": 439
+ }
+}

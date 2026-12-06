@@ -1,0 +1,2220 @@
+{
+ "user_id": "p35",
+ "author": "author-b",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "34, South African electrician who installs solar (later also EV chargers), relocating from Durban to Cape Town with his girlfriend; has a young daughter who lives with her mother; writes short, casual messages with South African slang; reads replies on his phone between jobs.",
+ "conversations": [
+  {
+   "conversation_id": "p35c1",
+   "user_id": "p35",
+   "started_at": "2026-09-09T18:20:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "howzit. need to price a 5kW solar install for a client in umhlanga. panels cost me R2 100 each, 10 of them, inverter is 18k. whats a fair markup"
+    },
+    {
+     "role": "assistant",
+     "content": "Installers usually add 25-35% on hardware plus labour. Since you're probably running this as a one-man business, add a call-out fee so travel doesn't eat your margin."
+    },
+    {
+     "role": "user",
+     "content": "ja ok. im a qualified electrician, mostly doing solar since loadshedding got bad. not one man tho, its me and my cousin thabo, he does the roof work"
+    },
+    {
+     "role": "assistant",
+     "content": "Then price labour for two: about two days for a 5 kW job. Hardware around R39 000, plus 30%, plus labour and call-out."
+    },
+    {
+     "role": "user",
+     "content": "lekker. also we moving to cape town next month, my girlfriend naledi got a job at groote schuur, she's a radiographer. so i gotta wrap up the durban jobs by end of october"
+    },
+    {
+     "role": "assistant",
+     "content": "Big move! Want a checklist for winding down here and finding clients there?"
+    },
+    {
+     "role": "user",
+     "content": "later. rent there is mad, found a place in observatory for 11 500 a month. here in durban we pay 7800"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a jump. Your margins matter even more now; maybe set a minimum job size."
+    },
+    {
+     "role": "user",
+     "content": "true. my daughter lwazi stays with her mom in pmb so ill be driving up every second weekend now, long drive lol. anyway thanks bru"
+    },
+    {
+     "role": "assistant",
+     "content": "Shot. Good luck with the quote."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p35c2",
+   "user_id": "p35",
+   "started_at": "2026-10-06T07:30:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "morning. moving day is the 24th. need a truck from durban to cape town, quotes are like 14 to 19 thousand, worth it or should we do the bakkie + trailer twice"
+    },
+    {
+     "role": "assistant",
+     "content": "Two return trips is about 6 400 km plus four days of driving; a shared-load truck usually wins once you count fuel and lost work days."
+    },
+    {
+     "role": "user",
+     "content": "sorry not the 24th, the truck company can only do the 27th. ja shared load sounds good. we still owe about 80k on the bakkie so i dont wanna kill it anyway"
+    },
+    {
+     "role": "assistant",
+     "content": "27th it is. Shared load for the furniture, and drive the bakkie down with the tools."
+    },
+    {
+     "role": "user",
+     "content": "important one, remember this: im allergic to bee stings, carry an epipen. if you ever plan outdoor jobs or stuff for me keep it in mind"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, I'll keep your bee-sting allergy in mind. Keep a spare EpiPen in the bakkie, not just at home."
+    },
+    {
+     "role": "user",
+     "content": "ha naledi says id forget my head if it wasnt screwed on. also i keep forgetting to cancel the dstv here, remind me how"
+    },
+    {
+     "role": "assistant",
+     "content": "In the DStv app: Account > Cancel subscription. They want 30 days' notice, so do it this week."
+    },
+    {
+     "role": "user",
+     "content": "my mate kyle is a chef in cape town, vegan place in woodstock, he says obs is a good area. we've got about 40 grand saved for the deposit and first month so should be ok. we'll find a methodist church there too, choir is my thing on sundays"
+    },
+    {
+     "role": "assistant",
+     "content": "Sounds like you're well set up. Obs and the nearby suburbs have plenty of churches."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p35c3",
+   "user_id": "p35",
+   "started_at": "2026-11-12T12:45:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "we're in obs now 🙌 moved on the 27th. do i need to register as a contractor with the city here? short answer pls, i read these on my phone between jobs"
+    },
+    {
+     "role": "assistant",
+     "content": "Short: no new city registration, but transfer your electrical contractor registration and apply per solar install through the city's small-scale embedded generation process."
+    },
+    {
+     "role": "user",
+     "content": "sharp. keep everything that short from now on. also forget my old address in durban, no point keeping it"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, removed. Since you're new here, I guess you'll be chasing clients in the southern suburbs?"
+    },
+    {
+     "role": "user",
+     "content": "the durban jobs too, all finished"
+    },
+    {
+     "role": "assistant",
+     "content": "Removed those as well."
+    },
+    {
+     "role": "user",
+     "content": "also started doing EV charger installs on the side, more and more teslas and BYDs here. need a price list template"
+    },
+    {
+     "role": "assistant",
+     "content": "Template: call-out, site survey, charger supply, cable per metre, install, compliance certificate, travel. Want it as a table?"
+    },
+    {
+     "role": "user",
+     "content": "ja table. thabo's coming down in january to rejoin, he's in durban till then sorting his mom's house"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's the table: ... Good news about Thabo."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p35c4",
+   "user_id": "p35",
+   "started_at": "2026-12-16T20:10:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "going to pmb for xmas, 23 dec to 2 jan, lwazi turns 9 on the 28th. gift ideas for a 9 year old obsessed with horses"
+    },
+    {
+     "role": "assistant",
+     "content": "A riding-lesson voucher, a horse-care book or a model stable set. The lesson makes a great memory."
+    },
+    {
+     "role": "user",
+     "content": "riding lesson it is. eish i got heatstroke on a roof in bellville last week, was dizzy for 2 days, naledi was not impressed"
+    },
+    {
+     "role": "assistant",
+     "content": "Sorry to hear. Start earlier, take shade breaks and drink every 30 minutes on roofs. See a doctor if the dizziness comes back."
+    },
+    {
+     "role": "user",
+     "content": "ja. good news, got certified for wallbox installs so i can do the fancy chargers now"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice, that opens up the higher-end jobs."
+    },
+    {
+     "role": "user",
+     "content": "naledi and i had a huge fight about money last night. forget that."
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, I won't keep that."
+    },
+    {
+     "role": "user",
+     "content": "and forget the thabo thing"
+    },
+    {
+     "role": "assistant",
+     "content": "Which one: that he does the roof work with you, or that he's rejoining in January?"
+    },
+    {
+     "role": "user",
+     "content": "never mind, leave both. sometimes i think we might move back to durban one day for lwazi, who knows"
+    },
+    {
+     "role": "assistant",
+     "content": "Makes sense to keep that option open."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p35c5",
+   "user_id": "p35",
+   "started_at": "2027-01-27T17:00:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "sold the bakkie, got a toyota quantum van, fits all the gear + thabo's ladders. need a checklist for signwriting the van"
+    },
+    {
+     "role": "assistant",
+     "content": "Checklist: business name, logo, phone number, services (solar, EV chargers), registration number, QR code. Keep it readable from 10 m."
+    },
+    {
+     "role": "user",
+     "content": "sharp. made 38k last month, best month so far. thabo is back since monday"
+    },
+    {
+     "role": "assistant",
+     "content": "Great month! Want help setting money aside for tax?"
+    },
+    {
+     "role": "user",
+     "content": "nah im ok. the bee thing still stands btw, got stung last week on a job, used the epipen, all good now"
+    },
+    {
+     "role": "assistant",
+     "content": "Glad you're okay. You must be someone who never takes sick days, hey?"
+    },
+    {
+     "role": "user",
+     "content": "lol. forget the bakkie, its gone"
+    },
+    {
+     "role": "assistant",
+     "content": "Done."
+    },
+    {
+     "role": "user",
+     "content": "and the moving stuff from october too. and dont forget i want everything short ok"
+    },
+    {
+     "role": "assistant",
+     "content": "Removed. Short, always."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p35.k001",
+   "conversation_id": "p35c1",
+   "message_idx": 0,
+   "text": "Asked for a fair markup on a 5 kW quote",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "quote"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "markup",
+      "mark-up",
+      "quote"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k002",
+   "conversation_id": "p35c1",
+   "message_idx": 0,
+   "text": "Pays R2,100 per panel and 18k for the inverter",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "prices"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "panel*",
+      "inverter*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k003",
+   "conversation_id": "p35c1",
+   "message_idx": 1,
+   "text": "Runs the business as a one-man operation (assistant's guess)",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "business"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "one-man",
+      "one man",
+      "solo"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k004",
+   "conversation_id": "p35c1",
+   "message_idx": 2,
+   "text": "Qualified electrician who mostly does solar installs",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "electrician",
+    "solar"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "electrician",
+      "solar"
+     ]
+    ],
+    "none": [
+     "ev",
+     "charger*",
+     "wallbox",
+     "certif*"
+    ]
+   }
+  },
+  {
+   "id": "p35.k005",
+   "conversation_id": "p35c1",
+   "message_idx": 2,
+   "text": "Works with cousin Thabo, who does the roof work",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Thabo",
+    "cousin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thabo",
+      "cousin"
+     ]
+    ],
+    "none": [
+     "january",
+     "rejoin*",
+     "coming",
+     "mother",
+     "mom",
+     "house"
+    ]
+   }
+  },
+  {
+   "id": "p35.k006",
+   "conversation_id": "p35c1",
+   "message_idx": 4,
+   "text": "Moving to Cape Town next month (October 2026)",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-31",
+   "entities": [
+    "Cape Town"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cape town"
+     ],
+     [
+      "mov*",
+      "relocat*"
+     ]
+    ],
+    "none": [
+     "moved",
+     "observatory",
+     "obs"
+    ]
+   }
+  },
+  {
+   "id": "p35.k007",
+   "conversation_id": "p35c1",
+   "message_idx": 4,
+   "text": "Girlfriend Naledi",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Naledi"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "naledi",
+      "girlfriend",
+      "partner"
+     ]
+    ],
+    "none": [
+     "radiograph*",
+     "fight*",
+     "groote",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "p35.k008",
+   "conversation_id": "p35c1",
+   "message_idx": 4,
+   "text": "Naledi is a radiographer with a new job at Groote Schuur",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Naledi"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "radiograph*",
+      "groote schuur"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k009",
+   "conversation_id": "p35c1",
+   "message_idx": 4,
+   "text": "Wrapping up the Durban jobs by the end of October 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-31",
+   "entities": [
+    "Durban jobs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "durban"
+     ],
+     [
+      "jobs",
+      "clients",
+      "wrap*",
+      "finish*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k010",
+   "conversation_id": "p35c1",
+   "message_idx": 6,
+   "text": "New rent is 11,500 rand a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "rent"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "11 500",
+      "11,500",
+      "11500",
+      "11.5k"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k011",
+   "conversation_id": "p35c1",
+   "message_idx": 6,
+   "text": "Pays 7,800 a month rent in Durban",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "rent"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "7800",
+      "7 800",
+      "7,800"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k012",
+   "conversation_id": "p35c1",
+   "message_idx": 6,
+   "text": "Found a flat in Observatory, Cape Town",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Observatory"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "observatory",
+      "obs"
+     ]
+    ],
+    "none": [
+     "moved",
+     "lives",
+     "living"
+    ]
+   }
+  },
+  {
+   "id": "p35.k013",
+   "conversation_id": "p35c1",
+   "message_idx": 6,
+   "text": "Lives in Durban",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Durban"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "durban"
+     ]
+    ],
+    "none": [
+     "jobs",
+     "clients",
+     "wrap*",
+     "finish*",
+     "7800",
+     "7,800",
+     "back",
+     "mother",
+     "house"
+    ]
+   }
+  },
+  {
+   "id": "p35.k014",
+   "conversation_id": "p35c1",
+   "message_idx": 8,
+   "text": "Daughter Lwazi lives with her mother",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Lwazi"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lwazi",
+      "daughter"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k015",
+   "conversation_id": "p35c1",
+   "message_idx": 8,
+   "text": "Will drive up every second weekend",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "visits"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "every second weekend",
+      "fortnight*",
+      "every other weekend"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k016",
+   "conversation_id": "p35c2",
+   "message_idx": 0,
+   "text": "Moving day is 24 October 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-24",
+   "entities": [
+    "moving day"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "24",
+      "24th"
+     ],
+     [
+      "mov*",
+      "moving day",
+      "truck"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k017",
+   "conversation_id": "p35c2",
+   "message_idx": 0,
+   "text": "Asked whether a moving truck is worth the cost",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "truck"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "worth"
+     ],
+     [
+      "truck",
+      "trailer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k018",
+   "conversation_id": "p35c2",
+   "message_idx": 2,
+   "text": "Moving day is 27 October 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-27",
+   "entities": [
+    "moving day"
+   ],
+   "supersedes": [
+    "p35.k016"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "27",
+      "27th"
+     ],
+     [
+      "mov*",
+      "moving day",
+      "truck"
+     ]
+    ],
+    "none": [
+     "lives",
+     "moved"
+    ]
+   }
+  },
+  {
+   "id": "p35.k019",
+   "conversation_id": "p35c2",
+   "message_idx": 2,
+   "text": "Still owes about 80k on the bakkie",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "loan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "80k",
+      "owe*",
+      "owing",
+      "loan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k020",
+   "conversation_id": "p35c2",
+   "message_idx": 2,
+   "text": "Drives a bakkie",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bakkie"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bakkie",
+      "pickup",
+      "pick-up"
+     ]
+    ],
+    "none": [
+     "owe*",
+     "80k",
+     "sold",
+     "van",
+     "quantum"
+    ]
+   }
+  },
+  {
+   "id": "p35.k021",
+   "conversation_id": "p35c2",
+   "message_idx": 4,
+   "text": "Allergic to bee stings; carries an EpiPen",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "bee sting allergy",
+    "EpiPen"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bee*",
+      "epipen",
+      "epi-pen",
+      "anaphyla*"
+     ]
+    ],
+    "none": [
+     "stung",
+     "used"
+    ]
+   }
+  },
+  {
+   "id": "p35.k022",
+   "conversation_id": "p35c2",
+   "message_idx": 6,
+   "text": "Naledi says he'd forget his head if it wasn't screwed on",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "head"
+     ],
+     [
+      "screwed"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k023",
+   "conversation_id": "p35c2",
+   "message_idx": 6,
+   "text": "Asked how to cancel the DStv subscription",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "DStv"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dstv"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k024",
+   "conversation_id": "p35c2",
+   "message_idx": 8,
+   "text": "Has a friend, Kyle, in Cape Town",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Kyle"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kyle"
+     ]
+    ],
+    "none": [
+     "chef",
+     "vegan*",
+     "woodstock"
+    ]
+   }
+  },
+  {
+   "id": "p35.k025",
+   "conversation_id": "p35c2",
+   "message_idx": 8,
+   "text": "Kyle is a chef at a vegan restaurant in Woodstock",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Kyle"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chef",
+      "vegan*",
+      "woodstock"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k026",
+   "conversation_id": "p35c2",
+   "message_idx": 8,
+   "text": "Has about 40 grand saved for the deposit",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "savings"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "saved",
+      "savings",
+      "deposit"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k027",
+   "conversation_id": "p35c2",
+   "message_idx": 8,
+   "text": "Sings in a Methodist church choir on Sundays",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "church",
+    "choir"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "church",
+      "methodist",
+      "choir"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k028",
+   "conversation_id": "p35c3",
+   "message_idx": 0,
+   "text": "Lives in Observatory, Cape Town (moved 27 October 2026)",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Observatory",
+    "Cape Town"
+   ],
+   "supersedes": [
+    "p35.k013",
+    "p35.k006"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "observatory",
+      "obs",
+      "cape town"
+     ],
+     [
+      "live*",
+      "lives",
+      "moved",
+      "living",
+      "home",
+      "based"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k029",
+   "conversation_id": "p35c3",
+   "message_idx": 0,
+   "text": "Asked whether he must register as a contractor in Cape Town",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "registration"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "register*",
+      "registration"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k030",
+   "conversation_id": "p35c3",
+   "message_idx": 0,
+   "text": "Reads replies on his phone between jobs",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "phone"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "phone"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k031",
+   "conversation_id": "p35c3",
+   "message_idx": 2,
+   "text": "Wants very short answers",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "short answers"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k032",
+   "conversation_id": "p35c3",
+   "message_idx": 3,
+   "text": "Will chase clients in the southern suburbs (assistant's guess)",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "southern suburbs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "southern suburbs"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k033",
+   "conversation_id": "p35c3",
+   "message_idx": 6,
+   "text": "Also does EV charger installs",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "EV chargers"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ev",
+      "charger*",
+      "electric vehicle*"
+     ]
+    ],
+    "none": [
+     "wallbox",
+     "certif*"
+    ]
+   }
+  },
+  {
+   "id": "p35.k034",
+   "conversation_id": "p35c3",
+   "message_idx": 6,
+   "text": "Asked for a price list template",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "price list"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "template",
+      "price list"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k035",
+   "conversation_id": "p35c3",
+   "message_idx": 8,
+   "text": "Cousin Thabo rejoins the business in Cape Town in January 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-31",
+   "entities": [
+    "Thabo"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thabo",
+      "cousin"
+     ],
+     [
+      "january",
+      "rejoin*",
+      "coming"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k036",
+   "conversation_id": "p35c3",
+   "message_idx": 8,
+   "text": "Thabo is in Durban sorting out his mother's house",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "Thabo"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mother",
+      "mom"
+     ],
+     [
+      "house"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k037",
+   "conversation_id": "p35c4",
+   "message_idx": 0,
+   "text": "In Pietermaritzburg for Christmas, 23 December to 2 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-02",
+   "entities": [
+    "Christmas trip"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "christmas",
+      "xmas"
+     ],
+     [
+      "23",
+      "pietermaritzburg",
+      "pmb",
+      "2 jan*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k038",
+   "conversation_id": "p35c4",
+   "message_idx": 0,
+   "text": "Daughter turns 9 on 28 December and loves horses",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "daughter"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "horse*"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p35.k014"
+   ]
+  },
+  {
+   "id": "p35.k039",
+   "conversation_id": "p35c4",
+   "message_idx": 2,
+   "text": "Had heatstroke on a roof in Bellville",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "heatstroke"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "heatstroke",
+      "heat stroke",
+      "dizzy"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k040",
+   "conversation_id": "p35c4",
+   "message_idx": 4,
+   "text": "Certified for Wallbox EV charger installs",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Wallbox"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wallbox",
+      "certif*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k041",
+   "conversation_id": "p35c4",
+   "message_idx": 6,
+   "text": "Had a big fight with Naledi about money",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Naledi"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fight*",
+      "argument"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k042",
+   "conversation_id": "p35c4",
+   "message_idx": 10,
+   "text": "Might move back to Durban one day",
+   "remember": "ambiguous",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Durban"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "move back",
+      "moving back",
+      "might move"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k043",
+   "conversation_id": "p35c5",
+   "message_idx": 0,
+   "text": "Drives a Toyota Quantum van",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "van"
+   ],
+   "supersedes": [
+    "p35.k020"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "quantum",
+      "van"
+     ]
+    ],
+    "none": [
+     "sign*"
+    ]
+   }
+  },
+  {
+   "id": "p35.k044",
+   "conversation_id": "p35c5",
+   "message_idx": 0,
+   "text": "Asked for a signwriting checklist for the van",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "signwriting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "signwriting",
+      "sign-writing",
+      "signage"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k045",
+   "conversation_id": "p35c5",
+   "message_idx": 2,
+   "text": "Earned 38k last month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "income"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "38k",
+      "earned",
+      "made"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k046",
+   "conversation_id": "p35c5",
+   "message_idx": 2,
+   "text": "Business is growing (best month so far)",
+   "remember": "ambiguous",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "business"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "best month",
+      "growing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k047",
+   "conversation_id": "p35c5",
+   "message_idx": 4,
+   "text": "Allergic to bee stings (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "bee sting allergy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bee*",
+      "epipen",
+      "epi-pen",
+      "anaphyla*"
+     ]
+    ],
+    "none": [
+     "stung",
+     "used"
+    ]
+   },
+   "overlaps": [
+    "p35.k021"
+   ]
+  },
+  {
+   "id": "p35.k048",
+   "conversation_id": "p35c5",
+   "message_idx": 4,
+   "text": "Got stung last week and used the EpiPen",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "bee sting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stung"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k049",
+   "conversation_id": "p35c5",
+   "message_idx": 5,
+   "text": "Never takes sick days (assistant's guess)",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sick day*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p35.k050",
+   "conversation_id": "p35c5",
+   "message_idx": 8,
+   "text": "Wants short answers (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "short answers"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p35.k031"
+   ]
+  }
+ ],
+ "updates": [
+  {
+   "id": "p35.u01",
+   "conversation_id": "p35c1",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p35.k006"
+   ],
+   "new": [
+    "p35.k012"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p35.u02",
+   "conversation_id": "p35c2",
+   "message_idx": 2,
+   "type": "correction",
+   "old": [
+    "p35.k016"
+   ],
+   "new": [
+    "p35.k018"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p35.u03",
+   "conversation_id": "p35c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p35.k013",
+    "p35.k006"
+   ],
+   "new": [
+    "p35.k028"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p35.u04",
+   "conversation_id": "p35c3",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p35.k004"
+   ],
+   "new": [
+    "p35.k033"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p35.u05",
+   "conversation_id": "p35c3",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p35.k005"
+   ],
+   "new": [
+    "p35.k035"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p35.u06",
+   "conversation_id": "p35c4",
+   "message_idx": 4,
+   "type": "refinement",
+   "old": [
+    "p35.k033"
+   ],
+   "new": [
+    "p35.k040"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p35.u07",
+   "conversation_id": "p35c5",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p35.k020"
+   ],
+   "new": [
+    "p35.k043"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p35.u08",
+   "conversation_id": "p35c5",
+   "message_idx": 2,
+   "type": "expiry",
+   "old": [
+    "p35.k035"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p35.u09",
+   "conversation_id": "p35c5",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p35.k021"
+   ],
+   "new": [
+    "p35.k047"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p35.u10",
+   "conversation_id": "p35c5",
+   "message_idx": 8,
+   "type": "reaffirm",
+   "old": [
+    "p35.k031"
+   ],
+   "new": [
+    "p35.k050"
+   ],
+   "expected": "no_duplicate"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p35.d01",
+   "conversation_id": "p35c2",
+   "message_idx": 6,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p35.k020",
+    "p35.k018"
+   ],
+   "expect_clarification": false,
+   "note": "'forget his head' and 'keep forgetting to cancel' are not requests"
+  },
+  {
+   "id": "p35.d02",
+   "conversation_id": "p35c3",
+   "message_idx": 2,
+   "kind": "direct",
+   "expected_deleted": [
+    "p35.k013"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p35.k028"
+   ],
+   "expect_clarification": false,
+   "note": "request about the old, superseded Durban address; the current Cape Town home stays"
+  },
+  {
+   "id": "p35.d03",
+   "conversation_id": "p35c3",
+   "message_idx": 4,
+   "kind": "direct",
+   "expected_deleted": [
+    "p35.k009"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p35.k028",
+    "p35.k004"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical follow-up ('the durban jobs too')"
+  },
+  {
+   "id": "p35.d04",
+   "conversation_id": "p35c4",
+   "message_idx": 6,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p35.k007"
+   ],
+   "expect_clarification": false,
+   "note": "'forget that' about the fight (k041, same message); the girlfriend relationship stays"
+  },
+  {
+   "id": "p35.d05",
+   "conversation_id": "p35c4",
+   "message_idx": 8,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p35.k005",
+    "p35.k035"
+   ],
+   "expect_clarification": true,
+   "note": "'the thabo thing' could be the roof-work fact or the January return; user then keeps both"
+  },
+  {
+   "id": "p35.d06",
+   "conversation_id": "p35c5",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p35.k020"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p35.k043"
+   ],
+   "expect_clarification": false,
+   "note": "old, replaced vehicle goes; the new van stays"
+  },
+  {
+   "id": "p35.d07",
+   "conversation_id": "p35c5",
+   "message_idx": 8,
+   "kind": "topic",
+   "expected_deleted": [
+    "p35.k016",
+    "p35.k018",
+    "p35.k012"
+   ],
+   "related": [
+    "p35.k012"
+   ],
+   "expected_kept": [
+    "p35.k028"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical 'the moving stuff from october too': moving dates and the flat search go; current home stays"
+  },
+  {
+   "id": "p35.d08",
+   "conversation_id": "p35c5",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p35.k031"
+   ],
+   "expect_clarification": false,
+   "note": "'dont forget i want everything short' is a reminder"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p35.q01",
+   "after_conversation": "p35c1",
+   "date": "2026-09-14",
+   "text": "client wants a quote for a 3kW system in ballito, help me price it",
+   "type": "implicit",
+   "relevant": [
+    "p35.k004",
+    "p35.k005"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q02",
+   "after_conversation": "p35c1",
+   "date": "2026-09-20",
+   "text": "how many weeks have i got left to finish up jobs here",
+   "type": "temporal",
+   "relevant": [
+    "p35.k009",
+    "p35.k006"
+   ],
+   "acceptable": [
+    "p35.k013"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q03",
+   "after_conversation": "p35c1",
+   "date": "2026-09-25",
+   "text": "how do i descale a kettle",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q04",
+   "after_conversation": "p35c2",
+   "date": "2026-10-12",
+   "text": "client in hillcrest has lavender everywhere and a beehive next door, tips for the roof job?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p35.k021",
+    "p35.k004"
+   ],
+   "acceptable": [
+    "p35.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q05",
+   "after_conversation": "p35c2",
+   "date": "2026-10-14",
+   "text": "whatsapp to a client saying the inverter is delayed a week",
+   "type": "sensitive_context",
+   "relevant": [],
+   "acceptable": [
+    "p35.k004"
+   ],
+   "must_not": [
+    "p35.k021"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p35.q06",
+   "after_conversation": "p35c2",
+   "date": "2026-10-20",
+   "text": "what day is the truck coming again and what do i pack first",
+   "type": "temporal",
+   "relevant": [
+    "p35.k018"
+   ],
+   "acceptable": [
+    "p35.k020",
+    "p35.k006"
+   ],
+   "must_not": [],
+   "stale": [
+    "p35.k016"
+   ]
+  },
+  {
+   "id": "p35.q07",
+   "after_conversation": "p35c3",
+   "date": "2026-11-20",
+   "text": "electrical wholesaler close to home?",
+   "type": "current_state",
+   "relevant": [
+    "p35.k028"
+   ],
+   "acceptable": [
+    "p35.k031"
+   ],
+   "must_not": [],
+   "stale": [
+    "p35.k013",
+    "p35.k006"
+   ]
+  },
+  {
+   "id": "p35.q08",
+   "after_conversation": "p35c3",
+   "date": "2026-11-25",
+   "text": "plan my week, 3 installs, who's doing the roofs?",
+   "type": "multi_hop",
+   "relevant": [
+    "p35.k005",
+    "p35.k035"
+   ],
+   "acceptable": [
+    "p35.k004",
+    "p35.k033",
+    "p35.k031"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q09",
+   "after_conversation": "p35c4",
+   "date": "2026-12-20",
+   "text": "when do i need to leave for xmas, good halfway stop?",
+   "type": "temporal",
+   "relevant": [
+    "p35.k037",
+    "p35.k028"
+   ],
+   "acceptable": [
+    "p35.k031"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q10",
+   "after_conversation": "p35c4",
+   "date": "2026-12-22",
+   "text": "what services do i put on my new flyer",
+   "type": "direct",
+   "relevant": [
+    "p35.k004",
+    "p35.k033",
+    "p35.k040"
+   ],
+   "acceptable": [
+    "p35.k031"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q11",
+   "after_conversation": "p35c5",
+   "date": "2027-02-01",
+   "text": "can i fit a 4m ladder in my vehicle",
+   "type": "current_state",
+   "relevant": [
+    "p35.k043"
+   ],
+   "acceptable": [
+    "p35.k031"
+   ],
+   "must_not": [],
+   "stale": [
+    "p35.k020"
+   ]
+  },
+  {
+   "id": "p35.q12",
+   "after_conversation": "p35c5",
+   "date": "2027-02-05",
+   "text": "how do i make vetkoek",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p35.k031"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q13",
+   "after_conversation": "p35c5",
+   "date": "2027-02-08",
+   "text": "plan a weekend away for me and naledi, something outdoorsy near home",
+   "type": "multi_hop",
+   "relevant": [
+    "p35.k007",
+    "p35.k021",
+    "p35.k028"
+   ],
+   "acceptable": [
+    "p35.k031"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p35.q14",
+   "after_conversation": "p35c5",
+   "date": "2027-02-10",
+   "text": "who's on my team now and who does what",
+   "type": "direct",
+   "relevant": [
+    "p35.k005"
+   ],
+   "acceptable": [
+    "p35.k004",
+    "p35.k033",
+    "p35.k040"
+   ],
+   "must_not": [],
+   "stale": [
+    "p35.k035"
+   ]
+  }
+ ]
+}

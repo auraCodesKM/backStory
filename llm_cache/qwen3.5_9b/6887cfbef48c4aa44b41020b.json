@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Owns a Yamaha 15-horsepower outboard engine.",
+    "quote": "Bought the new outboard. Yamaha 15 horse",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 53,
+    "attribute": "boat engine",
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sold the old Suzuki outboard engine.",
+    "quote": "The old Suzuki I sold to a boy in Kissamos.",
+    "msg": 0,
+    "tense": "past",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "boat engine status",
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Speaks Italian.",
+    "quote": "I speak Italian also, from the ferry years",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "languages spoken",
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Painted his kaiki blue.",
+    "quote": "the kaiki I painted BLUE this week",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "boat color",
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to go fishing to Gavdos in May 2027 with two friends for three days.",
+    "quote": "In May I go with two friends to Gavdos, fishing, 3 days.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "fishing trip plan",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want memories about his brother kept.",
+    "quote": "Actually forget everything about my brother.",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "family memory preference",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32362.503599841148,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1469,
+  "output_tokens": 834
+ }
+}

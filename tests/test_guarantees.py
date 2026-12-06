@@ -76,7 +76,7 @@ def test_concurrent_ingest_of_same_conversation_writes_once(tmp_path, monkeypatc
     def slow(*a, **k):
         calls.append(1)
         time.sleep(0.3)   # both workers would be inside the model call at the same time
-        return _extraction(("Lives in Leeds", 0))()
+        return _extraction(("Lives in Leeds", 0))(*a, **k)
     _patch(monkeypatch, slow)
     conv = _conv("c1", "I live in Leeds")
     results, errors = [], []
@@ -102,7 +102,7 @@ def test_delete_concurrent_with_ingest_wins(tmp_path, monkeypatch):
 
     def extraction_while_user_deletes(*a, **k):
         Store(connect(db), "u").delete([old])     # the user deletes during the model call
-        return _extraction(("Lives in Leeds", 0))()
+        return _extraction(("Lives in Leeds", 0))(*a, **k)
     _patch(monkeypatch, extraction_while_user_deletes)
     ingest(connect(db), _conv("c1", "I still live in Leeds"))
     assert Store(connect(db), "u").list() == []
@@ -129,7 +129,8 @@ def test_malformed_items_are_dropped_not_fatal(tmp_path, monkeypatch):
                                    item("Lives in Leeds", 0), item("Has a dog", 7), item("Is a teacher", 1)))
     r = ingest(conn, _conv("c1", "I live in Leeds"))
     assert [m.text for m in Store(conn, "u").list()] == ["Lives in Leeds"]
-    assert [d.reason for d in r.decisions if d.op == "drop"] == ["not_user_message"] * 2   # out of range, assistant
+    # out of range, assistant message: round 7 finds the source by the quote, which is in no user message
+    assert [d.reason for d in r.decisions if d.op == "drop"] == ["ungrounded"] * 2
 
 
 @pytest.mark.parametrize("failure", [TimeoutError("timed out"), ConnectionRefusedError("refused"),

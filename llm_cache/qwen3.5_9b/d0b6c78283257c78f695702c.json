@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is no longer in a relationship with Aisha.",
+    "quote": "me and aisha split up",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 95,
+    "attribute": "relationship status",
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Qualified as an electrician last week.",
+    "quote": "qualified as an electrician last week",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 92,
+    "attribute": "job title",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short bullet points in responses.",
+    "quote": "switch to short bullet points pls",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 94,
+    "attribute": "response format",
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14078.519499860704,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1161,
+  "output_tokens": 407
+ }
+}

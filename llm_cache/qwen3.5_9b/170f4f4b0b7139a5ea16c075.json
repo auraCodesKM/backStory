@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as a backend developer at a logistics software house in Wroclaw.",
+    "quote": "context im backend dev at a logistics software house in wroclaw",
+    "msg": 3,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "job location",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Uses Java 17 and Spring framework for development.",
+    "quote": "java 17 + spring all day",
+    "msg": 3,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "tech stack",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a girlfriend named Ola.",
+    "quote": "bouldering tonight w ola, my gf",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "girlfriend name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a coeliac disease and must eat gluten-free.",
+    "quote": "also im coeliac, remember that if u ever suggest food",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet restriction",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Ola",
+    "fact": "Is vegan.",
+    "quote": "ola is vegan so dinner at ours is basically rice lol",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in Nadodrze.",
+    "quote": "at the gym in nadodrze",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "neighborhood",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 27767.653099959716,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1225,
+  "output_tokens": 821
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to move to Mullingar.",
+    "quote": "we might move to Mullingar",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "planned home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends Mass on Sunday mornings.",
+    "quote": "Sunday mornings I'd rather you plan around it",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religious routine",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a 2026 DAF XF truck.",
+    "quote": "forget the old truck stuff",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 421,
+    "attribute": "vehicle model",
+    "topic": "vehicle",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Used to drive tippers for a company in Galway.",
+    "quote": "and the old job",
+    "msg": 6,
+    "tense": "past",
+    "change": "update",
+    "replaces": 414,
+    "attribute": "previous job location",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "wife Siobhan",
+    "fact": "Starting work in hospital pharmacy in Tullamore next month.",
+    "quote": "Siobhan's starting in the hospital pharmacy in Tullamore next month",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "spouse job location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers overnight stops with electric hook-ups for CPAP charging.",
+    "quote": "remove the thing about the stops",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 417,
+    "attribute": "travel requirement",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6482.242799829692,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1364,
+  "output_tokens": 828
+ }
+}

@@ -19,8 +19,9 @@ CONV = {"conversation_id": "c1", "user_id": "u", "started_at": "2026-11-20T10:00
         "messages": [{"role": "user", "content": "I live in Leeds and I teach chemistry"},
                      {"role": "assistant", "content": "ok"}]}
 TEXTS = ["Lives in Leeds", "Teaches chemistry"]
-OUT = {"memories": [{"fact": t, "topic": "", "msg": 0, "about": "user", "child": False, "sensitive": "none",
-                     "forgotten": False, "standing": False, "replaces": -1, "until": ""} for t in TEXTS]}
+OUT = {"memories": [{"subject": "user", "fact": t, "quote": q, "msg": 0, "tense": "current", "change": "new",
+                     "replaces": -1, "topic": "", "child": False, "sensitive": "none", "forgotten": False,
+                     "standing": False, "until": ""} for t, q in zip(TEXTS, ["I live in Leeds", "I teach chemistry"])]}
 META = {"latency_ms": 1, "input_tokens": 1, "output_tokens": 1, "cached": True}
 
 CHILD = textwrap.dedent('''

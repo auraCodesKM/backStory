@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is qualified as an electrician.",
+    "quote": "qualified as an electrician last week",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 95,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Completed their apprenticeship.",
+    "quote": "apprenticeship done",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short bullet points in answers.",
+    "quote": "switch to short bullet points pls",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 97,
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering becoming self-employed.",
+    "quote": "thinking of maybe going self employed eventually",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6258.878900203854,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 933,
+  "output_tokens": 490
+ }
+}

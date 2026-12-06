@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is a qualified electrician specializing in solar installations.",
+    "quote": "im a qualified electrician, mostly doing solar since loadshedding got bad",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works with his cousin Thabo who handles roof work.",
+    "quote": "its me and my cousin thabo, he does the roof work",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is moving to Cape Town in October 2026.",
+    "quote": "also we moving to cape town next month",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-10-31"
+   },
+   {
+    "subject": "girlfriend Naledi",
+    "fact": "Is a radiographer working at Groote Schuur in Cape Town.",
+    "quote": "my girlfriend naledi got a job at groote schuur, she's a radiographer",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Rents a place in Observatory, Cape Town for 11,500 RMB per month.",
+    "quote": "found a place in observatory for 11 500 a month",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Lwazi who lives with her mom in PMB.",
+    "quote": "my daughter lwazi stays with her mom in pmb",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to drive up every second weekend to visit his daughter.",
+    "quote": "ill be driving up every second weekend now",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7517.227400094271,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 990,
+  "output_tokens": 958
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Stopped taking English classes in January.",
+    "quote": "I stopped the English class in January, it was too much with the shop.",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wakes up at 5 o'clock to start making dough.",
+    "quote": "These days I start the dough at 5 o'clock, it is still so cold and dark.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 26,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Warfarin dose is now 3 mg.",
+    "quote": "Also, my warfarin dose changed, now 3 mg the doctor says, please update it.",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 26900.46579996124,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1166,
+  "output_tokens": 419
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Asked not to save facts about family money due to shyness.",
+    "quote": "Today please do not save anything from this conversation. It is about family money and I feel shy.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 18,
+    "attribute": "business location",
+    "topic": "business",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a son-in-law who lost money in pachinko.",
+    "quote": "My son-in-law lost a lot of money in pachinko",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son-in-law situation",
+    "topic": "family",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Daughter's name is Emi.",
+    "quote": "and Emi asked us to lend 2 million yen.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has savings of 1.5 million yen for a new oven.",
+    "quote": "We have savings for a new oven, 1.5 million.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "savings amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a husband named Hiroshi.",
+    "quote": "Hiroshi says no.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "husband name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 24198.5904998146,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1374,
+  "output_tokens": 711
+ }
+}

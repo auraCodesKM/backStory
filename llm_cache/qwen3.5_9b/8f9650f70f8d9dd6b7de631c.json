@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Does not want to store their home location.",
+    "quote": "dont remember where i live pls. kigali, nairobi, whatever, i just dont want that stored",
+    "msg": 2,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "home location preference",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to store YouTube channel information.",
+    "quote": "and the youtube stuff, forget it, channels dead",
+    "msg": 4,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "youtube info preference",
+    "topic": "youtube",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to run a half marathon in Kigali in May.",
+    "quote": "new thing: training for kigali half marathon in may",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "running plan date",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to store the tattoo goal.",
+    "quote": "actually forget that",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "tattoo goal",
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to store previous work details.",
+    "quote": "and the work stuff from before, clear it",
+    "msg": 12,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "work history preference",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12727.342699887231,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1367,
+  "output_tokens": 701
+ }
+}

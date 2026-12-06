@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is 11 weeks pregnant.",
+    "quote": "I'm 11 weeks pregnant.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pregnancy status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Withdrew from the April 30K trail race.",
+    "quote": "I'm withdrawing from the April 30K.",
+    "msg": 2,
+    "tense": "past",
+    "change": "update",
+    "replaces": 256,
+    "attribute": "race date",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Runs 20 to 25 km per week.",
+    "quote": "I'll keep running easy, 20 to 25 km a week.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 257,
+    "attribute": "running volume",
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is in Lima for a conference from 10 to 13 November.",
+    "quote": "Next week I'm in Lima for a conference, 10 to 13 November.",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "travel location",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-13"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a colleague taking over the journal club in January.",
+    "quote": "the journal club passes to a colleague in January",
+    "msg": 6,
+    "tense": "future",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "teaching role",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is looking for a stroller that handles uneven pavements.",
+    "quote": "asks whether you can recommend a stroller that handles uneven pavements.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "shopping interest",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6816.378799965605,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1369,
+  "output_tokens": 866
+ }
+}

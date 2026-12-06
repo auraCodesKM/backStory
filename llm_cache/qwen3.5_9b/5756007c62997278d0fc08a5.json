@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved from Porto to Matosinhos with Rui.",
+    "quote": "mudei-me com o Rui para Matosinhos no fim de semana passado",
+    "msg": 2,
+    "tense": "past",
+    "change": "update",
+    "replaces": 1,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives with Rui and Duarte in Matosinhos.",
+    "quote": "mudei-me com o Rui para Matosinhos",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "household members",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Rents a flat in Matosinhos for 950 euros split with Rui.",
+    "quote": "a renda s\u00e3o 950, dividimos a meio",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "rent amount",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a roommate named Duarte who stays week-on-week-off.",
+    "quote": "o Duarte fica connosco semana sim semana n\u00e3o",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "roommate schedule",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped attending pottery classes.",
+    "quote": "j\u00e1 n\u00e3o interessa",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 6,
+    "attribute": "hobby status",
+    "topic": "hobby",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12382.733199978247,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1417,
+  "output_tokens": 702
+ }
+}

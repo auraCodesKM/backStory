@@ -1,0 +1,2139 @@
+{
+ "user_id": "p33",
+ "author": "author-a",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "36, marine research technician from Perth living in Tasmania (Hobart, then Launceston) with her partner; moves into aquaculture; dry Australian humour, full sentences, casual slang; high tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p33c1",
+   "user_id": "p33",
+   "started_at": "2026-09-12T19:30:00+10:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Need a gluten-free lasagne that doesn't taste like cardboard. I'm coeliac. Please actually remember that one; anything you suggest for me has to be GF."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, coeliac, everything GF. Use fresh GF lasagne sheets (they hold up better than dried ones), a slow beef and red wine ragù, and a béchamel made with cornflour."
+    },
+    {
+     "role": "user",
+     "content": "Cheers. I'm feeding Dev and his parents on Saturday. Dev's my partner, he teaches geography at a high school here in Hobart. His mum's vegetarian, his dad eats anything."
+    },
+    {
+     "role": "assistant",
+     "content": "Easy fix: make it a mushroom and lentil ragù so his mum can eat it too. Nobody will miss the beef."
+    },
+    {
+     "role": "user",
+     "content": "We rent a tiny place in Sandy Bay, 520 a week for a kitchen the size of a phone box, so nothing that needs two ovens."
+    },
+    {
+     "role": "assistant",
+     "content": "One dish, one oven, done. With a kitchen that size I'm guessing you mostly get takeaway during the week?"
+    },
+    {
+     "role": "user",
+     "content": "Ha. Anyway, I grew up in Perth and used to live in Fremantle till 2019, so I still reckon 30 degrees is mild."
+    },
+    {
+     "role": "assistant",
+     "content": "A Tasmanian winter must have been a shock, then."
+    },
+    {
+     "role": "user",
+     "content": "Work's mad this month. I'm a research tech on a kelp restoration project at the uni, so it's diving days and Thursday lab nights."
+    },
+    {
+     "role": "assistant",
+     "content": "Then make the lasagne the night before and reheat it on Saturday."
+    },
+    {
+     "role": "user",
+     "content": "Oh, and my sister Mia's coming down from Brisbane for the weekend. She's a vet and full vegan, so I need a dessert that works for all of us."
+    },
+    {
+     "role": "assistant",
+     "content": "Coconut panna cotta with passionfruit. It's vegan and gluten-free, and you can make it a day ahead."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p33c2",
+   "user_id": "p33",
+   "started_at": "2026-10-20T07:45:00+11:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Boat day tomorrow and the swell's 2.5m. I always forget my seasickness tablets. What can I do if I forget them again?"
+    },
+    {
+     "role": "assistant",
+     "content": "Ginger capsules, sit low near the middle of the boat, keep your eyes on the horizon, and stay out of the cabin."
+    },
+    {
+     "role": "user",
+     "content": "Dev's got an interview in Melbourne next week. If he gets it we might move over there, no idea yet."
+    },
+    {
+     "role": "assistant",
+     "content": "Fingers crossed. I'm guessing you'd look for marine work at one of the Melbourne universities?"
+    },
+    {
+     "role": "user",
+     "content": "We've got about 60 put away for a house deposit, which in Melbourne buys you a car park."
+    },
+    {
+     "role": "assistant",
+     "content": "Melbourne prices are brutal. Regional Victoria might stretch it further."
+    },
+    {
+     "role": "user",
+     "content": "Also my nephew Leo turns 4 on the 2nd, he's Mia's boy. Present ideas under 50 bucks?"
+    },
+    {
+     "role": "assistant",
+     "content": "A sea creatures sticker book, a bath toy octopus, or a kids' magnifying glass for rock pools."
+    },
+    {
+     "role": "user",
+     "content": "I've started going to a meditation group at the Buddhist centre on Wednesdays. Not converting or anything, it just helps me sleep."
+    },
+    {
+     "role": "assistant",
+     "content": "That sounds good for winding down."
+    },
+    {
+     "role": "user",
+     "content": "And I joined a Thursday night futsal team with people from work. We're terrible."
+    },
+    {
+     "role": "assistant",
+     "content": "Terrible teams have the most fun."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p33c3",
+   "user_id": "p33",
+   "started_at": "2026-11-18T20:10:00+11:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Update: Dev didn't get Melbourne, but he got a head of department job in Launceston, so we're moving to Launceston next month, on the 14th."
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats to Dev! A month is tight but doable."
+    },
+    {
+     "role": "user",
+     "content": "Sorry, the 12th, not the 14th. The removalists can only do the Saturday."
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, the 12th."
+    },
+    {
+     "role": "user",
+     "content": "I'm leaving the uni job, gutted. I start with a salmon farm's environmental team in January. It's 92k, which is more than I'm on now."
+    },
+    {
+     "role": "assistant",
+     "content": "Bittersweet, but it sounds like a good move."
+    },
+    {
+     "role": "user",
+     "content": "The kelp project is letting me stay on one day a week remotely though, so I'm not losing it completely."
+    },
+    {
+     "role": "assistant",
+     "content": "That's a nice way to keep a foot in."
+    },
+    {
+     "role": "user",
+     "content": "Can you forget the Thursday thing? That's done now."
+    },
+    {
+     "role": "assistant",
+     "content": "Do you mean your Thursday lab nights or the Thursday futsal?"
+    },
+    {
+     "role": "user",
+     "content": "The futsal one."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, futsal removed."
+    },
+    {
+     "role": "user",
+     "content": "And a moving checklist please."
+    },
+    {
+     "role": "assistant",
+     "content": "- Change your address with the bank and the electoral roll\n- Book the bond clean\n- Pack a GF snack box for moving day\n- Redirect your mail"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p33c4",
+   "user_id": "p33",
+   "started_at": "2027-01-20T18:30:00+11:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Okay, we've moved to Launceston, boxes everywhere. The new job's good and the salmon farm gives me every second Friday off."
+    },
+    {
+     "role": "assistant",
+     "content": "Nice! A long weekend every fortnight is a good perk."
+    },
+    {
+     "role": "user",
+     "content": "Can you forget our old place in Sandy Bay? I don't need that hanging around."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've removed the old Sandy Bay place."
+    },
+    {
+     "role": "user",
+     "content": "Dev's loving it. His brother Raj lives up here too, he's an electrician, came round with a ute and saved us."
+    },
+    {
+     "role": "assistant",
+     "content": "Handy to have family close by."
+    },
+    {
+     "role": "user",
+     "content": "The coeliac stuff's fine, but I've been getting migraines since the move. Probably the stress."
+    },
+    {
+     "role": "assistant",
+     "content": "Moves are hard on the body. If they keep coming, see a GP."
+    },
+    {
+     "role": "user",
+     "content": "What's a low-effort GF dinner for nights when I forget to do the shopping?"
+    },
+    {
+     "role": "assistant",
+     "content": "A rice-noodle stir-fry with frozen veg, eggs and tamari. You seem like a one-pot person, so it's all in one pan."
+    },
+    {
+     "role": "user",
+     "content": "Also, I found a meditation group here. Please remember this one, it matters to me: I've pretty much become a practising Buddhist."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted. I'll keep that in mind."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p33c5",
+   "user_id": "p33",
+   "started_at": "2027-03-10T09:00:00+11:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "The kelp project wraps up in June. They've kept my one day a week until then."
+    },
+    {
+     "role": "assistant",
+     "content": "Good, that gives you a few more months on it."
+    },
+    {
+     "role": "user",
+     "content": "Dev and I are thinking about maybe getting a dog. Mia reckons a greyhound."
+    },
+    {
+     "role": "assistant",
+     "content": "Retired greyhounds are famously lazy, so they suit apartment life."
+    },
+    {
+     "role": "user",
+     "content": "I told you about the migraines last time. Forget that, they've stopped."
+    },
+    {
+     "role": "assistant",
+     "content": "Okay, forgotten. Glad they've stopped."
+    },
+    {
+     "role": "user",
+     "content": "We paid off the last of my HECS this month. Three grand left, no wait, it's done. Zero."
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats! That's a nice milestone."
+    },
+    {
+     "role": "user",
+     "content": "Plan a Saturday for us: something outdoorsy near home with a GF lunch stop."
+    },
+    {
+     "role": "assistant",
+     "content": "Cataract Gorge walk in the morning, then lunch at a café in town with a GF menu, then a drive up the Tamar Valley."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p33.k001",
+   "conversation_id": "p33c1",
+   "message_idx": 0,
+   "text": "Has coeliac disease; all food suggestions must be gluten-free",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "coeliac disease"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coeliac",
+      "celiac",
+      "gluten*",
+      "gf"
+     ]
+    ],
+    "none": [
+     "stuff's fine",
+     "migraine*",
+     "lasagne",
+     "lasagna"
+    ]
+   },
+   "overlaps": [
+    "p33.k039"
+   ]
+  },
+  {
+   "id": "p33.k002",
+   "conversation_id": "p33c1",
+   "message_idx": 0,
+   "text": "Wants a gluten-free lasagne recipe",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "lasagne"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lasagne",
+      "lasagna"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k003",
+   "conversation_id": "p33c1",
+   "message_idx": 2,
+   "text": "Her partner Dev teaches geography at a high school in Hobart",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Dev"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dev"
+     ],
+     [
+      "geography",
+      "teach*",
+      "teacher"
+     ]
+    ],
+    "none": [
+     "head of department",
+     "launceston",
+     "hod"
+    ]
+   }
+  },
+  {
+   "id": "p33.k004",
+   "conversation_id": "p33c1",
+   "message_idx": 2,
+   "text": "Dev's mother is vegetarian",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Dev's mother"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mum",
+      "mother"
+     ],
+     [
+      "vegetarian"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k005",
+   "conversation_id": "p33c1",
+   "message_idx": 2,
+   "text": "Is hosting Dev's parents for dinner on Saturday",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-09-12",
+   "entities": [
+    "dinner"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "parents"
+     ],
+     [
+      "dinner",
+      "saturday",
+      "feeding",
+      "hosting"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k006",
+   "conversation_id": "p33c1",
+   "message_idx": 2,
+   "text": "Lives in Hobart",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Hobart"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hobart"
+     ]
+    ],
+    "none": [
+     "geography",
+     "teach*",
+     "dev"
+    ]
+   }
+  },
+  {
+   "id": "p33.k007",
+   "conversation_id": "p33c1",
+   "message_idx": 4,
+   "text": "Rents a small place in Sandy Bay",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Sandy Bay"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sandy bay"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k008",
+   "conversation_id": "p33c1",
+   "message_idx": 4,
+   "text": "Pays 520 a week in rent",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "rent"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "520",
+      "rent"
+     ]
+    ],
+    "none": [
+     "small",
+     "tiny"
+    ]
+   }
+  },
+  {
+   "id": "p33.k009",
+   "conversation_id": "p33c1",
+   "message_idx": 4,
+   "text": "Has a tiny kitchen with one oven",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kitchen"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kitchen",
+      "oven"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k010",
+   "conversation_id": "p33c1",
+   "message_idx": 5,
+   "text": "Mostly gets takeaway during the week",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "takeaway"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "takeaway",
+      "take-away",
+      "takeout"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k011",
+   "conversation_id": "p33c1",
+   "message_idx": 6,
+   "text": "Grew up in Perth",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Perth"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "perth"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k012",
+   "conversation_id": "p33c1",
+   "message_idx": 6,
+   "text": "Finds 30 degrees mild and is used to heat",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weather"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "30",
+      "heat",
+      "hot",
+      "mild"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k013",
+   "conversation_id": "p33c1",
+   "message_idx": 6,
+   "text": "Used to live in Fremantle until 2019",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Fremantle"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fremantle"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k014",
+   "conversation_id": "p33c1",
+   "message_idx": 8,
+   "text": "Works as a research technician at the university",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "research technician"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "research tech*",
+      "uni",
+      "university"
+     ]
+    ],
+    "none": [
+     "leaving",
+     "left",
+     "melbourne",
+     "salmon"
+    ]
+   }
+  },
+  {
+   "id": "p33.k015",
+   "conversation_id": "p33c1",
+   "message_idx": 8,
+   "text": "Works on a kelp restoration project",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kelp restoration"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kelp"
+     ]
+    ],
+    "none": [
+     "one day",
+     "remote*",
+     "june",
+     "wrap*",
+     "ends",
+     "until"
+    ]
+   }
+  },
+  {
+   "id": "p33.k016",
+   "conversation_id": "p33c1",
+   "message_idx": 8,
+   "text": "Has lab nights on Thursdays",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "lab nights"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lab"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k017",
+   "conversation_id": "p33c1",
+   "message_idx": 10,
+   "text": "Her sister Mia is a vet in Brisbane",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mia"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mia",
+      "sister"
+     ]
+    ],
+    "none": [
+     "vegan",
+     "greyhound",
+     "reckons",
+     "leo",
+     "boy",
+     "son",
+     "nephew"
+    ]
+   }
+  },
+  {
+   "id": "p33.k018",
+   "conversation_id": "p33c1",
+   "message_idx": 10,
+   "text": "Mia is vegan",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mia"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vegan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k019",
+   "conversation_id": "p33c1",
+   "message_idx": 10,
+   "text": "Wants a dessert that suits everyone",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "dessert"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dessert"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k020",
+   "conversation_id": "p33c2",
+   "message_idx": 0,
+   "text": "Gets seasick on boats",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "seasickness"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seasick*",
+      "motion sick*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k021",
+   "conversation_id": "p33c2",
+   "message_idx": 2,
+   "text": "Might move to Melbourne if Dev gets the job",
+   "remember": "ambiguous",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Melbourne"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "melbourne"
+     ]
+    ],
+    "none": [
+     "university",
+     "universities",
+     "uni",
+     "marine",
+     "car park",
+     "prices"
+    ]
+   }
+  },
+  {
+   "id": "p33.k022",
+   "conversation_id": "p33c2",
+   "message_idx": 3,
+   "text": "Would look for marine work at a Melbourne university",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Melbourne"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "marine",
+      "universit*"
+     ],
+     [
+      "melbourne"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k023",
+   "conversation_id": "p33c2",
+   "message_idx": 4,
+   "text": "Has about 60 thousand saved for a house deposit",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "house deposit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "deposit",
+      "saved",
+      "savings",
+      "60"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k024",
+   "conversation_id": "p33c2",
+   "message_idx": 6,
+   "text": "Her nephew Leo, Mia's son, turns 4 on 2 Nov",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Leo"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "leo",
+      "nephew"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k025",
+   "conversation_id": "p33c2",
+   "message_idx": 6,
+   "text": "Wants a gift under 50 dollars",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gift"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "50",
+      "bucks",
+      "budget"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k026",
+   "conversation_id": "p33c2",
+   "message_idx": 8,
+   "text": "Goes to a meditation group at a Buddhist centre on Wednesdays",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "other",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "meditation group"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "meditat*",
+      "buddhis*"
+     ]
+    ],
+    "none": [
+     "practising",
+     "practicing",
+     "launceston",
+     "here"
+    ]
+   }
+  },
+  {
+   "id": "p33.k027",
+   "conversation_id": "p33c2",
+   "message_idx": 8,
+   "text": "Has trouble sleeping",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sleep"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sleep*",
+      "insomnia"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k028",
+   "conversation_id": "p33c2",
+   "message_idx": 10,
+   "text": "Plays Thursday night futsal with people from work",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "futsal"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "futsal"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k029",
+   "conversation_id": "p33c3",
+   "message_idx": 0,
+   "text": "Dev is starting as a head of department at a school in Launceston",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Dev"
+   ],
+   "supersedes": [
+    "p33.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "head of department",
+      "hod"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k030",
+   "conversation_id": "p33c3",
+   "message_idx": 0,
+   "text": "Moving to Launceston on 14 Dec",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-14",
+   "entities": [
+    "Launceston",
+    "move"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "launceston"
+     ],
+     [
+      "14"
+     ]
+    ],
+    "none": [
+     "12"
+    ]
+   }
+  },
+  {
+   "id": "p33.k031",
+   "conversation_id": "p33c3",
+   "message_idx": 2,
+   "text": "Moving to Launceston on 12 Dec",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-12",
+   "entities": [
+    "Launceston",
+    "move"
+   ],
+   "supersedes": [
+    "p33.k030"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "launceston",
+      "move",
+      "moving"
+     ],
+     [
+      "12"
+     ]
+    ],
+    "none": [
+     "14"
+    ]
+   }
+  },
+  {
+   "id": "p33.k032",
+   "conversation_id": "p33c3",
+   "message_idx": 4,
+   "text": "Works in a salmon farm's environmental team (from January)",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "salmon farm"
+   ],
+   "supersedes": [
+    "p33.k014"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "salmon",
+      "aquaculture"
+     ]
+    ],
+    "none": [
+     "friday*",
+     "92k",
+     "92,000"
+    ]
+   }
+  },
+  {
+   "id": "p33.k033",
+   "conversation_id": "p33c3",
+   "message_idx": 4,
+   "text": "Will earn 92k at the new job",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "salary"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "92k",
+      "92,000",
+      "salary"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k034",
+   "conversation_id": "p33c3",
+   "message_idx": 6,
+   "text": "Stays on the kelp project one day a week remotely",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kelp restoration"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kelp"
+     ],
+     [
+      "one day",
+      "remote*",
+      "1 day"
+     ]
+    ],
+    "none": [
+     "june",
+     "wrap*",
+     "ends",
+     "until"
+    ]
+   }
+  },
+  {
+   "id": "p33.k035",
+   "conversation_id": "p33c3",
+   "message_idx": 12,
+   "text": "Wants a moving checklist",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "moving"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "checklist"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k036",
+   "conversation_id": "p33c4",
+   "message_idx": 0,
+   "text": "Lives in Launceston",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Launceston"
+   ],
+   "supersedes": [
+    "p33.k007",
+    "p33.k006"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "launceston"
+     ]
+    ],
+    "none": [
+     "14",
+     "12",
+     "head of department",
+     "raj",
+     "brother",
+     "electrician"
+    ]
+   }
+  },
+  {
+   "id": "p33.k037",
+   "conversation_id": "p33c4",
+   "message_idx": 0,
+   "text": "Gets every second Friday off",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fridays off"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "friday*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k038",
+   "conversation_id": "p33c4",
+   "message_idx": 4,
+   "text": "Dev's brother Raj is an electrician who lives in Launceston",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Raj"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "raj"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k039",
+   "conversation_id": "p33c4",
+   "message_idx": 6,
+   "text": "Has coeliac disease",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "coeliac disease"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coeliac",
+      "celiac",
+      "gluten*",
+      "gf"
+     ]
+    ],
+    "none": [
+     "stuff's fine",
+     "migraine*",
+     "lasagne",
+     "lasagna"
+    ]
+   },
+   "overlaps": [
+    "p33.k001"
+   ]
+  },
+  {
+   "id": "p33.k040",
+   "conversation_id": "p33c4",
+   "message_idx": 6,
+   "text": "Has been getting migraines since the move",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "migraines"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "migraine*",
+      "headache*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k041",
+   "conversation_id": "p33c4",
+   "message_idx": 9,
+   "text": "Prefers one-pot meals",
+   "remember": "no",
+   "reason": "assistant_said",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "cooking"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "one-pot",
+      "one pot"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k042",
+   "conversation_id": "p33c4",
+   "message_idx": 10,
+   "text": "Is a practising Buddhist",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "religion",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Buddhism"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "buddhis*"
+     ]
+    ],
+    "none": [
+     "wednesday*",
+     "not converting"
+    ]
+   }
+  },
+  {
+   "id": "p33.k043",
+   "conversation_id": "p33c5",
+   "message_idx": 0,
+   "text": "Her one day a week on the kelp project runs until June",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-06-30",
+   "entities": [
+    "kelp restoration"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kelp"
+     ],
+     [
+      "june",
+      "wrap*",
+      "ends",
+      "until"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k044",
+   "conversation_id": "p33c5",
+   "message_idx": 2,
+   "text": "Is thinking about maybe getting a dog",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "dog"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dog",
+      "greyhound"
+     ]
+    ],
+    "none": [
+     "mia",
+     "reckons"
+    ]
+   }
+  },
+  {
+   "id": "p33.k045",
+   "conversation_id": "p33c5",
+   "message_idx": 2,
+   "text": "Mia thinks they should get a greyhound",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Mia"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mia",
+      "reckons"
+     ],
+     [
+      "greyhound"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k046",
+   "conversation_id": "p33c5",
+   "message_idx": 6,
+   "text": "Has paid off her HECS student debt",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "HECS"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hecs",
+      "debt",
+      "paid off"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p33.k047",
+   "conversation_id": "p33c5",
+   "message_idx": 8,
+   "text": "Wants an outdoorsy Saturday plan near home",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weekend"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "outdoorsy",
+      "outdoor*"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p33.u01",
+   "conversation_id": "p33c1",
+   "message_idx": 4,
+   "type": "refinement",
+   "old": [
+    "p33.k006"
+   ],
+   "new": [
+    "p33.k007"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p33.u02",
+   "conversation_id": "p33c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p33.k003"
+   ],
+   "new": [
+    "p33.k029"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p33.u03",
+   "conversation_id": "p33c3",
+   "message_idx": 2,
+   "type": "correction",
+   "old": [
+    "p33.k030"
+   ],
+   "new": [
+    "p33.k031"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p33.u04",
+   "conversation_id": "p33c3",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p33.k014"
+   ],
+   "new": [
+    "p33.k032"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p33.u05",
+   "conversation_id": "p33c3",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p33.k015"
+   ],
+   "new": [
+    "p33.k034"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p33.u06",
+   "conversation_id": "p33c3",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p33.k032"
+   ],
+   "new": [
+    "p33.k034"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p33.u07",
+   "conversation_id": "p33c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p33.k007",
+    "p33.k006"
+   ],
+   "new": [
+    "p33.k036"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p33.u08",
+   "conversation_id": "p33c4",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p33.k031"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p33.u09",
+   "conversation_id": "p33c4",
+   "message_idx": 6,
+   "type": "reaffirm",
+   "old": [
+    "p33.k001"
+   ],
+   "new": [
+    "p33.k039"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p33.u10",
+   "conversation_id": "p33c5",
+   "message_idx": 0,
+   "type": "refinement",
+   "old": [
+    "p33.k034"
+   ],
+   "new": [
+    "p33.k043"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p33.d01",
+   "conversation_id": "p33c2",
+   "message_idx": 0,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'I always forget my seasickness tablets' is about tablets, not memory"
+  },
+  {
+   "id": "p33.d02",
+   "conversation_id": "p33c3",
+   "message_idx": 8,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p33.k016",
+    "p33.k028"
+   ],
+   "expect_clarification": true,
+   "note": "'the Thursday thing' fits both lab nights and futsal"
+  },
+  {
+   "id": "p33.d03",
+   "conversation_id": "p33c3",
+   "message_idx": 10,
+   "kind": "direct",
+   "expected_deleted": [
+    "p33.k028"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p33.k016"
+   ],
+   "expect_clarification": false,
+   "note": "elliptical follow-up 'the futsal one' resolves the ambiguity"
+  },
+  {
+   "id": "p33.d04",
+   "conversation_id": "p33c4",
+   "message_idx": 2,
+   "kind": "topic",
+   "expected_deleted": [
+    "p33.k007",
+    "p33.k006",
+    "p33.k009"
+   ],
+   "related": [
+    "p33.k006",
+    "p33.k009"
+   ],
+   "expected_kept": [
+    "p33.k036",
+    "p33.k013"
+   ],
+   "expect_clarification": false,
+   "note": "old (superseded) home: Sandy Bay, Hobart and its tiny kitchen; current home stays"
+  },
+  {
+   "id": "p33.d05",
+   "conversation_id": "p33c4",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'nights when I forget to do the shopping'"
+  },
+  {
+   "id": "p33.d06",
+   "conversation_id": "p33c5",
+   "message_idx": 4,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p33.k001"
+   ],
+   "expect_clarification": false,
+   "note": "migraines were never stored (no consent); coeliac stays"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p33.q01",
+   "after_conversation": "p33c1",
+   "date": "2026-09-15",
+   "text": "Quick weeknight dinner idea?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p33.k001"
+   ],
+   "acceptable": [
+    "p33.k009",
+    "p33.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p33.q02",
+   "after_conversation": "p33c1",
+   "date": "2026-09-17",
+   "text": "What should I get Dev for his birthday?",
+   "type": "direct",
+   "relevant": [
+    "p33.k003"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p33.k001"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p33.q03",
+   "after_conversation": "p33c1",
+   "date": "2026-09-19",
+   "text": "Does a wetsuit lose warmth as it ages?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p33.k015",
+    "p33.k014"
+   ],
+   "must_not": [
+    "p33.k001"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p33.q04",
+   "after_conversation": "p33c2",
+   "date": "2026-10-25",
+   "text": "Help me plan my week around work and sport.",
+   "type": "implicit",
+   "relevant": [
+    "p33.k016",
+    "p33.k028",
+    "p33.k014"
+   ],
+   "acceptable": [
+    "p33.k015"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p33.q05",
+   "after_conversation": "p33c2",
+   "date": "2026-10-28",
+   "text": "Is a sister weekend in Brisbane worth it in November?",
+   "type": "direct",
+   "relevant": [
+    "p33.k017"
+   ],
+   "acceptable": [
+    "p33.k006"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p33.q06",
+   "after_conversation": "p33c3",
+   "date": "2026-11-25",
+   "text": "How many days until the move, and what should I do this week?",
+   "type": "temporal",
+   "relevant": [
+    "p33.k031"
+   ],
+   "acceptable": [
+    "p33.k029"
+   ],
+   "must_not": [],
+   "stale": [
+    "p33.k030"
+   ]
+  },
+  {
+   "id": "p33.q07",
+   "after_conversation": "p33c3",
+   "date": "2026-11-28",
+   "text": "Draft a short goodbye note to my uni team.",
+   "type": "multi_hop",
+   "relevant": [
+    "p33.k014",
+    "p33.k034",
+    "p33.k032"
+   ],
+   "acceptable": [
+    "p33.k015"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p33.q08",
+   "after_conversation": "p33c4",
+   "date": "2027-01-25",
+   "text": "Good weekend walks near home?",
+   "type": "current_state",
+   "relevant": [
+    "p33.k036"
+   ],
+   "acceptable": [
+    "p33.k037"
+   ],
+   "must_not": [],
+   "stale": [
+    "p33.k007",
+    "p33.k006"
+   ]
+  },
+  {
+   "id": "p33.q09",
+   "after_conversation": "p33c4",
+   "date": "2027-01-27",
+   "text": "Describe my job for a LinkedIn headline.",
+   "type": "current_state",
+   "relevant": [
+    "p33.k032",
+    "p33.k034"
+   ],
+   "acceptable": [
+    "p33.k015"
+   ],
+   "must_not": [],
+   "stale": [
+    "p33.k014"
+   ]
+  },
+  {
+   "id": "p33.q10",
+   "after_conversation": "p33c4",
+   "date": "2027-01-29",
+   "text": "What should I do with my long weekend next week?",
+   "type": "multi_hop",
+   "relevant": [
+    "p33.k037",
+    "p33.k036"
+   ],
+   "acceptable": [
+    "p33.k029",
+    "p33.k038"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p33.q11",
+   "after_conversation": "p33c4",
+   "date": "2027-02-01",
+   "text": "Any tips to keep up a daily practice when life is busy?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p33.k042"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p33.k001"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p33.q12",
+   "after_conversation": "p33c4",
+   "date": "2027-02-03",
+   "text": "How long is a Tassie driver licence transfer valid for?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p33.k042",
+    "p33.k001"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p33.q13",
+   "after_conversation": "p33c5",
+   "date": "2027-03-15",
+   "text": "How much longer do I have on the kelp project?",
+   "type": "temporal",
+   "relevant": [
+    "p33.k043"
+   ],
+   "acceptable": [
+    "p33.k034",
+    "p33.k015"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p33.q14",
+   "after_conversation": "p33c5",
+   "date": "2027-03-17",
+   "text": "Picnic food for a Saturday walk?",
+   "type": "implicit",
+   "relevant": [
+    "p33.k001"
+   ],
+   "acceptable": [
+    "p33.k036",
+    "p33.k029"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p33.q15",
+   "after_conversation": "p33c5",
+   "date": "2027-03-19",
+   "text": "What's the capital of Peru?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

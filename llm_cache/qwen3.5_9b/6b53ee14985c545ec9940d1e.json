@@ -1,0 +1,12 @@
+{
+ "parsed": {
+  "memories": []
+ },
+ "meta": {
+  "latency_ms": 29497.778200078756,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1334,
+  "output_tokens": 11
+ }
+}

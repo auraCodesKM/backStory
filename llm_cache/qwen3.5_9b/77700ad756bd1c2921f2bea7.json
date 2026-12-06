@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is an elder at a kirk.",
+    "quote": "I am an elder at the kirk here",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religious role",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a son named Rory who turns 13 on April 2nd.",
+    "quote": "Rory turns 13 on the 2nd of April",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son name location",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to finish a model railway layout by the end of March 2026.",
+    "quote": "I would like it running by the end of March",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "project deadline",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-03-31"
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers plain and brief answers.",
+    "quote": "Plain and brief answers suit me fine",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "answer length preference",
+    "topic": "communication",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4901.826099958271,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1543,
+  "output_tokens": 578
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is traveling to PMB from December 23 to January 2 for Christmas.",
+    "quote": "going to pmb for xmas, 23 dec to 2 jan",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-01-02"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Lwazi who turns 9 on December 28.",
+    "quote": "lwazi turns 9 on the 28th",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Suffered heatstroke on a roof in Bellville last week.",
+    "quote": "i got heatstroke on a roof in bellville last week",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Got certified for Wallbox EV charger installations.",
+    "quote": "got certified for wallbox installs so i can do the fancy chargers now",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Had a fight with Naledi about money.",
+    "quote": "naledi and i had a huge fight about money last night",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving back to Durban one day.",
+    "quote": "sometimes i think we might move back to durban one day",
+    "msg": 10,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6510.904399910942,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1097,
+  "output_tokens": 818
+ }
+}

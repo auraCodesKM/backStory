@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Daughter Eleni lives in Athens.",
+    "quote": "Going to Athens 23 December to 6 January, to Eleni.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Messages family on WhatsApp.",
+    "quote": "Eleni made me move to WhatsApp, Viber is finished for me.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 448,
+    "attribute": "messaging app preference",
+    "topic": "communication",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled the Gavdos fishing trip.",
+    "quote": "Forget the trip.",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 455,
+    "attribute": "fishing trip plan",
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Observes the Christmas fast.",
+    "quote": "And now is the Christmas fast, 40 days, you remember.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religious observance",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4491.62989994511,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1462,
+  "output_tokens": 560
+ }
+}

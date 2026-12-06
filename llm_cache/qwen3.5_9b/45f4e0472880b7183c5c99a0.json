@@ -1,0 +1,61 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works hybrid schedule with office days on Tuesdays, Wednesdays, and Thursdays.",
+    "quote": "los dias de oficina son martes, mi\u00e9rcoles y jueves",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 79,
+    "attribute": "work schedule days",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a flexible office day on Mondays depending on sprint planning.",
+    "quote": "a veces va a ser lunes en vez de jueves, depende del sprint",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "work schedule flexibility",
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Continues working with furniture from Saltillo on weekends.",
+    "quote": "al final con la muebleria de saltillo sigo",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "side business activity",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8777.522899908945,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1467,
+  "output_tokens": 442
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "User requested to forget all health-related information.",
+    "quote": "forget everything about my health stuff",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 6,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1136.537800077349,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 722,
+  "output_tokens": 135
+ }
+}

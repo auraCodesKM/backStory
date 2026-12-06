@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Keeps the Orthodox fast on Wednesdays and Fridays.",
+    "quote": "I keep the Orthodox fast, Wednesday and Friday, no meat, no dairy.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religious diet days",
+    "topic": "diet religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Eleni who is a lawyer in Athens.",
+    "quote": "My daughter Eleni is a lawyer in Athens, Kolonaki.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name job city",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a grandson named Nikos.",
+    "quote": "My daughter Eleni is a lawyer in Athens, Kolonaki. She wants me near her and little Nikos.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "grandson name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a stent from 2024.",
+    "quote": "The stent from 2024, the cardiologist says walk every day",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medical history",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Walks 4 km daily to the port and back.",
+    "quote": "so I walk to the port and back. 4 km.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daily exercise routine",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a neighbour named Despina who is a teacher from Thessaloniki.",
+    "quote": "The new neighbour, Despina I think, teacher from Thessaloniki",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "neighbour name occupation origin",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6957.426199922338,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1440,
+  "output_tokens": 883
+ }
+}

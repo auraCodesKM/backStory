@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Tucson.",
+    "quote": "my boy is in tucson not phoenix",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 21,
+    "attribute": "son location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to discuss the dog named Rosie.",
+    "quote": "can you not bring up the dog stuff anymore",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pet discussion preference",
+    "topic": "pets",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends St. John's church.",
+    "quote": "i still usher every week at st johns",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "church affiliation",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers back roads for driving.",
+    "quote": "for the drive take me the back roads",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "driving route preference",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not drive at night.",
+    "quote": "i dont drive at night anymore",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "driving time preference",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to discuss former employment.",
+    "quote": "you can forget where i used to work too",
+    "msg": 14,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "employment discussion preference",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16552.338399924338,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1461,
+  "output_tokens": 808
+ }
+}

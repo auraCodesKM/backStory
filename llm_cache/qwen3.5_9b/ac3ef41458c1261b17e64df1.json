@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Sengkang.",
+    "quote": "moving to sengkang next month, 4 room flat, more space",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 94,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-02-12"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Priya who studies pharmacy at NUS.",
+    "quote": "doc say heart ok now but still low salt. and now i only drink kopi o kosong, no sugar",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks kopi o kosong with no sugar.",
+    "quote": "and now i only drink kopi o kosong, no sugar",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has savings of 15k left after downpayment.",
+    "quote": "savings left 15k only after the downpayment, scary",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "savings amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6662.534900009632,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1233,
+  "output_tokens": 588
+ }
+}

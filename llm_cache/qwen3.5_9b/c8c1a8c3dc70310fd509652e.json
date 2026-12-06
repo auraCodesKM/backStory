@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers not to save any conversation facts due to privacy concerns.",
+    "quote": "dont save any of this conversation ok",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "privacy preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3232.6373998075724,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1416,
+  "output_tokens": 83
+ }
+}

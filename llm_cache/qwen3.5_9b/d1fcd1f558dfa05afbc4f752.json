@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to Mullingar last week.",
+    "quote": "we moved to Mullingar last week much handier for the M4",
+    "msg": 4,
+    "tense": "past",
+    "change": "update",
+    "replaces": 20,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has high cholesterol and was advised to stop eating chips.",
+    "quote": "cholesterol came back high the doctor wants me off the chipper",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Requested to delete all existing memories for a clean start.",
+    "quote": "delete all my memories I'd rather a clean start with the new house",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3273.550300160423,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 957,
+  "output_tokens": 404
+ }
+}

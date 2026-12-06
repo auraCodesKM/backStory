@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a bubble tea place near Bellecour.",
+    "quote": "now i work at a bubble tea place near bellecour",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 77,
+    "attribute": "job location",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works Monday and Wednesday evenings from 18:00 to 22:00.",
+    "quote": "monday and wednesday 18h-22h",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 80,
+    "attribute": "work hours",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Revises in their room because they often forget their BU badge.",
+    "quote": "i'll mostly revise in my room lol",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "study location",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Considers pursuing a Master's in AI in Montr\u00e9al one day.",
+    "quote": "i'm thinking maybe a master in AI in montr\u00e9al one day",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "career goal",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20437.314300099388,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1535,
+  "output_tokens": 584
+ }
+}

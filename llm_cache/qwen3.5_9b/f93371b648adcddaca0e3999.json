@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a DBMS mid-sem exam scheduled for October 10th.",
+    "quote": "I have my DBMS mid-sem on 10th Oct",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-10-10"
+   },
+   {
+    "subject": "user",
+    "fact": "Has not started studying normalization yet.",
+    "quote": "I haven't started normalization at all",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers simple explanations for complex academic concepts.",
+    "quote": "explain in simple words, my prof makes it sound like rocket science",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "learning",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3265.6761000398546,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 823,
+  "output_tokens": 408
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is Emiko, Kenji's wife.",
+    "quote": "Hi, this is Emiko, Kenji's wife",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "Kenji",
+    "fact": "Is Emiko's husband.",
+    "quote": "Hi, this is Emiko, Kenji's wife",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "Hiro",
+    "fact": "Is Emiko and Kenji's grandson.",
+    "quote": "It's for our grandson Hiro",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3062.346100108698,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 698,
+  "output_tokens": 386
+ }
+}

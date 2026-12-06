@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Volunteers at a lifeboat station on Wednesdays.",
+    "quote": "It's always been Wednesdays.",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 55,
+    "attribute": "volunteer schedule day",
+    "topic": "volunteering",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother named Callum who lives in Perth.",
+    "quote": "Callum got us lost twice and blamed the Norwegians both times.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "brother location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes sertraline.",
+    "quote": "I've been on sertraline since Morag passed two years ago.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medication",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends a Gaelic language class on Monday nights at the college.",
+    "quote": "I gave up the app and joined the Monday night class at the college instead.",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 51,
+    "attribute": "language learning method",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is 63 years old.",
+    "quote": "I'm 63 and I've no patience left for being corrected by a computer.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "age",
+    "topic": "personal",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Voted for the SNP all his life.",
+    "quote": "Voted for them all my life, mind.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "political affiliation",
+    "topic": "politics",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6714.924500091001,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1659,
+  "output_tokens": 849
+ }
+}

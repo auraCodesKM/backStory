@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Took warfarin after a blood clot in August 2026.",
+    "quote": "After a small blood clot in my leg in August, the doctor has put me on warfarin.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medication",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Avoids ibuprofen and aspirin due to warfarin.",
+    "quote": "avoid ibuprofen and aspirin unless your doctor agrees",
+    "msg": 1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medication restrictions",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a partner named Margit who cooks kale soup every Thursday.",
+    "quote": "Margit makes kale soup every Thursday.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "partner/cook",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Volunteers as a conductor on the museum steam railway in summer weekends.",
+    "quote": "In summer I volunteer as a conductor on the museum steam railway at weekends",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "volunteer job",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not eat fish.",
+    "quote": "I do not eat fish, by the way",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "diet",
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends the society's autumn dinner on 24 October.",
+    "quote": "the society's autumn dinner on 24 October is always fish, but I shall go for the company.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "event attendance",
+    "topic": "social",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-10-24"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 26225.100400159135,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1320,
+  "output_tokens": 875
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a daughter who lives in Yokohama.",
+    "quote": "My daughter is in Tokyo, no, sorry, they moved to Yokohama last spring.",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "daughter location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to retire in two years.",
+    "quote": "Sometimes I think maybe in two years we sell the bakery and retire.",
+    "msg": 10,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "retirement plan",
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3108.209399972111,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1453,
+  "output_tokens": 295
+ }
+}

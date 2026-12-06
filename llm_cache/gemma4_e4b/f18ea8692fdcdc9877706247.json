@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a final round interview at a climate tech startup in Berlin for a Python/FastAPI role on October 22nd.",
+    "quote": "got a final round at a climate tech startup in berlin. python/fastapi role. 22 oct.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-10-22"
+   },
+   {
+    "subject": "user",
+    "fact": "Currently earns 18,000 PLN gross per month.",
+    "quote": "i make like 18k pln gross/month now",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lifts at a normal gym on Monday, Wednesday, and Friday mornings, separate from climbing.",
+    "quote": "i lift at a normal gym mon wed fri mornings, separate from climbing.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Dislikes running.",
+    "quote": "and no running i hate running",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "dislikes",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a nephew named Antek who is 6 years old.",
+    "quote": "nephew antek (6) asked what i do for work.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1988.8532999902964,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 1030,
+  "output_tokens": 690
+ }
+}

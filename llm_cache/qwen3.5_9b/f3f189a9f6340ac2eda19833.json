@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Athlone.",
+    "quote": "back on the road after Christmas we might move to Mullingar",
+    "msg": 0,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to move to Mullingar eventually.",
+    "quote": "we might move to Mullingar to be nearer the motorway",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends Mass on Sunday mornings.",
+    "quote": "actually you can remember the Mass thing now Sunday mornings",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns an old Scania R450 truck.",
+    "quote": "",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 6,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Used to drive tippers for a company in Galway.",
+    "quote": "",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 5,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Siobhan",
+    "fact": "Starting work in a hospital pharmacy in Tullamore next month.",
+    "quote": "Siobhan's starting in the hospital pharmacy in Tullamore next month",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers distances in kilometres.",
+    "quote": "",
+    "msg": 11,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want to remember details about truck stops with showers.",
+    "quote": "remove the thing about the stops",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7880.700600100681,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1028,
+  "output_tokens": 999
+ }
+}

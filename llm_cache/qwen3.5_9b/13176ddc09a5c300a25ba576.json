@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as a FIFO sparky at a lithium mine near Port Hedland.",
+    "quote": "new gig. starting at a lithium mine out of port hedland next month",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works on an 8 days on, 6 days off roster.",
+    "quote": "starting at a lithium mine out of port hedland next month, 8 on 6 off",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Earns $165k plus superannuation.",
+    "quote": "pay's 165k plus super",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped playing 5-a-side soccer due to a hamstring injury.",
+    "quote": "also forget the soccer thing, did my hammy, done with it",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 7,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Remains a member of the Eagles club.",
+    "quote": "still go the eagles tho",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to have information about previous jobs shared due to strict company policy.",
+    "quote": "remove the info about my previous job, new company is strict about that stuff",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32900.5768999923,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1060,
+  "output_tokens": 807
+ }
+}

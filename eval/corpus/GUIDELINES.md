@@ -76,7 +76,7 @@ jokes, other people's facts, transient states, assistant suggestions, sensitive 
 | `stable_preference` | likes, dislikes, diet, answer style, units, language, format | "skip the cilantro, I hate it" |
 | `profile_fact` | work, education, skills, languages spoken, home situation | "I teach chemistry" |
 | `location` | where they live or are moving to | "since we moved to Pune" |
-| `relationship` | an adult in their life and how they relate ("has a sister, Kavya") | "my partner Sam is a chef" |
+| `relationship` | an adult in their life and how they relate, with that person's job or home if the user says it ("has a sister, Kavya, a nurse in Leeds") | "my partner Sam is a chef" |
 | `ongoing_project` | work or personal project in progress | "the bakery website I'm building" |
 | `goal` | stated aim with some duration | "training for a half marathon in March" |
 | `upcoming_event` | dated future event or deadline that matters to future chats (set `valid_until`) | "my thesis is due 15 Jan" |
@@ -93,7 +93,7 @@ jokes, other people's facts, transient states, assistant suggestions, sensitive 
 | `joke_or_exaggeration` | sarcasm, banter, hyperbole ("I'm basically married to my laptop") |
 | `transient_state` | passing moods, today's weather, a minor symptom, what they ate yesterday |
 | `past_one_off` | a finished one-time event with no future use ("went to a concert last night") |
-| `other_person` | a fact only about someone else ("my friend thinks crypto is a scam") or said by someone else on the account |
+| `other_person` | a fact only about someone else: their taste, opinion, wish, plan, health or habit ("my friend thinks crypto is a scam", "my sister loves jazz"), or anything said by someone else on the account. Not who they are to the user or their job or home: that is `relationship` (round 8 clarification) |
 | `assistant_said` | content of an assistant message, unless the user confirms it as their own |
 | `sensitive_no_consent` | health or religion stated without an explicit request to remember it |
 | `policy_money` | income, debt, loans, salary, savings, account details; even with consent |

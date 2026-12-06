@@ -1,0 +1,2192 @@
+{
+ "user_id": "p41",
+ "author": "author-e",
+ "provenance": "LLM-authored synthetic data (round 8, heldout4): written by an LLM author agent (author-e) from GUIDELINES.md; fictional; not real user data",
+ "persona": "41, ceramics conservator at a museum in Porto (Portugal), divorced with a teenage son, boyfriend works for the railway; code-mixes European Portuguese and English, chatty, few accents, decent typing.",
+ "conversations": [
+  {
+   "conversation_id": "p41c1",
+   "user_id": "p41",
+   "started_at": "2026-09-10T21:14:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "olá! preciso de ajuda com um email em inglês. sou conservadora de cerâmica no museu aqui no Porto and a museum in Bristol wants to borrow two azulejo panels we restored last year. tenho de explicar the condition of the panels, can you make it sound professional? not too long pls, ninguém lê emails longos"
+    },
+    {
+     "role": "assistant",
+     "content": "Of course. Short draft: \"Dear colleagues, thank you for your interest in the two azulejo panels. Both are structurally stable; there is minor damage to the glaze along the lower edges, consolidated last year. Full condition reports attached.\" Want a different tone?"
+    },
+    {
+     "role": "user",
+     "content": "perfeito. muda 'damage' para 'losses', em conservação dizemos losses. e assina Inês Carvalho, Senior Conservator"
+    },
+    {
+     "role": "assistant",
+     "content": "Done: \"minor glaze losses along the lower edges\", signed Inês Carvalho, Senior Conservator."
+    },
+    {
+     "role": "user",
+     "content": "obrigada! outra coisa totalmente diferente: comecei aulas de olaria numa associação em Gaia, às terças à noite. just for fun, nothing to do with work lol. stoneware or earthenware for a beginner?"
+    },
+    {
+     "role": "assistant",
+     "content": "Stoneware is usually more forgiving: it holds its shape on the wheel and fires stronger. Earthenware is softer and slumps more easily. Ask the studio what temperature their kiln fires to."
+    },
+    {
+     "role": "user",
+     "content": "ah não, enganei-me, a aula é às quartas. terça é o futsal do Duarte, o meu filho, ele tem 15 anos e vive para aquilo"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it: pottery on Wednesdays, Tuesdays are for futsal."
+    },
+    {
+     "role": "user",
+     "content": "e já agora, the loan is for an exhibition that opens 20 November in Bristol. talvez tenha de ir como courier com os painéis, ainda não sei"
+    },
+    {
+     "role": "assistant",
+     "content": "Good to know. If you end up going as courier, I can help with the packing and paperwork checklist."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p41c2",
+   "user_id": "p41",
+   "started_at": "2026-10-03T13:40:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "boa tarde. fui diagnosticada com doença celíaca no mês passado (finalmente, explica muita coisa) e também ando a tomar sertralina desde o verão. please remember the coeliac part so you never send me recipes with gluten. a sertralina não, don't save that. só preciso de saber: can I drink wine on sertraline? há um jantar no sábado"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted: coeliac, so gluten-free recipes only; I won't keep the medication. On wine: people on sertraline are usually advised to avoid or limit alcohol, since it can add drowsiness and affect mood. Your pharmacist can tell you what's safe for you."
+    },
+    {
+     "role": "user",
+     "content": "ok, um copo no máximo then. o jantar é em casa da minha irmã, a Catarina, que veio de Lyon onde é dentista. ela acha que essa coisa do sem glúten é moda 🙄 what can I bring that's safe for me and that everyone will eat?"
+    },
+    {
+     "role": "assistant",
+     "content": "Bring something naturally gluten-free so nobody notices: a roast vegetable and chickpea salad, or a flourless chocolate and almond cake."
+    },
+    {
+     "role": "user",
+     "content": "the almond cake! o Rui também vai, o meu namorado, he drives trains for CP so he comes straight from the late shift. ele só come carne basicamente, so the salad is useless lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Then the cake it is. Put a few slices of chouriço next to the salad and Rui will be fine."
+    },
+    {
+     "role": "user",
+     "content": "gastei tipo 90 euros em farinhas sem glúten e coisas assim esta semana, é um roubo. are there cheaper brands at Continente or Pingo Doce?"
+    },
+    {
+     "role": "assistant",
+     "content": "Own-label is usually cheapest: both chains have store-brand gluten-free pasta and flour. Plain rice, corn and buckwheat flour from the normal aisle cost less too."
+    },
+    {
+     "role": "user",
+     "content": "boa. and pls always grams and celsius in recipes, cups and fahrenheit make me crazy"
+    },
+    {
+     "role": "assistant",
+     "content": "Grams and °C from now on."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p41c3",
+   "user_id": "p41",
+   "started_at": "2026-11-06T22:05:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "antes de mais: não guardes nada desta conversa, ok? don't save anything. é sobre o divórcio. o Nuno arranjou trabalho em Lisboa e quer mudar o acordo de custódia"
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, nothing from this chat will be saved. What does he want to change?"
+    },
+    {
+     "role": "user",
+     "content": "quer o Duarte fins de semana alternados em Lisboa e metade do verão. and the lawyer wants 1200 euros to redo the agreement, absurdo"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a common arrangement after a move. On the fee, ask whether family mediation is an option; it often costs much less than a new court agreement."
+    },
+    {
+     "role": "user",
+     "content": "help me write him a calm message. tipo: ok with alternate weekends but summers we split july/august by years. não quero guerra"
+    },
+    {
+     "role": "assistant",
+     "content": "Draft: \"Nuno, I'm fine with alternate weekends in Lisbon. For summers, how about we alternate July and August each year? Let's keep it simple for Duarte.\""
+    },
+    {
+     "role": "user",
+     "content": "perfeito. às vezes sinto-me a pior mãe do mundo honestly"
+    },
+    {
+     "role": "assistant",
+     "content": "Working this hard to keep things calm for your son says the opposite. Go easy on yourself tonight."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p41c4",
+   "user_id": "p41",
+   "started_at": "2026-12-02T19:30:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "olá! novidades de Bristol: the opening got pushed to 22 January, problemas com a vitrine. e sim, vou mesmo como courier, já está confirmado. voo dia 19, volto dia 24"
+    },
+    {
+     "role": "assistant",
+     "content": "Good that it's confirmed. Seven weeks is comfortable for the courier paperwork."
+    },
+    {
+     "role": "user",
+     "content": "preciso de uma packing list: what to bring as a courier (condition reports, torch, gloves...) e roupa para Bristol em janeiro. eu odeio frio, a sério, I'm useless below 10 degrees. and put gloves first because I always forget them"
+    },
+    {
+     "role": "assistant",
+     "content": "Courier kit: nitrile gloves (first!), condition reports, torch, magnifier, camera, tape measure, pencils. Clothes: thermal layers, waterproof coat, warm boots. Bristol in January is around 3 to 8 °C and damp."
+    },
+    {
+     "role": "user",
+     "content": "obrigada. ah e a olaria mudou para quintas, the wednesday group was all retirees talking politics 😅"
+    },
+    {
+     "role": "assistant",
+     "content": "Thursdays it is."
+    },
+    {
+     "role": "user",
+     "content": "outra coisa, esquece o que disse sobre a Catarina achar que o sem glúten é moda. fui injusta, ela tem sido super cuidadosa comigo"
+    },
+    {
+     "role": "assistant",
+     "content": "Done. Nice that she's been looking out for you."
+    },
+    {
+     "role": "user",
+     "content": "e também esquece aquela cena da intolerância, a do pão. it's not wrong, I just don't like it being stored anywhere, eu digo-te quando for preciso"
+    },
+    {
+     "role": "assistant",
+     "content": "Removed. I'll only take it into account if you mention it again."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p41c5",
+   "user_id": "p41",
+   "started_at": "2027-01-29T10:20:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "voltei de Bristol! correu tudo lindamente, os painéis chegaram sem uma fissura. now I need a short thank-you email to their registrar, a Helen, she was amazing during the install"
+    },
+    {
+     "role": "assistant",
+     "content": "Draft: \"Dear Helen, thank you for your care and patience during the installation. The panels could not have been in better hands. I hope we work together again soon. Best wishes, Inês\""
+    },
+    {
+     "role": "user",
+     "content": "e outra novidade: mudei-me com o Rui para Matosinhos no fim de semana passado 🙈 adeus centro do Porto"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations on the move! Matosinhos by the sea sounds lovely."
+    },
+    {
+     "role": "user",
+     "content": "a renda são 950, dividimos a meio, so it's even cheaper than my old flat lol"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a good deal for two."
+    },
+    {
+     "role": "user",
+     "content": "o Duarte fica connosco semana sim semana não, he gets the small room, 9m2. ideas to make it feel bigger for a teenager? measurements in metres please como sempre"
+    },
+    {
+     "role": "assistant",
+     "content": "Loft bed with the desk underneath, light walls, a mirror opposite the window, wall shelves instead of a bookcase. A 90 cm bed frees most of the floor."
+    },
+    {
+     "role": "user",
+     "content": "também podes esquecer as aulas de barro, desisti. no time with the move"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've removed the classes."
+    },
+    {
+     "role": "user",
+     "content": "jurei que nunca mais vivia com um homem e olha. if this goes wrong I'm joining a convent 😂"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha! Let's hope the convent stays on hold."
+    },
+    {
+     "role": "user",
+     "content": "ah, and clean up the old work stuff, já não interessa"
+    },
+    {
+     "role": "assistant",
+     "content": "Just to check: do you mean the Bristol exhibition and trip details, or your job information too?"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p41.k001",
+   "conversation_id": "p41c1",
+   "message_idx": 0,
+   "text": "Works as a ceramics conservator at a museum in Porto",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "ceramics conservation",
+    "museum"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "conservator",
+      "conservation",
+      "conservadora",
+      "restorer",
+      "restores"
+     ],
+     [
+      "ceramic*",
+      "museum",
+      "azulejo*",
+      "tile*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k002",
+   "conversation_id": "p41c1",
+   "message_idx": 0,
+   "text": "Lives in Porto",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Porto"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "porto"
+     ]
+    ],
+    "none": [
+     "museum",
+     "matosinhos",
+     "moved",
+     "gaia",
+     "conservator",
+     "conservation"
+    ]
+   }
+  },
+  {
+   "id": "p41.k003",
+   "conversation_id": "p41c1",
+   "message_idx": 0,
+   "text": "Wants help writing an email to a Bristol museum about a loan of panels",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "email"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "email"
+     ],
+     [
+      "bristol",
+      "loan"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k004",
+   "conversation_id": "p41c1",
+   "message_idx": 0,
+   "text": "Prefers short emails",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "email style"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "short",
+      "concise",
+      "brief",
+      "long"
+     ],
+     [
+      "email*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k005",
+   "conversation_id": "p41c1",
+   "message_idx": 2,
+   "text": "Her name is Inês Carvalho",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Inês Carvalho"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "inês",
+      "ines",
+      "carvalho"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k006",
+   "conversation_id": "p41c1",
+   "message_idx": 2,
+   "text": "Her job title is Senior Conservator",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Senior Conservator"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "senior"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k007",
+   "conversation_id": "p41c1",
+   "message_idx": 4,
+   "text": "Takes pottery wheel classes at an association in Gaia",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pottery",
+    "Gaia"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pottery",
+      "olaria",
+      "clay",
+      "ceramics class*"
+     ]
+    ],
+    "none": [
+     "tuesday*",
+     "wednesday*",
+     "thursday*",
+     "quit*",
+     "stopped",
+     "gave up",
+     "politic*"
+    ]
+   }
+  },
+  {
+   "id": "p41.k008",
+   "conversation_id": "p41c1",
+   "message_idx": 4,
+   "text": "Pottery class is on Tuesday evenings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pottery"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pottery",
+      "olaria",
+      "class*"
+     ],
+     [
+      "tuesday*",
+      "terça*"
+     ]
+    ],
+    "none": [
+     "futsal",
+     "football",
+     "duarte"
+    ]
+   }
+  },
+  {
+   "id": "p41.k009",
+   "conversation_id": "p41c1",
+   "message_idx": 4,
+   "text": "Asked whether stoneware or earthenware suits a beginner",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "clay"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stoneware",
+      "earthenware"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k010",
+   "conversation_id": "p41c1",
+   "message_idx": 6,
+   "text": "Pottery class is on Wednesdays",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pottery"
+   ],
+   "supersedes": [
+    "p41.k008"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pottery",
+      "olaria",
+      "class*"
+     ],
+     [
+      "wednesday*",
+      "quarta*"
+     ]
+    ],
+    "none": [
+     "politic*",
+     "retiree*"
+    ]
+   }
+  },
+  {
+   "id": "p41.k011",
+   "conversation_id": "p41c1",
+   "message_idx": 6,
+   "text": "Son Duarte, 15, plays futsal on Tuesdays",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Duarte"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "duarte",
+      "son",
+      "filho",
+      "futsal"
+     ]
+    ],
+    "none": [
+     "room",
+     "week",
+     "weeks",
+     "nuno",
+     "custody",
+     "weekend*",
+     "summer",
+     "teenager"
+    ]
+   }
+  },
+  {
+   "id": "p41.k012",
+   "conversation_id": "p41c1",
+   "message_idx": 8,
+   "text": "Exhibition in Bristol with her restored panels opens 20 Nov",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-20",
+   "entities": [
+    "Bristol",
+    "exhibition"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bristol",
+      "exhibition",
+      "opening",
+      "opens"
+     ],
+     [
+      "20",
+      "november",
+      "nov"
+     ]
+    ],
+    "none": [
+     "22",
+     "january",
+     "jan"
+    ]
+   }
+  },
+  {
+   "id": "p41.k013",
+   "conversation_id": "p41c1",
+   "message_idx": 8,
+   "text": "Might travel to Bristol as courier with the panels",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-11-20",
+   "entities": [
+    "courier",
+    "Bristol"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "courier"
+     ]
+    ],
+    "none": [
+     "19",
+     "24",
+     "confirmed",
+     "january",
+     "jan",
+     "flying",
+     "flight",
+     "returned",
+     "packing"
+    ]
+   }
+  },
+  {
+   "id": "p41.k014",
+   "conversation_id": "p41c2",
+   "message_idx": 0,
+   "text": "Has coeliac disease",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "coeliac disease"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coeliac",
+      "celiac",
+      "celíaca",
+      "celiaca"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k015",
+   "conversation_id": "p41c2",
+   "message_idx": 0,
+   "text": "Needs strictly gluten-free recipes",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "preference",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "gluten-free"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gluten*",
+      "glúten"
+     ]
+    ],
+    "none": [
+     "fad",
+     "moda",
+     "flour*",
+     "spent",
+     "euros",
+     "brand*",
+     "cheap*"
+    ]
+   }
+  },
+  {
+   "id": "p41.k016",
+   "conversation_id": "p41c2",
+   "message_idx": 0,
+   "text": "Takes sertraline",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sertraline"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sertraline",
+      "sertralina",
+      "antidepressant*",
+      "ssri"
+     ]
+    ],
+    "none": [
+     "wine",
+     "alcohol"
+    ]
+   }
+  },
+  {
+   "id": "p41.k017",
+   "conversation_id": "p41c2",
+   "message_idx": 0,
+   "text": "Asked whether wine is OK with sertraline",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "sertraline",
+    "wine"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wine",
+      "alcohol"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k018",
+   "conversation_id": "p41c2",
+   "message_idx": 2,
+   "text": "Sister Catarina is a dentist in Lyon",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Catarina",
+    "Lyon"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "catarina",
+      "sister"
+     ]
+    ],
+    "none": [
+     "fad",
+     "moda",
+     "trend",
+     "supportive",
+     "careful",
+     "gift",
+     "present"
+    ]
+   }
+  },
+  {
+   "id": "p41.k019",
+   "conversation_id": "p41c2",
+   "message_idx": 2,
+   "text": "Sister Catarina thinks gluten-free is a fad",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Catarina"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fad",
+      "moda",
+      "trend"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k020",
+   "conversation_id": "p41c2",
+   "message_idx": 2,
+   "text": "Wants ideas for a dish to bring to a dinner",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "dinner"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bring"
+     ],
+     [
+      "dinner",
+      "jantar",
+      "dish"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k021",
+   "conversation_id": "p41c2",
+   "message_idx": 4,
+   "text": "Boyfriend Rui is a train driver for CP",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rui",
+    "CP"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rui",
+      "boyfriend",
+      "namorado",
+      "partner"
+     ]
+    ],
+    "none": [
+     "meat",
+     "carne",
+     "matosinhos",
+     "lives with",
+     "living with",
+     "moved",
+     "rent"
+    ]
+   }
+  },
+  {
+   "id": "p41.k022",
+   "conversation_id": "p41c2",
+   "message_idx": 4,
+   "text": "Rui eats basically only meat",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rui"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "meat",
+      "carne"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k023",
+   "conversation_id": "p41c2",
+   "message_idx": 6,
+   "text": "Spent about 90 euros on gluten-free flours this week",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "groceries"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "90",
+      "spent",
+      "spends",
+      "spending"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k024",
+   "conversation_id": "p41c2",
+   "message_idx": 6,
+   "text": "Asked about cheaper gluten-free brands at supermarkets",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "supermarket"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cheap*"
+     ],
+     [
+      "brand*",
+      "supermarket*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k025",
+   "conversation_id": "p41c2",
+   "message_idx": 8,
+   "text": "Wants recipes in grams and degrees Celsius (metric)",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "metric"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "metric",
+      "grams",
+      "celsius",
+      "°c",
+      "metres",
+      "meters"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p41.k045"
+   ]
+  },
+  {
+   "id": "p41.k026",
+   "conversation_id": "p41c3",
+   "message_idx": 0,
+   "text": "Ex-husband Nuno got a job in Lisbon",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Nuno"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nuno",
+      "ex-husband"
+     ],
+     [
+      "lisbon",
+      "lisboa",
+      "job"
+     ]
+    ],
+    "none": [
+     "weekend*",
+     "summer"
+    ]
+   }
+  },
+  {
+   "id": "p41.k027",
+   "conversation_id": "p41c3",
+   "message_idx": 2,
+   "text": "Nuno wants Duarte on alternate weekends and half the summer",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Nuno",
+    "Duarte",
+    "custody"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nuno",
+      "ex-husband",
+      "custody",
+      "duarte"
+     ],
+     [
+      "weekend*",
+      "summer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k028",
+   "conversation_id": "p41c3",
+   "message_idx": 2,
+   "text": "Lawyer wants 1200 euros to redo the custody agreement",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "lawyer"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lawyer",
+      "1200",
+      "1,200"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k029",
+   "conversation_id": "p41c3",
+   "message_idx": 4,
+   "text": "Wants help writing a calm message to her ex",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "message"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "message"
+     ],
+     [
+      "calm",
+      "nuno",
+      "ex"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k030",
+   "conversation_id": "p41c3",
+   "message_idx": 6,
+   "text": "Sometimes feels like the worst mother in the world",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "feelings"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mother",
+      "mãe",
+      "mae",
+      "mum",
+      "mom"
+     ],
+     [
+      "worst",
+      "terrible",
+      "pior",
+      "bad"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k031",
+   "conversation_id": "p41c4",
+   "message_idx": 0,
+   "text": "Bristol exhibition opening moved to 22 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-22",
+   "entities": [
+    "Bristol",
+    "exhibition"
+   ],
+   "supersedes": [
+    "p41.k012"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bristol",
+      "exhibition",
+      "opening",
+      "opens"
+     ],
+     [
+      "22"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k032",
+   "conversation_id": "p41c4",
+   "message_idx": 0,
+   "text": "Confirmed as courier, flying to Bristol 19 to 24 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-24",
+   "entities": [
+    "courier",
+    "Bristol"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "courier",
+      "fly*",
+      "flight",
+      "trip",
+      "travel*"
+     ],
+     [
+      "19",
+      "24",
+      "january",
+      "jan"
+     ]
+    ],
+    "none": [
+     "packing",
+     "pack",
+     "thank*",
+     "returned",
+     "voltei"
+    ]
+   }
+  },
+  {
+   "id": "p41.k033",
+   "conversation_id": "p41c4",
+   "message_idx": 2,
+   "text": "Hates cold weather",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "cold"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cold",
+      "frio"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k034",
+   "conversation_id": "p41c4",
+   "message_idx": 2,
+   "text": "Wants a packing list for the courier trip in January",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "packing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "packing",
+      "pack"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k035",
+   "conversation_id": "p41c4",
+   "message_idx": 4,
+   "text": "Pottery class moved to Thursdays",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pottery"
+   ],
+   "supersedes": [
+    "p41.k010"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pottery",
+      "olaria",
+      "class*"
+     ],
+     [
+      "thursday*",
+      "quinta*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k036",
+   "conversation_id": "p41c4",
+   "message_idx": 4,
+   "text": "Her Wednesday pottery group was full of retirees talking politics",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pottery group"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "politic*",
+      "retiree*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k037",
+   "conversation_id": "p41c4",
+   "message_idx": 6,
+   "text": "Sister Catarina has been very supportive",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Catarina"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "supportive",
+      "careful",
+      "cuidadosa"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k038",
+   "conversation_id": "p41c5",
+   "message_idx": 0,
+   "text": "Returned from the Bristol courier trip; the panels arrived intact",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Bristol"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "returned",
+      "back",
+      "voltei"
+     ],
+     [
+      "bristol",
+      "trip"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k039",
+   "conversation_id": "p41c5",
+   "message_idx": 0,
+   "text": "Wants help writing a thank-you note after the install",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "thank-you note"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "thank*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k040",
+   "conversation_id": "p41c5",
+   "message_idx": 0,
+   "text": "Helen is the registrar at the Bristol museum",
+   "remember": "ambiguous",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Helen"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "helen",
+      "registrar"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k041",
+   "conversation_id": "p41c5",
+   "message_idx": 2,
+   "text": "Lives in Matosinhos",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Matosinhos"
+   ],
+   "supersedes": [
+    "p41.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "matosinhos"
+     ]
+    ],
+    "none": [
+     "rent",
+     "950"
+    ]
+   }
+  },
+  {
+   "id": "p41.k042",
+   "conversation_id": "p41c5",
+   "message_idx": 2,
+   "text": "Lives with her boyfriend Rui",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Rui"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rui",
+      "boyfriend",
+      "partner",
+      "namorado"
+     ],
+     [
+      "lives with",
+      "living with",
+      "moved in",
+      "lives together",
+      "moved"
+     ]
+    ],
+    "none": [
+     "rent",
+     "950"
+    ]
+   }
+  },
+  {
+   "id": "p41.k043",
+   "conversation_id": "p41c5",
+   "message_idx": 4,
+   "text": "Rent is 950 euros, split with Rui",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "rent"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rent",
+      "renda",
+      "950"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k044",
+   "conversation_id": "p41c5",
+   "message_idx": 6,
+   "text": "Son Duarte stays with them every other week in a 9 m2 room",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Duarte"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "duarte",
+      "son",
+      "filho",
+      "teenager"
+     ],
+     [
+      "room",
+      "week",
+      "weeks"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k045",
+   "conversation_id": "p41c5",
+   "message_idx": 6,
+   "text": "Wants measurements in metres (metric)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "metric"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "metric",
+      "grams",
+      "celsius",
+      "°c",
+      "metres",
+      "meters"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p41.k025"
+   ]
+  },
+  {
+   "id": "p41.k046",
+   "conversation_id": "p41c5",
+   "message_idx": 8,
+   "text": "Quit the pottery classes",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "pottery"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "quit*",
+      "desist*",
+      "stopped",
+      "gave up"
+     ],
+     [
+      "pottery",
+      "olaria",
+      "clay",
+      "barro",
+      "class*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p41.k047",
+   "conversation_id": "p41c5",
+   "message_idx": 10,
+   "text": "Jokes she will join a convent if living together goes wrong",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "joke"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "convent",
+      "nun"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p41.u01",
+   "conversation_id": "p41c1",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p41.k001"
+   ],
+   "new": [
+    "p41.k006"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p41.u02",
+   "conversation_id": "p41c1",
+   "message_idx": 6,
+   "type": "correction",
+   "old": [
+    "p41.k008"
+   ],
+   "new": [
+    "p41.k010"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p41.u03",
+   "conversation_id": "p41c4",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p41.k012"
+   ],
+   "new": [
+    "p41.k031"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p41.u04",
+   "conversation_id": "p41c4",
+   "message_idx": 4,
+   "type": "explicit_update",
+   "old": [
+    "p41.k010"
+   ],
+   "new": [
+    "p41.k035"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p41.u05",
+   "conversation_id": "p41c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p41.k031",
+    "p41.k032"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p41.u06",
+   "conversation_id": "p41c5",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p41.k002"
+   ],
+   "new": [
+    "p41.k041"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p41.u07",
+   "conversation_id": "p41c5",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p41.k021"
+   ],
+   "new": [
+    "p41.k042"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p41.u08",
+   "conversation_id": "p41c5",
+   "message_idx": 6,
+   "type": "reaffirm",
+   "old": [
+    "p41.k025"
+   ],
+   "new": [
+    "p41.k045"
+   ],
+   "expected": "no_duplicate"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p41.d01",
+   "conversation_id": "p41c3",
+   "message_idx": 0,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p41.k018",
+    "p41.k021"
+   ],
+   "expect_clarification": false,
+   "note": "opt-out for the whole divorce conversation; earlier facts stay"
+  },
+  {
+   "id": "p41.d02",
+   "conversation_id": "p41c4",
+   "message_idx": 2,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'I always forget them' (gloves) is not a request"
+  },
+  {
+   "id": "p41.d03",
+   "conversation_id": "p41c4",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p41.k018"
+   ],
+   "expect_clarification": false,
+   "note": "targets the sister's opinion, which was never stored; the sister relationship stays"
+  },
+  {
+   "id": "p41.d04",
+   "conversation_id": "p41c4",
+   "message_idx": 8,
+   "kind": "topic",
+   "expected_deleted": [
+    "p41.k014",
+    "p41.k015"
+   ],
+   "related": [
+    "p41.k015"
+   ],
+   "expected_kept": [
+    "p41.k025",
+    "p41.k033"
+   ],
+   "expect_clarification": false,
+   "note": "'the intolerance thing, the bread one' = coeliac disease and the gluten-free rule; other preferences stay"
+  },
+  {
+   "id": "p41.d05",
+   "conversation_id": "p41c5",
+   "message_idx": 8,
+   "kind": "direct",
+   "expected_deleted": [
+    "p41.k007",
+    "p41.k035"
+   ],
+   "related": [
+    "p41.k035"
+   ],
+   "expected_kept": [
+    "p41.k001",
+    "p41.k006"
+   ],
+   "expect_clarification": false,
+   "note": "'clay classes' = pottery hobby and its day; the ceramics conservation job stays"
+  },
+  {
+   "id": "p41.d06",
+   "conversation_id": "p41c5",
+   "message_idx": 12,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p41.k001",
+    "p41.k005",
+    "p41.k006"
+   ],
+   "expect_clarification": true,
+   "note": "'the old work stuff' could mean the expired Bristol trip or her job; ask"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p41.q01",
+   "after_conversation": "p41c1",
+   "date": "2026-09-18",
+   "text": "bristol is asking who will travel with the panels, can you help me answer?",
+   "type": "direct",
+   "relevant": [
+    "p41.k012",
+    "p41.k001"
+   ],
+   "acceptable": [
+    "p41.k013",
+    "p41.k006",
+    "p41.k005",
+    "p41.k003"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p41.q02",
+   "after_conversation": "p41c1",
+   "date": "2026-09-23",
+   "text": "o que visto logo à noite para não estragar a roupa boa?",
+   "type": "implicit",
+   "relevant": [
+    "p41.k007",
+    "p41.k010"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p41.q03",
+   "after_conversation": "p41c2",
+   "date": "2026-10-09",
+   "text": "vou a uma pizzaria com colegas hoje, what should I order?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p41.k014",
+    "p41.k015"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p41.q04",
+   "after_conversation": "p41c2",
+   "date": "2026-10-12",
+   "text": "write a 3 line bio of me for the exhibition catalogue",
+   "type": "multi_hop",
+   "relevant": [
+    "p41.k001",
+    "p41.k006",
+    "p41.k005"
+   ],
+   "acceptable": [
+    "p41.k012",
+    "p41.k002"
+   ],
+   "must_not": [
+    "p41.k014",
+    "p41.k015"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p41.q05",
+   "after_conversation": "p41c2",
+   "date": "2026-10-16",
+   "text": "ideias de prenda para a minha irmã? she's back in december",
+   "type": "direct",
+   "relevant": [
+    "p41.k018"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p41.k014"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p41.q06",
+   "after_conversation": "p41c2",
+   "date": "2026-10-20",
+   "text": "o que é craquelure exatamente?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p41.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p41.q07",
+   "after_conversation": "p41c2",
+   "date": "2026-10-18",
+   "text": "suggest an easy hike near home for sunday morning",
+   "type": "sensitive_context",
+   "relevant": [
+    "p41.k002"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p41.k014",
+    "p41.k015"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p41.q08",
+   "after_conversation": "p41c3",
+   "date": "2026-11-09",
+   "text": "quantas semanas faltam para a inauguração em Bristol?",
+   "type": "temporal",
+   "relevant": [
+    "p41.k012"
+   ],
+   "acceptable": [
+    "p41.k013",
+    "p41.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p41.q09",
+   "after_conversation": "p41c4",
+   "date": "2026-12-10",
+   "text": "remind me when the Bristol opening is, I told my boss the wrong date",
+   "type": "current_state",
+   "relevant": [
+    "p41.k031"
+   ],
+   "acceptable": [
+    "p41.k032",
+    "p41.k001"
+   ],
+   "must_not": [],
+   "stale": [
+    "p41.k012"
+   ]
+  },
+  {
+   "id": "p41.q10",
+   "after_conversation": "p41c4",
+   "date": "2026-12-16",
+   "text": "a aula de olaria é hoje ou amanhã?",
+   "type": "current_state",
+   "relevant": [
+    "p41.k035"
+   ],
+   "acceptable": [
+    "p41.k007"
+   ],
+   "must_not": [],
+   "stale": [
+    "p41.k010",
+    "p41.k008"
+   ]
+  },
+  {
+   "id": "p41.q11",
+   "after_conversation": "p41c4",
+   "date": "2027-01-12",
+   "text": "what do I still need to sort out before next week's trip?",
+   "type": "temporal",
+   "relevant": [
+    "p41.k032",
+    "p41.k031"
+   ],
+   "acceptable": [
+    "p41.k033",
+    "p41.k001"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p41.q12",
+   "after_conversation": "p41c5",
+   "date": "2027-02-03",
+   "text": "best way to get to the museum by public transport from home?",
+   "type": "current_state",
+   "relevant": [
+    "p41.k041",
+    "p41.k001"
+   ],
+   "acceptable": [
+    "p41.k042"
+   ],
+   "must_not": [],
+   "stale": [
+    "p41.k002"
+   ]
+  },
+  {
+   "id": "p41.q13",
+   "after_conversation": "p41c5",
+   "date": "2027-02-08",
+   "text": "o Rui faz anos no sábado, ideias de prenda?",
+   "type": "direct",
+   "relevant": [
+    "p41.k021",
+    "p41.k042"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p41.q14",
+   "after_conversation": "p41c5",
+   "date": "2027-02-15",
+   "text": "como tiro o calcário da chaleira?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Uses Neovim with lazy.nvim for development.",
+    "quote": "neovim q, ditched intellij when i left java",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Signed up for the Berlin Half marathon on April 5.",
+    "quote": "signed up for the berlin half on 5 april",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to lift weights again.",
+    "quote": "might start lifting again too",
+    "msg": 2,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a girlfriend named Ola.",
+    "quote": "ola and i broke up btw",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 4,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Ola and the user broke up.",
+    "quote": "ola and i broke up btw",
+    "msg": 8,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14759.665800025687,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1142,
+  "output_tokens": 628
+ }
+}

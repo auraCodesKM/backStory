@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Requested not to save any facts from this conversation regarding family money.",
+    "quote": "Today please do not save anything from this conversation. It is about family money and I feel shy.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "money saving request",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 70439.91910014302,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1346,
+  "output_tokens": 162
+ }
+}

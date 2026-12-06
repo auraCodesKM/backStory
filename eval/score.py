@@ -24,6 +24,7 @@ sys.path.insert(0, str(ROOT))
 os.environ.setdefault("MEMORY_HMAC_KEY", "e7" * 32)   # eval-only key for throwaway databases
 os.environ.setdefault("MEMORY_LLM_CACHE", str(ROOT / "llm_cache"))   # replayable runs; see memory/extract.py
 
+from memory import llm  # noqa: E402
 from memory.store import Store, connect, format_context  # noqa: E402
 
 REAL = ROOT / "provided/take home/conversations.jsonl"
@@ -631,7 +632,7 @@ def table(runs: dict, base: dict | None) -> str:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="python -m eval.score")
     ap.add_argument("--set", choices=["real", "synthetic", "both"], default="both")
-    ap.add_argument("--model", default=os.environ.get("MEMORY_MODEL", "qwen3:4b"))
+    ap.add_argument("--model", default=llm.DEFAULT_MODEL)
     ap.add_argument("--profile", default="default", help="'default' or k=v,k=v over gold policies")
     ap.add_argument("--retrieval", choices=["hybrid"], default="hybrid")
     ap.add_argument("--out")

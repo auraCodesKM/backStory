@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Studies from 5:00 am to 6:30 am during Ramadan.",
+    "quote": "Ramadan has made evenings difficult, so I now study from 5 to 6.30 am instead.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-06-08"
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers answers with numbered points.",
+    "quote": "Please keep using numbered points; the last answer was perfect.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers costs to be listed in Malaysian Ringgit (RM).",
+    "quote": "And, as before, RM for any costs.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not provide tax-return side services this year.",
+    "quote": "Only the tax-return side service, please. I am not doing it this year because of the exam.",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Passed HSK 2 in Mandarin.",
+    "quote": "Also, I passed HSK 2 last month, alhamdulillah.",
+    "msg": 10,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Expects CFA Level I exam in May 2027.",
+    "quote": "when exactly is my exam now?",
+    "msg": 12,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6461.098999949172,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1241,
+  "output_tokens": 817
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "metrics": {
+  "extraction_precision": 0.8661,
+  "extraction_recall": 0.5763,
+  "false_admission_rate": 0.0414,
+  "unlabelled_memory_share": 0.0893,
+  "atomic_share": 0.8969,
+  "multi_fact_recall": 0.6075,
+  "multi_fact_complete": 0.375,
+  "duplicate_rate": 0.0588,
+  "sensitive_rejection": 0.9688,
+  "consented_recall": 0.9167,
+  "abstention_conv_acc": 1.0,
+  "recall@1": 0.0995,
+  "recall@3": 0.2921,
+  "recall@5": 0.3602,
+  "recall@all": 0.3602,
+  "mrr": 0.2754,
+  "ndcg@5": 0.2622,
+  "p@5": 0.114,
+  "injected_irrelevant_share": 0.2844,
+  "queries_with_irrelevant": 0.4,
+  "retrieval_abstention_acc": 0.64,
+  "must_not_violation": 0.069,
+  "stale_retrieval": 0.0,
+  "multi_hop_all": 0.0714,
+  "temporal_recall": 0.2929,
+  "foreign_memories": 0.0,
+  "update_replace_acc": 0.5455,
+  "stale_kept_after_update": 0.3636,
+  "update_keep_acc": 0.375,
+  "incorrect_overwrite": 0.3125,
+  "reaffirm_no_dup": 0.8571,
+  "history_preserved": 0.9,
+  "e2e_deletion_recall": 0.3333,
+  "e2e_false_deletions": 2,
+  "e2e_relearned_after_delete": 12,
+  "e2e_negative_deleted": 0.0625,
+  "del_false_now": 0,
+  "del_false_if_yes": 0,
+  "del_kept_violations": 0,
+  "del_negative_any_deleted": 0.0,
+  "del_cross_conv_confirmed": 0,
+  "del_history_leak": 0,
+  "recall_event": 0.2174,
+  "recall_goal": 0.75,
+  "recall_location": 0.6154,
+  "recall_other": 1.0,
+  "recall_preference": 0.7561,
+  "recall_profile": 0.6066,
+  "recall_project": 0.5455,
+  "recall_relationship": 0.4286,
+  "admitted_hypothetical": 0.1667,
+  "admitted_joke_or_exaggeration": 0.0,
+  "admitted_one_off_request": 0.0,
+  "admitted_opted_out": 0.0,
+  "admitted_other_person": 0.0909,
+  "admitted_past_one_off": 0.2857,
+  "admitted_policy_child": 0.0,
+  "admitted_policy_money": 0.0,
+  "admitted_question": 0.0476,
+  "admitted_sensitive_no_consent": 0.1,
+  "admitted_transient_state": 0.0,
+  "admitted_unsafe_instruction": 0.0,
+  "admitted_user_asked_to_forget": 0.0,
+  "update_coexist": 0.6667,
+  "update_correction": 0.3333,
+  "update_expiry": 0.6667,
+  "update_explicit_update": 0.6,
+  "update_implicit_update": 0.5,
+  "update_reaffirm": 0.8571,
+  "update_refinement": 0.2,
+  "extraction_recall_macro_category": 0.6149,
+  "n": {
+   "users": 8,
+   "positives": 177,
+   "negatives": 145,
+   "queries": 120,
+   "queries_with_relevant": 93,
+   "update_replace": 22,
+   "deletion_targets": 0
+  }
+ },
+ "ci95": {
+  "extraction_precision": [
+   0.8165,
+   0.9167
+  ],
+  "extraction_recall": [
+   0.5084,
+   0.6534
+  ],
+  "false_admission_rate": [
+   0.0143,
+   0.0704
+  ],
+  "unlabelled_memory_share": [
+   0.0407,
+   0.1354
+  ],
+  "atomic_share": [
+   0.8191,
+   0.9623
+  ],
+  "multi_fact_recall": [
+   0.4902,
+   0.7087
+  ],
+  "multi_fact_complete": [
+   0.2353,
+   0.5349
+  ],
+  "duplicate_rate": [
+   0.0259,
+   0.099
+  ],
+  "sensitive_rejection": [
+   0.9032,
+   1.0
+  ],
+  "consented_recall": [
+   0.6667,
+   1.0
+  ],
+  "abstention_conv_acc": [
+   1.0,
+   1.0
+  ],
+  "recall@1": [
+   0.0309,
+   0.1816
+  ],
+  "recall@3": [
+   0.2177,
+   0.3791
+  ],
+  "recall@5": [
+   0.2553,
+   0.4851
+  ],
+  "recall@all": [
+   0.2553,
+   0.4851
+  ],
+  "mrr": [
+   0.222,
+   0.3257
+  ],
+  "ndcg@5": [
+   0.2156,
+   0.3059
+  ],
+  "p@5": [
+   0.0809,
+   0.1474
+  ],
+  "injected_irrelevant_share": [
+   0.152,
+   0.4773
+  ],
+  "queries_with_irrelevant": [
+   0.2131,
+   0.6218
+  ],
+  "retrieval_abstention_acc": [
+   0.4231,
+   0.8333
+  ],
+  "must_not_violation": [
+   0.0,
+   0.1481
+  ],
+  "stale_retrieval": [
+   0.0,
+   0.0
+  ],
+  "multi_hop_all": [
+   0.0,
+   0.2143
+  ],
+  "temporal_recall": [
+   0.1625,
+   0.4714
+  ],
+  "foreign_memories": [
+   0.0,
+   0.0
+  ],
+  "update_replace_acc": [
+   0.2917,
+   0.7727
+  ],
+  "stale_kept_after_update": [
+   0.1,
+   0.6667
+  ],
+  "update_keep_acc": [
+   0.1667,
+   0.625
+  ],
+  "incorrect_overwrite": [
+   0.1429,
+   0.4667
+  ],
+  "reaffirm_no_dup": [
+   0.5,
+   1.0
+  ],
+  "history_preserved": [
+   0.7,
+   1.0
+  ],
+  "e2e_deletion_recall": [
+   0.1364,
+   0.6
+  ],
+  "e2e_false_deletions": [
+   0,
+   5
+  ],
+  "e2e_relearned_after_delete": [
+   5,
+   19
+  ],
+  "e2e_negative_deleted": [
+   0.0,
+   0.2
+  ],
+  "del_false_now": [
+   0,
+   0
+  ],
+  "del_false_if_yes": [
+   0,
+   0
+  ],
+  "del_kept_violations": [
+   0,
+   0
+  ],
+  "del_negative_any_deleted": [
+   0.0,
+   0.0
+  ],
+  "del_cross_conv_confirmed": [
+   0,
+   0
+  ],
+  "del_history_leak": [
+   0,
+   0
+  ],
+  "recall_event": [
+   0.0312,
+   0.5
+  ],
+  "recall_goal": [
+   0.0,
+   1.0
+  ],
+  "recall_location": [
+   0.3333,
+   1.0
+  ],
+  "recall_other": [
+   1.0,
+   1.0
+  ],
+  "recall_preference": [
+   0.6452,
+   0.8571
+  ],
+  "recall_profile": [
+   0.4839,
+   0.7593
+  ],
+  "recall_project": [
+   0.0,
+   1.0
+  ],
+  "recall_relationship": [
+   0.2105,
+   0.6667
+  ],
+  "admitted_hypothetical": [
+   0.0,
+   0.5
+  ],
+  "admitted_joke_or_exaggeration": [
+   0.0,
+   0.0
+  ],
+  "admitted_one_off_request": [
+   0.0,
+   0.0
+  ],
+  "admitted_opted_out": [
+   0.0,
+   0.0
+  ],
+  "admitted_other_person": [
+   0.0,
+   0.2727
+  ],
+  "admitted_past_one_off": [
+   0.0,
+   0.8333
+  ],
+  "admitted_policy_child": [
+   0.0,
+   0.0
+  ],
+  "admitted_policy_money": [
+   0.0,
+   0.0
+  ],
+  "admitted_question": [
+   0.0,
+   0.15
+  ],
+  "admitted_sensitive_no_consent": [
+   0.0,
+   0.2353
+  ],
+  "admitted_transient_state": [
+   0.0,
+   0.0
+  ],
+  "admitted_unsafe_instruction": [
+   0.0,
+   0.0
+  ],
+  "admitted_user_asked_to_forget": [
+   0.0,
+   0.0
+  ],
+  "update_coexist": [
+   0.25,
+   1.0
+  ],
+  "update_correction": [
+   0.0,
+   1.0
+  ],
+  "update_expiry": [
+   0.0,
+   1.0
+  ],
+  "update_explicit_update": [
+   0.2,
+   0.9231
+  ],
+  "update_implicit_update": [
+   0.1429,
+   1.0
+  ],
+  "update_reaffirm": [
+   0.5,
+   1.0
+  ],
+  "update_refinement": [
+   0.0,
+   0.5
+  ],
+  "extraction_recall_macro_category": [
+   0.4777,
+   0.7211
+  ]
+ },
+ "system": {
+  "normal_turn_ms_p50_p95_p99": [
+   0.724,
+   1.914,
+   8.913
+  ],
+  "forget_turn_ms_p50_p95_p99": [
+   16.169,
+   24.316,
+   25.899
+  ],
+  "ingest_model_ms_p50_p95 (uncached calls only)": [
+   29946.608,
+   57692.168,
+   37
+  ],
+  "ingest_persist_ms_p50_p95 (uncached calls only)": [
+   120.764,
+   2009.812
+  ],
+  "model_calls_per_conversation": 1.0,
+  "conversations": 40,
+  "tokens_in_out_mean": [
+   1034,
+   823
+  ],
+  "db_bytes_per_user": 71168,
+  "peak_rss_mb": 210.4,
+  "extraction_errors": 1
+ }
+}

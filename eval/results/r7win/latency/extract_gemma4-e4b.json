@@ -1,0 +1,14 @@
+{
+ "model": "gemma4:e4b",
+ "users": "p26,p27",
+ "conversations": 10,
+ "errors": 0,
+ "load_ms": 5617,
+ "ms_p50": 2613,
+ "ms_p95": 7248,
+ "ms_mean": 3007,
+ "out_tokens_mean": 1078,
+ "out_tokens_per_s": 358.6,
+ "vram_mb": 517,
+ "url": "http://127.0.0.1:11434"
+}

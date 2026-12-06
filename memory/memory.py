@@ -11,22 +11,26 @@ import sqlite3
 import time
 from dataclasses import dataclass, field
 from datetime import date
+from collections.abc import Set as AbstractSet
 from typing import Any
 
-from memory import extract, llm
-from memory.policy import (CONFIRM_RE, DATED_RE, DENY_RE, GENERIC, TOPIC_RE, Request, admit, intent, parse_request)
+from memory import extract, llm, verify
+from memory.policy import (CONFIRM_RE, DATED_RE, DENY_RE, ELLIPSIS_RE, GENERIC, TOPIC_RE, Request, admit, intent,
+                           mentions_minor, parse_request, sensitivity)
 from memory.store import Memory, Store, Suppressed, embed, format_context, stem, stems
 
+OLD_RE = re.compile(r"\b(previous|old|former|ex|past|earlier|before)\b", re.I)
 ALL_RE = re.compile(r"^(?:all|everything|anything)\b", re.I)   # "forget all the band stuff": the user's own scope
-ASK_SIMILARITY = 0.40   # a memory that shares no word with the request but is this close in meaning is asked about
-REPLACE_SIMILARITY = 0.50
-DUPLICATE_SIMILARITY = 0.90
-MAX_ASK = 3   # a yes/no question lists at most this many memories   # the model's "replaces" is trusted only for the same fact: a shared word or this close
+ASK_SIMILARITY = 0.40        # a memory sharing no word with the request but this close in meaning is asked about
+ASK_SIMILARITY_EMB = 0.45    # the same on the retrieval-embedding scale (round 8; dev oracle: 0.40-0.55 change little)
+REPLACE_SIMILARITY = 0.50    # the model's "replaces" is trusted only for the same fact: a shared word or this close
+DUPLICATE_SIMILARITY = 0.90  # a new fact this close to a stored one is the same fact reworded
+MAX_ASK = 3                  # a yes/no question lists at most this many memories
 _GENERIC = {stem(w) for w in GENERIC}
 
 
 # ---------------- deletion ----------------
-def _want(text: str) -> set[str]:
+def _want(text: str) -> frozenset[str]:
     return stems(text) - _GENERIC
 
 
@@ -37,11 +41,11 @@ def _same(x: str, y: str) -> bool:
     return x == y or (len(short) >= 4 and long_.startswith(short)) or (len(short) >= 5 and short in long_)
 
 
-def _shared(a: set[str], b: set[str]) -> int:
+def _shared(a: AbstractSet[str], b: AbstractSet[str]) -> int:
     return sum(1 for x in a if any(_same(x, y) for y in b))
 
 
-def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
+def _score(m: Memory, req: str, want: AbstractSet[str]) -> tuple[float, float]:
     """(request words the memory has, share of the memory's words that are those). A word only in the topic
     label counts half. "forget where I live" names "Lives in Leeds" (1 of 2 words) more clearly than
     "Parents live in York" (1 of 3)."""
@@ -51,18 +55,39 @@ def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
     return n, n / max(len(stems(m.text)), 1)
 
 
+def _names(text: str) -> set[str]:
+    """Capitalised words: people, places, products. A first word ending in s is a verb ("Lives in Leeds"), so a name
+    ending in s at the start ("James plays ...") is missed; fine while user memories start with a verb."""
+    ws = re.findall(r"\b[A-Z][\w'-]+", text)
+    if ws and text.startswith(ws[0]) and ws[0].endswith("s"):
+        ws = ws[1:]
+    return {stem(w.lower()) for w in ws}
+
+
 def _mentions(message: str, m: Memory) -> bool:
-    """The message states this memory: at least two of its content words, or all of a shorter one."""
+    """The message states this memory: two of its content words, all of a shorter one, or a name in it."""
     have = _want(m.text)
-    n = _shared(have, _want(message))
-    return n >= 2 or (n >= 1 and n == len(have))
+    said = _want(message)
+    n = _shared(have, said)
+    return n >= 2 or (n >= 1 and n == len(have)) or bool(_names(m.text) & said)
 
 
-def _covers(m: Memory, req: str, want: set[str]) -> bool:
-    """Every content word of the request is in the memory (a category word counts for its category)."""
+def _covers(m: Memory, req: str, want: AbstractSet[str], topic: bool = True) -> bool:
+    """Every content word of the request is in the memory, or its topic label (a category word counts for its
+    category)."""
     if m.sensitivity in TOPIC_RE:
         want = want - {stem(w.lower()) for w in TOPIC_RE[m.sensitivity].findall(req)}
-    return _shared(want, stems(m.text + " " + m.topic)) == len(want)
+    return _shared(want, stems(m.text + " " + m.topic * topic)) == len(want)
+
+
+def _chains(ms: list[Memory], every: list[Memory]) -> set[int]:
+    """The supersession chains (by their oldest id) these memories belong to."""
+    parent = {m.id: m.supersedes_id for m in every}
+    def root(i: int) -> int:
+        while (p := parent.get(i)) is not None:
+            i = p
+        return i
+    return {root(m.id) for m in ms}
 
 
 @dataclass
@@ -93,9 +118,10 @@ def forget(store: Store, conversation_id: str, messages: list[dict[str, str]], r
     elif req.kind == "that":
         d.outcome = "that"
         mems = store.list()
+        said = messages[-1]["content"] + " " + (earlier[-1][1] if earlier else "")   # "X is over, forget everything about it"
         if earlier:
             block = [earlier[-1][0]]
-            d.ask = [m for m in mems if _mentions(earlier[-1][1], m)]
+        d.ask = [m for m in mems if _mentions(said, m)][:MAX_ASK]
         if len(messages) > 2 and messages[-2]["role"] == "assistant":   # "Since you live in Pune..." -> that
             used = store.retrieve(messages[-3]["content"], now)
             d.ask += [m for m in used if _mentions(messages[-2]["content"], m) and m not in d.ask]
@@ -105,17 +131,26 @@ def forget(store: Store, conversation_id: str, messages: list[dict[str, str]], r
         scored = [(s, m) for m in mems if (s := _score(m, req.obj, want))[0] > 0]
         best = [m for s, m in scored if s == max(s for s, _ in scored)]
         block = [i for i, c in earlier if _shared(_want(c), want)]
+        named = [m for _, m in scored if _covers(m, req.obj, want, topic=False)]   # every request word in the text
+        old = [m for _, m in scored if m.status == "superseded" and _covers(m, req.obj, want)]
+        if OLD_RE.search(req.obj) and old:
+            named = old                        # "my previous job": the replaced value, not the current one
+        elif OLD_RE.search(req.obj) or not named:
+            named = best if len(best) == 1 and _covers(best[0], req.obj, want) else []   # the single clearest match
         if scored and ALL_RE.match(req.obj):
             d.outcome, d.deleted_ids = "deleted", store.delete([m.id for _, m in scored])
-        elif len(best) == 1 and _covers(best[0], req.obj, want):
-            d.outcome, d.deleted_ids = "deleted", store.delete([best[0].id])
-            d.ask = [m for _, m in scored if store.get(m.id) and _covers(m, req.obj, want)]
+        elif named and (len(want) >= 2 or len(_chains(named, mems)) == 1):
+            # What the user named: every memory containing every word of a specific request, or one fact and its
+            # older versions ("where I live" -> the new and the old city). One common word naming unrelated
+            # memories ("where I work": "Work is stressful", "Pomodoro did not work") is asked about instead.
+            d.outcome, d.deleted_ids = "deleted", store.delete([m.id for m in named])
+            d.ask = [m for _, m in scored if store.get(m.id) and _covers(m, req.obj, want)][:MAX_ASK]
         elif scored:
             d.outcome, d.ask = "too_broad", [m for _, m in sorted(scored, key=lambda x: x[0], reverse=True)][:MAX_ASK]
-        else:
-            q, vec = embed(req.obj), store.vectors()
-            d.ask = sorted((m for m in mems if float(vec[m.id] @ q) >= ASK_SIMILARITY),
-                           key=lambda m: -float(vec[m.id] @ q))[:3]
+        else:   # no memory shares a word ("nie pamiętaj gdzie mieszkam", "my previous job" vs "Works at a mine"):
+            ranked, space = store.similar(req.obj)   # offer the closest in meaning; only a "yes" deletes them
+            floor = ASK_SIMILARITY_EMB if space == "embedding" else ASK_SIMILARITY
+            d.ask = [m for m, s in ranked if s >= floor][:MAX_ASK]
             d.outcome = "maybe" if d.ask else "nothing_matched"
     for i in block + [len(messages) - 1]:   # the request message itself is never a memory source
         store.suppress(conversation_id, i)
@@ -132,6 +167,7 @@ class TurnResult:
     retrieved: list[Memory] = field(default_factory=list)
     context: str = ""        # the block to add to the reply prompt
     memory_ms: float = 0.0   # everything this function did, synchronously, on the reply path
+    trace: dict[str, Any] = field(default_factory=dict)   # retrieval explanation (Store.retrieve), for the CLI
 
 
 ASK_INTRO = {
@@ -152,6 +188,9 @@ def handle_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, me
     store, text, res, notes = Store(conn, user_id), messages[-1]["content"], TurnResult(), []
     pending = store.take_pending(conversation_id)
     req = parse_request(text)
+    asked_before = pending or any(parse_request(m["content"]) for m in messages[-3:-2] if m["role"] == "user")
+    if req is None and asked_before and (e := ELLIPSIS_RE.match(text)):
+        req = Request("topic", e.group("obj"))     # "just the contract stuff" answers "which memory?"
     if pending:   # the previous reply asked about these; anything but yes keeps them
         if CONFIRM_RE.search(text):
             res.deleted_ids = store.delete(pending)
@@ -167,6 +206,9 @@ def handle_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, me
     if req and kind != "view":
         d = forget(store, conversation_id, messages, req, now)
         res.outcome, res.deleted_ids = d.outcome, res.deleted_ids + d.deleted_ids
+        if d.deleted_ids:
+            notes.append(f"Tell the user {len(d.deleted_ids)} saved memor{'y is' if len(d.deleted_ids) == 1 else 'ies are'} "
+                         "now permanently deleted and will not be learned again.")
         if d.outcome == "nothing_matched":
             notes.append("The user asked to forget something, but no saved memory matches it, so nothing was "
                          "deleted. Ask which memory they mean (they can ask what you remember).")
@@ -180,7 +222,10 @@ def handle_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, me
                        "any:\n" + "\n".join(f"- [m{m.id}] {m.text}" for m in res.retrieved)) if res.retrieved else \
             "The user asked what you remember. Nothing is stored about them."
     else:
-        res.retrieved = store.retrieve(text, now)
+        res.retrieved = store.retrieve(text, now, trace=res.trace)
+        if req and req.kind != "everything":   # what the user just asked to forget is not used to answer them
+            gone = _want(req.obj) if req.kind == "topic" else set()
+            res.retrieved = [m for m in res.retrieved if m.id not in res.proposed_ids and not _shared(gone, stems(m.text))]
         res.context = format_context(res.retrieved)
     res.context = "\n".join(x for x in [*notes, res.context] if x)
     res.memory_ms = (time.perf_counter() - t0) * 1000
@@ -194,6 +239,8 @@ class Decision:
     memory_id: int | None
     text: str
     reason: str
+    replaced_id: int | None = None   # supersede: the memory this one replaced
+    private: bool = False            # any sign of money, health, religion, a child or someone else: never display
 
 
 @dataclass
@@ -205,6 +252,7 @@ class IngestResult:
     input_tokens: int = 0
     output_tokens: int = 0
     cached: bool = False
+    stage_ms: dict[str, float] = field(default_factory=dict)   # extract, verify, admit_store (for traces)
 
 
 def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None = None) -> IngestResult:
@@ -215,7 +263,14 @@ def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None 
     if store.processed(cid):
         res.skipped = "processed"
         return res
+    t0 = time.perf_counter()
     items, meta = extract.propose(conv, store.list(), model or llm.DEFAULT_MODEL)
+    t1 = time.perf_counter()
+    if verify.VERIFY_MODEL:   # independent risk check (ADR-34); a failure leaves the conversation for a retry
+        for item, v in zip(items, verify.check(conv, [i["text"] for i in items])):
+            item["risk"] = v
+    t2 = time.perf_counter()
+    res.stage_ms = {"extract": (t1 - t0) * 1000, "verify": (t2 - t1) * 1000}
     res.latency_ms, res.cached = meta["latency_ms"], meta["cached"]
     res.input_tokens, res.output_tokens = meta["input_tokens"], meta["output_tokens"]
     day = conv["started_at"][:10]
@@ -234,35 +289,64 @@ def ingest(conn: sqlite3.Connection, conv: dict[str, Any], *, model: str | None 
         for item in items if not res.skipped else []:
             res.decisions.append(_write(store, conv, item, requests, day))
         store.mark_processed(cid)
+    store.fill_rvecs()   # retrieval vectors the embedding model could not give at write time; best effort
+    res.stage_ms["admit_store"] = (time.perf_counter() - t2) * 1000
     return res
 
 
 def _write(store: Store, conv: dict[str, Any], item: dict[str, Any], requests: list[tuple[int, Request]],
            day: str) -> Decision:
     text = item["text"]
+    risk = item.get("risk") or {}
+    private = (sensitivity(item) != "none" or bool(item.get("child")) or item.get("about") not in (None, "user") or
+               any(risk.get(f) for f in verify.FLAGS) or mentions_minor(text))
     if any(item["msg"] < i and r.kind == "topic" and _shared(_want(text + " " + item["topic"]), _want(r.obj))
            for i, r in requests):
-        return Decision("drop", None, text, "user_asked_to_forget")   # a later "forget my band" in this chat
+        return Decision("drop", None, text, "user_asked_to_forget", private=private)   # a later "forget my band"
     ok, reason, sens = admit(item, conv, store)
     if not ok:
-        return Decision("drop", None, text, reason)
+        return Decision("drop", None, text, reason, private=private or reason.startswith(("sensitive", "child", "other")))
     v = embed(text)
     if any(float(w @ v) >= DUPLICATE_SIMILARITY for w in store.vectors().values()) and item["replaces"] < 0:
         return Decision("drop", None, text, "duplicate")   # the same fact reworded ("User reads on breaks only")
-    old = store.get(item["replaces"]) if item["replaces"] >= 0 else None
-    if old and not (old.status == "active" and (_want(old.text) & _want(text) or float(embed(old.text) @ embed(text)) >= REPLACE_SIMILARITY)):
-        old = None   # "replaces" pointing at an unrelated fact is ignored: never hide a fact on a model guess
+    old = _replaced(store, item)
     try:
         mid = store.add(text=text, topic=item["topic"], valid_from=day, source_conversation_id=conv["conversation_id"],
                         source_message_idx=item["msg"], sensitivity=sens, consent=sens != "none",
                         always_on=item["standing"] and sens == "none", valid_until=_until(item["until"], day, conv["messages"][item["msg"]]["content"])
                         if DATED_RE.search(text) else None,
-                        supersedes_id=old.id if old else None)
+                        supersedes_id=old.id if old else None, attribute=item.get("attribute", ""))
     except Suppressed:
         return Decision("drop", None, text, "suppressed")
     except sqlite3.IntegrityError as e:   # the schema's CHECKs are the last line of defence
         return Decision("drop", None, text, f"db_check:{e}")
-    return Decision("supersede" if old else "add", mid, text, reason)
+    return Decision("supersede" if old else "add", mid, text, reason, old.id if old else None)
+
+
+def _same_attribute(a: str, b: str) -> bool:
+    """'home city' = 'home city'; 'city' vs 'home city' also counts (one names the other); '' never matches."""
+    wa, wb = set(a.split()) - {"the", "of", "user", "user's"}, set(b.split()) - {"the", "of", "user", "user's"}
+    return bool(wa and wb) and (wa <= wb or wb <= wa)
+
+
+def _replaced(store: Store, item: dict[str, Any]) -> Memory | None:
+    """The memory this fact replaces, or None. Code decides, on the model's proposal (ADR-36):
+    - the model's "replaces" id counts only for the same attribute ("home city" -> "home city"); for memories stored
+      before attributes existed, a shared content word or close meaning, as in round 7;
+    - a fact the model calls an update but links to nothing replaces the one active memory with the same attribute
+      (several: none, it is ambiguous). "Likes Python" never replaces "Learning Rust": different attributes."""
+    attr, text = item.get("attribute", ""), item["text"]
+    old = store.get(item["replaces"]) if item["replaces"] >= 0 else None
+    if old and old.status == "active":
+        if old.attribute and attr:
+            return old if _same_attribute(old.attribute, attr) else None
+        if _want(old.text) & _want(text) or float(embed(old.text) @ embed(text)) >= REPLACE_SIMILARITY:
+            return old
+        return None
+    if item.get("change") == "update" and attr:
+        same = [m for m in store.list() if _same_attribute(m.attribute, attr)]
+        return same[0] if len(same) == 1 else None
+    return None
 
 
 def _until(s: str, day: str, source: str) -> str | None:

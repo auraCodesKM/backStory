@@ -19,6 +19,8 @@ from typing import Iterable, Iterator
 
 import numpy as np
 
+from memory import llm
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);
 
@@ -81,8 +83,14 @@ should will shall do does did done have has had not no yes please thanks thank h
 very really also too want need like get give make tell know think help let im ive id dont cant wont ok okay yeah new
 good user they them their stuff thing things info information anything everything""".split())
 
-EMBED_MODEL = "minishlab/potion-base-8M"   # static word vectors: a table lookup, no inference server, ~0.01 ms
+# Static word vectors: a table lookup, no inference server, ~0.01 ms. Vendored (MIT licence, 30 MB) so a fresh clone
+# needs no download; the Hugging Face id is the fallback.
+_VENDORED = Path(__file__).resolve().parents[1] / "models" / "potion-base-8M"
+EMBED_MODEL = str(_VENDORED) if (_VENDORED / "model.safetensors").exists() else "minishlab/potion-base-8M"
 SEMANTIC_MIN = 0.25    # cosine floor for a memory matched by meaning only (oracle bake-off, dev/tune; EXP-17)
+# Round 7, retrieval embeddings (qwen3-embedding:0.6b), dev7 gold-memory bake-off: a memory matched by meaning must
+# reach the 90th percentile of query-memory similarity; a word match must also reach the 50th (EXP-21).
+RETRIEVE_MIN, LEXICAL_GATE = 0.399, 0.249
 RRF_K = 60
 
 
@@ -110,17 +118,19 @@ class Memory:
     supersedes_id: int | None
     source_conversation_id: str
     source_message_idx: int
+    attribute: str = ""
 
 
 _COLS = ("id, user_id, text, topic, sensitivity, consent, always_on, status, valid_from, valid_until, supersedes_id, "
-         "source_conversation_id, source_message_idx")
+         "source_conversation_id, source_message_idx, attribute")
 
 
 def _row(r: tuple) -> Memory:
-    return Memory(*r[:5], bool(r[5]), bool(r[6]), *r[7:13])
+    return Memory(r[0], r[1], r[2], r[3], r[4], bool(r[5]), bool(r[6]), r[7], r[8], r[9], r[10], r[11], r[12], r[13])
 
 
 # ---------------- text helpers shared by retrieval, deletion, supersession and tombstones ----------------
+@functools.lru_cache(maxsize=1 << 16)
 def stem(w: str) -> str:
     """Tiny suffix stripper: works/working/worked -> work, lives/lived/living -> liv, runs/running -> run."""
     for suf in ("ing", "ed", "es", "s"):
@@ -131,9 +141,10 @@ def stem(w: str) -> str:
     return w[:-1] if len(w) > 3 and w[-1] == w[-2] else w
 
 
-def stems(text: str) -> set[str]:
+@functools.lru_cache(maxsize=1 << 14)   # forget scores every memory each time: 3,000 memories cost 100 ms uncached
+def stems(text: str) -> frozenset[str]:
     """Content-word stems; stopwords and words of 2 letters or fewer ignored."""
-    return {stem(w) for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 2 and w not in STOPWORDS}
+    return frozenset(stem(w) for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 2 and w not in STOPWORDS)
 
 
 def normalise(text: str) -> str:
@@ -181,6 +192,12 @@ def connect(path: str = "memory.db", key: bytes | None = None) -> sqlite3.Connec
     conn.execute("PRAGMA secure_delete = ON")     # zero freed pages
     conn.execute("PRAGMA journal_mode = DELETE")  # no WAL file holding deleted pages
     conn.executescript(SCHEMA)
+    for col in ("rvec BLOB",                               # round 7: retrieval vector (float16); NULL until computed
+                "attribute TEXT NOT NULL DEFAULT ''"):     # round 8: what the fact is the value of ("home city")
+        try:
+            conn.execute(f"ALTER TABLE memories ADD COLUMN {col}")
+        except sqlite3.OperationalError:
+            pass   # already there
     conn.execute("INSERT INTO memories_fts(memories_fts, rank) VALUES ('secure-delete', 1)")  # scrub FTS terms
     check = hmac.new(key, b"harmony-memory key check v1", hashlib.sha256).hexdigest()
     conn.execute("INSERT OR IGNORE INTO meta VALUES ('key_check', ?)", (check,))
@@ -202,7 +219,9 @@ class Store:
         if not user_id:
             raise ValueError("user_id required")
         self.conn, self.user_id = conn, user_id
-        self.key: bytes = conn.hmac_key
+        self.key: bytes = getattr(conn, "hmac_key", b"")
+        if not self.key:   # tombstones need the key: never fall back to an empty one
+            raise KeyConfigError("open the store with store.connect(), which loads the HMAC key")
 
     @contextmanager
     def transaction(self) -> Iterator[None]:
@@ -228,9 +247,11 @@ class Store:
     # ---------- write ----------
     def add(self, *, text: str, topic: str = "", valid_from: str, source_conversation_id: str, source_message_idx: int,
             sensitivity: str = "none", consent: bool = False, always_on: bool = False,
-            valid_until: str | None = None, supersedes_id: int | None = None) -> int:
+            valid_until: str | None = None, supersedes_id: int | None = None, attribute: str = "") -> int:
         """Insert one memory, replacing `supersedes_id`. Raises Suppressed for a deleted fact or blocked source."""
         text, topic = " ".join(text.split()), " ".join(topic.lower().split())[:40]   # one line each
+        attribute = " ".join(attribute.lower().split())[:60]
+        rv = llm.embed([text])          # off the reply path, before the write lock; None: filled in later
         with self.transaction():        # write lock first: no deletion can land between check and insert
             if self.is_suppressed(source_conversation_id, source_message_idx, text):
                 raise Suppressed(text)
@@ -238,10 +259,11 @@ class Store:
             old = old if old and old.status == "active" else None
             cur = self.conn.execute(
                 "INSERT INTO memories (user_id, text, topic, sensitivity, consent, always_on, valid_from, valid_until,"
-                " supersedes_id, source_conversation_id, source_message_idx, embedding)"
-                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                " supersedes_id, source_conversation_id, source_message_idx, embedding, rvec, attribute)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (self.user_id, text, topic, sensitivity, int(consent), int(always_on), valid_from, valid_until, old and old.id,
-                 source_conversation_id, source_message_idx, embed(f"{topic}: {text}").tobytes()))
+                 source_conversation_id, source_message_idx, embed(f"{topic}: {text}").tobytes(),
+                 rv[0].astype(np.float16).tobytes() if rv else None, attribute))
             if old and old.sensitivity != "none":   # data minimisation: no history of sensitive values
                 self.conn.execute("DELETE FROM memories WHERE user_id=? AND id=?", (self.user_id, old.id))
             elif old:
@@ -302,7 +324,10 @@ class Store:
         return {_hmac(self.key, s)[:12] for s in stems(text)}
 
     def note_child_names(self, text: str) -> None:
-        names = [w for w in re.findall(r"\b[A-Z][a-z]{2,}\b", text)[1:] if w.lower() not in _NOT_NAMES]
+        """Remember (keyed hashes of) the names of children in a rejected fact, so later facts naming them are rejected
+        too. Only a name next to a child word or a minor's age counts: not every capitalised word (a city once
+        became a 'child name' and blocked every fact mentioning it)."""
+        names = [w for w in _CHILD_NAME_RE.findall(text) for w in w if w and w.lower() not in _NOT_NAMES]
         with self.transaction():
             self.conn.executemany("INSERT OR IGNORE INTO child_names VALUES (?,?)",
                                   [(self.user_id, _hmac(self.key, n)) for n in names])
@@ -357,9 +382,37 @@ class Store:
             f"SELECT {_COLS}, embedding FROM memories WHERE user_id=? AND status='active' AND"
             " (valid_until IS NULL OR valid_until >= ?) ORDER BY id", (self.user_id, now[:10]))]
 
-    def retrieve(self, message: str, now: str, k: int = 3) -> list[Memory]:
-        """Standing instructions, plus the top k (3: EXP-17 sweep, dev/tune oracle) by reciprocal-rank fusion of BM25 and embedding similarity.
-        A memory matched by meaning only must reach SEMANTIC_MIN; with nothing relevant, nothing is injected."""
+    def fill_rvecs(self) -> int:
+        """Compute missing retrieval vectors (the embedding model was down when they were written). Off the reply path."""
+        rows = self.conn.execute("SELECT id, text FROM memories WHERE user_id=? AND rvec IS NULL", (self.user_id,)).fetchall()
+        vecs = llm.embed([t for _, t in rows]) if rows else None
+        for (mid, _), v in zip(rows, vecs or []):
+            self.conn.execute("UPDATE memories SET rvec=? WHERE user_id=? AND id=?",
+                              (v.astype(np.float16).tobytes(), self.user_id, mid))
+        return len(vecs or [])
+
+    def similar(self, text: str, include_superseded: bool = True) -> tuple[list[tuple[Memory, float]], str]:
+        """Memories by closeness in meaning to text, best first: the multilingual retrieval embedding when every
+        memory has one and the model answers in time, else static word vectors. Used to OFFER deletions, never to
+        delete (memory.forget). Returns (ranked memories, "embedding" or "static"): the two scales differ."""
+        mems = self.list(include_superseded=include_superseded)
+        if not mems:
+            return [], "static"
+        rv = {i: np.frombuffer(b, dtype=np.float16).astype(np.float32) for i, b in self.conn.execute(
+            "SELECT id, rvec FROM memories WHERE user_id=? AND rvec IS NOT NULL", (self.user_id,))}
+        q = llm.embed([text], query=True, timeout=llm.QUERY_TIMEOUT) if all(m.id in rv for m in mems) else None
+        if q:
+            sims = {m.id: float(rv[m.id] @ q[0]) / (float(np.linalg.norm(rv[m.id])) or 1.0) for m in mems}
+        else:
+            qv, vec = embed(text), self.vectors()
+            sims = {m.id: float(vec[m.id] @ qv) for m in mems}
+        return sorted(((m, sims[m.id]) for m in mems), key=lambda x: -x[1]), "embedding" if q else "static"
+
+    def retrieve(self, message: str, now: str, k: int = 3, trace: dict | None = None) -> list[Memory]:
+        """Standing instructions, plus the top k by reciprocal-rank fusion of BM25 and embedding similarity; with
+        nothing relevant, nothing is injected. With retrieval vectors (round 7): a memory matched by meaning must reach
+        RETRIEVE_MIN, one matched by words must also reach LEXICAL_GATE. Without them (embedding model off or slow):
+        static vectors, SEMANTIC_MIN, no gate (round 6)."""
         live = self.live(now)
         if not live:
             return []
@@ -371,18 +424,36 @@ class Store:
                 "SELECT f.rowid FROM memories_fts f JOIN memories m ON m.id = f.rowid WHERE memories_fts MATCH ?"
                 " AND m.user_id=? ORDER BY bm25(memories_fts)",
                 (" OR ".join(f'"{w}"' for w in dict.fromkeys(words)), self.user_id)) if r[0] in by_id]
-        q = embed(message)
-        sims = {m.id: float(v @ q) for m, v in live}
-        semantic = sorted((i for i in sims if sims[i] >= SEMANTIC_MIN), key=lambda i: -sims[i])[:k]
+        rvecs = {i: np.frombuffer(b, dtype=np.float16).astype(np.float32) for i, b in self.conn.execute(
+            "SELECT id, rvec FROM memories WHERE user_id=? AND rvec IS NOT NULL", (self.user_id,)) if i in by_id}
+        q = llm.embed([message], query=True, timeout=llm.QUERY_TIMEOUT) if len(rvecs) == len(by_id) else None
+        if q:
+            sims = {i: float(v @ q[0]) / (float(np.linalg.norm(v)) or 1.0) for i, v in rvecs.items()}
+            floor, lexical = RETRIEVE_MIN, [i for i in lexical if sims[i] >= LEXICAL_GATE]
+        else:
+            qv = embed(message)
+            sims, floor = {m.id: float(v @ qv) for m, v in live}, SEMANTIC_MIN
+        semantic = sorted((i for i in sims if sims[i] >= floor), key=lambda i: -sims[i])[:k]
         score: dict[int, float] = {}
         for ranked in (lexical[:k], semantic):
             for r, i in enumerate(ranked):
                 score[i] = score.get(i, 0.0) + 1 / (RRF_K + r)
         top = sorted(score, key=lambda i: -score[i])[:k]
         always = [m.id for m, _ in live if m.always_on and m.id not in top]
+        if trace is not None:   # why each memory was or was not picked (evaluator CLI); ids and numbers only
+            trace.update({"path": "embedding" if q else "static", "floor": floor, "live": len(live),
+                          "lexical": lexical[:k], "semantic": semantic, "always_on": always,
+                          "sims": {i: round(sims[i], 3) for i in sorted(sims, key=lambda i: -sims[i])[:5]},
+                          "rrf": {i: round(score[i], 4) for i in top}})
         return [by_id[i] for i in always + top]
 
 
+_NOT_DATE = r"(?!\s*(?i:st|nd|rd|th|am|pm|kg|km|mg|%|:|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*)"
+_CHILD_NAME_RE = re.compile(r"\b(?i:grandson|granddaughter|grandchild|kid|child|nephew|niece|baby|toddler|stepson|"
+                            r"stepdaughter|little (?:girl|boy|sister|brother))\s+([A-Z][a-z]{2,})"
+                            r"|\b(?:[1-9]|1[0-7])[- ]?(?i:years?|yrs?)[- ]?old (?i:son|daughter|boy|girl|brother|sister)\s+"
+                            r"([A-Z][a-z]{2,})"
+                            rf"|\b([A-Z][a-z]{{2,}})\s*(?:\(|,\s*|\s+is\s+|\s+aged\s+)(?:[1-9]|1[0-7])\b{_NOT_DATE}")
 _NOT_NAMES = set("""monday tuesday wednesday thursday friday saturday sunday january february march april may june
 july august september october november december user""".split())
 

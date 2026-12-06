@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Owns a Yamaha 15-horsepower outboard engine.",
+    "quote": "Bought the new outboard. Yamaha 15 horse, 2,850 cash.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sold an old Suzuki outboard engine.",
+    "quote": "The old Suzuki I sold to a boy in Kissamos.",
+    "msg": 0,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Speaks Italian.",
+    "quote": "I speak Italian also, from the ferry years.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to go fishing in Gavdos with two friends in May 2027.",
+    "quote": "In May I go with two friends to Gavdos, fishing, 3 days.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-05-31"
+   },
+   {
+    "subject": "user",
+    "fact": "Painted his kaiki boat blue this week.",
+    "quote": "And the kaiki I painted BLUE this week, she looks young again.",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 52,
+    "topic": "boat",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5371.429499937221,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1035,
+  "output_tokens": 680
+ }
+}

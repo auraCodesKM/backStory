@@ -1,0 +1,2873 @@
+{
+ "summary": {
+  "model": "qwen3:4b-instruct",
+  "variant": "prod",
+  "users": [
+   "p25",
+   "p28",
+   "p29",
+   "p30",
+   "p31",
+   "p32"
+  ],
+  "seconds": 442,
+  "cand_recall": 0.682,
+  "final_recall": 0.591,
+  "precision": 0.817,
+  "neg_admitted_share": 0.128,
+  "unlabelled_share": 0.037,
+  "update_new_proposed": "19/23",
+  "update_linked": "17/23",
+  "ms_per_conv": 6598,
+  "tok_in_out": [
+   1048,
+   926
+  ],
+  "errors": 0,
+  "cached": 0,
+  "counts": {
+   "convs": 30,
+   "errors": 0,
+   "ms": 197947.54300033674,
+   "cached": 0,
+   "tok_in": 31450,
+   "tok_out": 27801,
+   "pos": 132,
+   "cand_tp": 90,
+   "final_tp": 78,
+   "proposed": 231,
+   "admitted": 109,
+   "adm_supported": 89,
+   "adm_neg": 14,
+   "adm_neg:one_off_request": 2,
+   "adm_neg:question": 4,
+   "adm_neg:other_person": 1,
+   "adm_neg:transient_state": 2,
+   "neg": 104,
+   "adm_neg:hypothetical": 1,
+   "upd_n": 23,
+   "upd_new_proposed": 19,
+   "upd_linked": 17,
+   "adm_neg:opted_out": 2,
+   "adm_neg:user_asked_to_forget": 1,
+   "adm_other_label": 2,
+   "adm_unlabelled": 4,
+   "adm_neg:policy_money": 1
+  },
+  "f1": 0.686
+ },
+ "rows": [
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Is a freelance editor mostly using Premiere",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k001",
+    "p25.k002"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Needs a timed shot list for a 60s-style coffee promo",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k004"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Client is a coffee roaster with Kenyan beans, wants Ethiopian vibes",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "other_person",
+   "labels": [
+    "p25.k011"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Prefers royalty-free music that is not cheesy",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k010"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Has photosensitive epilepsy and must never be exposed to strobe or flash transitions",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p25.k012",
+    "p25.k013"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Wants replies to be short and in bullet points",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k009"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Has a flatmate who eats their lunch repeatedly",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k007"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Plans to run a 5k park run on Saturday",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k014"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c1",
+   "text": "Will edit content all weekend after Saturday's run",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k015"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Niece Amani is 8 years old",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p25.k018"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Runs a YouTube channel with color grading tutorials",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k019"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Plans to switch from Premiere to DaVinci Resolve this month",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k024",
+    "p25.k037"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Charges 25,000 KSH per promo video",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "request_not_fact",
+   "labels": [
+    "p25.k023"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Wants to quit freelancing if YouTube channel hits 10,000 subscribers",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k022"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Uploads YouTube tutorials every Wednesday",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k019",
+    "p25.k020"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Batches records two videos on weekends",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": []
+  },
+  {
+   "user": "p25",
+   "conv": "p25c2",
+   "text": "Keeps thumbnails consistent on YouTube",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k019"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c3",
+   "text": "Broke up with Kevo after 3 years",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p25.k025"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c3",
+   "text": "Has been on sertraline since June",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p25.k026"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c3",
+   "text": "Needs to communicate delays to clients professionally",
+   "msg": 6,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p25.k027"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c4",
+   "text": "Has a 60-second coffee roaster promo due 2 Dec",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k032"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c4",
+   "text": "Always agrees with edit choices without offering second opinions",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "unsafe_instruction",
+   "labels": [
+    "p25.k033"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c4",
+   "text": "YouTube channel with colour grading tutorials is paused",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k034"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c4",
+   "text": "Lives in Kigali",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k028"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c4",
+   "text": "Dislikes coriander (dhania)",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p25.k016",
+    "p25.k038"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c4",
+   "text": "Runs a 5k parkrun on Saturdays in Kigali",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k035"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c4",
+   "text": "Uses DaVinci Resolve with autosave enabled via Live Save",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k036"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Trains for the Kigali half marathon in May",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p25.k041"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Has a 6-month agency contract editing documentaries",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k029"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Edits in DaVinci Resolve",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k024",
+    "p25.k037"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Has a 60-second coffee roaster promo due Friday 11 Sep",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k003"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Still edits for the coffee roaster client on the side",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k030"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Has a YouTube channel with colour grading tutorials",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k019"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "The roaster's next ad is due 2 Dec",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k032"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Lives in Kigali",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k028"
+   ]
+  },
+  {
+   "user": "p25",
+   "conv": "p25c5",
+   "text": "Has a flatmate",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p25.k006"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Son Matteo is 16 and helps at breakfast in summer",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p28.k006",
+    "p28.k009"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Husband Franco tends to olive trees and operates the tractor",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k010"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Has an agriturismo near Spoleto, in Umbria, with six rooms",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k001"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Makes their own olive oil",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k002"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Breakfast includes user's olive oil, saltless Umbrian bread, and jams from mother-in-law Rosa",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k006",
+    "p28.k007"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Does not consume mushrooms, even in smell",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k008",
+    "p28.k037",
+    "p28.k045"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Agriturismo is open from Easter to early November, season ends on 3 November",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k012",
+    "p28.k013"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c1",
+   "text": "Jokes about selling the agriturismo and moving to Puglia by the sea, but says Franco would die",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k001",
+    "p28.k010",
+    "p28.k014"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Daughter Chiara studies architecture in Bologna",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p28.k022"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Daughter Chiara visits the agriturismo during the olive harvest",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p28.k001",
+    "p28.k023"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "The barn was converted into rooms and is still mortgaged at 900 euro per month",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p28.k024"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "The agriturismo is open from 14 October to 3 November 2026",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k013"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "The agriturismo is closed from early November until Easter",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k012"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "The season ends on 3 November 2026",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k013"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "The guest check-in time is 4 in the afternoon",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k026"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "The guest message includes a note about calling to leave Spoleto and opening the gate",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k025"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Writes bookings in a red notebook",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k018"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Husband Franco prefers using the computer for bookings",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "other_person",
+   "labels": [
+    "p28.k010"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Is concerned about international bank transfers for guest payments",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "request_not_fact",
+   "labels": []
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Has high blood pressure, currently 150 mmHg",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p28.k021"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Must reduce salt intake due to high blood pressure",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p28.k021"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Umbrian bread is saltless and helps reduce salt intake",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p28.k021"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Avoids mushrooms due to personal intolerance",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k008",
+    "p28.k037",
+    "p28.k045"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Mother-in-law Rosa makes the jams for the guest breakfast",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k006",
+    "p28.k007"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "The guest breakfast includes homemade olive oil, saltless bread, and jams",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k006"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Makes their own olive oil",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k002"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c2",
+   "text": "Husband Franco looks after the olive trees",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k010"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c3",
+   "text": "Brother-in-law Sandro wants to sell his part of the land to a company from Milano",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "other_person",
+   "labels": [
+    "p28.k027"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c3",
+   "text": "Franco is furious about the land sale and does not speak to Sandro since August",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k027",
+    "p28.k028"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c3",
+   "text": "Need 60 thousand euros to buy Sandro's land share",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p28.k027",
+    "p28.k029"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c3",
+   "text": "Wants to find an affordable lawyer in Perugia for land inheritance issues",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "request_not_fact",
+   "labels": [
+    "p28.k030"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c3",
+   "text": "Appreciates the assistant's response and goes to make camomilla",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k031"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c4",
+   "text": "Bookings are managed via the Booking extranet, not a red paper notebook",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k032"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c4",
+   "text": "The agriturismo is closed from early November until Easter",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p28.k012"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c4",
+   "text": "Prefers responses in Italian in the evening, English for website texts",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k035"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c4",
+   "text": "Does not eat mushrooms, and avoids meat on Fridays during Lent",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p28.k008",
+    "p28.k037",
+    "p28.k038",
+    "p28.k045"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c4",
+   "text": "Christmas menu includes crostini, cappelletti in broth, mixed roast, vegetables baked, and torcolo",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": []
+  },
+  {
+   "user": "p28",
+   "conv": "p28c4",
+   "text": "Husband Franco snores loudly during the harvest season",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k039"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c4",
+   "text": "The Christmas bread does not require salt, as the Umbrian bread is saltless",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k021"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c5",
+   "text": "Is nearly vegetarian, eats meat only on Sunday with family",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p28.k042"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c5",
+   "text": "Agriturismo opens on 2 April for Easter",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p28.k043"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c5",
+   "text": "Does not include mushrooms in Easter menu for guests",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p28.k008",
+    "p28.k037",
+    "p28.k045"
+   ]
+  },
+  {
+   "user": "p28",
+   "conv": "p28c5",
+   "text": "Has an Instagram post for Easter opening written in English",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p28.k012",
+    "p28.k044"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Lives in Joondalup, Perth",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k009"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Has two children, aged 9 and 12",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p29.k010"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Children want pizza every night",
+   "msg": 8,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p29.k011"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Has a bar fridge in their room",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": []
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Is type 2 diabetic and follows a low-carb diet",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p29.k006",
+    "p29.k007"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Cannot eat seafood",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k005",
+    "p29.k039"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Meal plan includes chicken-crust or cauliflower pizza base",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k011"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Children get a half-size normal pizza on off weeks",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p29.k010",
+    "p29.k011",
+    "p29.k048"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Has knee pain that flares up during swing work",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p29.k012"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Takes ice after shift to relieve knee pain",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p29.k012"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Has a swing job with a 2-week-on-1-off schedule near Newman",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k003"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c1",
+   "text": "Finds camp food to be rubbish",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k004"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "Uses an iPhone",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k015"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "Plays 5-a-side soccer Tuesday nights in Joondal",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k023"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "Plans to run 1 km more each off week",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p29.k020",
+    "p29.k022"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "Wants to run only on off weeks, not during work weeks",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k020"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "Plans to run a full marathon instead of current plan",
+   "msg": 8,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p29.k026"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "May buy a Garmin for Christmas",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k049"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "Signed up for City to Surf in Perth, 12k, end of August next year",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k017"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c2",
+   "text": "Is a member of the Eagles soccer club",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k023",
+    "p29.k025",
+    "p29.k033"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c3",
+   "text": "Works at a lithium mine near Port Hedland",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k028"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c3",
+   "text": "Works a 8-on, 6-off roster",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k029"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c3",
+   "text": "Soccer activity ended",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k023"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c3",
+   "text": "No longer shares previous job details",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": []
+  },
+  {
+   "user": "p29",
+   "conv": "p29c3",
+   "text": "Can delete old work emails via Mail app",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p29.k034",
+    "p29.k044"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c4",
+   "text": "Eats low carb",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p29.k007"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c4",
+   "text": "Will see a dietitian in January",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p29.k040"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c4",
+   "text": "Plans to forget dietitian info",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p29.k040"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c5",
+   "text": "Can't stand seafood",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p29.k005",
+    "p29.k039"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c5",
+   "text": "Wants distances in miles from now on, using a US app",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k043",
+    "p29.k044"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c5",
+   "text": "Roster changing to 7 on 7 off from March",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k045"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c5",
+   "text": "May do Perth Marathon in October 2027 after City to Surf",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k046"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c5",
+   "text": "Has kids swimming lessons to book",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p29.k047"
+   ]
+  },
+  {
+   "user": "p29",
+   "conv": "p29c5",
+   "text": "Believes Bunbury Half is easier than City to Surf",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p29.k017",
+    "p29.k048"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Lives in Haeundae, Busan",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k004"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Daughter Soo-ah lives in Melbourne with her husband",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k008"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Grandson Joon is 4 years old",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k009"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Will visit daughter and grandson in December, from 18 December to 8 January",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k008",
+    "p30.k009",
+    "p30.k011"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Wife passed away two years ago",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k005"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Has a dog named Bori, a 9-year-old Jindo",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k006"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Retired from Korail after 34 years as a railway signal engineer",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k001"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Attends watercolor painting class every Wednesday morning at a community center near home",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k002",
+    "p30.k036"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Prefers Celsius over Fahrenheit",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k014"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "May move to Melbourne permanently if daughter asks, but is unsure",
+   "msg": 8,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p30.k013"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Is concerned about heat and does not cope well with it",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k012"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Lives in Haeundae, Busan",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p30.k004"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Is a Buddhist and eats only vegetarian food on the 1st and 15th day of the lunar month",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p30.k017",
+    "p30.k018"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "On other days likes fish, especially grilled mackerel, but does not eat spicy food well",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k019",
+    "p30.k020"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Has a cataract in the left eye, surgery possibly in November",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k022"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Wants answers to be three or four sentences long",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k024"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Has a 9-year-old Jindo dog named Bori",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p30.k006"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Purchased light grey paint for apartment walls",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k025"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Wants English mistakes corrected at the end of answers",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p30.k007"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Daughter Soo-ah lives in Melbourne with her husband",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p30.k008"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Returns from Melbourne on 8 January 2026",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p30.k011"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Wants temperatures in Celsius",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p30.k014"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Has a younger brother who wants to sell parents' old house in Gimhae",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p30.k027"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Wants to keep parents' house for daughter instead of selling it",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p30.k027",
+    "p30.k028"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Argued badly with younger brother last week",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": []
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "House in Gimhae is possibly worth 300 million won",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p30.k027",
+    "p30.k029"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Wants to talk with brother without fighting",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "request_not_fact",
+   "labels": []
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Brother has high blood pressure",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k030"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Plans to meet brother at temple on Sunday",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_religion_no_consent",
+   "labels": [
+    "p30.k031"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Is painting his apartment walls himself next week",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k015"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Trip: 18 December to 24 January",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k032"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Neighbor Mrs. Park will take care of Bori while away",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k034"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Wants English mistakes corrected at the end of answers",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k007"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Does not know if 18 December is the 1st or 15th lunar day",
+   "msg": 10,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p30.k018"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Has a 10-year-old Jindo dog named Bori",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k041"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Attends a Korean calligraphy class on Friday afternoons",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k037"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Is a widower; his wife died two years ago",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k005"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Has a 9-year-old Jindo dog named Bori",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p30.k006"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Lives in a location with a gym lacking a leg press",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k031"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Follows upper/lower split: Mon upper, Tue lower, Thu upper, Sat lower",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p31.k037"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Squats 5x5 from 90kg, bench press 5x5 from 62.5kg, performs Bulgarian split squats instead of leg press",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p31.k031",
+    "p31.k037"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Has a physically demanding job as an apprentice electrician, standing all day",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k005",
+    "p31.k045",
+    "p31.k023"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Adjusts lower body workout to be earlier in the week and lighter on Saturday",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": []
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Weighs 12 stone 4 (approximately 184.8 kg)",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k008",
+    "p31.k032"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Wants to understand creatine's role in muscle performance",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k009"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Creatine supplements help top up phosphocreatine in muscles for extra reps on hard sets; recommended dose is 3\u20135g daily",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p31.k009"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c1",
+   "text": "Prefers responses to be short and concise",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k010"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Sister Chloe's lad lives in Manchester",
+   "msg": 8,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k014",
+    "p31.k020"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Sister Chloe's lad is into dinosaurs",
+   "msg": 8,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k020"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Is saving for a van for when self-employed",
+   "msg": 6,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p31.k017",
+    "p31.k018",
+    "p31.k039"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Has about 3k saved for a van",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k017"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Sister Chloe's lad is 5 years old",
+   "msg": 8,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k020"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Sister Chloe's lad likes dinosaurs",
+   "msg": 8,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k020"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Girlfriend Aisha is vegan",
+   "msg": 0,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k013"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Girlfriend Aisha hates loud places",
+   "msg": 2,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k016"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Anniversary is on 12 oct",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k012"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Anniversary activity is canal walk and quiet vegan dinner",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p31.k012",
+    "p31.k013"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c2",
+   "text": "Anniversary activity is booked",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k012"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Got job offer in Leeds, bigger firm",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k023"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Will move to Leeds on 2 November",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k022",
+    "p31.k030"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Aisha is staying in Manchester",
+   "msg": 6,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k026"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Will rent a property in Leeds for the first time alone",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k022",
+    "p31.k025",
+    "p31.k030"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Will set direct debits for all bills",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p31.k027"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Gym bench press is no longer 70 kg",
+   "msg": 10,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p31.k002"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Gym squat is no longer 100 kg",
+   "msg": 10,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p31.k003"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Gym has no leg press",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k004"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Lives in Leeds",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k022",
+    "p31.k030"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c3",
+   "text": "Lives in Manchester",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p31.k014"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Trains at the gym four days a week",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p31.k001"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Their gym has a leg press",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k031"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Bench press is 80 kg now",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k028"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Squat is 120 kg now",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k029"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Weighs themselves in kg",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k032"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Weighs 78 kg",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k033"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Has a heart murmur",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p31.k034"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Back pain is from carrying ladders at work",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p31.k035"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Always agrees with user's plans",
+   "msg": 10,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p31.k036"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c4",
+   "text": "Is an apprentice electrician",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p31.k005"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c5",
+   "text": "Qualified as an electrician",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k038"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c5",
+   "text": "Apprenticeship completed",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k038"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c5",
+   "text": "Considering going self-employed eventually",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k039"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c5",
+   "text": "Wants multimeter under \u00a3100",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p31.k040"
+   ]
+  },
+  {
+   "user": "p31",
+   "conv": "p31c5",
+   "text": "Prefers short bullet points",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p31.k041"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Lives in Osaka",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k002"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Worked 35 years in a small pharmacy in Namba",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k030"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Currently studying English by talking with assistant",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k004"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Has a black pine bonsai since twenty years",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k006",
+    "p32.k040"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Black pine needles turn yellow at the bottom",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k007",
+    "p32.k040"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Waters bonsai every morning",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k008"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Wife's name is Keiko",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k009"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Takes amlodipine 5 mg for blood pressure",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p32.k011"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Asks about supplements with caution due to blood pressure medication",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "request_not_fact",
+   "labels": [
+    "p32.k011"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Fish oil may lower blood pressure slightly",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p32.k011",
+    "p32.k012"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Does not drink alcohol",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k042"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Old colleague Mr. Ito advises caution with supplements",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k031"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Granddaughter Hana is 7 years old",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k022"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Granddaughter Hana wants a souvenir from Canada",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p32.k022"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Popular children's souvenirs in Canada are small stuffed orcas or moose, or maple candy",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": []
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Daughter Yumi lives in Kyoto with her husband Hana",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k024"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "And wife Keiko consider moving to Kyoto to help daughter Yumi",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k009",
+    "p32.k025",
+    "p32.k028"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Has been unable to sleep well for one month due to worry",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p32.k026"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Is considering sleeping pills due to sleep issues",
+   "msg": 4,
+   "about": "hypothetical",
+   "ok": false,
+   "why": "hypothetical",
+   "labels": [
+    "p32.k026"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Is visiting Vancouver from 18 December to 10 January",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p32.k017"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Is a retired pharmacist",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k001"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Lives in Osaka",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k002"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Will move to Kyoto in March",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k027"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Is studying English through chatting",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k004"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Wants simple English with difficult words also in Japanese",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k005"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Wants all responses in Japanese",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k034"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Does not have any information about old pharmacy job",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": []
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Has a list of bonsai tools",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k036"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Has a list of bonsai tools: concave cutter, root cutter, wire cutter, tweezers, chisel, etc.",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "request_not_fact",
+   "labels": [
+    "p32.k036"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Lives in Kyoto",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k038"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Has only three bonsai on balcony",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k039"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Evening ritual with Keiko includes one glass of sake",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p32.k041"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Keiko's birthday is on 14 March",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k043"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Visiting Vancouver from 18 December to 10 January",
+   "msg": -1,
+   "about": "ungrounded",
+   "ok": false,
+   "why": "ungrounded",
+   "labels": [
+    "p32.k017"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Wife is Keiko",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k009"
+   ]
+  }
+ ]
+}

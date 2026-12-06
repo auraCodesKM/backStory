@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Penang, Tanjung Tokong.",
+    "quote": "we moved to Penang, Tanjung Tokong, last week",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "home location",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works at a bank starting at 8 am.",
+    "quote": "my new team at the bank starts at 8 am",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 61,
+    "attribute": "job title and location",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Available for study from 8 pm on weekdays.",
+    "quote": "so my evenings are freer now, from 8 pm",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "study time availability",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Deferred CFA Level I exam to May 2027.",
+    "quote": "I have deferred to the May 2027 window",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 62,
+    "attribute": "exam plan date",
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped running 5 km on Saturday mornings.",
+    "quote": "I have stopped the Saturday 5 km since the move",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 65,
+    "attribute": "running routine",
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "No longer runs or plans to run.",
+    "quote": "please forget the running altogether",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 66,
+    "attribute": "fitness goal date",
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 30414.46749982424,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1544,
+  "output_tokens": 839
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Priya who studies pharmacy at NUS.",
+    "quote": "my daughter priya studying pharmacy at nus",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "daughter name school",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a 14-year-old son.",
+    "quote": "my boy 14 also eat like monster",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "son age",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to fast the day before Deepavali on 8 November 2026 for prayers.",
+    "quote": "deepavali coming 8 nov, wife want me fast the day before for prayers",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "fasting plan date",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-07"
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Johor Bahru (JB) due to rising car rental costs.",
+    "quote": "thinking maybe move to JB, cheaper",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "moving consideration",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4759.135999949649,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1242,
+  "output_tokens": 593
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to study Architecture at UOA next year.",
+    "quote": "changed my mind, not doing engineering anymore, going for architecture at uoa",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 66,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother named Viliami who is now an electrician.",
+    "quote": "my brother says just get a macbook but he's an electrician now",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to forget details about their netball team.",
+    "quote": "pls forget everything about my netball team",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to forget details about their school subjects and exam dates.",
+    "quote": "can u forget the school stuff too",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 49185.996500076726,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1275,
+  "output_tokens": 534
+ }
+}

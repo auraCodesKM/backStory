@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a boyfriend named Paolo.",
+    "quote": "nag break kami ni paolo kagabi",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 111,
+    "attribute": "boyfriend status",
+    "topic": "relationship",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a debt of 4k AED on a credit card.",
+    "quote": "may utang pa ko sa credit card, mga 4k aed",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "debt amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3410.8410999178886,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1436,
+  "output_tokens": 292
+ }
+}

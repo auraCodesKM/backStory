@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as an HCA on days (7:30 to 8) in a stroke unit.",
+    "quote": "being an HCA on days is so different, 7.30 to 8 but no more nights",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has pre-diabetes.",
+    "quote": "you know im pre-diabetic so the snacks on the ward are a danger zone",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Finished NVQ and is applying for a nursing degree apprenticeship.",
+    "quote": "you can forget all the NVQ stuff now, i finished it and got signed off",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 10,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to apply for a nursing apprenticeship in spring 2026 for September 2027 intake.",
+    "quote": "the trust runs one and they said apply in spring for the september 2027 intake",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Flies to Nairobi on December 18, 2026.",
+    "quote": "we fly to nairobi on 18th dec for christmas",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-18"
+   },
+   {
+    "subject": "user",
+    "fact": "Returns from Nairobi on January 4, 2027.",
+    "quote": "back 4th jan",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-01-04"
+   },
+   {
+    "subject": "user",
+    "fact": "Mum is in Nakuru and is 74 years old.",
+    "quote": "my mum is in nakuru, shes 74",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sends \u00a3150 monthly to mum for medicine.",
+    "quote": "i send her \u00a3150 every month for her medicine",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20500.46809995547,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1201,
+  "output_tokens": 1121
+ }
+}

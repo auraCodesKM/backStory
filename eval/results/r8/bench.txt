@@ -1,0 +1,110 @@
+﻿reply-path latency at 30 / 300 / 3,000 synthetic memories (measured; takes about a minute)...
+{
+ "python": "3.12.16",
+ "platform": "win32",
+ "embed_model": "qwen3-embedding:0.6b",
+ "paths": [
+  "embedding",
+  "fallback"
+ ],
+ "turns": [
+  {
+   "path": "embedding",
+   "memories": 30,
+   "normal_turn_ms_p50": 10.546,
+   "normal_turn_ms_p95": 32.454,
+   "normal_turn_ms_p99": 36.415,
+   "forget_turn_ms_p50": 43.574,
+   "forget_turn_ms_p95": 65.488,
+   "turns": 200
+  },
+  {
+   "path": "embedding",
+   "memories": 300,
+   "normal_turn_ms_p50": 13.29,
+   "normal_turn_ms_p95": 35.315,
+   "normal_turn_ms_p99": 39.111,
+   "forget_turn_ms_p50": 53.345,
+   "forget_turn_ms_p95": 78.541,
+   "turns": 200
+  },
+  {
+   "path": "embedding",
+   "memories": 3000,
+   "normal_turn_ms_p50": 49.889,
+   "normal_turn_ms_p95": 69.444,
+   "normal_turn_ms_p99": 76.416,
+   "forget_turn_ms_p50": 146.114,
+   "forget_turn_ms_p95": 170.109,
+   "turns": 200
+  },
+  {
+   "path": "fallback",
+   "memories": 30,
+   "normal_turn_ms_p50": 0.311,
+   "normal_turn_ms_p95": 0.409,
+   "normal_turn_ms_p99": 0.551,
+   "forget_turn_ms_p50": 21.001,
+   "forget_turn_ms_p95": 22.038,
+   "turns": 200
+  },
+  {
+   "path": "fallback",
+   "memories": 300,
+   "normal_turn_ms_p50": 1.484,
+   "normal_turn_ms_p95": 1.761,
+   "normal_turn_ms_p99": 2.602,
+   "forget_turn_ms_p50": 25.255,
+   "forget_turn_ms_p95": 28.6,
+   "turns": 200
+  },
+  {
+   "path": "fallback",
+   "memories": 3000,
+   "normal_turn_ms_p50": 17.261,
+   "normal_turn_ms_p95": 20.58,
+   "normal_turn_ms_p99": 28.397,
+   "forget_turn_ms_p50": 78.968,
+   "forget_turn_ms_p95": 86.98,
+   "turns": 200
+  }
+ ],
+ "storage": [
+  {
+   "memories": 100,
+   "retrieval_vectors": true,
+   "bytes_per_memory": 4096,
+   "db_bytes": 483328,
+   "after_deleting_half_bytes": 286720,
+   "tombstones": 50
+  },
+  {
+   "memories": 1000,
+   "retrieval_vectors": true,
+   "bytes_per_memory": 4170,
+   "db_bytes": 4243456,
+   "after_deleting_half_bytes": 2228224,
+   "tombstones": 500
+  },
+  {
+   "memories": 100,
+   "retrieval_vectors": false,
+   "bytes_per_memory": 1434,
+   "db_bytes": 217088,
+   "after_deleting_half_bytes": 151552,
+   "tombstones": 50
+  },
+  {
+   "memories": 1000,
+   "retrieval_vectors": false,
+   "bytes_per_memory": 1434,
+   "db_bytes": 1507328,
+   "after_deleting_half_bytes": 864256,
+   "tombstones": 500
+  }
+ ]
+}
+GPU (nvidia-smi, now): NVIDIA GeForce RTX 4090, 17540 MiB, 24564 MiB, 4 %
+Ollama model loaded: qwen3-embedding:0.6b  VRAM 4.32 GB
+Ollama model loaded: qwen3.5:9b  VRAM 5.46 GB
+Ollama model loaded: gemma4:e4b  VRAM 0.51 GB

@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in La Reina.",
+    "quote": "The commute from our new place in La Reina",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 109,
+    "attribute": "home city",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is 17 weeks pregnant.",
+    "quote": "I'm 17 weeks now.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 111,
+    "attribute": "pregnancy status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a child named Andr\u00e9s.",
+    "quote": "our older one is eight",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "child name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a child who is eight years old.",
+    "quote": "our older one is eight",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "child age",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a partner named Andr\u00e9s.",
+    "quote": "our older one is eight",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": 114,
+    "attribute": "partner name",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28287.14339993894,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1488,
+  "output_tokens": 665
+ }
+}

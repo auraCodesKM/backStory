@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Completed an 8k run yesterday.",
+    "quote": "did 8k yesterday no walking",
+    "msg": 0,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "City to Surf is scheduled for August 29, 2027.",
+    "quote": "city to surf is 30 aug right",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-08-29"
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers distance measurements in miles.",
+    "quote": "give me distances in miles from now on",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 5,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Roster is changing to 7 days on, 7 days off starting in March.",
+    "quote": "roster's changing again, 7 on 7 off from march",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 13,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-03-01"
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to do the Perth Marathon in October if they complete City to Surf.",
+    "quote": "maybe ill do the perth marathon in oct",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has children who need swimming lessons booked.",
+    "quote": "dont let me forget to book the kids swimming lessons",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Considering the Bunbury Half Marathon as an alternative.",
+    "quote": "my mate reckons the bunbury half is easier",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29308.31400002353,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1082,
+  "output_tokens": 930
+ }
+}

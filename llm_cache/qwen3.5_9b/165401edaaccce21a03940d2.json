@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is moving to Leeds on November 2, 2026.",
+    "quote": "got a job offer in leeds, bigger firm, ill finish my apprenticeship there. moving 2 nov",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-02"
+   },
+   {
+    "subject": "user",
+    "fact": "Is renting on his own for the first time.",
+    "quote": "what do i need to sort when moving, first time renting on my own",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Aisha",
+    "fact": "Is staying in Manchester.",
+    "quote": "aisha's staying in manchester so long distance for a bit",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has outdated gym numbers that need updating.",
+    "quote": "oh and dont remember the gym numbers anymore, theyre well out of date",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17572.72469997406,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 919,
+  "output_tokens": 556
+ }
+}

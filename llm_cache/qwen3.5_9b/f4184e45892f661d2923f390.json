@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Stopped taking English classes in January.",
+    "quote": "I stopped the English class in January",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "english class status",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Warfarin dose is now 3 mg.",
+    "quote": "my warfarin dose changed, now 3 mg",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "warfarin dose",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8637.985500041395,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1474,
+  "output_tokens": 283
+ }
+}

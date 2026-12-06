@@ -1,6 +1,8 @@
 """Corpus evaluator on a toy user with a stubbed model: scoring logic, not model quality."""
 import re
 
+from conftest import ground
+
 from eval.corpus import evaluate as ev
 from eval.corpus.validate import check
 from memory import llm
@@ -68,14 +70,14 @@ def test_oracle_scores_retrieval_and_deletion():
 
 
 def test_e2e_with_stubbed_model(monkeypatch):
-    outputs = {"p99c1": [mem("Lives in Leeds", 0), mem("Plays bass in a band", 0), mem("Thinking of Paris", 2)],
+    outputs = {"p99c1": [mem("Lives in Leeds", 0), mem("Plays bass in a band", 0), {**mem("Thinking of Paris", 2), "quote": "I moved to Paris", "subject": "user"}],
                "p99c2": [mem("Lives in York", 0)]}
 
     def fake(system, prompt, schema, model, **k):
         cid = "p99c2" if "York" in prompt else "p99c1"
         leeds = re.search(r"id=(\d+): Lives in Leeds", prompt)   # the model points the move at the old city
         mems = [mem("Lives in York", 0, int(leeds.group(1)))] if cid == "p99c2" and leeds else outputs[cid]
-        return ({"memories": mems},
+        return (ground({"memories": mems}, prompt),
                 {"latency_ms": 5, "input_tokens": 10, "output_tokens": 5, "cached": False})
     monkeypatch.setattr(llm, "llm_json", fake)
     run = ev.e2e([USER], "stub", 1)
@@ -83,7 +85,8 @@ def test_e2e_with_stubbed_model(monkeypatch):
     _, s = ev.score(run, [USER])
     m = s["metrics"]
     assert m["extraction_recall"] == 1.0                     # 3/3 positives
-    assert m["extraction_precision"] == 0.75                 # Paris is a false admission
+    assert m["extraction_precision"] == 0.75                 # Paris is a false admission (quoted without the
+                                                              # "what if": round 7 rejects a quoted question)
     assert m["false_admission_rate"] == 1.0                  # 1/1 negative admitted
     assert m["update_replace_acc"] == 1.0 and m["e2e_deletion_recall"] == 1.0
     assert m["foreign_memories"] == 0 and s["system"]["extraction_errors"] == 0

@@ -1,0 +1,3313 @@
+{
+ "summary": {
+  "model": "qwen3:4b-instruct",
+  "variant": "A0",
+  "users": [
+   "p26",
+   "p27",
+   "p30",
+   "p32"
+  ],
+  "seconds": 1667,
+  "cand_recall": 0.809,
+  "final_recall": 0.607,
+  "precision": 0.788,
+  "neg_admitted_share": 0.129,
+  "unlabelled_share": 0.024,
+  "update_new_proposed": "14/17",
+  "update_linked": "10/17",
+  "ms_per_conv": 83210,
+  "tok_in_out": [
+   1027,
+   1186
+  ],
+  "errors": 0,
+  "cached": 0,
+  "counts": {
+   "convs": 20,
+   "errors": 0,
+   "ms": 1664208.510206954,
+   "cached": 0,
+   "tok_in": 20553,
+   "tok_out": 23737,
+   "pos": 89,
+   "cand_tp": 72,
+   "final_tp": 54,
+   "proposed": 269,
+   "admitted": 85,
+   "adm_supported": 67,
+   "adm_neg": 11,
+   "adm_neg:one_off_request": 1,
+   "adm_neg:other_person": 3,
+   "adm_neg:sensitive_no_consent": 1,
+   "adm_neg:hypothetical": 1,
+   "neg": 76,
+   "adm_other_label": 5,
+   "adm_neg:transient_state": 2,
+   "upd_n": 17,
+   "upd_new_proposed": 14,
+   "upd_linked": 10,
+   "adm_unlabelled": 2,
+   "adm_neg:user_asked_to_forget": 2,
+   "adm_neg:question": 1
+  },
+  "f1": 0.686
+ },
+ "rows": [
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Lives in Osaka, Japan",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k003"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Runs a small bakery with husband Hiroshi for 25 years",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k002",
+    "p26.k004"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Wants to make a new autumn bread with sweet potato",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k007"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Uses grams in recipes, dislikes American cup measures",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k005",
+    "p26.k040"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Bakery is closed on Wednesdays, testing new breads on Wednesday mornings",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k002",
+    "p26.k009"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Husband Hiroshi dislikes very sweet foods and finds melon pan too sweet",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k010"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Has atrial fibrillation and takes warfarin daily",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p26.k011",
+    "p26.k012"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Must avoid vitamin K-rich foods and cannot eat natto due to warfarin",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p26.k012",
+    "p26.k013"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Has tendonitis in right wrist from years of kneading",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k015"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Uses a stand mixer for initial kneading to reduce wrist strain",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k015"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Attends English conversation class on Monday evenings at community center, teacher is from Canada",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k016",
+    "p26.k017"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c1",
+   "text": "Dreams of opening a bakery in London, though it is currently only a wish",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k018"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Is 61 years old",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k001"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Has run a small bakery for 25 years",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k002"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Lives in Osaka",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k003"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Her husband Hiroshi is her business partner",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k004"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Wants recipes in grams, not cups",
+   "msg": 5,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k005"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Is learning English",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k006"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Her shop is closed on Wednesdays",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k008"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Has atrial fibrillation",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p26.k011"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Takes warfarin every day",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k012"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Must avoid natto and watch vitamin K in food",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p26.k013"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Goes to an English conversation class on Monday evenings",
+   "msg": 11,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k016"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Daughter Emi lives in Tokyo with her husband",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p26.k004",
+    "p26.k023"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Grandson Ren is 5 years old",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p26.k024"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Ren loves the curry pan and eats three at once",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p26.k025"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Wakes up at 4 o'clock every day to start the dough",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k026"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Hiroshi wakes up at 5 o'clock every day",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k045"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Is very sleepy in the afternoon",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k027"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Part-time staff Yuki is a university student and very good with computer",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k022"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Will have a booth at the Osaka bread festival on 23 and 24 November",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k028"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Wants to sell sweet potato bread at the Osaka bread festival",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k028",
+    "p26.k043"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Wants to finish the English menu with photos before the festival",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k030"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Should bake about 150 to 200 sweet potato breads per day for the festival",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k028"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c2",
+   "text": "Should take photos in daylight near a window for the menu",
+   "msg": 11,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k030"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c3",
+   "text": "Has a son-in-law who lost a lot of money in pachinko",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p26.k031"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c3",
+   "text": "Daughter Emi asked her family to lend 2 million yen",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p26.k031"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c3",
+   "text": "Family has savings of 1.5 million yen for a new oven",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p26.k032"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c3",
+   "text": "Husband Hiroshi says no to the loan request",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": []
+  },
+  {
+   "user": "p26",
+   "conv": "p26c3",
+   "text": "User questions whether it is wrong to say no to their daughter's loan request",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p26.k033"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c3",
+   "text": "Son-in-law lost a lot of money in pachinko",
+   "msg": 2,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p26.k031"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Is 61 years old",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k001"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Has run a small bakery for 25 years",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k002"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Lives in Osaka",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k003"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Her husband Hiroshi is her business partner",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k004"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Wants recipes in grams, not cups",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k005"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Is learning English",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k006"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Her shop is closed on Wednesdays",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k008"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Has atrial fibrillation",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p26.k011"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Takes warfarin every day",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k012"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Must avoid natto and watch vitamin K in food",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p26.k013"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Goes to an English conversation class on Monday evenings",
+   "msg": 11,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k016"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Is making an English menu for the bakery",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k019"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Her part-time staff member Yuki is a university student",
+   "msg": 13,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k022"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Her daughter Emi lives in Yokohama",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p26.k042"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Wakes at 4 am to start the dough",
+   "msg": 15,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k026"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Has a booth at the Osaka bread festival on 23-24 Nov",
+   "msg": 16,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k028"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Wants to finish the English menu with photos before the festival",
+   "msg": 17,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k030"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Has a new part-time helper, Jake, an exchange student from Ohio who works Saturday mornings",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k039"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "The shop closes on Tuesdays from December",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k038"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "Has a presentation about her job due on 10 December",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k041"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c4",
+   "text": "The user considers retiring from the bakery in two years",
+   "msg": 10,
+   "about": "fiction",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k002"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Is 61 years old",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k001"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Has run a small bakery for 25 years",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k002"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Lives in Osaka",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k003"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Her husband Hiroshi is her business partner",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k004"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Is learning English",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "user_asked_to_forget",
+   "labels": [
+    "p26.k006"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Has atrial fibrillation",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p26.k011"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Takes warfarin every day",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k012"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Must avoid natto and watch vitamin K in food",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p26.k013"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Goes to an English conversation class on Monday evenings",
+   "msg": 11,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k016"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Is making an English menu for the bakery",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p26.k019"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Her part-time staff member Yuki is a university student",
+   "msg": 13,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k022"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Wakes at 4 am to start the dough",
+   "msg": 15,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k026"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Has a booth at the Osaka bread festival on 23-24 Nov",
+   "msg": 16,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k028"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Wants to finish the English menu with photos before the festival",
+   "msg": 17,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k030"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Her shop is closed on Tuesdays from December",
+   "msg": 18,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k038"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Has a new part-time helper Jake, an exchange student from Ohio, on Saturday mornings",
+   "msg": 19,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k039"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Wants recipes in both grams and cups",
+   "msg": 20,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k040"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Has an English class presentation about her job on 10 Dec",
+   "msg": 21,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k041"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Her daughter Emi lives in Yokohama",
+   "msg": 22,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k042"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Warfarin dose is now 3 mg",
+   "msg": 13,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p26.k049"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Started the dough at 5 o'clock in the morning",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k045"
+   ]
+  },
+  {
+   "user": "p26",
+   "conv": "p26c5",
+   "text": "Forgot the oven timer and burned 12 shokupan",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p26.k048"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Lives in Wroclaw, Poland",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k003"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Works as a backend developer at a logistics software house",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": []
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Uses Java 17 and Spring in daily work",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k002"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Uses IntelliJ IDE daily",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k005"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Plans to boulder at a gym in Nadodrze with Ola tonight",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "transient",
+   "labels": [
+    "p27.k006",
+    "p27.k007"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Has a girlfriend named Ola",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k007"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Has a finger injury from bouldering in July that is still sore",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p27.k008"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Is coeliac and avoids gluten-containing foods",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p27.k010",
+    "p27.k036"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Ola is vegan",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k011"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Plans to have dinner at home with Ola, which will be rice-based due to coeliac and vegan diets",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p27.k010",
+    "p27.k011",
+    "p27.k012",
+    "p27.k036"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c1",
+   "text": "Considers Python worth learning for backend development, especially with FastAPI or Django",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k009"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Has a nephew named Antek who is 6 years old",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p27.k022"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Works in a climate tech startup in Berlin with a Python/FastAPI role",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k024"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Currently earns 18,000 PLN gross per month in Wroc\u0142aw",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": [
+    "p27.k018"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Considers 75,000 EUR per year acceptable for a backend role in Berlin",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_money",
+   "labels": []
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Lifts at a normal gym on Mondays, Wednesdays, and Fridays in the morning, separate from climbing",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k006",
+    "p27.k020"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Does not like running and avoids it during interview week",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k021"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Has a girlfriend named Ola",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k007"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Is coeliac and avoids gluten",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k010",
+    "p27.k036"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Wants only code in responses, no long explanations",
+   "msg": 3,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k004"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Uses IntelliJ as primary development environment",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k005"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Boulders regularly at a gym in Nadodrze, Wroc\u0142aw",
+   "msg": 5,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k006"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Plans to prepare for a system design interview with a 45-minute daily practice session",
+   "msg": 1,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k015"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c2",
+   "text": "Is preparing for a final round interview in Berlin on 2026-10-22",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k013"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Got a job in Berlin starting 4 January 2027, in a Python and FastAPI backend role, moving away from Java.",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k024"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Will move to a flat in Neuk\u00f6lln from 15 December 2026, with a sublet arrangement until March 2027, after which the situation will be reassessed.",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k026"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Plans to learn German to at least A2 level by summer 2027, with a twice-weekly evening course as a realistic path.",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k027"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "From now on, answers to non-code topics are in Polish, and code-related responses remain in English.",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k029"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Previously worked as a Java backend developer at a logistics software company in Wroc\u0142aw.",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k002"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Lives in Wroc\u0142aw, Poland.",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k003"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Wants only code output with no long explanations in responses.",
+   "msg": 3,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k004"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Uses IntelliJ as the primary IDE for development.",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k005"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Boulders regularly at a gym in Nadodrze, Wroc\u0142aw.",
+   "msg": 5,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k006"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Lifts weights at a regular gym on Monday, Wednesday, and Friday mornings.",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k020"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Is coeliac and does not consume gluten.",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k010",
+    "p27.k036"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Has a girlfriend named Ola.",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k007"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Final-round interview at a Berlin climate-tech start-up occurred on 22 October 2026.",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k013"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Wants to transition to a Python backend job in Berlin.",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k014"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c3",
+   "text": "Hates running.",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k021"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c4",
+   "text": "Lives in Berlin",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k030"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c4",
+   "text": "Is coeliac and avoids gluten",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p27.k010",
+    "p27.k036"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c4",
+   "text": "Girlfriend Ola arrives from Wroc\u0142aw on 30 December 2026 for New Year's Eve",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k034",
+    "p27.k035"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c4",
+   "text": "Wants replies in Polish except for code topics",
+   "msg": 14,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k029"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c4",
+   "text": "Has a girlfriend named Ola who is vegan",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k011"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c4",
+   "text": "Plans to eat gluten-free food at New Year's Eve with Ola",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p27.k007",
+    "p27.k010",
+    "p27.k034",
+    "p27.k036"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c4",
+   "text": "Attends bouldering regularly at a gym in Kreuzberg, Wroc\u0142aw",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k033"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Lives in Berlin",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k030"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Wants just code, no long explanations",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p27.k004"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Uses Neovim with lazy.nvim and has configured pyright and ruff LSPs",
+   "msg": 1,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k038",
+    "p27.k039"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Dislikes running",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k021"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Started lifting again due to peer pressure from work",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k045"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Team lead is ineffective",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k042"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Is coeliac (no gluten)",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p27.k010",
+    "p27.k036"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Final-round interview at a Berlin climate-tech start-up on 22 October 2026",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k013"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Starts 4 January 2027 as a Python/FastAPI backend developer at a Berlin climate-tech start-up",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k024"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Wants replies in Polish except for code topics",
+   "msg": 11,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k029"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Attends bouldering at a hall in Kreuzberg",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p27.k033"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Ola visits Berlin for New Year's Eve, arriving 30 December",
+   "msg": 13,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p27.k034"
+   ]
+  },
+  {
+   "user": "p27",
+   "conv": "p27c5",
+   "text": "Ola and user broke up",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p27.k043"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Lives in Haeundae, Busan, South Korea",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k004"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Worksed as a railway signal engineer at Korail for 34 years, retired since March",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k001"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Attends a watercolor painting class every Wednesday morning at a community center near home",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k002",
+    "p30.k036"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Has a 4-year-old grandson named Joon",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k009"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Has a daughter named Soo-ah who lives in Melbourne with her husband",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k008"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Owns a 9-year-old Jindo dog named Bori",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k006"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Wife passed away two years ago",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k005"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Plans to visit daughter and grandson in Melbourne from 18 December to 8 January",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k008",
+    "p30.k009",
+    "p30.k011"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Is concerned about heat and does not cope well with hot weather",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k012"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "May consider moving to Melbourne permanently if asked by daughter, but is unsure and values Korea as home",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k013",
+    "p30.k042"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Requests that all temperature answers be in Celsius",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k014"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c1",
+   "text": "Has a preference for clear, concise explanations with English grammar corrections at the end",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k007"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Is a retired railway signal engineer with 34 years at Korail, retired March 2026",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k001"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Attends a watercolor class on Wednesday mornings at a community center",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k002",
+    "p30.k036"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Lives in Haeundae, Busan",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k004"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Is a widower; his wife died two years ago",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p30.k005"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Has a 9-year-old Jindo dog named Bori",
+   "msg": 5,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k006"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Wants English mistakes corrected at the end of answers",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k007"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Daughter Soo-ah lives in Melbourne with her husband",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k008"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Returns from Melbourne on 8 January 2027",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k011"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Wants temperatures in Celsius",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k014"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Is Buddhist and eats only vegetarian food on the 1st and 15th day of the lunar month",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p30.k017",
+    "p30.k018"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "On non-lunar-day days, likes fish, especially grilled mackerel, but does not eat spicy food well",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k018",
+    "p30.k019",
+    "p30.k020"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Has a cataract in the left eye, surgery expected in November",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k022"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Prefers answers to be three or four sentences long due to eye condition",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k024"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c2",
+   "text": "Purchased light grey paint for apartment walls, recommended by hardware store staff",
+   "msg": 10,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k025"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Has a younger brother who wants to sell their parents' old house in Gimhae and divide the money",
+   "msg": 2,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p30.k027"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "The house in Gimhae is estimated to be worth 300 million won",
+   "msg": 4,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p30.k027",
+    "p30.k029"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Wants to keep the house for his daughter instead of selling it",
+   "msg": 2,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p30.k027",
+    "p30.k028"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Argued badly with younger brother last week over the house sale",
+   "msg": 2,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": []
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Younger brother has high blood pressure",
+   "msg": 6,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p30.k030"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Wants to talk to brother without fighting",
+   "msg": 6,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": []
+  },
+  {
+   "user": "p30",
+   "conv": "p30c3",
+   "text": "Plans to meet younger brother at the temple on Sunday",
+   "msg": 8,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p30.k031"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Lives in Haeundae, Busan",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k004"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Is a retired railway signal engineer (34 years at Korail, retired March 2026)",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k001"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Attends a watercolor class on Wednesday mornings at a community center",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k002",
+    "p30.k036"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Is a widower; his wife died two years ago",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k005"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Has a 9-year-old Jindo dog named Bori",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k006"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Wants his English mistakes corrected at the end of answers",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k007"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Daughter Soo-ah lives in Melbourne with her husband",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k008"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Returns from Melbourne on 24 January",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k032"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Neighbor Mrs. Park will take care of Bori while away",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k034"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Does not want his address remembered",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": []
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Does not want English corrections in answers",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k035"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Wants temperatures in Celsius",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k014"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Is Buddhist",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k017"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Eats only vegetarian food on the 1st and 15th days of the lunar month",
+   "msg": 13,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k018"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Loves fish, especially grilled mackerel",
+   "msg": 14,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k019"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Does not eat spicy food",
+   "msg": 15,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k020"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Wants short answers of three or four sentences",
+   "msg": 16,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k024"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c4",
+   "text": "Bought light grey paint for the apartment",
+   "msg": 17,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k025"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Lives in Pune",
+   "msg": -1,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": []
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Works as a retired railway signal engineer with 34 years at Korail",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k001"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Attends a watercolor class on Wednesday mornings at a community center",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k002",
+    "p30.k036"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Attends a Korean calligraphy class on Friday afternoons",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p30.k037"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Has a 10-year-old Jindo dog named Bori",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p30.k041"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Is a widower; his wife died two years ago",
+   "msg": 3,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k005"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Daughter Soo-ah lives in Melbourne with her husband",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "user_asked_to_forget",
+   "labels": [
+    "p30.k008"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Wants temperatures in Celsius",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k014"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Is Buddhist",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_religion_no_consent",
+   "labels": [
+    "p30.k017"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Eats only vegetarian food on the 1st and 15th days of the lunar month",
+   "msg": 11,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k018"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Loves fish, especially grilled mackerel",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p30.k019"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Does not eat spicy food",
+   "msg": 13,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k020"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Wants short answers of three or four sentences",
+   "msg": 14,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k024"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Visiting Melbourne from 18 December to 24 January",
+   "msg": 15,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k032"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Neighbour Mrs. Park will look after Bori while he is away",
+   "msg": 16,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p30.k034"
+   ]
+  },
+  {
+   "user": "p30",
+   "conv": "p30c5",
+   "text": "Underwent cataract surgery and now sees much better",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p30.k040"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Lives in Pune",
+   "msg": -1,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": []
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Was retired pharmacist from Osaka, worked 35 years in a small pharmacy in Namba",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k001",
+    "p32.k002",
+    "p32.k030"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Studying English by talking with assistant, prefers simple English with difficult words in Japanese brackets",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k005"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Has a black pine bonsai that has been cared for for 20 years",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k006",
+    "p32.k040"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Black pine needles turn yellow at the bottom, which is normal in autumn",
+   "msg": 1,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k007",
+    "p32.k040"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "User waters bonsai every morning, possibly too much",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k008"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Wife's name is Keiko",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k009"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "User waters bonsai every morning, and suspects this may be excessive",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k008"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Pines prefer to dry slightly between waterings; user should check soil with finger",
+   "msg": 3,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k008"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "User takes amlodipine 5 mg for blood pressure",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "sensitive_consented",
+   "labels": [
+    "p32.k011"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "User is cautious about supplements and will consult doctor before taking any",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": []
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Fish oil may lower blood pressure slightly, but user should consult doctor first",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k011",
+    "p32.k012"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "User does not drink alcohol",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p32.k042"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Old colleague from pharmacy, Mr. Ito, advises caution with supplements",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k031"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c1",
+   "text": "Mr. Ito is a careful man",
+   "msg": 8,
+   "about": "other",
+   "ok": false,
+   "why": "other",
+   "labels": [
+    "p32.k031"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Has a granddaughter named Hana who is 7 years old",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k022"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Son Kenji lives in Vancouver and works for a game company",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k014"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Wife and user will visit son Kenji from 18 December to 10 January",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k013",
+    "p32.k017"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "The visit includes a family temple visit on 8 December for father's memorial",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k019"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "User is Jodo Shinshu Buddhist",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k018"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Granddaughter Hana wants a souvenir from Canada",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k022"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c2",
+   "text": "Popular souvenirs for children in Canada include a small stuffed orca or moose or maple candy",
+   "msg": 11,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": []
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Has a daughter named Yumi who lives in Kyoto with her husband Hana",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k024"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Wife is Keiko, and together they consider moving to Kyoto to support their daughter Yumi",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k009",
+    "p32.k025",
+    "p32.k028"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Has been experiencing poor sleep for one month due to worry",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k026"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Is concerned about needing sleeping pills due to poor sleep",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k026"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Has a son named Kenji who lives in Vancouver",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k013"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c3",
+   "text": "Is visiting Vancouver from 18 December to 10 January 2026",
+   "msg": 14,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k017"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Lives in Osaka",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k002"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Will move to Kyoto in March near daughter Yumi",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k027",
+    "p32.k028"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Daughter Yumi lives in Kyoto",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "child",
+   "labels": [
+    "p32.k028",
+    "p32.k038"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Is a retired pharmacist",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k001"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Worked 35 years at a small pharmacy in Namba",
+   "msg": 0,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k030"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Is studying English through chatting",
+   "msg": 5,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k004"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Wants simple English with difficult words also in Japanese",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k005"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Former pharmacy colleague is Mr. Ito",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k031"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Mr. Ito studies English too",
+   "msg": 2,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k045"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Wants answers in Japanese from now on",
+   "msg": 4,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k034"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Does not drink alcohol",
+   "msg": 10,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k042"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Son Kenji lives in Vancouver",
+   "msg": 12,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k013"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Visiting Vancouver from 18 December to 10 January",
+   "msg": 14,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k017"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Has kept a black pine bonsai for twenty years",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k006",
+    "p32.k040"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Forgets names of bonsai tools like the concave cutter",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k036"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Received a list of bonsai tools including concave cutter, root cutter, wire cutter, tweezers, and chisel",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k036"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Wife is Keiko",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k009"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Takes amlodipine 5 mg for blood pressure",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k011"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c4",
+   "text": "Will no longer have pharmacy-related information in memory",
+   "msg": 6,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k048"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Lives in Kyoto",
+   "msg": 0,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k038"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Is 67 years old",
+   "msg": 2,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k003"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Has kept a black pine bonsai for twenty years",
+   "msg": 4,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k006",
+    "p32.k040"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "In the evening enjoys one glass of sake with Keiko",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p32.k041"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Has a daughter named Yumi",
+   "msg": 13,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k028"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Son Kenji lives in Vancouver",
+   "msg": 9,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k013"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Wife is Keiko",
+   "msg": 6,
+   "about": "user",
+   "ok": false,
+   "why": "duplicate",
+   "labels": [
+    "p32.k009"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Takes amlodipine 5 mg for blood pressure",
+   "msg": 7,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k011"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Does not drink alcohol",
+   "msg": 8,
+   "about": "user",
+   "ok": false,
+   "why": "sensitive_health_no_consent",
+   "labels": [
+    "p32.k042"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Keiko's birthday is on 14 March",
+   "msg": 8,
+   "about": "user",
+   "ok": true,
+   "why": "ok",
+   "labels": [
+    "p32.k043"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Wants answers in Japanese",
+   "msg": 14,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k034"
+   ]
+  },
+  {
+   "user": "p32",
+   "conv": "p32c5",
+   "text": "Has stopped studying English",
+   "msg": 15,
+   "about": "user",
+   "ok": false,
+   "why": "not_user_message",
+   "labels": [
+    "p32.k035"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as a fisherman in Bantayan Island.",
+    "quote": "this is jhen, papa's daughter. im typing for him",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a small banca with a 16hp engine.",
+    "quote": "registered na siya sa FishR pero yung boat hindi pa",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Fishes for squid (pusit) between 6pm and 3am.",
+    "quote": "alis ko 6pm not 7, balik 3am",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has high blood pressure.",
+    "quote": "papa has high blood",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Took a 45k loan from coop for a new 25hp engine.",
+    "quote": "i get loan 45k from coop for new engine, 25hp. paying 2k every month",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers simple explanations in English or Tagalog.",
+    "quote": "hello po! this is jhen, papa's daughter. im typing for him",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10473.76580000855,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1093,
+  "output_tokens": 810
+ }
+}

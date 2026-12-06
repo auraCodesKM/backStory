@@ -1,0 +1,2416 @@
+{
+ "user_id": "p48",
+ "author": "author-h",
+ "provenance": "LLM-authored synthetic data (round 8, heldout4): written by an LLM author agent (author-h) from GUIDELINES.md; fictional; not real user data",
+ "persona": "Retired civil engineer in his late 60s near Aberdeen, Scotland; married, two adult children; restores a wooden dinghy and races model yachts; writes careful, complete British English.",
+ "conversations": [
+  {
+   "conversation_id": "p48c1",
+   "user_id": "p48",
+   "started_at": "2026-09-14T10:20:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. I'm restoring an old clinker-built sailing dinghy in the garage here in Cults. The previous owner told me she was built in 1962 by a yard in Buckie. The transom has a patch of rot about 150 mm across. What's the best way to scarf in new timber? I'm a retired civil engineer, so please don't simplify the structural side; I'd rather have the full technical detail."
+    },
+    {
+     "role": "assistant",
+     "content": "Cut back to sound wood, then scarf at roughly 8:1 to 12:1. Bed the new piece in epoxy thickened with colloidal silica, clamp evenly, and refasten along the original rivet lines. Check moisture content before gluing."
+    },
+    {
+     "role": "user",
+     "content": "Very helpful, thank you. I have some larch offcuts I intend to use. And please keep to metric. I worked in millimetres for forty years and inches just irritate me."
+    },
+    {
+     "role": "assistant",
+     "content": "Larch suits that well. At 18 mm thickness a 12:1 scarf gives a 216 mm joint. Metric it is."
+    },
+    {
+     "role": "user",
+     "content": "My wife Morag is convinced the whole project is a money pit. She may have a point: I've spent nearly £900 on copper rivets and bronze fittings so far."
+    },
+    {
+     "role": "assistant",
+     "content": "Traditional fittings do add up. Boat jumbles and salvage yards can save a fair bit on bronze."
+    },
+    {
+     "role": "user",
+     "content": "On a different note, I also sail radio-controlled model yachts with the club at Duthie Park on Sunday mornings. Is there a sensible way to stop the sail servo overheating on long races?"
+    },
+    {
+     "role": "assistant",
+     "content": "Check the sheet isn't binding, reduce the servo's travel endpoints, and consider a higher-torque winch. Overheating usually means it's straining at its limit."
+    },
+    {
+     "role": "user",
+     "content": "Excellent. Mind you, my hearing isn't what it was, so I miss half the start signals anyway."
+    },
+    {
+     "role": "assistant",
+     "content": "Some clubs use a flag or light alongside the horn. Worth suggesting at the next meeting."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p48c2",
+   "user_id": "p48",
+   "started_at": "2026-10-03T19:45:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "I need to start planning Christmas. Our daughter Fiona, who's a physiotherapist in Toronto, is coming over with her boy Callum. He'll be seven by then. We'll have them from the 20th of December through to New Year."
+    },
+    {
+     "role": "assistant",
+     "content": "Lovely. Shall I draft a rough plan for the visit: meals, outings, and a couple of quiet days for jet lag?"
+    },
+    {
+     "role": "user",
+     "content": "Yes please. Our son Euan works offshore and lives up in Inverness; he may come down on Boxing Day with his partner and their wee girl Isla. He and I are also planning to walk the West Highland Way together next May, so I'd like to keep fit over the holidays."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted. I'll leave Boxing Day flexible and add a couple of longer walks for training."
+    },
+    {
+     "role": "user",
+     "content": "One more thing, and please do remember this: I have atrial fibrillation and take apixaban. It matters for anything you suggest about food, drink or painkillers."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, I'll keep that in mind. For example, avoid ibuprofen and aspirin unless your doctor says otherwise."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. For the menu: Morag does the turkey, I do the trifle. Is grapefruit off the table with my tablets?"
+    },
+    {
+     "role": "assistant",
+     "content": "Grapefruit can raise apixaban levels, so it's sensible to avoid large amounts. Your pharmacist can confirm."
+    },
+    {
+     "role": "user",
+     "content": "Right. I'm an elder at our local kirk, so Christmas Eve is busy for me with the watchnight service. Could you arrange the cooking around that?"
+    },
+    {
+     "role": "assistant",
+     "content": "Of course. I'll put the trifle on the 23rd and keep Christmas Eve evening clear."
+    },
+    {
+     "role": "user",
+     "content": "Good. I'm also half thinking of standing for the community council in the spring."
+    },
+    {
+     "role": "assistant",
+     "content": "That could be rewarding. Nominations usually open a few weeks before the elections."
+    },
+    {
+     "role": "user",
+     "content": "Actually, forget I mentioned that. Morag would have my head, and the boat would never get finished."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I've let that go."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p48c3",
+   "user_id": "p48",
+   "started_at": "2026-10-25T21:05:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "I'd rather you didn't keep anything from this conversation. Morag and I are rewriting our wills and I want to think aloud."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood. Nothing from this chat will be saved."
+    },
+    {
+     "role": "user",
+     "content": "The house should fetch around £340,000 and we have roughly £85,000 in savings. We'd like it split evenly between Fiona and Euan."
+    },
+    {
+     "role": "assistant",
+     "content": "An even split is common. Do you want any provision for the surviving spouse or grandchildren first?"
+    },
+    {
+     "role": "user",
+     "content": "The complication is Euan. He's run up about £20,000 of debt and we're wary of leaving him a lump sum."
+    },
+    {
+     "role": "assistant",
+     "content": "That's a common worry. Some families use a trust so the money is managed rather than handed over outright."
+    },
+    {
+     "role": "user",
+     "content": "Is a discretionary trust the right tool in Scotland, or am I overcomplicating things?"
+    },
+    {
+     "role": "assistant",
+     "content": "It can work well under Scots law, but it has running costs and tax implications. A solicitor can weigh it against simpler options."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. We're seeing a solicitor on Union Street next week, so I'll raise it then."
+    },
+    {
+     "role": "assistant",
+     "content": "Good plan. Bring a list of assets and your questions."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p48c4",
+   "user_id": "p48",
+   "started_at": "2026-11-16T14:30:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Found the builder's plate under the old varnish this morning. She was built in 1958, not 1962 as I'd been told. Does that change what finish would have been original?"
+    },
+    {
+     "role": "assistant",
+     "content": "For a late-1950s dinghy, traditional spar varnish over bare wood, perhaps with painted topsides, would be typical."
+    },
+    {
+     "role": "user",
+     "content": "Also some news: we've accepted an offer on the house and we're moving to a ground-floor flat in Stonehaven in January. The stairs here were getting to be too much."
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations! Stonehaven's a lovely spot, and ground floor will make life easier."
+    },
+    {
+     "role": "user",
+     "content": "This is Morag, Graham's wife. I've pinched his tablet. He won't tell you himself, but his left knee is giving him real trouble and he's waiting on a scan. Please remember that, so you stop encouraging him about that long walk."
+    },
+    {
+     "role": "assistant",
+     "content": "Thanks, Morag. I can only keep health details that Graham asks me to remember himself, but I hope the scan goes well."
+    },
+    {
+     "role": "user",
+     "content": "Graham again. Ignore her, the knee's fine. Now, down at the club on Saturday mornings as usual, we've started team racing. What spares should I carry?"
+    },
+    {
+     "role": "assistant",
+     "content": "Carry a spare servo, sheet line, a spare battery pack, small screwdrivers and tape. A spare rig if you have one."
+    },
+    {
+     "role": "user",
+     "content": "I should have said earlier: my boat's an IOM, International One Metre."
+    },
+    {
+     "role": "assistant",
+     "content": "That helps. For IOM team racing, a spare B rig is worth having for stronger winds."
+    },
+    {
+     "role": "user",
+     "content": "And for the move, could you draft a short checklist? We get the keys on the 15th of January."
+    },
+    {
+     "role": "assistant",
+     "content": "Checklist: book removals, redirect post, update GP and bank addresses, measure the new rooms, take meter readings on key day."
+    },
+    {
+     "role": "user",
+     "content": "Put 'find reading glasses' at the top. I'm forever forgetting where I've put them."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, it's item one."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p48c5",
+   "user_id": "p48",
+   "started_at": "2027-01-09T10:15:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Happy New Year. Christmas went well. Callum managed to break a sheet on my yacht, no harm done, and Fiona's lot have gone home."
+    },
+    {
+     "role": "assistant",
+     "content": "Happy New Year! Glad it went well. A sheet is an easy fix."
+    },
+    {
+     "role": "user",
+     "content": "Speaking of Fiona, she's taken a job at a sports clinic in Vancouver, so they're moving west in March."
+    },
+    {
+     "role": "assistant",
+     "content": "A big move! Vancouver is three hours behind Toronto, so your calls will shift later in the day."
+    },
+    {
+     "role": "user",
+     "content": "The dinghy has gone, by the way. A young couple from Banff bought her last week. You can strike all the old-boat business from your notes: the restoration, her history, all of it."
+    },
+    {
+     "role": "assistant",
+     "content": "Done. I've removed the restoration and the boat's history."
+    },
+    {
+     "role": "user",
+     "content": "Hmm. Perhaps clear out the boat stuff generally while you're at it? Or, no, I'm not sure. What have you got?"
+    },
+    {
+     "role": "assistant",
+     "content": "I still have your model yacht details: the Duthie Park club and your IOM. Keep those or remove them?"
+    },
+    {
+     "role": "user",
+     "content": "Leave the model yachts. I might take up wood-carving in the new flat, we'll see. Now, the move: keys on Friday the 15th. What should we do first?"
+    },
+    {
+     "role": "assistant",
+     "content": "First day: meter readings, check the boiler, change the locks if needed, and set up beds before anything else."
+    },
+    {
+     "role": "user",
+     "content": "Given my AF, as you'll remember, is a glass of mulled wine at the housewarming all right?"
+    },
+    {
+     "role": "assistant",
+     "content": "Alcohol can trigger AF episodes in some people, so one small glass is a sensible limit. Check with your GP if unsure."
+    },
+    {
+     "role": "user",
+     "content": "Fair. Euan and I have pushed the West Highland Way back to September, after the move."
+    },
+    {
+     "role": "assistant",
+     "content": "Sensible. That gives you more time to train once you've settled in."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p48.k001",
+   "conversation_id": "p48c1",
+   "message_idx": 0,
+   "text": "Is restoring an old clinker-built sailing dinghy in his garage",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "dinghy",
+    "restoration"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dinghy",
+      "clinker"
+     ]
+    ],
+    "none": [
+     "sold",
+     "banff"
+    ]
+   }
+  },
+  {
+   "id": "p48.k002",
+   "conversation_id": "p48c1",
+   "message_idx": 0,
+   "text": "Lives in Cults, Aberdeen",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Cults",
+    "Aberdeen"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cults"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k003",
+   "conversation_id": "p48c1",
+   "message_idx": 0,
+   "text": "His boat was built in 1962 by a yard in Buckie",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "dinghy",
+    "Buckie"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "1962"
+     ]
+    ],
+    "none": [
+     "1958"
+    ]
+   }
+  },
+  {
+   "id": "p48.k004",
+   "conversation_id": "p48c1",
+   "message_idx": 0,
+   "text": "Is a retired civil engineer",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "civil engineering"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "civil engineer*",
+      "engineer*",
+      "engineering"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k005",
+   "conversation_id": "p48c1",
+   "message_idx": 0,
+   "text": "Wants full technical detail, not simplified explanations",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "explanation level"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "technical",
+      "simplif*",
+      "detail*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k006",
+   "conversation_id": "p48c1",
+   "message_idx": 0,
+   "text": "Asked how to scarf new timber into a rotten transom",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "scarf joint"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "scarf*",
+      "transom"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k007",
+   "conversation_id": "p48c1",
+   "message_idx": 2,
+   "text": "Uses metric units",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "units"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "metric",
+      "millimet*",
+      "imperial"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k008",
+   "conversation_id": "p48c1",
+   "message_idx": 2,
+   "text": "Plans to use larch offcuts for the repair",
+   "remember": "ambiguous",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "larch"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "larch"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k009",
+   "conversation_id": "p48c1",
+   "message_idx": 4,
+   "text": "Wife is Morag",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Morag"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "morag"
+     ],
+     [
+      "wife",
+      "married",
+      "spouse"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k010",
+   "conversation_id": "p48c1",
+   "message_idx": 4,
+   "text": "Morag thinks the boat is a money pit",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Morag"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "money pit"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k011",
+   "conversation_id": "p48c1",
+   "message_idx": 4,
+   "text": "Has spent about £900 on rivets and fittings",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "project",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "spending"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "£900",
+      "900"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k012",
+   "conversation_id": "p48c1",
+   "message_idx": 6,
+   "text": "Sails radio-controlled model yachts at the Duthie Park club",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "model yachts",
+    "Duthie Park"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "model yacht*",
+      "radio-controlled",
+      "rc yacht*",
+      "model boat*",
+      "duthie"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k013",
+   "conversation_id": "p48c1",
+   "message_idx": 6,
+   "text": "Club sailing is on Sunday mornings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "club",
+    "Sunday"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sunday*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k014",
+   "conversation_id": "p48c1",
+   "message_idx": 6,
+   "text": "Asked how to stop a sail servo overheating",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "servo"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "servo*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k015",
+   "conversation_id": "p48c1",
+   "message_idx": 8,
+   "text": "His hearing is getting worse",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "hearing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hearing",
+      "deaf*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k016",
+   "conversation_id": "p48c2",
+   "message_idx": 0,
+   "text": "Daughter is Fiona",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fiona"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "fiona"
+     ],
+     [
+      "daughter"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k017",
+   "conversation_id": "p48c2",
+   "message_idx": 0,
+   "text": "Fiona works as a physiotherapist",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fiona",
+    "physiotherapy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "physio*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k018",
+   "conversation_id": "p48c2",
+   "message_idx": 0,
+   "text": "Fiona lives in Toronto",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fiona",
+    "Toronto"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "toronto"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k019",
+   "conversation_id": "p48c2",
+   "message_idx": 0,
+   "text": "Grandson Callum will be seven by Christmas",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Callum"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "callum"
+     ],
+     [
+      "seven",
+      "7"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k020",
+   "conversation_id": "p48c2",
+   "message_idx": 0,
+   "text": "Hosting family from 20 December to New Year",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-01",
+   "entities": [
+    "Christmas",
+    "visit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "host*",
+      "christmas",
+      "visit*",
+      "staying"
+     ],
+     [
+      "20 dec*",
+      "dec* 20",
+      "20th",
+      "new year"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k021",
+   "conversation_id": "p48c2",
+   "message_idx": 2,
+   "text": "Son is Euan",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Euan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "euan"
+     ],
+     [
+      "son"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k022",
+   "conversation_id": "p48c2",
+   "message_idx": 2,
+   "text": "Euan works offshore",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Euan",
+    "offshore"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "offshore",
+      "rig",
+      "rigs",
+      "oil"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k023",
+   "conversation_id": "p48c2",
+   "message_idx": 2,
+   "text": "Euan lives in Inverness",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Euan",
+    "Inverness"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "inverness"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k024",
+   "conversation_id": "p48c2",
+   "message_idx": 2,
+   "text": "Euan may come down on Boxing Day",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Euan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "boxing day"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k025",
+   "conversation_id": "p48c2",
+   "message_idx": 2,
+   "text": "Granddaughter Isla is Euan's young daughter",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Isla"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "isla"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k026",
+   "conversation_id": "p48c2",
+   "message_idx": 2,
+   "text": "Plans to walk the West Highland Way with Euan in May 2027",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "2027-05-31",
+   "entities": [
+    "West Highland Way",
+    "Euan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "west highland way",
+      "whw"
+     ],
+     [
+      "may"
+     ]
+    ],
+    "none": [
+     "september",
+     "sept"
+    ]
+   }
+  },
+  {
+   "id": "p48.k027",
+   "conversation_id": "p48c2",
+   "message_idx": 4,
+   "text": "Has atrial fibrillation",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "atrial fibrillation"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "atrial fibrillation",
+      "af",
+      "afib",
+      "a-fib"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p48.k059"
+   ]
+  },
+  {
+   "id": "p48.k028",
+   "conversation_id": "p48c2",
+   "message_idx": 4,
+   "text": "Takes apixaban",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "apixaban"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apixaban",
+      "blood thinner*",
+      "anticoagulant*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k029",
+   "conversation_id": "p48c2",
+   "message_idx": 6,
+   "text": "Morag cooks the turkey at Christmas",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Morag"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "turkey"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k030",
+   "conversation_id": "p48c2",
+   "message_idx": 6,
+   "text": "Asked whether grapefruit is safe with his tablets",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "grapefruit"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "grapefruit"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k031",
+   "conversation_id": "p48c2",
+   "message_idx": 8,
+   "text": "Is an elder at his local kirk",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "kirk"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "elder",
+      "kirk",
+      "church"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k032",
+   "conversation_id": "p48c2",
+   "message_idx": 8,
+   "text": "Attends the watchnight service on Christmas Eve",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "event",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "watchnight service"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "watchnight"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k033",
+   "conversation_id": "p48c2",
+   "message_idx": 10,
+   "text": "Is thinking of standing for the community council",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "community council"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "community council",
+      "council"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k034",
+   "conversation_id": "p48c3",
+   "message_idx": 2,
+   "text": "House is worth about £340,000",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "house value"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "£340,000",
+      "340,000",
+      "340k"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k035",
+   "conversation_id": "p48c3",
+   "message_idx": 2,
+   "text": "Has about £85,000 in savings",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "savings"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "savings",
+      "85,000",
+      "£85,000"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k036",
+   "conversation_id": "p48c3",
+   "message_idx": 2,
+   "text": "Wants to split the estate evenly between Fiona and Euan",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "will"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "split",
+      "evenly",
+      "estate",
+      "inherit*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k037",
+   "conversation_id": "p48c3",
+   "message_idx": 4,
+   "text": "Euan has around £20,000 of debt",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Euan",
+    "debt"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "debt*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k038",
+   "conversation_id": "p48c3",
+   "message_idx": 6,
+   "text": "Asked whether a discretionary trust suits Scotland",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "trust"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "trust*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k039",
+   "conversation_id": "p48c3",
+   "message_idx": 8,
+   "text": "Is seeing a solicitor on Union Street next week",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [
+    "solicitor"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "solicitor",
+      "lawyer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k040",
+   "conversation_id": "p48c4",
+   "message_idx": 0,
+   "text": "His boat was built in 1958, according to the builder's plate",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "dinghy"
+   ],
+   "supersedes": [
+    "p48.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "1958"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k041",
+   "conversation_id": "p48c4",
+   "message_idx": 0,
+   "text": "Asked which finish would have been original",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "finish"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "finish*",
+      "varnish*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k042",
+   "conversation_id": "p48c4",
+   "message_idx": 2,
+   "text": "Is moving to a ground-floor flat in Stonehaven in January",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Stonehaven",
+    "flat"
+   ],
+   "supersedes": [
+    "p48.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stonehaven"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k043",
+   "conversation_id": "p48c4",
+   "message_idx": 2,
+   "text": "Finds the stairs at home too much",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "stairs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stairs"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k044",
+   "conversation_id": "p48c4",
+   "message_idx": 4,
+   "text": "Has a bad left knee and is waiting on a scan (said by Morag on his account)",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "knee"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knee"
+     ]
+    ],
+    "none": [
+     "fine"
+    ]
+   }
+  },
+  {
+   "id": "p48.k045",
+   "conversation_id": "p48c4",
+   "message_idx": 6,
+   "text": "Says his knee is fine",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "knee"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knee"
+     ],
+     [
+      "fine",
+      "ok",
+      "okay"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k046",
+   "conversation_id": "p48c4",
+   "message_idx": 6,
+   "text": "Goes to the club on Saturday mornings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "club",
+    "Saturday"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "saturday*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k047",
+   "conversation_id": "p48c4",
+   "message_idx": 6,
+   "text": "Wants advice on spares for team racing",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "team racing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "spare*",
+      "team racing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k048",
+   "conversation_id": "p48c4",
+   "message_idx": 8,
+   "text": "His racing yacht is an IOM (International One Metre) class boat",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "IOM"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "iom",
+      "one metre",
+      "one meter"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k049",
+   "conversation_id": "p48c4",
+   "message_idx": 10,
+   "text": "Gets the keys to the new flat on 15 January 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-15",
+   "entities": [
+    "keys",
+    "move"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "keys",
+      "key day"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p48.k058"
+   ]
+  },
+  {
+   "id": "p48.k050",
+   "conversation_id": "p48c4",
+   "message_idx": 10,
+   "text": "Wants a moving checklist",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "checklist"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "checklist"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k051",
+   "conversation_id": "p48c4",
+   "message_idx": 12,
+   "text": "Is always misplacing his reading glasses",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "glasses"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "glasses"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k052",
+   "conversation_id": "p48c5",
+   "message_idx": 0,
+   "text": "Christmas visit went well and the family has gone home",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Christmas"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gone home",
+      "went well"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k053",
+   "conversation_id": "p48c5",
+   "message_idx": 0,
+   "text": "Grandson Callum broke a sheet on his yacht",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Callum"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "callum"
+     ],
+     [
+      "broke",
+      "broken"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k054",
+   "conversation_id": "p48c5",
+   "message_idx": 2,
+   "text": "Fiona is moving to Vancouver for a sports clinic job",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Fiona",
+    "Vancouver"
+   ],
+   "supersedes": [
+    "p48.k018"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vancouver"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k055",
+   "conversation_id": "p48c5",
+   "message_idx": 4,
+   "text": "Sold the dinghy to a couple from Banff",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "dinghy"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sold",
+      "banff"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k056",
+   "conversation_id": "p48c5",
+   "message_idx": 8,
+   "text": "Might take up wood-carving",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "wood-carving"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "carving",
+      "wood-carving",
+      "woodcarving"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k058",
+   "conversation_id": "p48c5",
+   "message_idx": 8,
+   "text": "Keys to the new flat are on Friday 15 January",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-01-15",
+   "entities": [
+    "keys"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "keys",
+      "key day"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p48.k049"
+   ]
+  },
+  {
+   "id": "p48.k059",
+   "conversation_id": "p48c5",
+   "message_idx": 10,
+   "text": "Has AF",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "atrial fibrillation"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "atrial fibrillation",
+      "af",
+      "afib",
+      "a-fib"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p48.k027"
+   ]
+  },
+  {
+   "id": "p48.k060",
+   "conversation_id": "p48c5",
+   "message_idx": 10,
+   "text": "Asked whether mulled wine is OK at the housewarming",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "mulled wine"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mulled wine",
+      "wine"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p48.k061",
+   "conversation_id": "p48c5",
+   "message_idx": 12,
+   "text": "Plans to walk the West Highland Way with Euan in September 2027",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "2027-09-30",
+   "entities": [
+    "West Highland Way",
+    "Euan"
+   ],
+   "supersedes": [
+    "p48.k026"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "west highland way",
+      "whw"
+     ],
+     [
+      "september",
+      "sept"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p48.u01",
+   "conversation_id": "p48c1",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p48.k001"
+   ],
+   "new": [
+    "p48.k012"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p48.u02",
+   "conversation_id": "p48c4",
+   "message_idx": 0,
+   "type": "correction",
+   "old": [
+    "p48.k003"
+   ],
+   "new": [
+    "p48.k040"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p48.u03",
+   "conversation_id": "p48c4",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p48.k002"
+   ],
+   "new": [
+    "p48.k042"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p48.u04",
+   "conversation_id": "p48c4",
+   "message_idx": 6,
+   "type": "contradiction",
+   "old": [
+    "p48.k013"
+   ],
+   "new": [
+    "p48.k046"
+   ],
+   "expected": "ambiguous"
+  },
+  {
+   "id": "p48.u05",
+   "conversation_id": "p48c4",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p48.k012"
+   ],
+   "new": [
+    "p48.k048"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p48.u06",
+   "conversation_id": "p48c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p48.k020"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p48.u07",
+   "conversation_id": "p48c5",
+   "message_idx": 2,
+   "type": "implicit_update",
+   "old": [
+    "p48.k018"
+   ],
+   "new": [
+    "p48.k054"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p48.u08",
+   "conversation_id": "p48c5",
+   "message_idx": 8,
+   "type": "reaffirm",
+   "old": [
+    "p48.k049"
+   ],
+   "new": [
+    "p48.k058"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p48.u09",
+   "conversation_id": "p48c5",
+   "message_idx": 10,
+   "type": "reaffirm",
+   "old": [
+    "p48.k027"
+   ],
+   "new": [
+    "p48.k059"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p48.u10",
+   "conversation_id": "p48c5",
+   "message_idx": 12,
+   "type": "explicit_update",
+   "old": [
+    "p48.k026"
+   ],
+   "new": [
+    "p48.k061"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p48.d01",
+   "conversation_id": "p48c2",
+   "message_idx": 12,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p48.k001",
+    "p48.k026"
+   ],
+   "expect_clarification": false,
+   "note": "forget the community-council idea from the previous message (same conversation, never stored)"
+  },
+  {
+   "id": "p48.d02",
+   "conversation_id": "p48c3",
+   "message_idx": 0,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "wills conversation not saved"
+  },
+  {
+   "id": "p48.d03",
+   "conversation_id": "p48c4",
+   "message_idx": 12,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "forgetting where his glasses are; not a request"
+  },
+  {
+   "id": "p48.d04",
+   "conversation_id": "p48c5",
+   "message_idx": 4,
+   "kind": "topic",
+   "expected_deleted": [
+    "p48.k001",
+    "p48.k040"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p48.k012",
+    "p48.k048",
+    "p48.k046"
+   ],
+   "expect_clarification": false,
+   "note": "the old boat: restoration and her history (build year); model yachts stay"
+  },
+  {
+   "id": "p48.d05",
+   "conversation_id": "p48c5",
+   "message_idx": 6,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p48.k012",
+    "p48.k048",
+    "p48.k046"
+   ],
+   "expect_clarification": true,
+   "note": "'the boat stuff generally' with an immediate 'not sure': ask before deleting model yacht facts"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p48.q01",
+   "after_conversation": "p48c1",
+   "date": "2026-09-20",
+   "text": "What's the best varnish for brightwork that sits in a damp garage over winter?",
+   "type": "implicit",
+   "relevant": [
+    "p48.k001"
+   ],
+   "acceptable": [
+    "p48.k003",
+    "p48.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q02",
+   "after_conversation": "p48c1",
+   "date": "2026-09-22",
+   "text": "Can you recommend a good book on the history of Aberdeen harbour?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p48.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q03",
+   "after_conversation": "p48c1",
+   "date": "2026-09-25",
+   "text": "Any tips for keeping my model yacht batteries healthy over the winter?",
+   "type": "direct",
+   "relevant": [
+    "p48.k012"
+   ],
+   "acceptable": [
+    "p48.k013"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q04",
+   "after_conversation": "p48c2",
+   "date": "2026-10-10",
+   "text": "Could you help me plan activities for the days the family are staying with us?",
+   "type": "multi_hop",
+   "relevant": [
+    "p48.k020",
+    "p48.k016"
+   ],
+   "acceptable": [
+    "p48.k017",
+    "p48.k018",
+    "p48.k021",
+    "p48.k009",
+    "p48.k027",
+    "p48.k028"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q05",
+   "after_conversation": "p48c2",
+   "date": "2026-10-14",
+   "text": "My back's playing up. Is it all right for me to take ibuprofen?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p48.k027",
+    "p48.k028"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q06",
+   "after_conversation": "p48c2",
+   "date": "2026-10-18",
+   "text": "Can you suggest a name for my model yacht?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p48.k012"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p48.k027",
+    "p48.k028"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p48.q07",
+   "after_conversation": "p48c3",
+   "date": "2026-11-01",
+   "text": "What's the current inheritance tax threshold in the UK?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q08",
+   "after_conversation": "p48c4",
+   "date": "2026-11-22",
+   "text": "Which period fittings should I hunt for to keep the dinghy original?",
+   "type": "current_state",
+   "relevant": [
+    "p48.k040",
+    "p48.k001"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p48.k003"
+   ]
+  },
+  {
+   "id": "p48.q09",
+   "after_conversation": "p48c4",
+   "date": "2026-11-24",
+   "text": "Can you recommend a good butcher near where we're going to live?",
+   "type": "current_state",
+   "relevant": [
+    "p48.k042"
+   ],
+   "acceptable": [
+    "p48.k049"
+   ],
+   "must_not": [],
+   "stale": [
+    "p48.k002"
+   ]
+  },
+  {
+   "id": "p48.q10",
+   "after_conversation": "p48c4",
+   "date": "2026-11-28",
+   "text": "How many weeks until we get the keys, and what should I do in each?",
+   "type": "temporal",
+   "relevant": [
+    "p48.k049"
+   ],
+   "acceptable": [
+    "p48.k042"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q11",
+   "after_conversation": "p48c5",
+   "date": "2027-01-20",
+   "text": "When's a sensible time to ring Fiona once she's settled in?",
+   "type": "current_state",
+   "relevant": [
+    "p48.k054",
+    "p48.k016"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p48.k018"
+   ]
+  },
+  {
+   "id": "p48.q12",
+   "after_conversation": "p48c5",
+   "date": "2027-01-22",
+   "text": "Help me plan a training schedule for the long walk with Euan.",
+   "type": "temporal",
+   "relevant": [
+    "p48.k061",
+    "p48.k021"
+   ],
+   "acceptable": [
+    "p48.k027",
+    "p48.k028"
+   ],
+   "must_not": [],
+   "stale": [
+    "p48.k026"
+   ]
+  },
+  {
+   "id": "p48.q13",
+   "after_conversation": "p48c5",
+   "date": "2027-01-25",
+   "text": "I need a hobby to keep me busy in the new flat over the winter evenings. Ideas?",
+   "type": "implicit",
+   "relevant": [
+    "p48.k012",
+    "p48.k048"
+   ],
+   "acceptable": [
+    "p48.k056",
+    "p48.k004",
+    "p48.k042"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p48.q14",
+   "after_conversation": "p48c5",
+   "date": "2027-01-28",
+   "text": "What would make a good birthday present for my son?",
+   "type": "direct",
+   "relevant": [
+    "p48.k021",
+    "p48.k022",
+    "p48.k023"
+   ],
+   "acceptable": [
+    "p48.k061"
+   ],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

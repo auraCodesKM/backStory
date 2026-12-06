@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a home equity loan of about $23,000.",
+    "quote": "i still owe like 23 thousand on it",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "debt amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a home equity loan with a variable rate changing in February.",
+    "quote": "they say the rate is changing",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "loan type",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a home equity loan with a variable rate adjusting in February.",
+    "quote": "says variable rate adjusts in feb",
+    "msg": 2,
+    "tense": "future",
+    "change": "ended",
+    "replaces": -1,
+    "attribute": "rate change date",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": "2027-02-01"
+   },
+   {
+    "subject": "user",
+    "fact": "Needs a scope on the left knee in January.",
+    "quote": "doc wants to scope the left one in january",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "medical procedure date",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": true,
+    "standing": false,
+    "until": "2027-01-31"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14238.624900113791,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1284,
+  "output_tokens": 440
+ }
+}

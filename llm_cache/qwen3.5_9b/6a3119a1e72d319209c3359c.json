@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Will work day shifts from 7am to 7pm starting December 1st.",
+    "quote": "from 1st Dec they are moving me to day shifts finally!! 7am to 7pm",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 2,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Mother-in-law stays with the user from December 10 to February 5.",
+    "quote": "my mother-in-law is coming from Kerala to stay with us from 10 Dec till 5 Feb",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Mother-in-law has diabetes and cannot eat sweets.",
+    "quote": "She is diabetic so the cooking also I have to change, she can't have sweets at all",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Sharjah next year due to high rent.",
+    "quote": "We are thinking of moving to Sharjah next year because rent is too much here",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13708.682799944654,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1123,
+  "output_tokens": 574
+ }
+}

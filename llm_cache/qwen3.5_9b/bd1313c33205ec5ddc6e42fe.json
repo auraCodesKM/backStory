@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as a senior product designer at Estudio Norte.",
+    "quote": "ME DIERON EL TRABAJO!!! entro el 11 de enero a estudio norte como senior product designer",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 72,
+    "attribute": "job title and company",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Starts new job on January 11th.",
+    "quote": "entro el 11 de enero a estudio norte",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "start date",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works hybrid: 3 days in office and 2 days from home.",
+    "quote": "h\u00edbrido, 3 dias en oficina y 2 en casa",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "work schedule type",
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a migraine condition.",
+    "quote": "lo de mi migra\u00f1a eh",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers not to include health information in work-related contexts.",
+    "quote": "mejor b\u00f3rralo? o no s\u00e9, no quiero que salga en cosas del trabajo nuevo",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "privacy preference",
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12629.617200000212,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1470,
+  "output_tokens": 721
+ }
+}

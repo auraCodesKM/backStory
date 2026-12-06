@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in a terrace house in Glasnevin.",
+    "quote": "Moved house at last, out of the flat in Drumcondra and into a little terrace in Glasnevin",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 2,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is treasurer of the Northside Wheelers cycling club.",
+    "quote": "the cycling club (Northside Wheelers, I'm the treasurer this year",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has been taking antidepressants since spring 2026.",
+    "quote": "I've been on antidepressants since the spring, they've helped",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend or colleague named Darragh who lives in Melbourne.",
+    "quote": "And Darragh flies back on the 2nd of November",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4394.1937000490725,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1065,
+  "output_tokens": 551
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is moving to \u0110\u00e0 N\u1eb5ng on 2026-11-22.",
+    "quote": "the move is 22 Nov now not 15",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "move date",
+    "topic": "moving",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is Catholic and attends Mass every Sunday morning.",
+    "quote": "I'm Catholic and I go to Mass every Sunday morning",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "religion routine",
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "boyfriend Minh",
+    "fact": "Lives in \u0110\u00e0 N\u1eb5ng and works as a tour guide.",
+    "quote": "my boyfriend Minh lives there, he's a tour guide",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "boyfriend job location",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has saved about 40 million for the move.",
+    "quote": "I saved about 40 million for the move",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "savings amount",
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "friend Th\u1ea3o",
+    "fact": "Is a dentist in Saigon who eats halal.",
+    "quote": "my best friend Th\u1ea3o said she might visit in December, she's a dentist in Saigon and she eats halal now",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend profession diet",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Might move to Seoul one day.",
+    "quote": "if \u0110\u00e0 N\u1eb5ng doesn't work out I might move to Seoul one day",
+    "msg": 12,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "future relocation goal",
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11735.762000083923,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1544,
+  "output_tokens": 865
+ }
+}

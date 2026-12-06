@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Daughter Eleni is a lawyer in Athens.",
+    "quote": "to Eleni",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to visit daughter Eleni in Athens from December 23 to January 6.",
+    "quote": "Going to Athens 23 December to 6 January",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a 5-year-old grandson who likes boats.",
+    "quote": "He likes boats like his pappou",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Switched from Viber to WhatsApp for messaging.",
+    "quote": "Eleni made me move to WhatsApp, Viber is finished for me",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 56,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled the planned trip to Gavdos in May 2027.",
+    "quote": "Forget the trip",
+    "msg": 4,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 61,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Observes the Christmas fast (40 days) and restricts fishing to allowed days.",
+    "quote": "And now is the Christmas fast, 40 days, you remember. Fish only some days.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6298.415699973702,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1037,
+  "output_tokens": 798
+ }
+}

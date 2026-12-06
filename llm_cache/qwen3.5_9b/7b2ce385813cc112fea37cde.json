@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Plans to study architecture at the University of Auckland.",
+    "quote": "going for architecture at uoa",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 3,
+    "attribute": "study major",
+    "topic": "education",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a brother named Viliami who is an electrician.",
+    "quote": "my brother says just get a macbook but he's an electrician now",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 8,
+    "attribute": "brother job",
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Was dropped from the netball finals squad.",
+    "quote": "got dropped from the finals squad",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "netball status",
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plays volleyball on Fridays.",
+    "quote": "volleyball is still fridays btw",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "volleyball schedule",
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has asthma.",
+    "quote": "Has asthma",
+    "msg": 9,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health condition",
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 24981.64499993436,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1486,
+  "output_tokens": 672
+ }
+}

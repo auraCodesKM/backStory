@@ -1,0 +1,77 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Moved to a flat in Westlands.",
+    "quote": "We moved to Westlands this weekend, finally.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "home location",
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "First CPA exam paper is on 25 November.",
+    "quote": "Sorry, 25th, not 22nd. I misread it, the 22nd is a Sunday lol.",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 101,
+    "attribute": "exam date",
+    "topic": "exam",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want health information stored.",
+    "quote": "Actually forget that, I don't want my health stuff on here.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "health data preference",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Otieno who is vegetarian.",
+    "quote": "my friend Otieno is coming for dinner Friday... He's vegetarian.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "friend name and diet",
+    "topic": "friends",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 30462.633600225672,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1376,
+  "output_tokens": 578
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Stopped volunteering at the model railway due to unsteady hands.",
+    "quote": "I have had to give the model railway up, my hands are not steady enough for the wiring any more.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 84,
+    "attribute": "volunteer activity",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Started swimming at the Inverness Leisure Centre on Tuesday and Friday mornings.",
+    "quote": "Instead I have started swimming at the Inverness Leisure Centre, Tuesday and Friday mornings.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "exercise routine",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Attends INR clinic on Thursdays.",
+    "quote": "My INR clinic has moved to Thursdays",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "attribute": "clinic schedule",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Bought new hearing aids before Christmas.",
+    "quote": "I also got new hearing aids before Christmas.",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "hearing aid status",
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Available to volunteer for the Dava Moor Easter steam weekend on Saturday 27 March.",
+    "quote": "Draft me a short email to Ewan, he is the volunteer coordinator there, saying I can do the Saturday only.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "volunteer availability",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-03-28"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11010.960900224745,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1546,
+  "output_tokens": 747
+ }
+}

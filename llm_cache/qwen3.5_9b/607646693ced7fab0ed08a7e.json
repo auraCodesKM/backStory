@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Attends a meditation group at a Buddhist centre on Wednesdays.",
+    "quote": "I've started going to a meditation group at the Buddhist centre on Wednesdays.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "meditation routine",
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Joined a Thursday night futsal team with colleagues.",
+    "quote": "And I joined a Thursday night futsal team with people from work.",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "sports activity",
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2469.0505999606103,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1303,
+  "output_tokens": 300
+ }
+}

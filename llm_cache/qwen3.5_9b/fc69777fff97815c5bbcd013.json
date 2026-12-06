@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Son Kenji lives in Vancouver and works for a game company.",
+    "quote": "My son Kenji lives in Vancouver, he works for a game company there",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wife and user will visit Kenji in Canada from 18 December to 10 January.",
+    "quote": "my wife and I will visit him from 15 December to 10 January",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User is Jodo Shinshu Buddhist.",
+    "quote": "family temple for my father's memorial, we are Jodo Shinshu Buddhist",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User visits family temple for father's memorial on 8 December.",
+    "quote": "on 8 December we always visit the family temple for my father's memorial",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routines",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User has a granddaughter named Hana who is 7 years old.",
+    "quote": "My granddaughter Hana, she is 7, wants a souvenir from Canada",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User prefers not to discuss money.",
+    "quote": "please forget that. Money talk is not polite",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33860.409300075844,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1143,
+  "output_tokens": 818
+ }
+}

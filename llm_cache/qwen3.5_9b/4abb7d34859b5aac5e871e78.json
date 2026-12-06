@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Attends a sketching club on Saturdays from 11 AM.",
+    "quote": "aur wo jo pichli baar bataya tha wo bhi hata do",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 4,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Classes start at 9 AM on Saturdays next semester.",
+    "quote": "next semester se classes 9 baje se hongi shukar hai",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Often forgets the charger at the hostel.",
+    "quote": "hamesha charger hostel mein bhool aati hun",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routines",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to learn guitar during free time at home.",
+    "quote": "ghar pe free time hoga toh guitar seekhne ka soch rahi hun",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "skills",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "roommate Hira",
+    "fact": "May attend the wedding in Multan.",
+    "quote": "hira bhi shaadi pe aa sakti hai",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5458.154299994931,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1313,
+  "output_tokens": 678
+ }
+}

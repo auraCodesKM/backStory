@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Leeds.",
+    "quote": "I live in Leeds with my cat Miso",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 49,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a cat named Miso.",
+    "quote": "I live in Leeds with my cat Miso",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cat Miso is 12 years old.",
+    "quote": "she's 12 now",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in Bristol.",
+    "quote": "",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 49,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3877.657299861312,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 810,
+  "output_tokens": 490
+ }
+}

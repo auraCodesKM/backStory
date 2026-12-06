@@ -1,0 +1,93 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Wants to forget his home address.",
+    "quote": "Please do not remember where I live.",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 348,
+    "attribute": "home address",
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to stop receiving English corrections in answers.",
+    "quote": "I want to stop the English corrections",
+    "msg": 8,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 349,
+    "attribute": "answer format preference",
+    "topic": "communication style",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a grandson whose birthday is on 20 January.",
+    "quote": "because my grandson has his birthday on 20 January.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "grandson name",
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a pet dog named Bori.",
+    "quote": "Who will take care of Bori?",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "pet name",
+    "topic": "pets",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a neighbor named Mrs. Park.",
+    "quote": "My neighbor Mrs. Park says she can take him",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "attribute": "neighbor name",
+    "topic": "neighbors",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11338.934199884534,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1542,
+  "output_tokens": 684
+ }
+}
