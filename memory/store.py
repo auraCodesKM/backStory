@@ -23,7 +23,7 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);
 
 CREATE TABLE IF NOT EXISTS memories (
-  id                     INTEGER PRIMARY KEY,
+  id                     INTEGER PRIMARY KEY AUTOINCREMENT,   -- ids never reused: a pending question names one memory
   user_id                TEXT NOT NULL,
   text                   TEXT NOT NULL CHECK (length(text) BETWEEN 3 AND 300),
   topic                  TEXT NOT NULL DEFAULT '',   -- one or two words naming what the fact is about (job, diet)

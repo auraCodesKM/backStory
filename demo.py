@@ -71,13 +71,13 @@ def main() -> None:
             ("By the way, I moved to Pune last week.", "Congrats on the move! Pune has good running routes."),
         ])
 
-        print("\n3. UPDATE (the move superseded the old city; history kept, not shown to the assistant)")
+        print("\n3. UPDATE (a fact the model links to an older one supersedes it; history kept, not shown)")
         show(conn, "all rows, including superseded:", all_rows=True)
 
         print("\n4. INSPECT AND FORGET")
         chat(conn, "demo-c3", "2026-12-05", [
-            ("Any weekend trip ideas near home?", "Since you live in Pune, Lonavala is an easy day trip."),
-            ("forget that", "Should I delete this memory: 'Lives in Pune'? (yes/no)"),
+            ("Any weekend trip ideas near home?", "Since you live in Bengaluru, Nandi Hills is an easy day trip."),
+            ("forget that", "Should I delete this memory: 'Lives in Bengaluru'? (yes/no)"),
             ("yes", "Done, deleted."),
             ("please forget my half marathon", "Done."),
             ("I don't want you keeping my dietary preferences", "Should I delete 'Is vegetarian'? (yes/no)"),

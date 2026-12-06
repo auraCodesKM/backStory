@@ -158,3 +158,11 @@ def test_always_on_topic_and_meaning(db):
     assert [m.id for m in s.retrieve("explain compound interest", NOW)] == [pref]    # abstains, keeps the standing rule
     assert diab in {m.id for m in s.retrieve("what snack before my run", NOW)}        # via the topic words
     assert veg in {m.id for m in s.retrieve("what should I eat tonight?", NOW)}       # via meaning, no shared word
+
+
+def test_ids_are_never_reused(db):
+    """A pending yes/no names memory ids; a deleted id must never come back as a different memory (demo, round 6)."""
+    s = Store(db[0], "A")
+    a = add(s, "Lives in Bengaluru")
+    s.delete([a])
+    assert add(s, "Plays chess", cid="c2") != a
