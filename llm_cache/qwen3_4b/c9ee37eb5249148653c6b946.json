@@ -1,0 +1,190 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User lives in Lahore, Pakistan",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "lakar",
+     "pakistan",
+     "lahore"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has asthma and always carries an inhaler",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": true,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "asthma",
+     "inhaler",
+     "medication"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's roommate Hira is organized and will share a packing list",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "roommate",
+     "hira",
+     "packing list",
+     "organized"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's trip to Naran starts 17 October and lasts 4 days",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "trip",
+     "naran",
+     "17 october",
+     "4 days"
+    ],
+    "valid_until": "2026-10-21",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's trip to Naran is at 2,400 meters altitude",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "naran",
+     "altitude",
+     "2400m"
+    ],
+    "valid_until": "",
+    "source_message_idx": 3,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's trip to Naran has cold temperatures at night (0\u20135\u00b0C)",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "naran",
+     "temperature",
+     "cold",
+     "night",
+     "october"
+    ],
+    "valid_until": "2026-10-21",
+    "source_message_idx": 1,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's trip to Naran is in October",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "naran",
+     "october",
+     "trip"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's trip to Naran has a 4-day duration",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "naran",
+     "4 days",
+     "trip"
+    ],
+    "valid_until": "2026-10-21",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's trip to Naran is in Pakistan",
+    "category": "location",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "pakistan",
+     "naran",
+     "trip"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 59097.79054200044,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1296,
+  "output_tokens": 1278
+ }
+}

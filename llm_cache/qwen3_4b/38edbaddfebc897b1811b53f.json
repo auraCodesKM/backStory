@@ -1,0 +1,112 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User does regional runs in Manitoba and Saskatchewan, returning home most nights, planning to continue until May 2028",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "run",
+     "manitoba",
+     "saskatchewan",
+     "retirement"
+    ],
+    "valid_until": "2028-05-01",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User eats mostly lunches with dinners at home, using a smaller fridge in their new Peterbilt truck",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "lunch",
+     "dinner",
+     "truck",
+     "fridge"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has type 2 diabetes",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "type2",
+     "health"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has sleep apnea and previously mentioned a CPAP machine",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "sleep",
+     "apnea",
+     "cpap"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a new dog named Tank, a heeler pup",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "dog",
+     "heeler",
+     "tank"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 40991.385207977146,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1117,
+  "output_tokens": 747
+ }
+}

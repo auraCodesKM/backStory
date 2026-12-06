@@ -1,0 +1,90 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 6,
+    "about": "netball team",
+    "target_ids": [
+     19
+    ]
+   },
+   {
+    "message_idx": 8,
+    "about": "school stuff",
+    "target_ids": [
+     21
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works at a bubble tea shop in South Auckland",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "auckland",
+     "bubble",
+     "tea",
+     "shop"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User needs a good mark in calc for engineering at UOA next year",
+    "category": "other",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "calc",
+     "engineering",
+     "mark",
+     "uoa"
+    ],
+    "valid_until": "2026-12-10",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a brother named Viliami who studied engineering at AUT",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "brother",
+     "viliami",
+     "aut",
+     "engineering"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28670.342625002377,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1223,
+  "output_tokens": 511
+ }
+}

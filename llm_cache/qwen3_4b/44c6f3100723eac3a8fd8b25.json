@@ -1,0 +1,115 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User works on a farming roguelike game called Kumo Farm",
+    "category": "project",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "farming",
+     "roguelike",
+     "game",
+     "kumofarm"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User prefers English for technical communication",
+    "category": "project",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "english",
+     "language",
+     "tech",
+     "communication"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User uses GDScript for game development",
+    "category": "project",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": true,
+    "tags": [
+     "gdscript",
+     "game",
+     "development",
+     "coding"
+    ],
+    "valid_until": "",
+    "source_message_idx": 4,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User's wife Aya is a pharmacist who plays farming games",
+    "category": "project",
+    "slot": "none",
+    "subject": "other_person",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "pharmacist",
+     "farming",
+     "game",
+     "aya"
+    ],
+    "valid_until": "",
+    "source_message_idx": 10,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User aims for early access release of Kumo Farm in May 2026",
+    "category": "project",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "earlyaccess",
+     "release",
+     "kumofarm",
+     "may"
+    ],
+    "valid_until": "2026-05-31",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39744.73966698861,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1171,
+  "output_tokens": 741
+ }
+}

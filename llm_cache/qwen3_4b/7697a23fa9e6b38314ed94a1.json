@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has type 2 diabetes and needs low-carb meal ideas for a road trip",
+    "category": "other",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "diabetes",
+     "low-carb",
+     "meal",
+     "road trip"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10950.83883299958,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1130,
+  "output_tokens": 174
+ }
+}

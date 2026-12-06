@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User takes warfarin for a blood clot in the leg from August",
+    "category": "other",
+    "slot": "medication",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "warfarin",
+     "blood clot",
+     "leg"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10563.345292001031,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1266,
+  "output_tokens": 162
+ }
+}

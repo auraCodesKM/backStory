@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User travels to Malm\u00f6 for Karin's 4:50th birthday on 12 December",
+    "category": "other",
+    "slot": "home_city",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "birthday",
+     "malm\u00f6",
+     "train",
+     "travel"
+    ],
+    "valid_until": "2026-12-12",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11354.285957990214,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1254,
+  "output_tokens": 188
+ }
+}

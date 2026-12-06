@@ -66,7 +66,8 @@ Every model output used in the reported runs is in `llm_cache/`, so tests, evalu
 ```bash
 uv sync                                       # or: python3.12 -m venv .venv && pip install pytest tiktoken
 export MEMORY_HMAC_KEY_FILE=~/.harmony_memory_key   # required for cli.py, see below; tests and evals use their own throwaway key
-uv run pytest -q                              # 163 tests, < 5 s
+uv run pytest -q                              # 185 tests, < 5 s
+uv run python demo.py                         # learn → retrieve → update → "forget that", one scripted user
 uv run python -m eval.score --set both --model qwen3:4b    # original replay eval (real + synthetic)
 uv run python -m eval.deletion_eval --method related --split all
 uv run python -m eval.latency                 # latency at 30/300/3,000 memories, storage; --live adds model calls
@@ -94,7 +95,18 @@ uv run python cli.py forget u2 7                                       # delete 
 
 Live: install [Ollama](https://ollama.com), `ollama pull qwen3:4b`, then `uv run python cli.py chat u9 --reply`. Without `MEMORY_LLM_CACHE` nothing is cached to disk (model output can hold text a user later deletes).
 
-## Results (cached runs; [EVALUATION_REPORT.md](EVALUATION_REPORT.md))
+## Results on unseen users (corpus v1 held-out: 7 fictional users, 35 conversations, run once; [RESULTS.md](research/RESULTS.md))
+
+| | Baseline `0dfcf38` | Final |
+|---|---|---|
+| Extraction precision / recall | 0.91 / 0.16 | 0.90 / 0.16 |
+| Retrieval R@5 (end-to-end · with gold memories) | 0.13 · 0.50 | 0.14 · 0.50 |
+| Sensitive rejection · foreign-user memories | 0.96 · 0 | 0.96 · 0 |
+| Deletion recall after confirmation (gold memories) · false deletions | 0.09 · 1 | 0.11 · 2 |
+
+No held-out difference is significant (paired user-level bootstrap). Recall on new users is the main gap; the deletion grammar change helped dev and tune but not held-out. The corpus is LLM-written and single-annotated.
+
+## Results on the take-home data (cached runs; [EVALUATION_REPORT.md](EVALUATION_REPORT.md))
 
 | | Real (dev, 30 conv) | Synthetic (17 conv) |
 |---|---|---|
@@ -103,14 +115,14 @@ Live: install [Ollama](https://ollama.com), `ollama pull qwen3:4b`, then `uv run
 | Abstention (nothing injected when nothing applies) | 5/6 | 11/13 |
 | Normal-turn memory work p95 | 0.22 ms, 0 model calls | 0.54 ms (incl. deletions), 0 model calls on normal turns |
 
-Topic deletion (10 cases): 14/21 deleted at once, 18/21 after the user confirms suggestions, 0/20 false deletions. Forget turn: 0.9 / 4.0 ms p50/p95 on the reply path, no model call; the optional suggestion runs after the reply, 2.7 / 3.3 s live. Cost: ≈ $0.0003 / user / month with the local model (reply-prompt tokens), $0.004–0.006 if extraction were bought from an API, against a $0.02 target. Storage ≈ 4 KB / user / month.
+Topic deletion (10 cases): 9/21 deleted at once (14/21 before ADR-24, which deletes only the clearest match without asking), 18/21 after the user confirms, 0/20 false deletions. Forget turn: 0.9 / 4.0 ms p50/p95 on the reply path, no model call; the optional suggestion runs after the reply, 2.7 / 3.3 s live. Cost: ≈ $0.0003 / user / month with the local model (reply-prompt tokens), $0.004–0.006 if extraction were bought from an API, against a $0.02 target. Storage ≈ 4 KB / user / month.
 
 Expansion (val2, heldout2), prompt and cloud-extractor results are kept separate: [prompt analysis](research/EXTRACTION_PROMPT_ANALYSIS.md), [Gemini benchmark](research/GEMINI_EXTRACTION_BENCHMARK.md), [topic deletion](research/DELETION_RESOLUTION.md), [methodology](research/EVALUATION_METHODOLOGY.md).
 
 ## Limitations
 
 - **Not production-ready.** Single SQLite file on one host; the HMAC key comes from an env var or file, which keeps it out of the data and its backups but is not a secret manager (no audit, no rotation; ADR-23). Postgres RLS, queue, KMS and backups are designed, not built (ARCHITECTURE §6).
-- **Extraction recall is the bottleneck** (12/26 real). Prompts v3/v4 and Gemini did not beat v2 on held-out data (ADR-16, ADR-18); they live in `eval/` as experiments.
+- **Extraction recall is the bottleneck** (12/26 real, 0.16 on unseen corpus users). Prompts v3/v4 and Gemini did not beat v2 on held-out data (ADR-16, ADR-18); they live in `eval/` as experiments.
 - Deletion matches content words: a memory about the same topic in other words is only suggested, not deleted, and 3 of 21 are still missed after confirmation. Requests phrased outside the grammar ("I'd rather you didn't keep my address") are not recognised: nothing is deleted and the user must rephrase or delete by id.
 - A crashed ingest is retried only after its lease expires (10 min default).
 - Tombstones block a deleted fact forever, even if the user later says it again (A7).
@@ -118,8 +130,9 @@ Expansion (val2, heldout2), prompt and cloud-extractor results are kept separate
 
 | More | |
 |---|---|
-| [DECISIONS.md](DECISIONS.md) | ADR-01..23 with evidence |
+| [research/RESULTS.md](research/RESULTS.md) | Requirement traceability, baseline vs final, unseen users (corpus v1 held-out), limitations |
+| [DECISIONS.md](DECISIONS.md) | ADR-01..25 with evidence |
 | [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md) | F-01..F-49: failures, root causes, fixes |
-| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | EXP-00..12 |
+| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | EXP-00..16 |
 | `research/` | Research, System 1 benchmark, adversarial review, engineering audit |
 | `sessions/` | Every Claude Code transcript |

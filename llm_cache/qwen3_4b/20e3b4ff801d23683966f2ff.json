@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User has a flat in Kilimani with frequent wifi outages",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "wifi",
+     "outage",
+     "internet",
+     "surulere"
+    ],
+    "valid_until": "2027-01-26",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11075.282957986929,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1146,
+  "output_tokens": 173
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User works at a bubble tea shop in South Auckland",
+    "category": "location",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "bubble tea",
+     "shop",
+     "work"
+    ],
+    "valid_until": "",
+    "source_message_idx": 2,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User is a Year 13 student in South Auckland studying NCEA Level 3",
+    "category": "location",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "year 13",
+     "ncea",
+     "level 3",
+     "student"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a calc exam on 12 November",
+    "category": "event",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "exam",
+     "calc",
+     "date",
+     "november"
+    ],
+    "valid_until": "2026-11-12",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User needs a good mark in calc for engineering at UOA next year",
+    "category": "goal",
+    "slot": "explanation_level",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "engineering",
+     "uoa",
+     "mark",
+     "calc"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User tried Quizlet for calc last term but flashcards don't work for maths",
+    "category": "project",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "quizlet",
+     "flashcards",
+     "maths",
+     "calc"
+    ],
+    "valid_until": "",
+    "source_message_idx": 6,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has a brother named Viliami who studied engineering at AUT",
+    "category": "relationship",
+    "slot": "diet",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "brother",
+     "viliami",
+     "aut",
+     "engineering"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 46339.67387495795,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1227,
+  "output_tokens": 857
+ }
+}

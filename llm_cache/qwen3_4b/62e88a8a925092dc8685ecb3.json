@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [],
+  "memories": [
+   {
+    "text": "User now uses a 25hp engine for their banca",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "engine",
+     "banca",
+     "fishing"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": 10
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11862.7219159971,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1398,
+  "output_tokens": 159
+ }
+}

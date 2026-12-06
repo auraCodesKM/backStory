@@ -1,0 +1,127 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 2,
+    "about": "user",
+    "target_ids": [
+     6
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User moved into a shared apartment in Guilloti\u00e8re with two female classmates from their university promotion",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "apartment",
+     "shared",
+     "coloc",
+     "roommates",
+     "university"
+    ],
+    "valid_until": "2026-04-30",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User has asthma and needs to be cautious with sports",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "health",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "asthma",
+     "inhaler",
+     "sports",
+     "exercise",
+     "health"
+    ],
+    "valid_until": "",
+    "source_message_idx": 5,
+    "supersedes_id": 5
+   },
+   {
+    "text": "User's cardio plan is limited to 3 days a week (Mon, Wed, Sun) to accommodate university tasks",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "cardio",
+     "exercise",
+     "university",
+     "schedule",
+     "fitness"
+    ],
+    "valid_until": "",
+    "source_message_idx": 7,
+    "supersedes_id": 7
+   },
+   {
+    "text": "User's little sister Fatou (12 years old) is visiting from Dakar in April",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": true,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "sister",
+     "family",
+     "visit",
+     "holiday",
+     "child"
+    ],
+    "valid_until": "2026-04-30",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   },
+   {
+    "text": "User needs to travel from Guilloti\u00e8re to La Doua by tram",
+    "category": "other",
+    "slot": "none",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "tram",
+     "transport",
+     "city",
+     "lyon"
+    ],
+    "valid_until": "",
+    "source_message_idx": 8,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 47959.963166038506,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1285,
+  "output_tokens": 831
+ }
+}

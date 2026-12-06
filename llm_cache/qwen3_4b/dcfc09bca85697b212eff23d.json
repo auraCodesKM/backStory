@@ -1,0 +1,47 @@
+{
+ "parsed": {
+  "conversation_opt_out": false,
+  "forget": [
+   {
+    "message_idx": 8,
+    "about": "user",
+    "target_ids": [
+     17,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "memories": [
+   {
+    "text": "User works at a bubble tea shop in South Auckland",
+    "category": "other",
+    "slot": "job",
+    "subject": "user",
+    "sensitivity": "none",
+    "about_child": false,
+    "user_asked_to_remember": false,
+    "overrides_assistant_judgement": false,
+    "always_on": false,
+    "tags": [
+     "job",
+     "work",
+     "shop",
+     "bubble",
+     "tea"
+    ],
+    "valid_until": "",
+    "source_message_idx": 0,
+    "supersedes_id": -1
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13636.618999997154,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1156,
+  "output_tokens": 219
+ }
+}
