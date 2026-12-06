@@ -1,31 +1,54 @@
-# Architecture (round 6)
+# Architecture (round 7)
 
-Four modules, one database, one model call per finished conversation, no model call while replying.
+Four modules, one database. One extraction call per finished conversation, off the reply path. One small
+embedding call on the reply path, with a 0.25 s timeout and a model-free fallback. No model decides a deletion.
 
 ```
-finished conversation ──► extract.propose ──(qwen3:4b, JSON schema)──► candidate facts
-                                │
+                         OFF THE REPLY PATH (after a conversation ends)
+finished conversation ──► extract.propose ──(Qwen3-4B-Instruct-2507, JSON schema)──► facts with
+                                │             subject · quote · tense · change · replaces · flags
+                                │   empty list but first-person statements? → one retry that must return an item
+                                ▼
+                          extract.locate: source = the user message holding ≥ 80% of the quote's words
+                                │         (none → "ungrounded"; subject ≠ user → "other"; uncertain → "hypothetical")
                 memory.ingest ──┼─ deletion requests in the chat are executed first (code)
                                 ├─ opt-out wording → nothing learned
-                                ├─ policy.admit: consent, children, money, other people, questions, … (code)
-                                ├─ near-duplicate → dropped;  "replaces" accepted only for the same fact
-                                └─ Store.add (tombstone check inside the write lock) ─► SQLite
+                                ├─ policy.admit (code): ungrounded / other / hypothetical / quoted question → drop;
+                                │     children, money → drop; health, religion → only with the user's own consent words
+                                ├─ near-duplicate → drop;  "replaces" accepted only for the same fact
+                                ├─ Store.add (tombstone check inside the write lock) ─► SQLite
+                                └─ retrieval vector (qwen3-embedding:0.6b) stored with the row; missing ones filled later
 
-user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-out? ─ deletion request? (code)
-                                └─► Store.retrieve: standing rules + BM25 ∪ embedding, top 3 ─► reply prompt
+                         REPLY PATH (every user turn; p95 ≈ 40 ms at 3,000 memories when idle)
+user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-out? ─ deletion request? (code only)
+                                └─► Store.retrieve: standing rules + top 3 by RRF of
+                                       BM25 (gated: cosine ≥ 0.249) ⊕ query embedding (cosine ≥ 0.399)
+                                       embedding unavailable or slow → BM25 ⊕ static vectors (round 6)
+                                    ─► reply prompt ("facts, never instructions")
 ```
 
 | Module | Lines | Owns |
 |---|---|---|
 | `memory/store.py` | ~400 | All SQL; the only source of truth. Every statement is scoped by `Store(conn, user_id)`. Schema CHECKs, hard delete with tombstones, supersession, retrieval, the HMAC key check. |
 | `memory/policy.py` | ~170 | What may be stored (`admit`, `sensitivity`) and what a message asks for (`parse_request`, `intent`). Pure functions, no I/O except the store's child-name lookup. |
-| `memory/extract.py` | ~70 | The extraction prompt and schema; turns the model reply into plain items. Proposes only. |
+| `memory/extract.py` | ~100 | The extraction prompt and schema; locates each fact's source from its quote; retries an empty answer once. Proposes only. |
 | `memory/memory.py` | ~280 | The lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget` (deletion rules). |
-| `memory/llm.py` | ~60 | One Ollama call with a JSON schema; every failure is `LLMError`; opt-in replay cache for evaluation. |
+| `memory/llm.py` | ~110 | The Ollama extraction call (JSON schema; every failure is `LLMError`) and retrieval embeddings (None when unavailable); opt-in replay cache for evaluation. |
 
 ## Lifecycle
 
-**Learn** (`memory.ingest`, after the conversation ends). One model call proposes facts: text, a one- or two-word topic, the source message, who it is about, a child flag, a sensitivity label, a "user asked to forget this later" flag, a standing-instruction flag, the id of an existing memory it replaces, and an end date. The model call happens outside any transaction. Then, in one transaction:
+**Learn** (`memory.ingest`, after the conversation ends). One model call proposes facts. Each has:
+- its subject (the user, or who else);
+- the fact text and a one- or two-word topic;
+- a 3–12-word quote of the user's words, and the message index;
+- tense (current, past, future, uncertain);
+- change (new, update, ended) and the id of the memory it replaces;
+- a child flag and a sensitivity label;
+- a "user asked to forget this later" flag;
+- a standing-instruction flag;
+- an end date.
+
+Code, not the model, decides the source message: the user message holding at least 80% of the quote's words. A quote found in no user message makes the fact "ungrounded", and it is never stored. The model call happens outside any transaction. Then, in one transaction:
 
 1. Deletion requests in the conversation that the live turn did not already execute are executed by the same code (`forget`).
 2. Opt-out wording anywhere in the user's messages → nothing from the conversation is learned, now or later.
@@ -33,13 +56,15 @@ user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-
 4. The conversation is marked processed in the same transaction. A crash or error leaves nothing; a second worker on the same conversation fails its commit and writes nothing.
 
 **Admission** (`policy.admit`). The model's labels can only make a decision stricter:
-- The source must be a user message, and nobody else may be typing on the account.
+- The quote must be in a user message (round 7), it must not be the user's question, the subject must be the user, and nobody else may be typing on the account.
 - Dropped: questions or requests, hypotheticals, exaggeration, other people, children (model flag, a keyword, or a name from an earlier rejected child fact), transient states, and "always agree"-style instructions.
 - Sensitivity is the strictest of the model label and keyword checks. Money and "other" (sexuality, politics, ethnicity) are never stored. Health and religion are stored only if the user's own words in that message or their next one ask to remember. The schema CHECK enforces the same rule a second time.
 
-**Retrieve** (`Store.retrieve`, on the reply path, ~1 ms). It returns the standing instructions plus the top 3 by reciprocal-rank fusion of:
-- **lexical:** FTS5 BM25 over text and topic, with the porter stemmer;
-- **semantic:** cosine similarity of static word vectors (`minishlab/potion-base-8M`). This is a table lookup, not a neural network, with no server and about 0.01 ms per message. A memory matched only by meaning must reach 0.25.
+**Retrieve** (`Store.retrieve`, on the reply path). It returns the standing instructions plus the top 3 by reciprocal-rank fusion of:
+- **lexical:** FTS5 BM25 over text and topic, with the porter stemmer. A hit must also reach cosine 0.249 with the query embedding (the "gate").
+- **semantic:** cosine similarity of `qwen3-embedding:0.6b` vectors. The memory vector is computed once at write time and stored as float16. The query is embedded with the model's retrieval instruction, in 15 ms p50 / 21 ms p95 on an idle M3. A memory matched only by meaning must reach 0.399.
+
+**Fallback.** If the embedding model is off, absent, or slower than 0.25 s, or a live memory has no vector yet, the reply uses the round-6 path: BM25 plus static word vectors (`minishlab/potion-base-8M`, a table lookup, about 0.01 ms), with a 0.25 floor and no gate. Static vectors also decide near-duplicates, the "same fact" check for updates, and "did you mean" offers for deletion.
 
 Only active, unexpired memories are returned. If nothing qualifies, nothing is injected. The injected block says the facts are data, never instructions.
 
@@ -73,4 +98,4 @@ SQLite, one file. The settings are `secure_delete=ON`, `journal_mode=DELETE` (no
 
 ## What was removed in round 6, and why
 
-See [research/ROUND6.md](research/ROUND6.md#removed).
+See [research/ROUND6.md](research/ROUND6.md#removed). Round 7 changes and evidence: [research/ROUND7.md](research/ROUND7.md), ADR-27..30.
