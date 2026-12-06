@@ -75,7 +75,9 @@ def test_forget_everything(conn, monkeypatch):
         _add(s, t)
     _no_model(monkeypatch)
     r = handle_user_turn(conn, "A", "s10", [{"role": "user", "content": "forget everything about me"}], now="2026-12-05")
-    assert len(r.deleted_ids) == 2 and s.list(include_superseded=True) == [] and r.context == ""
+    assert len(r.deleted_ids) == 2 and s.list(include_superseded=True) == []
+    # Round 7: the reply is told to confirm the deletion; no memory text reaches it.
+    assert "Toronto" not in r.context and "accountant" not in r.context and "permanently deleted" in r.context
 
 
 def test_normal_turn_makes_no_llm_call(conn, monkeypatch):

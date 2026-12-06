@@ -3,6 +3,8 @@
   python cli.py ingest "provided/take home/conversations.jsonl"
   python cli.py list u2 [--all]
   python cli.py forget u2 3
+  python cli.py forget-all u2
+  python cli.py context u2 "forget where I live"     # natural-language deletion, opt-out and "yes" work here too
   python cli.py context u2 "what should I eat before my long run?"
   python cli.py chat u2 [--reply]   # interactive; memories are extracted when you type /end
 """
@@ -41,7 +43,8 @@ def cmd_list(conn, a) -> None:  # noqa: ANN001
     print(f"{a.user}: {len(mems)} memories")
     for m in mems:
         flags = [x for x in (m.status if m.status != "active" else "", f"sensitive:{m.sensitivity}" if m.consent else "",
-                             "always-on" if m.always_on else "", f"until {m.valid_until}" if m.valid_until else "") if x]
+                             "always-on" if m.always_on else "", f"until {m.valid_until}" if m.valid_until else "",
+                             f"replaces [{m.supersedes_id}]" if m.supersedes_id else "") if x]
         print(f"  [{m.id}] {m.text}{'  (' + '; '.join(flags) + ')' if flags else ''}"
               f"   <- {m.source_conversation_id}#{m.source_message_idx}")
 
@@ -50,8 +53,14 @@ def cmd_forget(conn, a) -> None:  # noqa: ANN001
     print(f"deleted: {Store(conn, a.user).delete(a.ids) or 'nothing (unknown id for this user)'}")
 
 
+def cmd_forget_all(conn, a) -> None:  # noqa: ANN001
+    print(f"deleted {len(Store(conn, a.user).delete_all())} memories; conversations already read will not be re-read")
+
+
 def cmd_context(conn, a) -> None:  # noqa: ANN001
     r = handle_turn(conn, a.user, "adhoc", [{"role": "user", "content": a.message}], now=_now())
+    if r.deleted_ids or r.proposed_ids or r.opted_out:
+        print(f"[memory] deleted {r.deleted_ids}, asking about {r.proposed_ids}{', opted out' * r.opted_out}")
     print(r.context or "(no memory injected)")
     print(f"\nmemory work: {r.memory_ms:.2f} ms")
 
@@ -102,6 +111,7 @@ def main() -> None:
     s = sub.add_parser("ingest"); s.add_argument("file")
     s = sub.add_parser("list"); s.add_argument("user"); s.add_argument("--all", action="store_true")
     s = sub.add_parser("forget"); s.add_argument("user"); s.add_argument("ids", type=int, nargs="+")
+    s = sub.add_parser("forget-all"); s.add_argument("user")
     s = sub.add_parser("context"); s.add_argument("user"); s.add_argument("message")
     s = sub.add_parser("chat"); s.add_argument("user"); s.add_argument("--reply", action="store_true")
     a = p.parse_args()
@@ -109,7 +119,7 @@ def main() -> None:
         conn = connect(a.db)
     except KeyConfigError as e:
         sys.exit(f"memory store not opened: {e}")
-    {"ingest": cmd_ingest, "list": cmd_list, "forget": cmd_forget, "context": cmd_context, "chat": cmd_chat}[a.cmd](conn, a)
+    {"ingest": cmd_ingest, "list": cmd_list, "forget": cmd_forget, "forget-all": cmd_forget_all, "context": cmd_context, "chat": cmd_chat}[a.cmd](conn, a)
 
 
 if __name__ == "__main__":

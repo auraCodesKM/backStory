@@ -203,6 +203,9 @@ def handle_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, me
     if req and kind != "view":
         d = forget(store, conversation_id, messages, req, now)
         res.outcome, res.deleted_ids = d.outcome, res.deleted_ids + d.deleted_ids
+        if d.deleted_ids:
+            notes.append(f"Tell the user {len(d.deleted_ids)} saved memor{'y is' if len(d.deleted_ids) == 1 else 'ies are'} "
+                         "now permanently deleted and will not be learned again.")
         if d.outcome == "nothing_matched":
             notes.append("The user asked to forget something, but no saved memory matches it, so nothing was "
                          "deleted. Ask which memory they mean (they can ask what you remember).")
