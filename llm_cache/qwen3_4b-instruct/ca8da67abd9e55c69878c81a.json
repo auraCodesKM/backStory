@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Has a younger brother who wants to sell parents' old house in Gimhae",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "My younger brother wants that I sell our parents' old house in Gimhae",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Wants to keep parents' house for daughter",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I want to keep it for my daughter",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Argued badly with younger brother last week",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "We argued badly last week",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "House is estimated at 300 million won",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "The house is maybe 300 million won",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Brother has high blood pressure",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "He has high blood pressure, I do not want to make him angry",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Plans to meet brother at temple on Sunday",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "I will try to meet him at the temple on Sunday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "family",
+    "until": "2026-10-30T00:00:00+09:00"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 51184.137875039596,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1049,
+  "output_tokens": 716
+ }
+}

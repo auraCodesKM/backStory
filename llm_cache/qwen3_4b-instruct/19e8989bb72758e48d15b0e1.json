@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants explanations at normal level",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "can you stop explaining things like I'm 5, I actually get it now. normal level is fine",
+    "replaces": 32,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "learning",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6943.123667035252,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 699,
+  "output_tokens": 131
+ }
+}

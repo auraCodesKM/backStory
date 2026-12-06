@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Runs a small bakery in Hackney named Rise & Crumb",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I run a small bakery in Hackney, Rise & Crumb",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Owns a bakery named Rise & Crumb",
+    "forgotten": false,
+    "msg": 20,
+    "quote": "Owns a bakery named Rise & Crumb",
+    "replaces": 20,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bakery located at 14 Mare Street",
+    "forgotten": false,
+    "msg": 21,
+    "quote": "Bakery located at 14 Mare Street",
+    "replaces": 21,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Always requests Instagram caption options in bullet points",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "always give me options as bullet points",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "subject": "user",
+    "tense": "current",
+    "topic": "social media",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Asks for 3 names for a sourdough loaf with seeds",
+    "forgotten": false,
+    "msg": 25,
+    "quote": "asks for 3 names for a sourdough loaf with seeds",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "food",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bakery open 8am to 4pm Wednesday to Sunday, closed Monday and Tuesday",
+    "forgotten": false,
+    "msg": 30,
+    "quote": "Bakery open 8am to 4pm Wednesday to Sunday, closed Monday and Tuesday",
+    "replaces": 30,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "schedule",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 48611.064333003014,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 814,
+  "output_tokens": 720
+ }
+}

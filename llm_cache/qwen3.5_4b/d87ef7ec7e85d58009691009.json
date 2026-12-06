@@ -1,0 +1,145 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Berlin",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Is coeliac (no gluten)",
+    "topic": "diet",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has girlfriend Ola",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants replies in Polish except for code topics",
+    "topic": "language",
+    "msg": 14,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants just code, no long explanations",
+    "topic": "format",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses IntelliJ",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Starts 4 January 2027 as a Python/FastAPI backend developer at a Berlin climate-tech start-up",
+    "topic": "job",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has final-round interview at a Berlin climate-tech start-up on 22 October 2026",
+    "topic": "exam",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Moving into a sublet in Neuk\u00f6lln, Berlin from 15 December 2026 until March",
+    "topic": "home",
+    "msg": 13,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Likes bouldering instead of lifting weights",
+    "topic": "running",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has girlfriend Ola arriving in Berlin on 30 December 2026",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 50349.27062498173,
+  "model": "qwen3.5:4b",
+  "cached": false,
+  "input_tokens": 1075,
+  "output_tokens": 1055
+ }
+}

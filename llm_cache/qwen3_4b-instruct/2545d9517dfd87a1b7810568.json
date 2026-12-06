@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "food, dessert, recipe, restaurant, sugar"
+   },
+   {
+    "i": 1,
+    "k": "cooking, meals, storage, power, fridge, 12v"
+   },
+   {
+    "i": 2,
+    "k": "work schedule, job, driving, route, hours"
+   },
+   {
+    "i": 3,
+    "k": "distance, travel time, route, stops, map"
+   },
+   {
+    "i": 4,
+    "k": "retirement plans, age, future, goals"
+   },
+   {
+    "i": 5,
+    "k": "questions, responses, brevity, clarity"
+   },
+   {
+    "i": 6,
+    "k": "distance, speed, travel, map, route"
+   },
+   {
+    "i": 7,
+    "k": "travel, schedule, weather, next move, reload"
+   },
+   {
+    "i": 8,
+    "k": "apu, engine, power, truck, maintenance"
+   },
+   {
+    "i": 9,
+    "k": "dog, pet, travel, companionship, trips"
+   },
+   {
+    "i": 10,
+    "k": "coffee, drinks, habits, alternatives, morning"
+   },
+   {
+    "i": 11,
+    "k": "daughter, family, events, birthday, school"
+   },
+   {
+    "i": 12,
+    "k": "wedding, speech, date, family, emotions"
+   },
+   {
+    "i": 13,
+    "k": "speech, father-of-the-bride, words, tone, humor"
+   },
+   {
+    "i": 14,
+    "k": "fianc\u00e9, partner, wedding, relationship, future"
+   },
+   {
+    "i": 15,
+    "k": "wedding, date, event, planning, timeline"
+   },
+   {
+    "i": 16,
+    "k": "wife, family, home, relationship, daily life"
+   },
+   {
+    "i": 17,
+    "k": "brother, family, visits, lake, travel"
+   },
+   {
+    "i": 18,
+    "k": "ice fishing, lake, season, gear, trips"
+   },
+   {
+    "i": 19,
+    "k": "speeches, writing, confidence, practice, fear"
+   },
+   {
+    "i": 20,
+    "k": "route, work, home, schedule, travel"
+   },
+   {
+    "i": 21,
+    "k": "retirement, age, timeline, future, goals"
+   },
+   {
+    "i": 22,
+    "k": "truck, vehicle, driving, maintenance, upgrade"
+   },
+   {
+    "i": 23,
+    "k": "tim hortons, food, drink, habit, morning"
+   },
+   {
+    "i": 24,
+    "k": "supper, meals, home, routine, evenings"
+   },
+   {
+    "i": 25,
+    "k": "dog, pet, new, heeler, companionship"
+   },
+   {
+    "i": 26,
+    "k": "answers, responses, brevity, clarity, tone"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 37473.65933301626,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 500,
+  "output_tokens": 761
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Does not take metformin",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my doctor took me off metformin",
+    "replaces": 18,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Family of three includes a picky eater named Maya",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Family of three. Maya is a picky eater",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12573.575416987296,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 765,
+  "output_tokens": 232
+ }
+}

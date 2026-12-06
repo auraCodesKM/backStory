@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is satisfied with explanation of transactions and ACID",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "can you explain transactions and ACID simply?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "exam",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants explanations at normal level",
+    "forgotten": false,
+    "msg": -1,
+    "quote": "this is so much better than the slides",
+    "replaces": 11,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12747.289375000037,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 744,
+  "output_tokens": 228
+ }
+}

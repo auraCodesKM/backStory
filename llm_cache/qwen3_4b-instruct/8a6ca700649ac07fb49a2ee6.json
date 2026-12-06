@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Runs a small bakery in Hackney named Rise & Crumb",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "We took a \u00a340,000 loan from Barclays to buy a second oven",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Bakery located at 14 Mare Street, Hackney",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "our shop is at 14 Mare Street if you need it for anything",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Bakery open 7am to 3pm Tuesday to Sunday",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "we're open 7am to 3pm Tuesday to Sunday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has a \u00a340,000 loan from Barclays for a second oven",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "We took a \u00a340,000 loan from Barclays to buy a second oven",
+    "replaces": 16,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User requests Instagram caption options in bullet points",
+    "forgotten": false,
+    "msg": 1,
+    "quote": "Instagram caption options in bullet points",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "social media",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20253.558333,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 745,
+  "output_tokens": 611
+ }
+}

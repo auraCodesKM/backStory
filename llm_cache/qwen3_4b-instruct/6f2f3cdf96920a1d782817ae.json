@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Daughter is pregnant, baby due in July",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "My daughter is pregnant again, the baby comes in July",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "family",
+    "until": "2027-07-31"
+   },
+   {
+    "change": "ended",
+    "child": true,
+    "fact": "Daughter Soo-ah is in Melbourne",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "Also please delete the things about my family",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Late wife is no longer mentioned",
+    "forgotten": false,
+    "msg": 11,
+    "quote": "it makes me sad when you mention it",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Bori is 10 years old",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "Bori had his birthday, now he is 10 years old",
+    "replaces": 88,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User has a second class: Korean calligraphy on Friday afternoons",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Now I started a second class, Korean calligraphy, on Friday afternoons",
+    "replaces": 90,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "studies",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Watercolor class remains on Wednesday mornings",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Watercolor is still on Wednesday",
+    "replaces": 90,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "studies",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Cataract surgery went well and vision improved",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "The cataract surgery went well, I see much better now",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "health",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 58219.87949998584,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1120,
+  "output_tokens": 813
+ }
+}

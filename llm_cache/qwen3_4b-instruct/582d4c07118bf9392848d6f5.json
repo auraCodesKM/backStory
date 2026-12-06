@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has a family of three, with Maya being a picky eater",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Can you make me a meal plan for the week? Family of three. Maya is a picky eater.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User is no longer on metformin",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my doctor took me off metformin and put me on a different medication",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's doctor has prescribed a different medication instead of metformin",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my doctor took me off metformin and put me on a different medication",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19681.695583999954,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 738,
+  "output_tokens": 376
+ }
+}

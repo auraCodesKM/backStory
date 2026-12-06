@@ -1,0 +1,169 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Lives in Berlin",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": 1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants just code, no long explanations",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": 2,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "format",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Uses Neovim with lazy.nvim and has configured pyright and ruff LSPs",
+    "forgotten": false,
+    "msg": 1,
+    "replaces": 3,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "tools",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Dislikes running",
+    "forgotten": false,
+    "msg": 9,
+    "replaces": 9,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "hobbies",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Started lifting again due to peer pressure from work",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "hobbies",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Team lead is ineffective",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is coeliac (no gluten)",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": 6,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Final-round interview at a Berlin climate-tech start-up on 22 October 2026",
+    "forgotten": false,
+    "msg": 7,
+    "replaces": 7,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "job",
+    "until": "2026-10-22"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Starts 4 January 2027 as a Python/FastAPI backend developer at a Berlin climate-tech start-up",
+    "forgotten": false,
+    "msg": 10,
+    "replaces": 10,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "job",
+    "until": "2027-01-04"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants replies in Polish except for code topics",
+    "forgotten": false,
+    "msg": 11,
+    "replaces": 11,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "language",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Attends bouldering at a hall in Kreuzberg",
+    "forgotten": false,
+    "msg": 12,
+    "replaces": 12,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "hobbies",
+    "until": ""
+   },
+   {
+    "about": "other",
+    "child": false,
+    "fact": "Ola visits Berlin for New Year's Eve, arriving 30 December",
+    "forgotten": false,
+    "msg": 13,
+    "replaces": 13,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "family",
+    "until": "2027-01-01"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Ola and user broke up",
+    "forgotten": false,
+    "msg": 8,
+    "replaces": 5,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "relationship",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 93391.9926660019,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1033,
+  "output_tokens": 1131
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User has pre-diabetes",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "pls remember that so you can help me with food from now on",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "User's weekly food budget is \u00a360",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "about \u00a360 a week",
+    "replaces": 1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Wanjiku (16) is vegetarian",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my daughter wanjiku (16) went vegetarian in the summer",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "daughter wanjiku",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Ugali is included twice weekly in meals",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "can you put ugali in the plan 2x a week",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Sunday lunches must be quick or use slow cooker",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "on sundays we are at church till 1 so sunday lunch has to be quick or slow cooker",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "User's husband Peter does not like spicy food",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "peter doesnt like spicy food at all which is sad bc i love pilipili lol",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "husband peter",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 46188.413625000976,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1219,
+  "output_tokens": 708
+ }
+}

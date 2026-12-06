@@ -1,0 +1,125 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "lab submission, python assignment, due date, friday, september 18"
+   },
+   {
+    "i": 1,
+    "k": "reply language, english communication, conversation, chat, message"
+   },
+   {
+    "i": 2,
+    "k": "english practice, speaking, conversation, daily use, study skills"
+   },
+   {
+    "i": 3,
+    "k": "cs student, university, lyon, first year, course level"
+   },
+   {
+    "i": 4,
+    "k": "lyon weather, local events, transportation, city life"
+   },
+   {
+    "i": 5,
+    "k": "dakar culture, background, family, migration, origin"
+   },
+   {
+    "i": 6,
+    "k": "villeurbanne residence, room size, crous, student life, budget"
+   },
+   {
+    "i": 7,
+    "k": "weekend work, bakery, shift, schedule, job balance"
+   },
+   {
+    "i": 8,
+    "k": "futsal team, university sport, team activities, social life"
+   },
+   {
+    "i": 9,
+    "k": "training schedule, tuesday, thursday, 1900, futsal"
+   },
+   {
+    "i": 10,
+    "k": "asthma, medical needs, environment, exercise, medication"
+   },
+   {
+    "i": 11,
+    "k": "cousin, ibrahima, paris, family, contact, long distance"
+   },
+   {
+    "i": 12,
+    "k": "ea fc, ps5, gaming, video game, leisure"
+   },
+   {
+    "i": 13,
+    "k": "online match, sunday, weekly, gaming schedule"
+   },
+   {
+    "i": 14,
+    "k": "workout frequency, fitness, gym, health, routine"
+   },
+   {
+    "i": 15,
+    "k": "exam start, january 2027, first semester, academic timeline"
+   },
+   {
+    "i": 16,
+    "k": "modules, algorithms, discrete maths, architecture, english, ppp"
+   },
+   {
+    "i": 17,
+    "k": "bubble tea shop, bellecour, work schedule, evening shift"
+   },
+   {
+    "i": 18,
+    "k": "exam start, january 2027, first semester, academic timeline"
+   },
+   {
+    "i": 19,
+    "k": "algorithms exam, january 11, 2027, exam date"
+   },
+   {
+    "i": 20,
+    "k": "pomodoro, focus, study method, time management, productivity"
+   },
+   {
+    "i": 21,
+    "k": "ai master's, montr\u00e9al, future studies, career path"
+   },
+   {
+    "i": 22,
+    "k": "coloc, la guilloti\u00e8re, shared living, roommate, social life"
+   },
+   {
+    "i": 23,
+    "k": "futsal match, saturday, regional league, competition schedule"
+   },
+   {
+    "i": 24,
+    "k": "web development internship, june july 2027, job search, stage"
+   },
+   {
+    "i": 25,
+    "k": "french admin, caf, pr\u00e9fecture, paperwork, language use"
+   },
+   {
+    "i": 26,
+    "k": "sejour renewal, march 3, 9am, appointment, visa"
+   },
+   {
+    "i": 27,
+    "k": "ea fc, sunday, online, gaming, weekly habit"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 61504.108167020604,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 647,
+  "output_tokens": 885
+ }
+}

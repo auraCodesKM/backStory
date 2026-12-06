@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User went vegan last month",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I went vegan last month",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is looking for vegan butter substitute for croissants",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "what's a good vegan substitute for butter in croissants?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 8224.57233299997,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 715,
+  "output_tokens": 228
+ }
+}

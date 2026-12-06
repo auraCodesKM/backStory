@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "java backend, logistics software, wroclaw"
+   },
+   {
+    "i": 1,
+    "k": "wroclaw weather, travel, local events"
+   },
+   {
+    "i": 2,
+    "k": "code only, no explanations, concise"
+   },
+   {
+    "i": 3,
+    "k": "intellij, setup, project structure"
+   },
+   {
+    "i": 4,
+    "k": "gym, nadodrze, bouldering, schedule"
+   },
+   {
+    "i": 5,
+    "k": "ola, relationship, communication"
+   },
+   {
+    "i": 6,
+    "k": "gluten-free, food, recipes, restaurants"
+   },
+   {
+    "i": 7,
+    "k": "berlin interview, climate tech, 22 oct 2026"
+   },
+   {
+    "i": 8,
+    "k": "python backend, berlin, job switch"
+   },
+   {
+    "i": 9,
+    "k": "climate tech, projects, interest"
+   },
+   {
+    "i": 10,
+    "k": "gym, lifting, strength, routine"
+   },
+   {
+    "i": 11,
+    "k": "monday, wednesday, friday, morning, gym"
+   },
+   {
+    "i": 12,
+    "k": "hates running, alternative workouts"
+   },
+   {
+    "i": 13,
+    "k": "python fastapi, berlin start, job role"
+   },
+   {
+    "i": 14,
+    "k": "neukolln, sublet, moving, cost, rent"
+   },
+   {
+    "i": 15,
+    "k": "german a2, language learning, courses"
+   },
+   {
+    "i": 16,
+    "k": "polish replies, code topics only"
+   },
+   {
+    "i": 17,
+    "k": "kreuzberg, bouldering, hall, schedule"
+   },
+   {
+    "i": 18,
+    "k": "ola, berlin, new year, visit"
+   },
+   {
+    "i": 19,
+    "k": "neovim, setup, config, editor"
+   },
+   {
+    "i": 20,
+    "k": "berlin half marathon, 5 apr 2027, training"
+   },
+   {
+    "i": 21,
+    "k": "lifting, resume, gym, motivation"
+   },
+   {
+    "i": 22,
+    "k": "relationship, breakup, emotions"
+   },
+   {
+    "i": 23,
+    "k": "berlin long-term, future, plans"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36597.14108298067,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 465,
+  "output_tokens": 648
+ }
+}

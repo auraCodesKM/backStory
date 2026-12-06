@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in Hackney",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I run a small bakery in Hackney, Rise & Crumb",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Bakery named Rise & Crumb",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I run a small bakery in Hackney, Rise & Crumb",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Always requests Instagram caption options in bullet points",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "yes, and always give me options as bullet points, I scan them on my phone between bakes",
+    "replaces": 17,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "communication",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a bakery called Rise & Crumb in Hackney",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I run a small bakery in Hackney, Rise & Crumb",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Requests three names for a sourdough loaf with seeds",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "yes, and always give me options as bullet points, I scan them on my phone between bakes",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "product",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 35611.08662499919,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 849,
+  "output_tokens": 599
+ }
+}

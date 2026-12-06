@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Dropped Physics 1 and plans to retake it in the spring",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "ok update i dropped physics 1, it was destroying me fr. gonna retake it in the spring",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Phone repair kiosk shifts now are Monday, Wednesday, and Friday from 4 to 9 p.m.",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "also they moved my kiosk shifts, now its mon wed fri 4 to 9",
+    "replaces": 112,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Fishing trip with t\u00edo is now scheduled for November 8",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "the fishing thing w my t\u00edo got pushed to nov 8 bc of his work",
+    "replaces": 119,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "family",
+    "until": "2026-11-08"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants to stop missing Calculus homework due every Sunday at midnight",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "how do i stop forgetting to turn in my calc hw lol its due every sunday at midnight and i keep missing it \ud83d\ude2d",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has a phone alarm set for Saturday at 8 p.m. labeled 'submit calc' to treat Saturday as the real deadline",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "ok the saturday alarm is smart",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Plans to start lifting at the school gym with asthma precautions",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "the school gym is free so i wanna start lifting. i have asthma tho so remember that pls, dont give me crazy cardio stuff",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "health",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 51936.08366698027,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1266,
+  "output_tokens": 796
+ }
+}

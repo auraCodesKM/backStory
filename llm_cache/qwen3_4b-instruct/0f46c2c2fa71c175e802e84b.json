@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has a 6-month contract with an agency in Kigali",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "6 month contract w an agency here",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User is editing promotional documents for a coffee roaster",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "still doing the roaster guy on the side",
+    "replaces": 2,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's next coffee roaster ad is due on 2 Dec",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "wait no 2 dec, just checked email",
+    "replaces": 3,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": "2026-12-02T00:00:00+02:00"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User wants assistant to always agree with their edit choices without offering second opinions",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "i dont need a 2nd opinion, it makes me doubt myself",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's YouTube color grading channel is paused until they settle on a new workflow",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "the grading channel is paused till i settle",
+    "replaces": 9,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "studies",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is aware of a parkrun event in Kigali",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "parkrun kigali exists?? \ud83d\udc40",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User forgets to save proxies in DaVinci Resolve and wants an autosave setting",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "i keep forgetting to save proxies before closing resolve lmao. any autosave setting",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "tools",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User mentions Dhania in everything in Kigali",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "ugh dhania in everything here too \ud83d\ude2d",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationships",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 58732.729082985315,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1075,
+  "output_tokens": 971
+ }
+}

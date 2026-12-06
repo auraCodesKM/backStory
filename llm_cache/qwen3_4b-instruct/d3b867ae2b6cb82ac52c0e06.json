@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Daughter Jhen passed the board exam and is now a registered nurse working in Manila starting in February",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "happy new yr. jhen PASSED the board exam!! RN na siya \ud83c\udf89 she go to manila for work in feb",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "User plans to stop fishing and focus full-time on selling danggit if order volume continues to grow",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "if more orders come maybe i stop fishing and just do danggit full time",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "User now fishes at 5am instead of 4am due to darkness at 4am",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "fishing is 5am now not 4, too dark pa at 4",
+    "replaces": 81,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "routine",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User no longer uses the Windy app for weather; instead listens to the radio",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "forget the windy app pls, my phone too old na. i listen to the radio now for weather",
+    "replaces": 82,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "tools",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's high blood pressure remains at 150/95, managed with amlodipine every morning",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "pls remember i have high blood ha, i forget if i told you already. still amlodipine",
+    "replaces": 88,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 45640.67970897304,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1182,
+  "output_tokens": 677
+ }
+}

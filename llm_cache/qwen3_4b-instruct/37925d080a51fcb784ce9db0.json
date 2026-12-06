@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User wants to improve English for future studies",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "for admin stuff like CAF, pr\u00e9fecture etc reply in french. for code and everything else english is still good",
+    "replaces": 43,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User has a titre de s\u00e9jour renewal appointment on 2024-03-03 at 9h",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "i have my titre de s\u00e9jour renewal rdv on 3 march at 9h",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "home",
+    "until": "2024-03-03"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's bourse (310) counts as justificatif de ressources for pr\u00e9fecture",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "justificatif de ressources... est-ce que ma bourse compte?",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User is fasting this week and feels very tired during training",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "fasting started this week so i'm sooo tired at training lol",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User and Ibrahima made up after a disagreement about EA FC",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "me and Ibrahima made up, back to losing on EA FC every sunday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationship",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36877.13195800006,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1205,
+  "output_tokens": 653
+ }
+}

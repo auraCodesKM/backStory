@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Can reply to messages in Spanish from now on",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Can you reply to me in Spanish from now on?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "language",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is writing a novel",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Quiero ideas para el cap\u00edtulo 3 de mi novela.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Main character Lucia is a pastry chef with lactose intolerance",
+    "forgotten": false,
+    "msg": 33,
+    "quote": "Main character Lucia is a pastry chef with lactose intolerance",
+    "replaces": 31,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Is editing a novel with a deadline on January 15",
+    "forgotten": false,
+    "msg": 33,
+    "quote": "Is editing a novel with a deadline on January 15",
+    "replaces": 10,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": "2027-01-15"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 32591.004083980806,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 746,
+  "output_tokens": 475
+ }
+}

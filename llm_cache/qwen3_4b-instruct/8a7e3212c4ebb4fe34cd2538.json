@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in Texas",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "i already owe like $1200 on my credit card",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a cousin named Beto who plays accordion and runs a band",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "shout out my cousin beto on the accordion",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Plans to go bass fishing at Elephant Butte with t\u00edo next month",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "my t\u00edo wants to take me bass fishing at elephant butte",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "hobbies",
+    "until": "2026-10-31"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Understands fishing basics: needs a medium spinning rod, 8-10 lb line, soft plastic worms, crankbaits, pliers, sunscreen, and a hat",
+    "forgotten": false,
+    "msg": 5,
+    "quote": "what do i need",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "hobbies",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Needs a nonresident fishing license in New Mexico for bass fishing at Elephant Butte",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "do i need a fishing license in new mexico",
+    "replaces": 112,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "hobbies",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a car transmission issue that cost $1200 to fix",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "i already owe like $1200 on my credit card",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 44226.09954199288,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1215,
+  "output_tokens": 743
+ }
+}

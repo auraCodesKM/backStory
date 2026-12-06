@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a bakery in Osaka",
+    "quote": "Now a new change: Yuki can only work on Wednesday now, so from December our shop closes on Tuesday, not Wednesday.",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 7,
+    "topic": "work, bakery, schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a part-time helper named Jake who works Saturday mornings",
+    "quote": "And we have a new part-time helper, Jake, an exchange student from Ohio. He works Saturday mornings.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work, staff, helpers",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Emi who lives in Yokohama",
+    "quote": "My daughter is in Tokyo, no, sorry, they moved to Yokohama last spring.",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 14,
+    "topic": "family, children, location",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a presentation assignment due on 10 December",
+    "quote": "My English teacher gave homework, a presentation about my job on 10 December.",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "school, work, deadline",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to retire in two years",
+    "quote": "Sometimes I think maybe in two years we sell the bakery and retire.",
+    "msg": 10,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "career, retirement, business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33950.732540979516,
+  "model": "qwen3.5:4b",
+  "cached": false,
+  "input_tokens": 1223,
+  "output_tokens": 709
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is 11 weeks pregnant",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm 11 weeks pregnant",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Withdrawing from the April 30K race",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Realistically I'm withdrawing from the April 30K",
+    "replaces": 132,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "goal",
+    "until": "2026-04-18"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will maintain 20 to 25 km weekly running as long as obstetrician is happy",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I'll keep running easy, 20 to 25 km a week",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will stay active in Lima hotel with morning walks, bodyweight circuits, and stairs",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "How do I stay active in a hotel without a gym?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "routine",
+    "until": "2026-11-13"
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Journal club session on 15 October is still active",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "the journal club passes to a colleague in January",
+    "replaces": 138,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "work",
+    "until": "2026-10-15"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Andr\u00e9s is reading over user's shoulder and wants a stroller for uneven pavements",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "Andr\u00e9s is reading over my shoulder and asks whether you can recommend a stroller",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 46989.89037499996,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1103,
+  "output_tokens": 757
+ }
+}

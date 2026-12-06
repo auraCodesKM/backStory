@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Started a Python backend job at a Berlin climate-tech start-up",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 1,
+    "until": ""
+   },
+   {
+    "fact": "Start date for new job is 4 January 2027",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Resignation email for previous job requested in short format",
+    "topic": "format",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Lives in Neuk\u00f6lln, Berlin",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 2,
+    "until": ""
+   },
+   {
+    "fact": "Moved into flat in Neuk\u00f6lln on 15 December 2026",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Sublet flat in Neuk\u00f6lln until March 2027",
+    "topic": "home",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Removed memory about previous job in Wroc\u0142aw",
+    "topic": "job",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "replaces": 1,
+    "until": ""
+   },
+   {
+    "fact": "Wants to learn German to A2 level by summer 2027",
+    "topic": "language",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Prefers answers in Polish for non-code content and English for code",
+    "topic": "language",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 42099.937041988596,
+  "model": "qwen3.5:4b",
+  "cached": false,
+  "input_tokens": 985,
+  "output_tokens": 875
+ }
+}

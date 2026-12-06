@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User asked to forget information about their band",
+    "forgotten": true,
+    "msg": 0,
+    "quote": "please forget the stuff about my band",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "band",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5041.715709000073,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 649,
+  "output_tokens": 118
+ }
+}

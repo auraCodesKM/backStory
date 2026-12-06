@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Lives in Wroclaw",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "hej, jestem ju\u017c w berlinie",
+    "replaces": 44,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Does not lift at gym",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "also forget the lifting stuff, cancelled the gym membership, its just climbing now",
+    "replaces": 52,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Currently climbs at a bouldering hall in Kreuzberg",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "found a bouldering hall in kreuzberg",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "hobbies",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Ola arrives in Berlin on 30 December from Wroclaw for New Year's",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "ola przylatuje 30 grudnia z wroc\u0142awia na sylwestra \ud83e\udd42",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "Ola",
+    "tense": "future",
+    "topic": "family",
+    "until": "2026-12-30"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User and Ola plan a gluten-free dinner on 31 December in Berlin",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "gdzie zje\u015b\u0107 bez glutenu na sylwestra? ona wega\u0144ska, ja celiakia wiadomo",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "diet",
+    "until": "2026-12-31"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has coeliac disease",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "ja celiakia wiadomo",
+    "replaces": 48,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Ola is vegan",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "ona wega\u0144ska",
+    "replaces": 47,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "Ola",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Dinner at home with Ola is essentially rice-based",
+    "forgotten": false,
+    "msg": 9,
+    "quote": "gdzie zje\u015b\u0107 bez glutenu na sylwestra? ona wega\u0144ska, ja celiakia wiadomo",
+    "replaces": 49,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 75159.1915829922,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1100,
+  "output_tokens": 982
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is editing a novel",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm writing a novel",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Main character Lucia is a pastry chef with lactose intolerance",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "My main character, Lucia, is a pastry chef with a severe peanut allergy",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Ines is Lucia's older sister and saves her during the scene",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Make her older sister Ines the one who saves her",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18359.486375004053,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 774,
+  "output_tokens": 350
+ }
+}

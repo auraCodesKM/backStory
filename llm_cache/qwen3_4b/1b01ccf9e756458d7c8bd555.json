@@ -1,0 +1,145 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Melbourne",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Visited Melbourne from 18 December to 24 January",
+    "topic": "travel",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-01-24"
+   },
+   {
+    "fact": "Started Korean calligraphy class on Friday afternoons",
+    "topic": "job",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Attends watercolor class on Wednesday mornings",
+    "topic": "job",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Soo-ah is pregnant",
+    "topic": "family",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Soo-ah's baby is due in July",
+    "topic": "family",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-07-01"
+   },
+   {
+    "fact": "User does not want to share family news",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User forgot to mention his late wife",
+    "topic": "family",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a 10-year-old Jindo dog named Bori",
+    "topic": "pet",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 4,
+    "until": ""
+   },
+   {
+    "fact": "User had cataract surgery",
+    "topic": "health",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User sees much better now",
+    "topic": "health",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 48543.398792040534,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1071,
+  "output_tokens": 912
+ }
+}

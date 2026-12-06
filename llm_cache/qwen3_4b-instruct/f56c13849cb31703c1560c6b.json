@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Main character Lucia has lactose intolerance",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Change it to lactose intolerance in chapter 1",
+    "replaces": 30,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "novel",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7015.5476670006465,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 722,
+  "output_tokens": 122
+ }
+}

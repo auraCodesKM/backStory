@@ -1,0 +1,193 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Berlin",
+    "topic": "home",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 1,
+    "until": ""
+   },
+   {
+    "fact": "Works as a Python/FastAPI backend developer",
+    "topic": "job",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Starts job on 2027-01-04",
+    "topic": "schedule",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a girlfriend named Ola",
+    "topic": "family",
+    "msg": 13,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 5,
+    "until": ""
+   },
+   {
+    "fact": "Broke up with Ola",
+    "topic": "relationship",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants replies in Polish except for code topics",
+    "topic": "language",
+    "msg": 11,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses Neovim with lazy.nvim",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Ditched IntelliJ for Java",
+    "topic": "tools",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 3,
+    "until": ""
+   },
+   {
+    "fact": "Wants step-by-step explanations for code",
+    "topic": "help",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": 2,
+    "until": ""
+   },
+   {
+    "fact": "Signed up for Berlin half marathon on 2027-04-05",
+    "topic": "schedule",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Might start lifting again",
+    "topic": "habits",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Hates running",
+    "topic": "habits",
+    "msg": 9,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has coeliac disease (no gluten)",
+    "topic": "health",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Final-round interview at a Berlin climate-tech start-up on 2026-10-22",
+    "topic": "schedule",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-10-22"
+   },
+   {
+    "fact": "Boulders at a hall in Kreuzberg",
+    "topic": "habits",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 69661.27704200335,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1035,
+  "output_tokens": 1232
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Does not take metformin",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my doctor took me off metformin",
+    "replaces": 18,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Currently on a different medication for diabetes",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "put me on a different medication",
+    "replaces": 18,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12908.646750000116,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 765,
+  "output_tokens": 226
+ }
+}

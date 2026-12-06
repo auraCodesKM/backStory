@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lives in Penang, Tanjung Tokong",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "we moved to Penang, Tanjung Tokong, last week",
+    "replaces": 93,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "New team at bank starts at 8 am, evenings free from 8 pm",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "my new team at the bank starts at 8 am, so my evenings are freer now, from 8 pm",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "CFA exam deferred to May 2027",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "The February exam is no longer realistic with the move, so I have deferred to the May 2027 window",
+    "replaces": 100,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "exam",
+    "until": "2027-05-01"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Running stopped; no longer has time for it",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "I have stopped the Saturday 5 km since the move, and frankly please forget the running altogether. I no longer have time for it",
+    "replaces": 94,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Mother is in memory",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "Please also remove my mother from your memory. She is a private person and would not like to be in any records",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will securely delete old client working papers from laptop",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "how do I permanently delete old client working papers from my laptop securely? The new employer requires it",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 53207.77883299161,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1132,
+  "output_tokens": 776
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Has son-in-law who lost money in pachinko",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Emi lives in Tokyo",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Emi asked family to lend 2 million yen for her son-in-law's pachinko losses",
+    "topic": "family",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Family has 1.5 million yen savings for a new oven",
+    "topic": "money",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Family is considering lending money to son-in-law but decided to wait one year for the oven purchase",
+    "topic": "money",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Family is considering whether it is wrong to say no to daughter Emi's request for a loan",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 35942.61395797366,
+  "model": "qwen3.5:4b",
+  "cached": false,
+  "input_tokens": 1029,
+  "output_tokens": 602
+ }
+}

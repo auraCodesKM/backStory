@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a gym plan for 4 days a week with no leg press",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "need a gym plan 4 days a week",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "gym",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Squat 100kg, bench 70kg, no leg press",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "bench is 70kg squat 100. no leg press",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "gym",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Works as an apprentice electrician, spends all day on feet",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "im an apprentice sparky so im on my feet all day",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Weighs 12 stone 4 (12st 4)",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "i weigh myself in stone not kg lol, 12st 4",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Creatine helps top up phosphocreatine in muscles for extra reps on hard sets",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "what's creatine actually do",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Prefers answers to be short",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "keep it short btw",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "communication",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 47736.198833968956,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 837,
+  "output_tokens": 713
+ }
+}

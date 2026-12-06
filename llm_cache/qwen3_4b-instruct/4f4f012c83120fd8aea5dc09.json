@@ -1,0 +1,125 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "emergency care, patient, trauma, hospital, crisis"
+   },
+   {
+    "i": 1,
+    "k": "trail race, Caj\u00f3n, 30K, event, schedule, date"
+   },
+   {
+    "i": 2,
+    "k": "weekly distance, running, endurance, fitness, pace"
+   },
+   {
+    "i": 3,
+    "k": "metric, units, measurement, distance, speed"
+   },
+   {
+    "i": 4,
+    "k": "bullets, list, format, clarity, presentation"
+   },
+   {
+    "i": 5,
+    "k": "shift schedule, night shift, rotation, work hours"
+   },
+   {
+    "i": 6,
+    "k": "post-shift run, recovery, fatigue, long run, night shift"
+   },
+   {
+    "i": 7,
+    "k": "husband, partner, family, weekend run, shared activity"
+   },
+   {
+    "i": 8,
+    "k": "Sundays, long run, weekend, family, activity"
+   },
+   {
+    "i": 9,
+    "k": "\u00d1u\u00f1oa, Santiago, location, neighborhood, commute"
+   },
+   {
+    "i": 10,
+    "k": "journal club, medical education, residents, discussion"
+   },
+   {
+    "i": 11,
+    "k": "journal club, date, 15 October, meeting, schedule"
+   },
+   {
+    "i": 12,
+    "k": "financial, budget, cost, expenses, money"
+   },
+   {
+    "i": 13,
+    "k": "work schedule, November to January, day shifts, season"
+   },
+   {
+    "i": 14,
+    "k": "teaching, coordinator, medical training, education"
+   },
+   {
+    "i": 15,
+    "k": "pregnancy, 11 weeks, health, doctor, care"
+   },
+   {
+    "i": 16,
+    "k": "race withdrawal, cancellation, event, decision"
+   },
+   {
+    "i": 17,
+    "k": "running volume, weekly km, easy runs, pace"
+   },
+   {
+    "i": 18,
+    "k": "Lima, conference, travel, trip, schedule"
+   },
+   {
+    "i": 19,
+    "k": "La Reina, Santiago, location, move, commute"
+   },
+   {
+    "i": 20,
+    "k": "weekday run, duration, 30 minutes, easy pace"
+   },
+   {
+    "i": 21,
+    "k": "sepsis, medical talk, presentation, teaching"
+   },
+   {
+    "i": 22,
+    "k": "sepsis talk, regional meeting, 22 January, event"
+   },
+   {
+    "i": 23,
+    "k": "sepsis talk, 29 January, date, medical session"
+   },
+   {
+    "i": 24,
+    "k": "shift rotation, night shifts, full schedule"
+   },
+   {
+    "i": 25,
+    "k": "eating, night shift, midnight, nutrition, meals"
+   },
+   {
+    "i": 26,
+    "k": "long run, recovery, training, fitness, activity"
+   },
+   {
+    "i": 27,
+    "k": "move, Valdivia, relocation, future, house"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39690.98254101118,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 533,
+  "output_tokens": 813
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in Berlin",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "hej, jestem ju\u017c w berlinie",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Boulders regularly at a bouldering hall in Kreuzberg",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "also forget the lifting stuff, cancelled the gym membership, its just climbing now. found a bouldering hall in kreuzberg",
+    "replaces": 4,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "hobby",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Girlfriend Ola arrives in Berlin on 30 December 2026 for New Year's Eve",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "ola przylatuje 30 grudnia z wroc\u0142awia na sylwestra \ud83e\udd42",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "girlfriend Ola",
+    "tense": "future",
+    "topic": "family",
+    "until": "2026-12-30"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wants to eat gluten-free food on New Year's Eve",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "gdzie zje\u015b\u0107 bez glutenu na sylwestra? ona wega\u0144ska, ja celiakia wiadomo",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "diet",
+    "until": "2026-12-31"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28321.691208000175,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1149,
+  "output_tokens": 548
+ }
+}

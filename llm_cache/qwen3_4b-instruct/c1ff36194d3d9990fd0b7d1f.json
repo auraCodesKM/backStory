@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wants explanations kept short",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Keep it short. I'm retired and don't need the essay.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Is retired",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm retired and don't need the essay.",
+    "replaces": 39,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lives in Portland",
+    "forgotten": false,
+    "msg": 52,
+    "quote": "",
+    "replaces": 52,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17584.522208024282,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 691,
+  "output_tokens": 325
+ }
+}

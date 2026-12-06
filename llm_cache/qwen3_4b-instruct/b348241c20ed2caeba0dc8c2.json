@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Manager Debbie cut hours from 4 to 3 nights without consultation",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my manager debbie cut my hours from 4 nights to 3 without asking",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is considering leaving their job due to the hour reduction",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "honestly im thinking of leaving, the hospital is hiring",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is considering filing a formal grievance against manager Debbie",
+    "forgotten": false,
+    "msg": 5,
+    "quote": "i want to put in a grievance but im scared she will make my life hell",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has a formal grievance letter draft addressed to manager Debbie",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "thanks. its 10.30 and im on shift at 8 tomorrow... i mean tonight lol. bye",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34397.34933299951,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1099,
+  "output_tokens": 498
+ }
+}

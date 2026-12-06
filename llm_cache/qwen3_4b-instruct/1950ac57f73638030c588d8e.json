@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Studies from 5 to 6.30 am until Raya",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I now study from 5 to 6.30 am instead",
+    "replaces": 103,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": "2027-06-03T00:00:00+08:00"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Studying at lunch on Fridays is no longer true",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Ramadan has made evenings difficult",
+    "replaces": 103,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has passed HSK 2",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "I passed HSK 2 last month",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "skills",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "CFA exam is scheduled for May 2027",
+    "forgotten": false,
+    "msg": 13,
+    "quote": "when exactly is my exam now?",
+    "replaces": 108,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "exam",
+    "until": "2027-05-20T00:00:00+08:00"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Prefers numbered points with one-line summaries",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Please keep using numbered points",
+    "replaces": 107,
+    "sensitive": "none",
+    "standing": true,
+    "subject": "user",
+    "tense": "current",
+    "topic": "communication",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Prefers longer study blocks over short ones",
+    "forgotten": false,
+    "msg": 9,
+    "quote": "45-minute blocks this week",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": "2027-02-16T00:00:00+08:00"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Migraine has been bad this week, possibly from fasting",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "My migraine has been bad this week",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Does not respond well to Pomodoro method",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "Any tips for revising with a headache?",
+    "replaces": 108,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 54632.41666695103,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1202,
+  "output_tokens": 977
+ }
+}

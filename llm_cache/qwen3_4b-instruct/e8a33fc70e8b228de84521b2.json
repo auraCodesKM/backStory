@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Weekday runs are shrinking to about 30 minutes, easy",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "weekday runs are shrinking to about 30 minutes, easy",
+    "replaces": 126,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "User is 17 weeks pregnant",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I'm 17 weeks now. All fine so far",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Talk on sepsis bundles at regional meeting on 29 January",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "My chief asked me to give a talk on sepsis bundles at a regional meeting on 22 January",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": "2026-01-29"
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Running plan includes 30-minute weekday runs, rest on Tuesday, 50-60 minute easy run on Saturday, rest on Sunday",
+    "forgotten": false,
+    "msg": 1,
+    "quote": "\u2022 Mon/Wed/Fri: 30 min easy \u2022 Tue: rest or walk \u2022 Sat: 50-60 min easy \u2022 Sun: rest",
+    "replaces": 122,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User has an 8-year-old child who is asking about where babies come from",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "our older one is eight and has started asking where babies come from",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User is looking for age-appropriate books to explain pregnancy to an 8-year-old",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "Any age-appropriate books?",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 51463.185332999274,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1154,
+  "output_tokens": 779
+ }
+}

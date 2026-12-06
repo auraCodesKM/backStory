@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Son-in-law lost a lot of money in pachinko",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "My son-in-law lost a lot of money in pachinko",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money, family, pachinko",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Daughter Emi asked to lend 2 million yen",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Emi asked us to lend 2 million yen",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money, family, loan",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Hiroshi says no to the loan",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Hiroshi says no",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money, family, decision",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Has savings for a new oven, 1.5 million yen",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "We have savings for a new oven, 1.5 million",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money, business, oven",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "If loan is given, oven must wait one more year",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "the oven must wait one more year",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "money, business, delay",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User questions whether it is wrong to say no to daughter",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "is it wrong to say no to your own daughter?",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "family, decision, daughter",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Assistant confirms it is not wrong to say no to daughter",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "It is not wrong. You can say no to the loan and still support Emi",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "assistant",
+    "tense": "current",
+    "topic": "family, decision, support",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User feels better after conversation",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "I feel a little better",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "emotions, family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 59096.210291958414,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1084,
+  "output_tokens": 954
+ }
+}

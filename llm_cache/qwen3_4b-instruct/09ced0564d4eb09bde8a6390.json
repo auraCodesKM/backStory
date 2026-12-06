@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wife Huda will walk with user every morning after Ramadan for 30 minutes",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "After Ramadan I want to start walking every morning with Huda, 30 minutes",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User has a goal to walk 30 minutes daily with wife Huda after Ramadan",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "After Ramadan I want to start walking every morning with Huda, ",
+    "replaces": 33,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User will travel to Toronto from 20 March to 30 April",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "I will travel to Toronto from 20 March to 30 April",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": "2027-04-30"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has a goal to walk 30 minutes daily with wife Huda after Ramadan",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "After Ramadan I want to start walking every morning with Huda, 30 minutes",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User will travel to Toronto with wife Huda and daughter Rania",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "My wife is walking again after physiotherapy, alhamdulillah. So she will come with me to Toronto now.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": "2027-04-30"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 37404.7919169534,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1040,
+  "output_tokens": 665
+ }
+}

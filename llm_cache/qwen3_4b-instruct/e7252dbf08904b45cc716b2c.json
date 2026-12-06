@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User prefers all measurements in miles, not kilometers",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "forget everything about my health stuff",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "This week's long run is 18 km at an easy pace",
+    "forgotten": false,
+    "msg": 1,
+    "quote": "This week's long run: 18 km at an easy pace",
+    "replaces": 7,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10140.870582999923,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 687,
+  "output_tokens": 238
+ }
+}

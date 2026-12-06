@@ -1,0 +1,181 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is a retired railway signal engineer with 34 years at Korail, retired March 2026",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "job",
+    "until": "2026-03-31"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Attends a watercolor class on Wednesday mornings at a community center",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "hobby",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Lives in Haeundae, Busan",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is a widower; his wife died two years ago",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "family",
+    "until": "2024-10-08"
+   },
+   {
+    "about": "user",
+    "child": true,
+    "fact": "Has a 9-year-old Jindo dog named Bori",
+    "forgotten": false,
+    "msg": 5,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "pet",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants English mistakes corrected at the end of answers",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "language",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Daughter Soo-ah lives in Melbourne with her husband",
+    "forgotten": false,
+    "msg": 7,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Returns from Melbourne on 8 January 2027",
+    "forgotten": false,
+    "msg": 9,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "travel",
+    "until": "2027-01-08"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants temperatures in Celsius",
+    "forgotten": false,
+    "msg": 10,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "unit",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is Buddhist and eats only vegetarian food on the 1st and 15th day of the lunar month",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "religion",
+    "standing": false,
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "On non-lunar-day days, likes fish, especially grilled mackerel, but does not eat spicy food well",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Has a cataract in the left eye, surgery expected in November",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "health",
+    "until": "2026-11-30"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Prefers answers to be three or four sentences long due to eye condition",
+    "forgotten": false,
+    "msg": 8,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "format",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Purchased light grey paint for apartment walls, recommended by hardware store staff",
+    "forgotten": false,
+    "msg": 10,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "project",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 96069.20391699532,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1063,
+  "output_tokens": 1261
+ }
+}

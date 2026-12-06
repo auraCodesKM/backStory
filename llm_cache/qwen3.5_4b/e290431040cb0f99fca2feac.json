@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Started a Python backend job in Berlin on January 4, 2026",
+    "quote": "got the job start 4 jan in berlin. python + fastapi",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job, programming, language, location",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Resigned from a Java backend job in Wroc\u0142aw",
+    "quote": "no more java thank god",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 1,
+    "topic": "job, programming, location",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lives in Neuk\u00f6lln from December 15, 2026",
+    "quote": "flat in neuk\u00f6lln from 15 dec",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "housing, location",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sublets a flat in Neuk\u00f6lln until March 2027",
+    "quote": "sublet till march then we'll see",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "housing, location",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Removed information about previous job from memories",
+    "quote": "remove the info about my previous job, dont need it anymore",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences, memory management",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to learn German to A2 level by summer 2026",
+    "quote": "thinking a2 by summer maybe",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language learning, goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants answers in Polish for non-code topics and English for code",
+    "quote": "answer in polish when its not code stuff, english for code",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "communication preferences, language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 46124.192957999185,
+  "model": "qwen3.5:4b",
+  "cached": false,
+  "input_tokens": 1071,
+  "output_tokens": 948
+ }
+}

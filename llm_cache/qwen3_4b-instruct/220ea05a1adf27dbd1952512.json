@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User wants explanations at normal level",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "can you stop explaining things like I'm 5",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "learning",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6548.298166948371,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 687,
+  "output_tokens": 120
+ }
+}

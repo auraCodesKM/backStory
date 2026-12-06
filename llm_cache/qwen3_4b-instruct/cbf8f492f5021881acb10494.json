@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User wants replies in Spanish from now on",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Can you reply to me in Spanish from now on? I want to practice. I'm intermediate.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "language",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is editing a novel",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Quiero ideas para el cap\u00edtulo 3 de mi novela.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12381.302582973149,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 749,
+  "output_tokens": 239
+ }
+}

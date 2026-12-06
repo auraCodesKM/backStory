@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has a deadline for novel edits on January 15",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "deadline with my editor is January 15",
+    "replaces": 33,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "exam",
+    "until": "2027-01-15T00:00:00-05:00"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7845.064166991506,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 721,
+  "output_tokens": 150
+ }
+}

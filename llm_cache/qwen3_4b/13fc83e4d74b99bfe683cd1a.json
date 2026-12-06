@@ -1,0 +1,145 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Kyoto",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 1,
+    "until": ""
+   },
+   {
+    "fact": "Is 67 years old",
+    "topic": "age",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has kept a black pine bonsai for twenty years",
+    "topic": "plants",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 5,
+    "until": ""
+   },
+   {
+    "fact": "Wife is Keiko",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 6,
+    "until": ""
+   },
+   {
+    "fact": "Takes amlodipine 5 mg for blood pressure",
+    "topic": "health",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 7,
+    "until": ""
+   },
+   {
+    "fact": "Does not drink alcohol",
+    "topic": "habits",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 8,
+    "until": ""
+   },
+   {
+    "fact": "Son Kenji lives in Vancouver",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 9,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Yumi",
+    "topic": "family",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 13,
+    "until": ""
+   },
+   {
+    "fact": "Wants answers in Japanese",
+    "topic": "language",
+    "msg": 14,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has stopped studying English",
+    "topic": "education",
+    "msg": 15,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Keiko's birthday is 14 March",
+    "topic": "date",
+    "msg": 9,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 49106.00204102229,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1001,
+  "output_tokens": 867
+ }
+}

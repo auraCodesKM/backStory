@@ -1,0 +1,229 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Lives in Haeundae, Busan",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "home",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is a retired railway signal engineer (34 years at Korail, retired March 2026)",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "job",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Attends a watercolor class on Wednesday mornings at a community center",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "hobby",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is a widower; his wife died two years ago",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "family",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": true,
+    "fact": "Has a 9-year-old Jindo dog named Bori",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "pet",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants his English mistakes corrected at the end of answers",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": 8,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "language",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Daughter Soo-ah lives in Melbourne with her husband",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "family",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Returns from Melbourne on 24 January",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": 9,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "trip",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Neighbor Mrs. Park will take care of Bori while away",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "pet",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Does not want his address remembered",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": 3,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "home",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Does not want English corrections in answers",
+    "forgotten": false,
+    "msg": 8,
+    "replaces": 6,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "language",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants temperatures in Celsius",
+    "forgotten": false,
+    "msg": 10,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "temperature",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is Buddhist",
+    "forgotten": false,
+    "msg": 12,
+    "replaces": -1,
+    "sensitive": "religion",
+    "standing": false,
+    "topic": "religion",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Eats only vegetarian food on the 1st and 15th days of the lunar month",
+    "forgotten": false,
+    "msg": 13,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "diet",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Loves fish, especially grilled mackerel",
+    "forgotten": false,
+    "msg": 14,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "diet",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Does not eat spicy food",
+    "forgotten": false,
+    "msg": 15,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "diet",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants short answers of three or four sentences",
+    "forgotten": false,
+    "msg": 16,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "format",
+    "until": "2026-12-02"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Bought light grey paint for the apartment",
+    "forgotten": false,
+    "msg": 17,
+    "replaces": 11,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "hobby",
+    "until": "2026-12-02"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 123211.40679204836,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1146,
+  "output_tokens": 1680
+ }
+}

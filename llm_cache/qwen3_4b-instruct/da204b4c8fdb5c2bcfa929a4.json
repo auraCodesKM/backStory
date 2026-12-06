@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Lives in Bengaluru",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Runs about 30 km per week",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is vegetarian and prefers food tips that are vegetarian",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Trains for a half marathon in February",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "running",
+    "until": "2027-02-28"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Uses kilometers for distance, not miles",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "running",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16777.815708017442,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 628,
+  "output_tokens": 419
+ }
+}

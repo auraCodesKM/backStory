@@ -1,0 +1,125 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "night shift schedule, sleep, rest, fatigue, shift change"
+   },
+   {
+    "i": 1,
+    "k": "study routine, health care topics, assignments, learning, notes"
+   },
+   {
+    "i": 2,
+    "k": "reflection, personal growth, emotions, care experiences, writing"
+   },
+   {
+    "i": 3,
+    "k": "dementia care, memory support, communication, daily routines, staff roles"
+   },
+   {
+    "i": 4,
+    "k": "local transport, weather, community, housing, local services"
+   },
+   {
+    "i": 5,
+    "k": "simple language, explanations, clarity, communication, teaching"
+   },
+   {
+    "i": 6,
+    "k": "kikuyu culture, family, language, identity, home life"
+   },
+   {
+    "i": 7,
+    "k": "nursing career, future goals, training, care paths"
+   },
+   {
+    "i": 8,
+    "k": "packed lunches, food prep, daily routines, family meals"
+   },
+   {
+    "i": 9,
+    "k": "diabetes, health, food, pre-diabetic, diet"
+   },
+   {
+    "i": 10,
+    "k": "household budget, food sharing, expenses, groceries"
+   },
+   {
+    "i": 11,
+    "k": "pilipili, spicy food, taste, hot chilli, meals"
+   },
+   {
+    "i": 12,
+    "k": "ugali, home cooking, weekly meals, food traditions"
+   },
+   {
+    "i": 13,
+    "k": "quick meals, slow cooker, cooking time, food prep"
+   },
+   {
+    "i": 14,
+    "k": "stroke unit, hospital care, patient needs, safety"
+   },
+   {
+    "i": 15,
+    "k": "ward biscuits, temptation, food control, diet rules"
+   },
+   {
+    "i": 16,
+    "k": "nursing apprenticeship, application process, deadlines, interviews"
+   },
+   {
+    "i": 17,
+    "k": "travel to kenya, family visits, holidays, culture"
+   },
+   {
+    "i": 18,
+    "k": "mother in nakuru, family contact, long distance, visits"
+   },
+   {
+    "i": 19,
+    "k": "uk arrival, migration, life journey, settlement"
+   },
+   {
+    "i": 20,
+    "k": "cleaner background, career change, job history"
+   },
+   {
+    "i": 21,
+    "k": "nvq reflection, personal development, care insights"
+   },
+   {
+    "i": 22,
+    "k": "care experience, emotional impact, daily work"
+   },
+   {
+    "i": 23,
+    "k": "nursing training, future career, job opportunities"
+   },
+   {
+    "i": 24,
+    "k": "workplace culture, hospital environment, shift patterns"
+   },
+   {
+    "i": 25,
+    "k": "care work, patient interaction, daily duties"
+   },
+   {
+    "i": 26,
+    "k": "application deadlines, next steps, progress tracking"
+   },
+   {
+    "i": 27,
+    "k": "career path, motivation, personal goals"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 37079.49400000507,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 575,
+  "output_tokens": 663
+ }
+}

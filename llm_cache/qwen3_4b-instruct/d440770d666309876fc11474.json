@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Eats mutton sometimes",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "I changed my mind about red meat, I eat mutton now sometimes",
+    "replaces": 3,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will apply to NHS trusts in the Midlands",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "I will apply to NHS trusts in the Midlands",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Mother-in-law left on 5th",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "MIL went back on 5th so house is quiet now",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Missing mother-in-law's cooking",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I am actually missing her cooking \ud83d\ude02",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 29996.321542013902,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1221,
+  "output_tokens": 455
+ }
+}

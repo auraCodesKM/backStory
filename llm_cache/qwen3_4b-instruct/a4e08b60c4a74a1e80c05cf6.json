@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is writing a novel",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Quiero ideas para el cap\u00edtulo 3 de mi novela.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "novel",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Main character Lucia is a pastry chef with a severe peanut allergy",
+    "forgotten": false,
+    "msg": 14,
+    "quote": "Main character Lucia is a pastry chef with a severe peanut allergy",
+    "replaces": 13,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "novel",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Ines is Lucia's older sister and saves her during the scene",
+    "forgotten": false,
+    "msg": 15,
+    "quote": "Ines is Lucia's older sister and saves her during the scene",
+    "replaces": 13,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "novel",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18114.35337504372,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 717,
+  "output_tokens": 363
+ }
+}

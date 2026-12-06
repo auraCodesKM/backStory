@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wants explanations at normal level",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "can you stop explaining things like I'm 5, I actually get it now. normal level is fine",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants explanations at normal level",
+    "forgotten": false,
+    "msg": 9,
+    "quote": "Wants explanations at normal level",
+    "replaces": 31,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 14411.12379200058,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 704,
+  "output_tokens": 237
+ }
+}

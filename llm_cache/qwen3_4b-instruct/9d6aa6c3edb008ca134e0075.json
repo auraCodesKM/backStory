@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Niece Amani is 8 and will visit on Sunday",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my niece amani is 8 and shes coming over sunday, she wont eat anything spicy",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User runs a YouTube channel with color grading tutorials",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "also started a small youtube channel, color grading tutorials. like 300 subs lol. upload every wednesday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User plans to quit freelancing if YouTube channel hits 10k subscribers",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "if it hits 10k id quit freelancing fr \ud83d\ude02",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "goals",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User charges 25,000 KSH per promo",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "rate question, i charge 25k ksh per promo. too low?",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User switched from Premiere to DaVinci Resolve this month",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "ok switching to davinci resolve this month, premiere subscription is killing me",
+    "replaces": 1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User uploads color grading tutorials every Wednesday",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "upload every wednesday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 49051.101959019434,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 996,
+  "output_tokens": 727
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Lives in Haeundae, Busan, South Korea",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Worksed as a railway signal engineer at Korail for 34 years, retired since March",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Attends a watercolor painting class every Wednesday morning at a community center near home",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "hobby",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": true,
+    "fact": "Has a 4-year-old grandson named Joon",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": true,
+    "fact": "Has a daughter named Soo-ah who lives in Melbourne with her husband",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Owns a 9-year-old Jindo dog named Bori",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "pet",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wife passed away two years ago",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Plans to visit daughter and grandson in Melbourne from 18 December to 8 January",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "travel",
+    "until": "2026-01-08"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is concerned about heat and does not cope well with hot weather",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "May consider moving to Melbourne permanently if asked by daughter, but is unsure and values Korea as home",
+    "forgotten": false,
+    "msg": 8,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "decision",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Requests that all temperature answers be in Celsius",
+    "forgotten": false,
+    "msg": 10,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "units",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Has a preference for clear, concise explanations with English grammar corrections at the end",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "communication",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 88049.96504099108,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1063,
+  "output_tokens": 1052
+ }
+}

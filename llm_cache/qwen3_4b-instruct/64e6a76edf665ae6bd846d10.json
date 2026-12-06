@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is vegetarian",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm vegetarian",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has paneer, spinach, and rice available",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I only have paneer, spinach and some rice",
+    "replaces": 2,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Hates cilantro",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I hate cilantro",
+    "replaces": 3,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in Pune",
+    "forgotten": false,
+    "msg": 27,
+    "quote": "Lives in Pune",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25505.32066699816,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 830,
+  "output_tokens": 424
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is 11 weeks pregnant",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm 11 weeks pregnant",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Withdraws from 30K trail race in Caj\u00f3n del Maipo on 18 April",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Realistically I'm withdrawing from the April 30K",
+    "replaces": 123,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "running",
+    "until": "2026-04-18"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Maintains 20 to 25 km weekly running distance during pregnancy",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I'll keep running easy, 20 to 25 km a week",
+    "replaces": 122,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will stay active in Lima during 10 to 13 November with hotel-based activities",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "How do I stay active in a hotel without a gym?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "running",
+    "until": "2026-11-13"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Andr\u00e9s is interested in a stroller that handles uneven pavements",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "Andr\u00e9s is reading over my shoulder and asks whether you can recommend a stroller that handles uneven pavements",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "Andr\u00e9s",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 54111.14916599945,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1078,
+  "output_tokens": 642
+ }
+}

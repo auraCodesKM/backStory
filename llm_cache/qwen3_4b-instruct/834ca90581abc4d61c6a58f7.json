@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has financial concern about next semester fees due to dad's business trouble",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "my dad's business is in trouble and we might not be able to pay my fees next sem",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "fee",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is considering fee waiver, aid, loan, deferment, or scholarships as options for next semester fees",
+    "forgotten": false,
+    "msg": 1,
+    "quote": "Options to look at: your institute's fee waiver or need-based aid",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "fee",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13222.42558400012,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 732,
+  "output_tokens": 265
+ }
+}

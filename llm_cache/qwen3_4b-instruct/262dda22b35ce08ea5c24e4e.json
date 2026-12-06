@@ -1,0 +1,125 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "fisherman"
+   },
+   {
+    "i": 1,
+    "k": "island, cebu, bantayan"
+   },
+   {
+    "i": 2,
+    "k": "banca, engine, 16hp"
+   },
+   {
+    "i": 3,
+    "k": "fishing, 7pm, 4am, night"
+   },
+   {
+    "i": 4,
+    "k": "squid, lights, night fishing"
+   },
+   {
+    "i": 5,
+    "k": "married, lorna"
+   },
+   {
+    "i": 6,
+    "k": "catch, santa fe port, morning, sells"
+   },
+   {
+    "i": 7,
+    "k": "phones, not good with, calls, messages"
+   },
+   {
+    "i": 8,
+    "k": "windy app, weather, forecast"
+   },
+   {
+    "i": 9,
+    "k": "plain english, tagalog, simple, explain"
+   },
+   {
+    "i": 10,
+    "k": "new moon, night, fishing"
+   },
+   {
+    "i": 11,
+    "k": "bfar, fuel subsidy, apply, money"
+   },
+   {
+    "i": 12,
+    "k": "daughter, jhen, family"
+   },
+   {
+    "i": 13,
+    "k": "fishing, 6pm, 3am, night"
+   },
+   {
+    "i": 14,
+    "k": "new engine, 25hp, buy, plan"
+   },
+   {
+    "i": 15,
+    "k": "high blood pressure, amlodipine, morning"
+   },
+   {
+    "i": 16,
+    "k": "eats fish, daily, dried fish, rice"
+   },
+   {
+    "i": 17,
+    "k": "loves bulad, dried fish"
+   },
+   {
+    "i": 18,
+    "k": "less dried fish, diet, health"
+   },
+   {
+    "i": 19,
+    "k": "bring banca, cebu city, 18 nov, engine install"
+   },
+   {
+    "i": 20,
+    "k": "mang rudy, engine shop, pasil"
+   },
+   {
+    "i": 21,
+    "k": "banca, new 25hp engine, installed"
+   },
+   {
+    "i": 22,
+    "k": "sells dried danggit, online, lorna"
+   },
+   {
+    "i": 23,
+    "k": "danggit, 250g, 180, price"
+   },
+   {
+    "i": 24,
+    "k": "fishing, 4am to 9am, day, morning"
+   },
+   {
+    "i": 25,
+    "k": "doctor, blood pressure, night fishing, stop"
+   },
+   {
+    "i": 26,
+    "k": "fishing, 5am, morning, early"
+   },
+   {
+    "i": 27,
+    "k": "radio, weather, updates, listen"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 38738.0849160254,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 541,
+  "output_tokens": 765
+ }
+}

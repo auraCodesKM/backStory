@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Is not seeking senior product designer roles",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "forget what I told you about my job search",
+    "replaces": 28,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is responsible for writing the sangeet speech for sister Kavya",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "can you help me write the sange",
+    "replaces": 20,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13472.354042000006,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 787,
+  "output_tokens": 237
+ }
+}

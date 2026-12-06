@@ -1,0 +1,121 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Osaka",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has atrial fibrillation",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Takes warfarin every day",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Must avoid natto and watch vitamin K in food",
+    "topic": "health",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wakes at 4 am to start the dough",
+    "topic": "routine",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a booth at the Osaka bread festival on 23-24 Nov",
+    "topic": "event",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-11-24"
+   },
+   {
+    "fact": "Wants to finish the English menu with photos before the festival",
+    "topic": "goal",
+    "msg": 1,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2027-11-24"
+   },
+   {
+    "fact": "Her daughter Emi lives in Yokohama",
+    "topic": "family",
+    "msg": 1,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Warfarin dose changed, now 3 mg",
+    "topic": "health",
+    "msg": 12,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 13,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 49098.65333401831,
+  "model": "granite4.1:3b",
+  "cached": false,
+  "input_tokens": 1137,
+  "output_tokens": 745
+ }
+}

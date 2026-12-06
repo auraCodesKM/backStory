@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bakery open 8am to 4pm Wednesday to Sunday, closed Monday and Tuesday",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "We changed our hours. Now open 8am to 4pm, closed Mondays and Tuesdays.",
+    "replaces": 27,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bakery closed Monday and Tuesday",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "We changed our hours. Now open 8am to 4pm, closed Mondays and Tuesdays.",
+    "replaces": 17,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Bakery open 8am to 4pm Wednesday to Sunday",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "We changed our hours. Now open 8am to 4pm, closed Mondays and Tuesdays.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20972.12112500074,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 739,
+  "output_tokens": 389
+ }
+}

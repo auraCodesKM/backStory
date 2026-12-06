@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lives in Portland",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I moved to Portland last month",
+    "replaces": 60,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6710.584666999239,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 648,
+  "output_tokens": 114
+ }
+}

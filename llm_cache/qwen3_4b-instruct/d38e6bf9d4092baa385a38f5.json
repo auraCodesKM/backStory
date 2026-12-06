@@ -1,0 +1,117 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "name, identity, personal info"
+   },
+   {
+    "i": 1,
+    "k": "engineering, career, job history"
+   },
+   {
+    "i": 2,
+    "k": "age, lifespan, years old"
+   },
+   {
+    "i": 3,
+    "k": "amman, location, city, travel"
+   },
+   {
+    "i": 4,
+    "k": "son, family, relationship, Toronto"
+   },
+   {
+    "i": 5,
+    "k": "dentist, medical, profession, career"
+   },
+   {
+    "i": 6,
+    "k": "diabetes, health, condition, illness"
+   },
+   {
+    "i": 7,
+    "k": "metformin, medication, pills, daily routine"
+   },
+   {
+    "i": 8,
+    "k": "wife, spouse, family, relationship"
+   },
+   {
+    "i": 9,
+    "k": "backgammon, game, caf\u00e9, social activity"
+   },
+   {
+    "i": 10,
+    "k": "short answers, communication style, response"
+   },
+   {
+    "i": 11,
+    "k": "visit, travel, canada, trip, december"
+   },
+   {
+    "i": 12,
+    "k": "first time, canada, travel experience"
+   },
+   {
+    "i": 13,
+    "k": "daughter, pharmacist, medical, family"
+   },
+   {
+    "i": 14,
+    "k": "chess, game, online, evening"
+   },
+   {
+    "i": 15,
+    "k": "khalil, opponent, colleague, competition"
+   },
+   {
+    "i": 16,
+    "k": "chess improvement, skill, training"
+   },
+   {
+    "i": 17,
+    "k": "ottoman history, culture, interest, learning"
+   },
+   {
+    "i": 18,
+    "k": "reading, habit, nightly, books"
+   },
+   {
+    "i": 19,
+    "k": "visit, travel, canada, trip, march"
+   },
+   {
+    "i": 20,
+    "k": "ramadan, fasting, diet, religious"
+   },
+   {
+    "i": 21,
+    "k": "blood sugar, check, monitor, health"
+   },
+   {
+    "i": 22,
+    "k": "suhoor, early morning, fasting, routine"
+   },
+   {
+    "i": 23,
+    "k": "travel, wife, accompany, trip"
+   },
+   {
+    "i": 24,
+    "k": "age, years, updated age"
+   },
+   {
+    "i": 25,
+    "k": "walking, exercise, morning, health"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 18165.120958001353,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 439,
+  "output_tokens": 539
+ }
+}

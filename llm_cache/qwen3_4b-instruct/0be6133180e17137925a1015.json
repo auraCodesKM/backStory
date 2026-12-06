@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Son Adam starts a new primary school in January",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "My son Adam is starting at a new primary school in January",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "school",
+    "until": "2026-01-31T00:00:00+00:00"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6997.602500000085,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 738,
+  "output_tokens": 151
+ }
+}

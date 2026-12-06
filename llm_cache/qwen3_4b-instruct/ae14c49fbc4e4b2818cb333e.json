@@ -1,0 +1,169 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "about": "user",
+    "child": true,
+    "fact": "Has a nephew named Antek who is 6 years old",
+    "forgotten": false,
+    "msg": 8,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Works in a climate tech startup in Berlin with a Python/FastAPI role",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "job",
+    "until": "2026-10-22"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Currently earns 18,000 PLN gross per month in Wroc\u0142aw",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Considers 75,000 EUR per year acceptable for a backend role in Berlin",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Lifts at a normal gym on Mondays, Wednesdays, and Fridays in the morning, separate from climbing",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "exercise",
+    "until": "2026-10-22"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Does not like running and avoids it during interview week",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "exercise",
+    "until": "2026-10-22"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Has a girlfriend named Ola",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "relationship",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is coeliac and avoids gluten",
+    "forgotten": false,
+    "msg": 7,
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Wants only code in responses, no long explanations",
+    "forgotten": false,
+    "msg": 3,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "topic": "communication",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Uses IntelliJ as primary development environment",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "tools",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Boulders regularly at a gym in Nadodrze, Wroc\u0142aw",
+    "forgotten": false,
+    "msg": 5,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "exercise",
+    "until": ""
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Plans to prepare for a system design interview with a 45-minute daily practice session",
+    "forgotten": false,
+    "msg": 1,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "study",
+    "until": "2026-10-22"
+   },
+   {
+    "about": "user",
+    "child": false,
+    "fact": "Is preparing for a final round interview in Berlin on 2026-10-22",
+    "forgotten": false,
+    "msg": 0,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "interview",
+    "until": "2026-10-22"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 88958.18016701378,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 950,
+  "output_tokens": 1177
+ }
+}

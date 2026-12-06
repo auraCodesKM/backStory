@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Is not looking for a new job",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "forget what I told you about my job search",
+    "replaces": 22,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is responsible for writing the sange",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "can you help me write the sangeet speech now? it's for Kavya",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11042.298582999592,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 792,
+  "output_tokens": 239
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User is caring for a 6-year-old grandson named Hiro",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "It's for our grandson Hiro",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "User is caring for a 6-year-old grandson named Hiro who loves dinosaurs",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "It's for our grandson Hiro",
+    "replaces": 0,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13072.62970902957,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 691,
+  "output_tokens": 236
+ }
+}

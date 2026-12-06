@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in Wroclaw",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "context im backend dev at a logistics software house in wroclaw",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Works with Java 17 and Spring",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "java 17 + spring all day",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Uses IntelliJ as primary IDE",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "intellij",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "tools",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Bouldering with Ola tonight at the gym in Nadodrze",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "bouldering tonight w ola",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "routine",
+    "until": "2026-09-12T21:00:00+02:00"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Ola is vegan",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "w ola",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has coeliac disease",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "im coeliac",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Dinner at home with Ola is essentially rice-based",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "dinner at ours is basically rice lol",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Finger pulley injury from July still sore",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "finger pulley still kinda wrecked from july tho",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 59281.23004100053,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 924,
+  "output_tokens": 891
+ }
+}

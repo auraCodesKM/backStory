@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in an unspecified location",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm vegan and Sam is gluten-free",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is vegan",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm vegan",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is gluten-free",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Sam is gluten-free",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a gig this Saturday",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "we'll do the Ethiopian one",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21053.112249996047,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 707,
+  "output_tokens": 416
+ }
+}

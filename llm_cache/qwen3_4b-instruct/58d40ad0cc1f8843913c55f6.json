@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Went vegan last month",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I went vegan last month",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Went vegan last month",
+    "forgotten": false,
+    "msg": 34,
+    "quote": "Went vegan last month",
+    "replaces": 34,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "diet",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12741.041750000022,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 744,
+  "output_tokens": 219
+ }
+}

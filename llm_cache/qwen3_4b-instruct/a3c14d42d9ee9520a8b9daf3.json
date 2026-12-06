@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is preparing for UK nursing registration",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I have decided to try for UK nursing registration",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "exam",
+    "until": "2026-11-14T00:00:00+04:00"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Studies 1.5 hours on working days and 4 hours on off days",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I can study 1.5 hrs on working days and 4 hrs on off days",
+    "replaces": 1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Prefers to study before shift or after shift, with 20-minute flashcard review after shift",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Is it better to study before shift or after?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Studies in 25-minute blocks with stretch breaks and considers standing setup for back pain",
+    "forgotten": false,
+    "msg": 5,
+    "quote": "My back is also paining a lot these days from turning patients, sitting long is difficult",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Sends 1500 dirhams monthly to parents in Kottayam",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "I send 1500 dirhams home every month to my parents in Kottayam",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Uses free resources like NMC test blueprint, YouTube CBT walkthroughs, and nursing Facebook groups",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "Any free resources?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Plans to pass UK nursing CBT on first attempt",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "If I fail the first time I think I will just give up on UK and stay here only",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "goal",
+    "until": "2026-11-14T00:00:00+04:00"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Fridays are light with only 30 minutes of flashcards",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "Fridays I go for mass in the morning after shift so keep Friday light pls",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 56254.77925001178,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1116,
+  "output_tokens": 1042
+ }
+}

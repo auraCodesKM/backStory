@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User wants explanations kept short",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Good. That's the length I like.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19895.028790982906,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 665,
+  "output_tokens": 117
+ }
+}

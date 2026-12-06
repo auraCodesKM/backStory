@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User forgot mention of band",
+    "forgotten": true,
+    "msg": 0,
+    "quote": "please forget the stuff about my band",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "band",
+    "until": "2026-11-19T21:00:00+00:00"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User asked about Kafka consumer groups",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "can you explain Kafka consumer groups?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "technology",
+    "until": "2026-11-19T21:00:00+00:00"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15463.971166000192,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 666,
+  "output_tokens": 271
+ }
+}

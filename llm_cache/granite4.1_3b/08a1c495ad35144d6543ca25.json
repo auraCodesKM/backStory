@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Berlin.",
+    "topic": "home",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Works as a Python/FastAPI developer at a climate tech startup.",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Earns 18k PLN gross per month currently.",
+    "topic": "money",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Is coeliac and cannot eat gluten.",
+    "topic": "health",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a nephew named Antek who is 6 years old.",
+    "topic": "family",
+    "msg": 9,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Lifts at a normal gym on Monday, Wednesday, and Friday mornings.",
+    "topic": "gym",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Does not run due to disliking running.",
+    "topic": "exercise",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Uses cycling as cardio instead of running.",
+    "topic": "exercise",
+    "msg": 7,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 52631.32837496232,
+  "model": "granite4.1:3b",
+  "cached": false,
+  "input_tokens": 937,
+  "output_tokens": 658
+ }
+}

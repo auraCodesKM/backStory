@@ -1,0 +1,97 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "about": "other",
+    "child": false,
+    "fact": "Has a younger brother who wants to sell their parents' old house in Gimhae and divide the money",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "other",
+    "child": false,
+    "fact": "The house in Gimhae is estimated to be worth 300 million won",
+    "forgotten": false,
+    "msg": 4,
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "about": "other",
+    "child": false,
+    "fact": "Wants to keep the house for his daughter instead of selling it",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "other",
+    "child": false,
+    "fact": "Argued badly with younger brother last week over the house sale",
+    "forgotten": false,
+    "msg": 2,
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "other",
+    "child": false,
+    "fact": "Younger brother has high blood pressure",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "about": "other",
+    "child": false,
+    "fact": "Wants to talk to brother without fighting",
+    "forgotten": false,
+    "msg": 6,
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "about": "other",
+    "child": false,
+    "fact": "Plans to meet younger brother at the temple on Sunday",
+    "forgotten": false,
+    "msg": 8,
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "topic": "family",
+    "until": "2026-11-06"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 44336.446708999574,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1057,
+  "output_tokens": 614
+ }
+}

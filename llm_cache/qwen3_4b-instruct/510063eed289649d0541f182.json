@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has high blood pressure, 150/95, takes amlodipine every morning",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "gud am. doctor in health center say i have high blood, 150/95. i take amlodipine every morning now. pls remember this ha",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Eats fish daily, including dried fish like bulad and danggit",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "wat food is ok. we eat fish everyday, also lots of dried fish and rice",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Reduces dried fish consumption to 2\u20133 times per week; soaks dried fish before cooking",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "ay lisud, i love bulad \ud83d\ude05 ok i try less",
+    "replaces": 2,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Experiences gout flare-up this week, foot pain",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "my gout also sumpong again this week, my foot",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Plans to bring banca to Cebu City on 18 Nov for engine install at Mang Rudy's in Pasil",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "nov 18 i bring the banca to cebu city for engine install, at mang rudy shop in pasil. ferry from santa fe 5am",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": "2026-11-18"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Checks weather forecasts via Windy or PAGASA before going out",
+    "forgotten": false,
+    "msg": 9,
+    "quote": "ok. my compadre boy always drunk at the port, nakakahiya. ay kalimti na lang to, dili maayo",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "weather",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Concern about compadre drinking at port",
+    "forgotten": true,
+    "msg": 10,
+    "quote": "ok. my compadre boy always drunk at the port, nakakahiya. ay kalimti na lang to, dili maayo",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "relationship",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 60388.35279200066,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1076,
+  "output_tokens": 958
+ }
+}

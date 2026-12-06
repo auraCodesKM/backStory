@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has DBMS mid-sem on 10th Oct",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "yaar I have my DBMS mid-sem on 10th Oct",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "exam",
+    "until": "2026-10-10T00:00:00+05:30"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has not started normalization in DBMS course",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I haven't started normalization at all",
+    "replaces": 10,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants normalization explained in simple words",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "explain in simple words, my prof makes it sound like rocket science",
+    "replaces": 11,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is a professional napper",
+    "forgotten": false,
+    "msg": 25,
+    "quote": "Is a professional napper",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "routine",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants explanations at normal level",
+    "forgotten": false,
+    "msg": 44,
+    "quote": "Wants explanations at normal level",
+    "replaces": 11,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is satisfied with explanation of transactions and ACID",
+    "forgotten": false,
+    "msg": 36,
+    "quote": "Is satisfied with explanation of transactions and ACID",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 33403.81249999973,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 787,
+  "output_tokens": 702
+ }
+}

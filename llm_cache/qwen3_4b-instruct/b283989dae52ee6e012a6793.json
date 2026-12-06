@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Prefers all measurements in kilometers, not miles",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I've decided to switch to kilometres for running",
+    "replaces": 8,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4625.300208000226,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 689,
+  "output_tokens": 121
+ }
+}

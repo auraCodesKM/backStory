@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is in Berlin",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "hej, jestem ju\u017c w berlinie",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "location, berlin",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User no longer lifts weights at a gym",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "cancelled the gym membership, its just climbing now",
+    "replaces": 9,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "gym, fitness, climbing",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User boulders regularly at a bouldering hall in Kreuzberg",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "found a bouldering hall in kreuzberg",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "gym, climbing, bouldering",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Girlfriend Ola arrives in Berlin on 30 December 2026 for New Year's Eve",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "ola przylatuje 30 grudnia z wroc\u0142awia na sylwestra",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "girlfriend Ola",
+    "tense": "future",
+    "topic": "travel, new year, celebration",
+    "until": "2026-12-30"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User wants to eat gluten-free food on New Year's Eve",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "gdzie zje\u015b\u0107 bez glutenu na sylwestra?",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "food, gluten-free, restaurant",
+    "until": "2026-12-31"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 37371.22333300067,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1177,
+  "output_tokens": 648
+ }
+}

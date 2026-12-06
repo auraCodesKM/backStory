@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is writing a novel",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm writing a novel",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Main character Lucia is a pastry chef with a severe peanut allergy",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "My main character, Lucia, is a pastry chef with a severe peanut allergy",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Main character Lucia is a pastry chef with lactose intolerance",
+    "forgotten": false,
+    "msg": 41,
+    "quote": "Main character Lucia is a pastry chef with lactose intolerance",
+    "replaces": 45,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Ines is Lucia's older sister and saves her during the scene",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Make her older sister Ines the one who saves her",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is editing a novel with a deadline of January 15",
+    "forgotten": false,
+    "msg": 45,
+    "quote": "Is editing a novel with a deadline of January 15",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": "2027-01-15"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Went vegan last month",
+    "forgotten": false,
+    "msg": 34,
+    "quote": "Went vegan last month",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34059.95370900018,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 771,
+  "output_tokens": 700
+ }
+}

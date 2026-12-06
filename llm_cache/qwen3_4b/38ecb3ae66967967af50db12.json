@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Berlin",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Needs to complete Berlin registration tasks",
+    "topic": "tasks",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Wants replies in Polish except for code topics",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a girlfriend named Ola",
+    "topic": "family",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Ola arrives in Berlin on 2026-12-30 from Wroc\u0142aw",
+    "topic": "schedule",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Ola is vegan",
+    "topic": "diet",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User is celiac",
+    "topic": "health",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 6,
+    "until": ""
+   },
+   {
+    "fact": "User wants gluten-free food for New Year's Eve",
+    "topic": "food",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a bouldering gym in Kreuzberg",
+    "topic": "gym",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User cancelled gym membership",
+    "topic": "gym",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 9,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 45960.14349994948,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1096,
+  "output_tokens": 800
+ }
+}

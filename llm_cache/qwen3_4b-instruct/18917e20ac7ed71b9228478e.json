@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Brother-in-law Sandro wants to sell his part of the land to a company from Milano",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "My brother-in-law Sandro wants to sell his part of the land to a company from Milano",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Franco is furious and does not speak to Sandro since August",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Franco is furious, they don't speak since August",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Need 60 thousand euros to buy Sandro's land share",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "If we buy his part we need 60 thousand, we don't have",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User wants to find an affordable lawyer in Perugia for land inheritance",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "How can we find a lawyer for land inheritance in Perugia that is not too expensive?",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User makes camomilla (camomile) tea at night",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "I go to make a camomilla",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "routine",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34790.17891699914,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 979,
+  "output_tokens": 615
+ }
+}

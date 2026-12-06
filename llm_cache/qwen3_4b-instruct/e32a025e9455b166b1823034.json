@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User has a 9-year-old brother who barges into his room during study sessions.",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "my little bro is 9 and he keeps barging in my room when im studying \ud83d\udc80",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User works at a phone repair kiosk at the mall on Tuesday, Thursday, and Saturday.",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "i work at a phone repair kiosk at the mall tue thu sat",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is taking Calculus 2, Physics 1, and English Composition at a community college.",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "im taking calc 2, physics 1 and english comp at the community college",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User studies in 25-minute blocks with 5-minute breaks and cannot study after 10 p.m.",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "i cant study after 10pm my brain just shuts off lol. and i do way better w short blocks like 25 min then a break",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User wants to transfer to UTEP for mechanical engineering next fall and needs a GPA of at least 3.5 to be safe.",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "i wanna transfer to UTEP next fall for mechanical engineering so i rlly need to keep my gpa up, need at least a 3.5 to be safe",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "goal",
+    "until": "2027-08-31"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has a study schedule with three 25-minute blocks on Mon/Wed/Fri for Calculus and Physics, four blocks on Sunday, one review block on Tue/Thu before work, and no study after 10 p.m.",
+    "forgotten": false,
+    "msg": 11,
+    "quote": "ok send the full schedule",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User understands Taylor series as an infinite polynomial built from derivatives at a point, with examples like sin x \u2248 x \u2212 x\u00b3/6.",
+    "forgotten": false,
+    "msg": 5,
+    "quote": "wait can u explain what a taylor series actually is? my prof went thru it in like 5 min",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 54271.5586249833,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1076,
+  "output_tokens": 996
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will travel to Toronto from 15 December to 20 January",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I will travel to Toronto to visit Omar from 15 December to 2",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": "2026-01-20T00:00:00+03:00"
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Grandson Sami likes football",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Sami likes football",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "gift",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Granddaughter Lina likes drawing",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Lina likes drawing",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "gift",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will send gifts to grandchildren via neighbour's son",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "I will send the gifts with my neighbour's son who studies there",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has metformin medication and needs to manage it during flights",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "How do I take my insulin, no sorry, I mean my metformin",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Will travel to Toronto from 15 December to 20 January",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I will travel to Toronto to visit Omar from 15 December to 20 January",
+    "replaces": 25,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": "2026-01-20T00:00:00+03:00"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wife Huda will stay in Amman with daughter Rania",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Huda will not come, she prefers to stay here with our daughter Rania",
+    "replaces": 28,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Daughter Rania is a pharmacist",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Rania is a pharmacist",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 52300.26241601445,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1034,
+  "output_tokens": 982
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Sister Chloe's lad lives in Manchester",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "my sister chloe's lad is 5 on saturday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "User's sister's 5-year-old son is into dinosaurs",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "need a present idea, hes mad into dinosaurs",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "gift",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "User has a plan to buy a van for self-employment",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "actually forget the van thing its not happening anytime soon",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "goal",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's girlfriend Aisha is vegan",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "shes called aisha, shes vegan",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationship",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's girlfriend Aisha hates loud places",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "she hates loud places too",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationship",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User has booked an anniversary activity in Manchester",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "booked the 1st one",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "event",
+    "until": "2026-10-12"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's anniversary is on 12 October",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "anniversary on 12 oct",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "event",
+    "until": "2026-10-12"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User's anniversary activity is under \u00a380 and in Manchester",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "ideas in manchester under like 80 quid",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "event",
+    "until": "2026-10-12"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 63919.23266596859,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 944,
+  "output_tokens": 935
+ }
+}

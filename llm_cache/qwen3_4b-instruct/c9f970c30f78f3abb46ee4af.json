@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Ran 10 miles yesterday",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Ran 10 miles yesterday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Knee soreness after running is mild and not severe",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Knee a bit sore",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User believes knee soreness is likely not serious",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "it's probably nothing",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11127.360167000006,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 714,
+  "output_tokens": 330
+ }
+}

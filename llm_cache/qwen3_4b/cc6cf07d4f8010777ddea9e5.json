@@ -1,0 +1,145 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Osaka",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Son Kenji lives in Vancouver",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Son Kenji works for a game company in Vancouver",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User will visit son Kenji from 18 December to 10 January",
+    "topic": "schedule",
+    "msg": 2,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 0,
+    "until": ""
+   },
+   {
+    "fact": "User has a Jodo Shinshu Buddhist wife",
+    "topic": "family",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User visits family temple for father's memorial on 8 December",
+    "topic": "schedule",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User's pension is 210,000 yen a month",
+    "topic": "money",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants to know if 600,000 yen is enough for the trip",
+    "topic": "money",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User has a granddaughter Hana who is 7",
+    "topic": "family",
+    "msg": 10,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "User wants a souvenir for granddaughter Hana from Canada",
+    "topic": "gifts",
+    "msg": 10,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Popular children's souvenirs in Canada are stuffed orca or moose, or maple candy",
+    "topic": "gifts",
+    "msg": 11,
+    "about": "user",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 50357.564457983244,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1057,
+  "output_tokens": 929
+ }
+}

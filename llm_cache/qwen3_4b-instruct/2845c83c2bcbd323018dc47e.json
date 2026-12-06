@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Son Adam starts a new primary school in January",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "My son Adam is starting at a new primary school in January",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "school",
+    "until": "2026-01-31T00:00:00+00:00"
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Son Adam is 7 years old",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "he's 7 and nervous",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "child",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Son Adam is nervous about starting school",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "he's 7 and nervous",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "emotion",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20643.276916001923,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 755,
+  "output_tokens": 363
+ }
+}

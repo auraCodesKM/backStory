@@ -1,0 +1,109 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "guesthouse location, farm stay, Umbria, Spoleto"
+   },
+   {
+    "i": 1,
+    "k": "olive oil recipe, homemade oil, production process"
+   },
+   {
+    "i": 2,
+    "k": "feedback, error correction, gentle tone, communication style"
+   },
+   {
+    "i": 3,
+    "k": "guest communication, language practice, English replies"
+   },
+   {
+    "i": 4,
+    "k": "breakfast menu, bread type, homemade food, saltless bread"
+   },
+   {
+    "i": 5,
+    "k": "jams, mother-in-law, family involvement, homemade jams"
+   },
+   {
+    "i": 6,
+    "k": "mushroom allergy, food restrictions, diet, menu planning"
+   },
+   {
+    "i": 7,
+    "k": "olive tree care, husband, farm work, daily tasks"
+   },
+   {
+    "i": 8,
+    "k": "closure period, holiday season, seasonal operation"
+   },
+   {
+    "i": 9,
+    "k": "group booking, American guests, October 2026, 8 people"
+   },
+   {
+    "i": 10,
+    "k": "cooking classes, guest activities, food education"
+   },
+   {
+    "i": 11,
+    "k": "booking system, red notebook, paper records"
+   },
+   {
+    "i": 12,
+    "k": "digital trust, paper preference, data storage"
+   },
+   {
+    "i": 13,
+    "k": "daughter, Chiara, architecture, Bologna"
+   },
+   {
+    "i": 14,
+    "k": "visit schedule, harvest weekend, November 2026"
+   },
+   {
+    "i": 15,
+    "k": "check-in time, guest arrival, 4 pm"
+   },
+   {
+    "i": 16,
+    "k": "booking platform, Booking.com, extranet access"
+   },
+   {
+    "i": 17,
+    "k": "wedding booking, April 2027, event details"
+   },
+   {
+    "i": 18,
+    "k": "website language, Italian text, English content"
+   },
+   {
+    "i": 19,
+    "k": "Christmas lunch, large group, 18 people, menu"
+   },
+   {
+    "i": 20,
+    "k": "religious diet, Lent, meat-free, Fridays"
+   },
+   {
+    "i": 21,
+    "k": "room renovation, painters, timeline, March"
+   },
+   {
+    "i": 22,
+    "k": "reopening date, April 2, 2027, season start"
+   },
+   {
+    "i": 23,
+    "k": "mushroom avoidance, food safety, allergies, menu"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36225.76416702941,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 498,
+  "output_tokens": 690
+ }
+}

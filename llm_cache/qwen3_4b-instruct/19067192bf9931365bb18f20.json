@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User is vegan",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I'm vegan",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Sam is gluten-free",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Sam is gluten-free",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User and Sam will eat Ethiopian food at a lunch place near Shoreditch",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "we'll do the Ethiopian one",
+    "replaces": 3,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "meal",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17850.71470803814,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 709,
+  "output_tokens": 325
+ }
+}

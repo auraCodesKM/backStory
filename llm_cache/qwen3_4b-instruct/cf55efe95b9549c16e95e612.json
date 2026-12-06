@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Main character Lucia is a pastry chef with lactose intolerance",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Change it to lactose intolerance in chapter 1",
+    "replaces": 42,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7185.803916014265,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 725,
+  "output_tokens": 125
+ }
+}

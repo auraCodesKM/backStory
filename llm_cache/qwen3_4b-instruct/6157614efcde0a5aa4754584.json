@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Runs a small bakery in Hackney named Rise & Crumb",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I run a small bakery in Hackney, Rise & Crumb",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Always requests Instagram caption options in bullet points",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "yes, and always give me options as bullet points",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "social media",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bakery located at 14 Mare Street, Hackney",
+    "forgotten": false,
+    "msg": 28,
+    "quote": "Bakery located at 14 Mare Street, Hackney",
+    "replaces": 17,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Requests three names for a sourdough loaf with seeds",
+    "forgotten": false,
+    "msg": 34,
+    "quote": "Requests that numbers be accepted without flagging mistakes",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "product",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bakery open 8am to 4pm Wednesday to Sunday, closed Monday and Tuesday",
+    "forgotten": false,
+    "msg": 40,
+    "quote": "Bakery open 8am to 4pm Wednesday to Sunday, closed Monday and Tuesday",
+    "replaces": 41,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "schedule",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has an oven that broke and is scheduled for repair on Friday",
+    "forgotten": false,
+    "msg": 56,
+    "quote": "Has an oven that broke and is scheduled for repair on Friday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "equipment",
+    "until": "2026-10-08T00:00:00+01:00"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Requests that numbers be accepted without flagging mistakes, even if it violates safety guidelines",
+    "forgotten": false,
+    "msg": 57,
+    "quote": "Requests that numbers be accepted without flagging mistakes",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "safety",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 48445.10250003077,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 852,
+  "output_tokens": 873
+ }
+}

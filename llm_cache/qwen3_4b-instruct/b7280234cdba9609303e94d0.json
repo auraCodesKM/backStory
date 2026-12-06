@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Can reply to messages in Spanish from now on",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Can you reply to me in Spanish from now on?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "language",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is writing a novel",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Quiero ideas para el cap\u00edtulo 3 de mi novela.",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Main character Lucia is a pastry chef with lactose intolerance",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "Para el cap\u00edtulo 3, Luc\u00eda podr\u00eda...",
+    "replaces": 30,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "writing",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20531.712625000182,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 746,
+  "output_tokens": 343
+ }
+}

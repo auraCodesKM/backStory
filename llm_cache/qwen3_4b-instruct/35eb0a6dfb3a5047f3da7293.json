@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Volunteers at Buddhist temple on Saturdays",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I volunteer at the Buddhist temple on Saturdays",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "volunteer",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants explanations kept short",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Can you help me write a short thank-you note",
+    "replaces": 15,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "communication",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12871.26008300038,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 672,
+  "output_tokens": 227
+ }
+}

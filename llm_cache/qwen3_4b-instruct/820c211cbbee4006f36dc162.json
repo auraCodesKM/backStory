@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Works as an emergency physician with 12-hour night shifts",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "The teaching coordinator stint ended last week and I'm back on the normal rotation, nights included.",
+    "replaces": 129,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Night shifts at 26 weeks are harder than I expected",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Night shifts at 26 weeks are harder than I expected",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "No long runs after nights, whenever nights come back",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "Also, forget the rule about no long runs after nights. I'm not doing long runs at all now.",
+    "replaces": 130,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Andr\u00e9s and I are considering moving to Valdivia someday",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Husband Andr\u00e9s lives in Valdivia",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday; his family is there",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "husband Andr\u00e9s",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "ER jobs in Valdivia are fewer than in Santiago",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "Valdivia has a regional hospital and some private clinics; emergency posts exist but are fewer than in Santiago",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "ER jobs in Valdivia",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 57878.38608399943,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1040,
+  "output_tokens": 746
+ }
+}

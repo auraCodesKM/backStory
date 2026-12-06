@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wife Ana hates seafood",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "my wife Ana hates seafood",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Plans dinner party for 6 people with a menu avoiding seafood",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "help me plan a dinner party menu for 6",
+    "replaces": 42,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "event",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Booked a 6am flight due to being a morning person",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I booked a 6am flight. genius",
+    "replaces": 43,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19373.958375000257,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 760,
+  "output_tokens": 343
+ }
+}

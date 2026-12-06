@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Fishes squid at night using lights, goes out at 6pm, returns at 3am",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "alis ko 6pm not 7, balik 3am",
+    "replaces": 77,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Owns a small banca with 16hp engine and has taken a loan of \u20b145,000 for a 25hp engine",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "also i get loan 45k from coop for new engine, 25hp. paying 2k every month. ok ba yan",
+    "replaces": 75,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Papa has high blood pressure and should not skip medicine or go out at night without medical supervision",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "papa has high blood, should he still go out at night? he doesn't listen to me lol",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wife Lorna sells catch at Santa Fe port in the morning",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "itong papa ulit",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Daughter Jhen is a nursing graduate and is reviewing for the board exam in November",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "im a nursing grad, reviewing for the board exam in november hehe",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "studies",
+    "until": "2026-11-05"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 35339.06958397711,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1107,
+  "output_tokens": 678
+ }
+}

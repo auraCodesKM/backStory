@@ -1,0 +1,169 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "fact": "Lives in Haeundae, Busan",
+    "topic": "home",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Is a retired railway signal engineer with 34 years at Korail, retired March 2026",
+    "topic": "job",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 1,
+    "until": ""
+   },
+   {
+    "fact": "Attends a watercolor class on Wednesday mornings at a community center",
+    "topic": "hobby",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 2,
+    "until": ""
+   },
+   {
+    "fact": "Is a widower; his wife died two years ago",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 4,
+    "until": ""
+   },
+   {
+    "fact": "Has a 9-year-old Jindo dog named Bori",
+    "topic": "pet",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 5,
+    "until": ""
+   },
+   {
+    "fact": "Wants his English mistakes corrected at the end of answers",
+    "topic": "language",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Daughter Soo-ah lives in Melbourne with her husband",
+    "topic": "family",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 7,
+    "until": ""
+   },
+   {
+    "fact": "Return from Melbourne is 8 January",
+    "topic": "schedule",
+    "msg": 0,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": 9,
+    "until": "2027-01-08"
+   },
+   {
+    "fact": "Eats vegetarian food on the 1st and 15th day of the lunar month",
+    "topic": "diet",
+    "msg": 2,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Likes grilled mackerel but does not eat spicy food well",
+    "topic": "diet",
+    "msg": 4,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Has a cataract in the left eye, surgery maybe in November",
+    "topic": "health",
+    "msg": 6,
+    "about": "user",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": "2026-11-30"
+   },
+   {
+    "fact": "Wants answers shorter, three or four sentences",
+    "topic": "format",
+    "msg": 8,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "replaces": -1,
+    "until": ""
+   },
+   {
+    "fact": "Bought light grey paint for walls",
+    "topic": "home",
+    "msg": 10,
+    "about": "user",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "replaces": -1,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 62792.10525000235,
+  "model": "qwen3:4b",
+  "cached": false,
+  "input_tokens": 1065,
+  "output_tokens": 1117
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lives in Pune",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "I moved to Pune last week",
+    "replaces": 3,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is vegetarian",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "What should I eat the night before my long run?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Measures distance in km",
+    "forgotten": false,
+    "msg": 5,
+    "quote": "Pune has good running routes",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11680.717166978866,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 716,
+  "output_tokens": 320
+ }
+}

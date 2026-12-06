@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Works at a lithium mine in Port Hedland with an 8 on 6 off schedule",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "new gig. starting at a lithium mine out of port hedland next month, 8 on 6 off",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "job",
+    "until": "2026-11-01T00:00:00+08:00"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Earns 165k plus superannuation, which helps with mortgage payments",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "pay's 165k plus super, helps with the mortgage",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Running plan adjusted: 6 home days with 4 runs, 8 away days with 2 room sessions, long run increases every home block",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "rework the running plan for 8/6",
+    "replaces": 76,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "No longer plays 5-a-side soccer on Tuesdays",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "also forget the soccer thing, did my hammy, done with it",
+    "replaces": 75,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "No longer has information about previous job",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "remove the info about my previous job",
+    "replaces": 79,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Can delete old work emails by swiping left and deleting in the Mail app, or selecting all and trashing",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "how do i delete old work emails off my phone",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "phone",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 53756.663209002,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1039,
+  "output_tokens": 774
+ }
+}

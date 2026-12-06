@@ -1,0 +1,153 @@
+{
+ "parsed": {
+  "keys": [
+   {
+    "i": 0,
+    "k": "community college schedule"
+   },
+   {
+    "i": 1,
+    "k": "calculus 2 assignments"
+   },
+   {
+    "i": 2,
+    "k": "physics 1 course material"
+   },
+   {
+    "i": 3,
+    "k": "phone repair job duties"
+   },
+   {
+    "i": 4,
+    "k": "tuesday thursday saturday shifts"
+   },
+   {
+    "i": 5,
+    "k": "study after 10pm"
+   },
+   {
+    "i": 6,
+    "k": "25-minute study blocks"
+   },
+   {
+    "i": 7,
+    "k": "utep transfer timeline"
+   },
+   {
+    "i": 8,
+    "k": "mechanical engineering curriculum"
+   },
+   {
+    "i": 9,
+    "k": "gpa target for courses"
+   },
+   {
+    "i": 10,
+    "k": "bass guitar practice"
+   },
+   {
+    "i": 11,
+    "k": "los primos del valle band schedule"
+   },
+   {
+    "i": 12,
+    "k": "quincea\u00f1era gig details"
+   },
+   {
+    "i": 13,
+    "k": "accordion player role"
+   },
+   {
+    "i": 14,
+    "k": "bass fishing trip planning"
+   },
+   {
+    "i": 15,
+    "k": "fishing beginner tips"
+   },
+   {
+    "i": 16,
+    "k": "car usage for travel"
+   },
+   {
+    "i": 17,
+    "k": "physics 1 retake prep"
+   },
+   {
+    "i": 18,
+    "k": "monday wednesday friday shifts"
+   },
+   {
+    "i": 19,
+    "k": "fishing trip date change"
+   },
+   {
+    "i": 20,
+    "k": "calc homework deadlines"
+   },
+   {
+    "i": 21,
+    "k": "band gig schedule"
+   },
+   {
+    "i": 22,
+    "k": "asthma management"
+   },
+   {
+    "i": 23,
+    "k": "gym lifting plans"
+   },
+   {
+    "i": 24,
+    "k": "cardio workout avoidance"
+   },
+   {
+    "i": 25,
+    "k": "bass fishing gear"
+   },
+   {
+    "i": 26,
+    "k": "engineering major reconsideration"
+   },
+   {
+    "i": 27,
+    "k": "python learning resources"
+   },
+   {
+    "i": 28,
+    "k": "computer science course plan"
+   },
+   {
+    "i": 29,
+    "k": "calculus 3 syllabus"
+   },
+   {
+    "i": 30,
+    "k": "intro to programming assignments"
+   },
+   {
+    "i": 31,
+    "k": "utep application deadline"
+   },
+   {
+    "i": 32,
+    "k": "utep application due date"
+   },
+   {
+    "i": 33,
+    "k": "first-gen student support"
+   },
+   {
+    "i": 34,
+    "k": "problem-solving motivation"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 39253.962583024986,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 582,
+  "output_tokens": 789
+ }
+}
