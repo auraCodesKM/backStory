@@ -47,10 +47,11 @@ def test_someone_elses_taste_is_not_the_users_fact(tmp_path):
     labels its subject "user"."""
     st = Store(connect(str(tmp_path / "m.db")), "u")
     for text in ["Girlfriend Aisha is vegan", "Aisha hates loud places", "Husband Hiroshi dislikes very sweet foods",
-                 "Client wants Ethiopian vibes", "Friend thinks crypto is a scam", "Andrés is interested in a stroller"]:
+                 "Client wants Ethiopian vibes", "Friend thinks crypto is a scam", "Andrés is interested in a stroller",
+                 "Has a sister who likes hiking"]:   # round 8 (ADR-38): kept in round 7; her taste is hers
         assert admit(_item(text), _conv(text), st)[1] == "other_person", text
     for text in ["Partner Sam is a chef", "Daughter Emi lives in Yokohama", "Girlfriend is Aisha", "Hates loud places",
-                 "Has a sister who likes hiking", "Python is their main language"]:
+                 "Has a sister who lives in Leeds", "Python is their main language"]:
         assert admit(_item(text), _conv(text), st)[0], text
 
 

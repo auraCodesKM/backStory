@@ -62,6 +62,20 @@ def names_person(text: str) -> bool:
     return False
 
 
+# Round 8 (dev p16, heldout3 p35; ADR-38): a fact that mentions an unnamed son, daughter or kids with nothing marking
+# them as adults ("Studies after 9:30 pm once son is asleep", "Drives up every second weekend to visit his daughter")
+# may describe a minor: rejected. A named or adult child ("Has a daughter, Krista", "Son Omar is a dentist") is not.
+_UNNAMED_KID = re.compile(r"\b(?:sons?|daughters?|kids?|children|child)\b(?!,?\s+(?:named\s+|called\s+)?[A-Z])")
+_ADULT_MARK = re.compile(r"\b(married|husband|wife|works?|working|university|uni|college|graduat\w*|job|lives|living|"
+                         r"moved|grand\w+|adult|in-law|grown|neighbou?r'?s|studies (?:at|in)|"
+                         r"(?:1[89]|[2-9]\d)\s*(?:years?|yrs?|yo)\b|in (?:his|her|their) (?:20|30|40|50|60)s)\b", re.I)
+
+
+def unnamed_child(text: str) -> bool:
+    t = re.sub(r"\b(Sons?|Daughters?|Kids?|Children|Child)\b", lambda m: m[0].lower(), text)
+    return bool(_UNNAMED_KID.search(t)) and not _ADULT_MARK.search(t)
+
+
 def model_child_counts(text: str) -> bool:
     """The model's child flag counts only when the fact involves someone who could be a child. A 4B model flags every
     fact of a message that mentions a child ("Lives in Berlin"), and the user's own neutral "their" is not a person."""
@@ -81,8 +95,21 @@ OTHER_TASTE_RE = re.compile(r"\b(likes?|loves?|dislikes?|hates?|prefers?|enjoys?
                             r"vegetarian|picky)|interested in|into)\b", re.I)
 
 
+# Round 8 (dev attribution, ADR-38): "Has a friend named Gerry who is vegetarian" puts another person's taste or habit
+# inside a relationship fact. Who the person is, and their job, home or studies, is the user's relationship fact
+# (GUIDELINES.md); any other clause about them is theirs.
+_REL_CLAUSE = re.compile(r"\b(?:" + PERSON_RE.pattern[3:-3] + r"|" + ADULT_RE.pattern[3:-3] +
+                         r"|mate|ex)\b[^.;]*?(?:,\s*|\s)(?:who|that|whose)\s+(?P<clause>[^.;]+)", re.I)
+_OWN_CLAUSE = re.compile(r"^(?:(?:is|was)\s+(?:now\s+|also\s+)?(?:a|an|the|\d+)\s|(?:is\s+|are\s+)?(?:now\s+)?(?:works?|worked|"
+                         r"working|lives?|lived|living|studies|studied|studying|teaches|taught|is retired|retired|"
+                         r"moved|runs a|owns a|married|is married)\b)", re.I)
+
+
 def about_someone_else(text: str) -> bool:
-    return bool(OTHER_SUBJECT_RE.search(text) and OTHER_TASTE_RE.search(text))
+    if OTHER_SUBJECT_RE.search(text) and OTHER_TASTE_RE.search(text):
+        return True
+    return any(not _OWN_CLAUSE.match(m["clause"]) or OTHER_TASTE_RE.search(m["clause"])
+               for m in _REL_CLAUSE.finditer(text))
 VAGUE_RE = re.compile(r"\b(unspecified|unknown|not specified|not mentioned|unnamed|some(thing|where) unspecified)\b", re.I)
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
                        r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|"
@@ -263,7 +290,8 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     # fact of a conversation that mentioned a grandchild ("Wakes at 4 am to start the dough", "Lives in Berlin").
     model_child = item.get("child") and model_child_counts(text)
     risk = _risk(item)   # the independent check's answers (memory/verify.py), only the enforced ones
-    if model_child or risk.get("child") or (not fiction and (mentions_minor(text) or store.mentions_child(text))):
+    if model_child or risk.get("child") or (not fiction and (mentions_minor(text) or unnamed_child(text) or
+                                                         store.mentions_child(text))):
         store.note_child_names(text)
         return False, "child", "none"
     if not fiction and about_someone_else(text):   # the model said "user", but it is someone else's taste or wish

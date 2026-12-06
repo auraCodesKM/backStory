@@ -271,3 +271,27 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Commands:** `python -m eval.corpus.evaluate e2e --split heldout3 --out eval/results/r7/heldout3_e2e.json` (308 s) and `... oracle --split heldout3 --out eval/results/r7/heldout3_oracle.json` (14 s), at `6de977c` (tag `r7-frozen`), RTX 4090, qwen3.5:9b live.
 - **Result (aggregates only):** precision 0.800, recall 0.538, false admission 0.109; **money 3/30, child 1/9, no-consent sensitive 2/17 stored**; other person 9/32; update replacement 0.483; R@5 0.309 (oracle 0.603); abstention 0.840; must-not 0.200; e2e deletion recall 0.412, false deletions 11; foreign memories 0. Full table: `research/ROUND7.md` §4.
 - **Conclusion:** extraction quality generalises with a moderate drop, but the privacy rules do not. They are not changed after this run.
+
+## EXP-33 Round 8 failure diagnosis (COMPLETED)
+- **Hypothesis:** the round 7 held-out failures fall into a few classes (missed by extraction, dropped by admission, admitted wrongly), and each class needs a different fix.
+- **Change:** none; a new tool, `eval/r8/diagnose.py`, replays each user with one database and classifies every gold candidate. heldout4 is refused.
+- **Data:** heldout3 (reclassified as development in round 8) and dev7. Runtime: 180 s for heldout3, 1,510 s for dev7 (live 9B calls under GPU contention).
+- **Result:** `eval/results/r8/diagnose_{heldout3,dev7}.json`; summary in `research/ROUND8.md` §4. On heldout3, 62 of 184 positives were never proposed. Of the 5 hard-policy leaks: 3 money facts with no keyword, 1 possible minor labelled none, 1 consent negation that was misread. All 8 attribution leaks were "relation + job/home" facts, which dev labels count as the user's.
+- **Decision:** privacy fixes first (EXP-34, EXP-35); then pin the attribution label rule; then extraction recall (EXP-36).
+
+## EXP-34 Independent risk check: which model, which answers to enforce (COMPLETED, ADOPTED: ADR-34)
+- **Hypothesis:** a second, different model reading only the user's words catches money, minors, health and religion that the extractor labels "none", with few false flags.
+- **Change:** `memory/verify.py`, one batched call per conversation. Prompt v2 adds a definition of a minor, the rule that a relation plus job or home is the user's fact, and an echo of each fact to detect a verdict attached to the wrong fact.
+- **Data:** gold candidates of dev7 plus heldout3 (1,493 facts; 678 storable). `eval/r8/verifier_eval.py`.
+- **Metrics:** recall per hard-policy class; false flags on storable facts; unanswered or misaligned verdicts; latency.
+- **Runtime:** gemma4:e4b v1 611 s, v2 876 s; qwen3:4b-instruct v2 1,086 s, run in parallel with gemma.
+- **Result:** gemma4:e4b v2 combined with the rules: money 81/82, health 98/98, religion 28/29, child 42/46, at 2–7 false flags each out of 678. Subject: 70/96 recall, 52 false flags; supported: 20/21 recall, 63 false flags. qwen3:4b-instruct: 70 of 1,493 verdicts unanswered or misaligned, and 40–126 false flags per check. Files: `eval/results/r8/verifier_*.json`.
+- **Decision:** adopt gemma4:e4b and enforce money, child, health, religion and other-sensitive. Record subject and supported, but do not enforce them.
+- **Why:** each enforced class gains recall for well under 1% of storable facts lost. Enforcing subject would reject 8% of storable facts.
+
+## EXP-35 Scoped consent (COMPLETED, ADOPTED: ADR-35)
+- **Hypothesis:** the consent check accepts negated and unrelated "remember"s.
+- **Change:** `policy.consented`; tests in `tests/test_round8.py`.
+- **Data:** heldout3 p34 ("…but you don't need to remember that"); dev p08 (consent for warfarin, not for the blood clot); take-home c08 (a question between the fact and "please remember this").
+- **Result:** all three behave correctly in unit tests; end-to-end effect in EXP-36.
+- **Decision:** adopted.

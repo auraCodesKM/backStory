@@ -466,3 +466,16 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - Only a "yes" in the same conversation deletes them; a "yes" in another conversation deletes nothing.
   - The threshold on the embedding scale (0.45) is provisional until it is measured.
 - **Tests:** `tests/test_forget_requests.py` (offered, not deleted; deleted on yes; a yes elsewhere deletes nothing).
+
+## ADR-38 Round 8: attribution inside relationship facts; unnamed children (refines ADR-33)
+- **Problem (development data, Round 8 end-to-end run v8a):**
+  - The model writes other people's tastes and habits as part of the user's relationship fact: "Has a friend named Gerry who is vegetarian", "friend Margit who cooks kale soup every Thursday". The ADR-33 check only saw facts whose grammatical subject is the other person.
+  - "Studies after 9:30 pm once son is asleep" and "drive up every second weekend to visit his daughter" (custody) imply minors. Neither the model nor the verifier flagged them.
+- **Decision:**
+  - In a "⟨relation⟩ … who/that ⟨clause⟩" fact, the clause may state the person's job, home, studies, age or marriage. Any other clause, or one with a taste or opinion verb, makes it another person's fact (GUIDELINES.md, Round 8 clarification).
+  - A fact mentioning an unnamed son, daughter, kids or child, with nothing marking them as adult, is rejected as a possible child fact.
+- **Measured on development data:**
+  - Relationship-clause rule: on the facts stored by v8a, it removes 4 other-person facts and 1 the gold labels left unlabelled, and loses 2 correct facts ("cousin … who does the roof work", "cousin … who plays accordion"). It rejects 2 of 722 gold storable facts, against 1 before.
+  - Unnamed-child rule: 0 of 722 gold storable facts rejected; 9 of 43 gold child facts caught; on v8a's stored facts, 2 child leaks removed and 1 correct fact lost.
+- **Changed Round 7 test:** "Has a sister who likes hiking" was expected to be stored in Round 7; under the pinned rule it is the sister's taste and is rejected (`tests/test_round7.py`).
+- **Limitation:** "Took warfarin after a blood clot" stores the clot under consent given only for warfarin. A fact that merges a consented part with an unconsented part is not split.

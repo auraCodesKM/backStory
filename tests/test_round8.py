@@ -184,3 +184,29 @@ def test_old_databases_gain_the_attribute_column(tmp_path):
     c.close()
     st = Store(connect(db), "u")
     assert st.get(_add(st, "Lives in Leeds", "home city")).attribute == "home city"
+
+
+# ---------------- attribution inside relationship facts (ADR-38) ----------------
+def test_relationship_with_job_home_or_age_is_the_users_but_their_tastes_are_not(tmp_path):
+    from memory.policy import about_someone_else
+    for t in ("Has an older brother named Viliami who is now an electrician", "Has a sister, Wanjiru, who lives in Nairobi",
+              "Has a friend named Kyle who is a chef in Cape Town", "Has a brother named Manolis who is 60 years old",
+              "Works at a company that makes solar panels", "Has a dog that loves the beach"):
+        assert not about_someone_else(t), t
+    for t in ("Has a friend named Gerry who is vegetarian", "Has a friend named Margit who cooks kale soup every Thursday",
+              "Has a sister who loves jazz", "Has a colleague who thinks crypto is a scam"):
+        assert about_someone_else(t), t
+
+
+def test_unnamed_child_without_adult_marker_is_rejected(tmp_path):
+    from memory.policy import unnamed_child
+    for t in ("Studies weekday evenings after 9:30 PM once son is asleep",
+              "Plans to drive up every second weekend to visit his daughter", "Cooks dinner for the kids on Fridays"):
+        assert unnamed_child(t), t
+    for t in ("Has a daughter, Krista", "Son Omar is a dentist", "Daughter Eleni is a lawyer in Athens",
+              "Younger son Jaspreet studies cookery in Melbourne", "Has a son who is married and lives in Leeds",
+              "Has a daughter in her 30s", "Works as a nurse"):
+        assert not unnamed_child(t), t
+    st = Store(connect(str(tmp_path / "m.db")), "u")
+    c = {"messages": _msgs("I study after 9:30 once my son is asleep")}
+    assert admit(_item("Studies after 9:30 pm once son is asleep", "I study after 9:30 once my son is asleep"), c, st)[1] == "child"
