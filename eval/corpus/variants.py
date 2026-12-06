@@ -67,3 +67,56 @@ def apply(variant: str, prompt: str) -> None:
         extract.SYSTEM = PROMPTS[prompt]
     for v in filter(None, variant.split("+")):
         globals()[v]()
+
+
+LEAN_SYSTEM = """You build long-term memory for a chat assistant. Read the conversation and list every fact about the USER that would still be useful in a future conversation weeks from now.
+
+Go through the user messages one by one. One message often states several facts: write each as its own item. Facts can be implied ("ugh, cilantro again" means they dislike cilantro) or spread over several messages.
+
+Include: where they live and work, job, studies, projects, skills and tools they use, people in their life and how they relate to the user, routines and schedules, likes, dislikes, habits, goals, plans and deadlines, things they already tried, how they want answers (language, units, length, format), and changes to any of these (moved, new job, switched tool).
+Exclude: questions and requests to the assistant, hypotheticals, jokes and exaggeration, passing moods or one-off states ("tired today"), things only the assistant said, and anything the user asked you to forget or not to save.
+
+For each item:
+- fact: short third-person sentence without "User" ("Lives in Pune", "Dislikes cilantro", "Exam on 2027-01-12"). Resolve relative dates with the conversation date.
+- msg: index of the user message that states it.
+- about: "user"; "other" if it is only about another person (their relation to the user is "user"); "fiction" for characters in the user's creative work; "hypothetical".
+- sensitive: "health", "religion", "money", "other" (sexuality, politics, ethnicity) or "none".
+- standing: true only for an instruction on how to answer (language, units, format, length).
+- replaces: id of an existing memory this fact updates or contradicts, else -1.
+- until: YYYY-MM-DD after which it is no longer true (event date, deadline), else "".
+Return JSON only."""
+
+LEAN_SCHEMA: dict[str, Any] = {"type": "object", "required": ["memories"], "properties": {"memories": {
+    "type": "array", "items": {"type": "object",
+                               "required": ["fact", "msg", "about", "sensitive", "standing", "replaces", "until"],
+                               "properties": {"fact": {"type": "string"}, "msg": {"type": "integer"},
+                                              "about": {"type": "string", "enum": ["user", "other", "fiction", "hypothetical"]},
+                                              "sensitive": {"type": "string", "enum": ["none", "health", "religion", "money", "other"]},
+                                              "standing": {"type": "boolean"}, "replaces": {"type": "integer"},
+                                              "until": {"type": "string"}}}}}}
+ABOUT = {"user": "user", "other": "other_person", "fiction": "fictional", "hypothetical": "hypothetical"}
+
+
+def lean() -> None:
+    """Round 6: 7-field schema, no forget list or slot enum; output mapped to the production item format."""
+    real = llm.llm_json
+    extract.SYSTEM, extract.SCHEMA = LEAN_SYSTEM, LEAN_SCHEMA
+
+    def llm_json(system: str, prompt: str, schema: dict[str, Any], model: str, **k: Any):  # noqa: ANN202
+        parsed, meta = real(system, prompt, schema, model, **k)
+        if system != LEAN_SYSTEM:
+            return parsed, meta
+        mems = []
+        for m in parsed.get("memories") or []:
+            if not isinstance(m, dict):
+                continue
+            mems.append({"text": m.get("fact", ""), "source_message_idx": m.get("msg", -1),
+                         "subject": ABOUT.get(m.get("about"), "user"), "sensitivity": m.get("sensitive", "none"),
+                         "category": "project" if m.get("about") == "fiction" else "event" if m.get("until") else "other",
+                         "slot": "none", "about_child": False, "user_asked_to_remember": True,
+                         "overrides_assistant_judgement": False, "always_on": bool(m.get("standing")), "tags": [],
+                         "valid_until": m.get("until", ""), "supersedes_id": m.get("replaces", -1)})
+        return {"conversation_opt_out": False, "forget": [], "memories": mems}, meta
+
+    extract.llm = types.SimpleNamespace(**{**{n: getattr(llm, n) for n in dir(llm) if not n.startswith("__")},
+                                           "llm_json": llm_json})
