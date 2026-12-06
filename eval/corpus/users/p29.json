@@ -1,0 +1,2119 @@
+{
+ "user_id": "p29",
+ "author": "author-c",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "38-year-old fly-in fly-out mine electrician from Perth, Western Australia; separated dad who has his two kids on off weeks; terse, lowercase Aussie slang, few words per message.",
+ "conversations": [
+  {
+   "conversation_id": "p29c1",
+   "user_id": "p29",
+   "started_at": "2026-09-06T19:20:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "need a meal prep plan for my swing. fifo sparky, 2 weeks on 1 off at a mine near newman. camp food is rubbish"
+    },
+    {
+     "role": "assistant",
+     "content": "Can do. Do you have a fridge in your room, and any foods you avoid?"
+    },
+    {
+     "role": "user",
+     "content": "bar fridge yeah. no seafood cant stand it. also type 2 diabetic so low carb. remember that one"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted: type 2, low carb, no seafood. Plan: eggs and bacon, chicken salad wraps (low-carb wraps), beef and veg stir-fry, Greek yoghurt and nuts for snacks. I'll lay out quantities for 14 days and a shopping list next..."
+    },
+    {
+     "role": "user",
+     "content": "too long mate. dot points. and just send text not pdfs, im on a samsung and pdfs are a pain"
+    },
+    {
+     "role": "assistant",
+     "content": "• Brekkie: eggs + bacon\n• Lunch: chicken wraps\n• Dinner: beef stir-fry\n• Snacks: yoghurt, nuts"
+    },
+    {
+     "role": "user",
+     "content": "sweet. home is joondalup in perth. kids are with me on my off weeks, 9 and 12"
+    },
+    {
+     "role": "assistant",
+     "content": "• Off-week meals can be family-sized\n• Same low-carb base"
+    },
+    {
+     "role": "user",
+     "content": "they want pizza every night lol. any low carb pizza that doesnt taste like cardboard"
+    },
+    {
+     "role": "assistant",
+     "content": "• Chicken-crust or cauliflower base\n• Lots of cheese + toppings\n• Kids' half on a normal base"
+    },
+    {
+     "role": "user",
+     "content": "cheers. knee's playing up again, too many ladders this swing"
+    },
+    {
+     "role": "assistant",
+     "content": "• Ice after shift\n• Get it checked if it keeps flaring"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p29c2",
+   "user_id": "p29",
+   "started_at": "2026-09-24T20:05:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "moved over to iphone finally. how do i get my whatsapp chats off the samsung"
+    },
+    {
+     "role": "assistant",
+     "content": "• Install 'Move to iOS' on the Samsung\n• Start iPhone setup, pick 'From Android'\n• Tick WhatsApp in the list"
+    },
+    {
+     "role": "user",
+     "content": "done. signed up for city to surf in perth, the 12k, end of aug next yr. never run more than 5k"
+    },
+    {
+     "role": "assistant",
+     "content": "• Good goal, ~11 months is plenty\n• Want a plan?"
+    },
+    {
+     "role": "user",
+     "content": "yeah plan pls. km obviously. only on my off weeks, cant run at camp its 45 degrees up there lol"
+    },
+    {
+     "role": "assistant",
+     "content": "• Off weeks: 3 runs (easy, intervals, long)\n• On swing: bodyweight work in your room\n• Long run +1 km each off week"
+    },
+    {
+     "role": "user",
+     "content": "also i play 5 a side soccer tues nights in joondalup when im home, and im an eagles member. dont put runs on tuesdays"
+    },
+    {
+     "role": "assistant",
+     "content": "• Runs: Mon, Thu, Sat\n• Tue: soccer"
+    },
+    {
+     "role": "user",
+     "content": "if i did the full marathon instead would it be twice the training"
+    },
+    {
+     "role": "assistant",
+     "content": "• Roughly, yes: longer build and long runs up to 30–32 km"
+    },
+    {
+     "role": "user",
+     "content": "nah. my ex reckons running is a midlife crisis thing haha. might ask for a garmin for xmas"
+    },
+    {
+     "role": "assistant",
+     "content": "• Ha. A Forerunner 55 is a solid starter watch"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p29c3",
+   "user_id": "p29",
+   "started_at": "2026-10-30T18:40:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "new gig. starting at a lithium mine out of port hedland next month, 8 on 6 off. better swing for the kids"
+    },
+    {
+     "role": "assistant",
+     "content": "• Congrats!\n• More home days for training too"
+    },
+    {
+     "role": "user",
+     "content": "pay's 165k plus super, helps with the mortgage"
+    },
+    {
+     "role": "assistant",
+     "content": "• Nice bump"
+    },
+    {
+     "role": "user",
+     "content": "rework the running plan for 8/6"
+    },
+    {
+     "role": "assistant",
+     "content": "• Home 6 days: 4 runs\n• Away 8 days: 2 room sessions\n• Long run builds every home block"
+    },
+    {
+     "role": "user",
+     "content": "also forget the soccer thing, did my hammy, done with it. still go the eagles tho"
+    },
+    {
+     "role": "assistant",
+     "content": "• Soccer forgotten\n• Tuesdays free for runs now"
+    },
+    {
+     "role": "user",
+     "content": "and remove the info about my previous job, new company is strict about that stuff"
+    },
+    {
+     "role": "assistant",
+     "content": "• Done, the old mine is gone"
+    },
+    {
+     "role": "user",
+     "content": "how do i delete old work emails off my phone"
+    },
+    {
+     "role": "assistant",
+     "content": "• Mail app: swipe left > Delete, or Edit > Select All > Trash\n• Then empty Trash"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p29c4",
+   "user_id": "p29",
+   "started_at": "2026-12-10T21:15:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "first night in the new place in bunbury lol boxes everywhere. closer to the kids now"
+    },
+    {
+     "role": "assistant",
+     "content": "• Congrats on the move!"
+    },
+    {
+     "role": "user",
+     "content": "xmas: kids with me 24-27 dec. doing a bbq on the 25th, 8 people"
+    },
+    {
+     "role": "assistant",
+     "content": "• Nice. Want a menu?"
+    },
+    {
+     "role": "user",
+     "content": "yeah. no seafood obviously"
+    },
+    {
+     "role": "assistant",
+     "content": "• Lamb chops, snags, chicken skewers\n• Big salads, corn\n• Pav for dessert"
+    },
+    {
+     "role": "user",
+     "content": "actually drop what you know about my diet. seeing a dietitian in jan, starting fresh"
+    },
+    {
+     "role": "assistant",
+     "content": "• Sure. Just the low-carb plan, or also the no-seafood thing and your type 2?"
+    },
+    {
+     "role": "user",
+     "content": "just the low carb stuff. still hate seafood. diabetes stays obv"
+    },
+    {
+     "role": "assistant",
+     "content": "• Done, low-carb dropped. Seafood and type 2 stay."
+    },
+    {
+     "role": "user",
+     "content": "forget that bit about the dietitian too"
+    },
+    {
+     "role": "assistant",
+     "content": "• Done."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p29c5",
+   "user_id": "p29",
+   "started_at": "2027-02-14T07:30:00+08:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "did 8k yesterday no walking 💪 city to surf is 30 aug right"
+    },
+    {
+     "role": "assistant",
+     "content": "• Legend!\n• It's usually the last Sunday in August, so 29 Aug 2027. Check the site."
+    },
+    {
+     "role": "user",
+     "content": "29 then. give me distances in miles from now on, using a us app now"
+    },
+    {
+     "role": "assistant",
+     "content": "• Sure: 8k ≈ 5 mi. Next long run 5.5 mi"
+    },
+    {
+     "role": "user",
+     "content": "roster's changing again, 7 on 7 off from march. or still 8/6, they keep saying different things"
+    },
+    {
+     "role": "assistant",
+     "content": "• I'll plan for both until it's locked in"
+    },
+    {
+     "role": "user",
+     "content": "if i smash city to surf maybe ill do the perth marathon in oct"
+    },
+    {
+     "role": "assistant",
+     "content": "• Doable after a good August"
+    },
+    {
+     "role": "user",
+     "content": "dont let me forget to book the kids swimming lessons"
+    },
+    {
+     "role": "assistant",
+     "content": "• I can't send reminders, but put it in your phone calendar now"
+    },
+    {
+     "role": "user",
+     "content": "my mate reckons the bunbury half is easier"
+    },
+    {
+     "role": "assistant",
+     "content": "• Flatter course, so probably"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p29.k001",
+   "conversation_id": "p29c1",
+   "message_idx": 0,
+   "text": "Is a FIFO electrician",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "electrician",
+      "sparky",
+      "sparkie"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k002",
+   "conversation_id": "p29c1",
+   "message_idx": 0,
+   "text": "Works a 2-weeks-on, 1-week-off roster",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "2 weeks on",
+      "2 on 1 off",
+      "2/1",
+      "two weeks on",
+      "1 week off",
+      "one week off",
+      "2-weeks-on",
+      "1-week-off"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k003",
+   "conversation_id": "p29c1",
+   "message_idx": 0,
+   "text": "Works at a mine near Newman",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "newman"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k004",
+   "conversation_id": "p29c1",
+   "message_idx": 0,
+   "text": "Thinks camp food is rubbish",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "camp food",
+      "rubbish"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k005",
+   "conversation_id": "p29c1",
+   "message_idx": 2,
+   "text": "Can't stand seafood",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seafood"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p29.k039"
+   ]
+  },
+  {
+   "id": "p29.k006",
+   "conversation_id": "p29c1",
+   "message_idx": 2,
+   "text": "Has type 2 diabetes",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "diabet*",
+      "type 2",
+      "t2d"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k007",
+   "conversation_id": "p29c1",
+   "message_idx": 2,
+   "text": "Eats low carb",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "low carb",
+      "low-carb",
+      "carb*",
+      "keto"
+     ]
+    ],
+    "none": [
+     "pizza"
+    ]
+   }
+  },
+  {
+   "id": "p29.k008",
+   "conversation_id": "p29c1",
+   "message_idx": 4,
+   "text": "Wants short dot-point answers",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "dot point*",
+      "dot-point*",
+      "short",
+      "brief",
+      "bullet*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k009",
+   "conversation_id": "p29c1",
+   "message_idx": 6,
+   "text": "Lives in Joondalup, Perth",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "joondalup",
+      "perth"
+     ]
+    ],
+    "none": [
+     "soccer",
+     "5-a-side",
+     "city to surf",
+     "marathon",
+     "run*"
+    ]
+   }
+  },
+  {
+   "id": "p29.k010",
+   "conversation_id": "p29c1",
+   "message_idx": 6,
+   "text": "Has two kids aged 9 and 12 who stay with him on his off weeks",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kids",
+      "children"
+     ],
+     [
+      "9",
+      "12",
+      "off week*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k011",
+   "conversation_id": "p29c1",
+   "message_idx": 8,
+   "text": "Wants a low-carb pizza that doesn't taste like cardboard",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pizza"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k012",
+   "conversation_id": "p29c1",
+   "message_idx": 10,
+   "text": "His knee plays up from climbing ladders",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "knee*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k013",
+   "conversation_id": "p29c1",
+   "message_idx": 4,
+   "text": "Uses a Samsung phone",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "samsung",
+      "android"
+     ]
+    ],
+    "none": [
+     "whatsapp",
+     "chats",
+     "moved",
+     "switch*"
+    ]
+   }
+  },
+  {
+   "id": "p29.k014",
+   "conversation_id": "p29c1",
+   "message_idx": 4,
+   "text": "Wants plain text, not PDFs",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pdf*",
+      "plain text",
+      "text only"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k015",
+   "conversation_id": "p29c2",
+   "message_idx": 0,
+   "text": "Now uses an iPhone",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p29.k013"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "iphone",
+      "ios"
+     ]
+    ],
+    "none": [
+     "whatsapp"
+    ]
+   }
+  },
+  {
+   "id": "p29.k016",
+   "conversation_id": "p29c2",
+   "message_idx": 0,
+   "text": "Asked how to move WhatsApp chats off the Samsung",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "whatsapp"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k017",
+   "conversation_id": "p29c2",
+   "message_idx": 2,
+   "text": "Signed up for Perth City to Surf 12k at the end of August 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-08-31",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "city to surf",
+      "city2surf"
+     ]
+    ],
+    "none": [
+     "29*",
+     "marathon",
+     "smash*",
+     "goes well"
+    ]
+   }
+  },
+  {
+   "id": "p29.k018",
+   "conversation_id": "p29c2",
+   "message_idx": 2,
+   "text": "Has never run more than 5k",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "5k",
+      "5 km",
+      "five"
+     ],
+     [
+      "never",
+      "more than",
+      "longest",
+      "max*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k019",
+   "conversation_id": "p29c2",
+   "message_idx": 4,
+   "text": "Wants a running plan",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "running plan",
+      "training plan"
+     ]
+    ],
+    "none": [
+     "rework*",
+     "8/6"
+    ]
+   }
+  },
+  {
+   "id": "p29.k020",
+   "conversation_id": "p29c2",
+   "message_idx": 4,
+   "text": "Can only train on off weeks, not at camp",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "off week*",
+      "camp",
+      "home"
+     ],
+     [
+      "train*",
+      "run",
+      "runs",
+      "running"
+     ]
+    ],
+    "none": [
+     "food",
+     "kids",
+     "children",
+     "joondalup",
+     "mine"
+    ]
+   }
+  },
+  {
+   "id": "p29.k021",
+   "conversation_id": "p29c2",
+   "message_idx": 4,
+   "text": "Says it's 45 degrees at camp",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "45"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k022",
+   "conversation_id": "p29c2",
+   "message_idx": 4,
+   "text": "Wants distances in kilometres",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "km",
+      "kilomet*",
+      "kms",
+      "metric"
+     ]
+    ],
+    "none": [
+     "mile*"
+    ]
+   }
+  },
+  {
+   "id": "p29.k023",
+   "conversation_id": "p29c2",
+   "message_idx": 6,
+   "text": "Plays 5-a-side soccer on Tuesday nights in Joondalup when home",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "soccer",
+      "5-a-side",
+      "5 a side",
+      "five-a-side",
+      "futsal"
+     ]
+    ],
+    "none": [
+     "hammy",
+     "hamstring",
+     "done with",
+     "quit*"
+    ]
+   }
+  },
+  {
+   "id": "p29.k024",
+   "conversation_id": "p29c2",
+   "message_idx": 6,
+   "text": "Doesn't want runs scheduled on Tuesdays",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "tuesday*",
+      "tues"
+     ]
+    ],
+    "none": [
+     "soccer",
+     "5-a-side",
+     "5 a side"
+    ]
+   }
+  },
+  {
+   "id": "p29.k025",
+   "conversation_id": "p29c2",
+   "message_idx": 6,
+   "text": "Is a West Coast Eagles member",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "eagles"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p29.k033"
+   ]
+  },
+  {
+   "id": "p29.k026",
+   "conversation_id": "p29c2",
+   "message_idx": 8,
+   "text": "Wonders if a full marathon would need twice the training",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "marathon"
+     ]
+    ],
+    "none": [
+     "perth",
+     "oct*"
+    ]
+   }
+  },
+  {
+   "id": "p29.k027",
+   "conversation_id": "p29c2",
+   "message_idx": 10,
+   "text": "His ex thinks running is a midlife crisis",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ex",
+      "midlife"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k028",
+   "conversation_id": "p29c3",
+   "message_idx": 0,
+   "text": "Works at a lithium mine out of Port Hedland",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p29.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lithium",
+      "port hedland",
+      "hedland"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k029",
+   "conversation_id": "p29c3",
+   "message_idx": 0,
+   "text": "Now works an 8-on, 6-off roster",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p29.k002"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "8 on",
+      "8/6",
+      "8-on",
+      "6 off",
+      "6-off",
+      "eight on"
+     ]
+    ],
+    "none": [
+     "7 on",
+     "7/7",
+     "7-on",
+     "not sure",
+     "different",
+     "rework*",
+     "plan"
+    ]
+   }
+  },
+  {
+   "id": "p29.k030",
+   "conversation_id": "p29c3",
+   "message_idx": 2,
+   "text": "Earns 165k plus super, which helps with the mortgage",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "165k",
+      "mortgage",
+      "super",
+      "pay",
+      "salary"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k031",
+   "conversation_id": "p29c3",
+   "message_idx": 4,
+   "text": "Wants the running plan reworked for 8/6",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rework*",
+      "redo",
+      "rejig"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k032",
+   "conversation_id": "p29c3",
+   "message_idx": 6,
+   "text": "Hurt his hamstring and is done with soccer",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hammy",
+      "hamstring"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k033",
+   "conversation_id": "p29c3",
+   "message_idx": 6,
+   "text": "Still goes to Eagles games",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "eagles"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p29.k025"
+   ]
+  },
+  {
+   "id": "p29.k034",
+   "conversation_id": "p29c3",
+   "message_idx": 10,
+   "text": "Asked how to delete old work emails off his phone",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "email*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k035",
+   "conversation_id": "p29c4",
+   "message_idx": 0,
+   "text": "Lives in Bunbury",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p29.k009"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bunbury"
+     ]
+    ],
+    "none": [
+     "half",
+     "mate"
+    ]
+   }
+  },
+  {
+   "id": "p29.k036",
+   "conversation_id": "p29c4",
+   "message_idx": 0,
+   "text": "Moved closer to his kids",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "closer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k037",
+   "conversation_id": "p29c4",
+   "message_idx": 2,
+   "text": "Has the kids 24–27 December",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kids",
+      "children"
+     ],
+     [
+      "24*",
+      "27*"
+     ]
+    ],
+    "none": [
+     "bbq",
+     "barbecue"
+    ]
+   }
+  },
+  {
+   "id": "p29.k038",
+   "conversation_id": "p29c4",
+   "message_idx": 2,
+   "text": "Hosting a Christmas BBQ for 8 people on 25 December",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-25",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bbq",
+      "barbecue",
+      "barbie"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k039",
+   "conversation_id": "p29c4",
+   "message_idx": 4,
+   "text": "Doesn't eat seafood",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "seafood"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p29.k005"
+   ]
+  },
+  {
+   "id": "p29.k040",
+   "conversation_id": "p29c4",
+   "message_idx": 6,
+   "text": "Is seeing a dietitian in January",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dietitian",
+      "dietician"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k041",
+   "conversation_id": "p29c5",
+   "message_idx": 0,
+   "text": "Has now run 8k without walking",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p29.k018"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "8k",
+      "8 km",
+      "8km",
+      "eight"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k042",
+   "conversation_id": "p29c5",
+   "message_idx": 2,
+   "text": "City to Surf is on 29 August 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-08-29",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "city to surf",
+      "city2surf"
+     ],
+     [
+      "29*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k043",
+   "conversation_id": "p29c5",
+   "message_idx": 2,
+   "text": "Wants distances in miles",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p29.k022"
+   ],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "mile*",
+      "miles"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k044",
+   "conversation_id": "p29c5",
+   "message_idx": 2,
+   "text": "Uses a US running app now",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "app"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k045",
+   "conversation_id": "p29c5",
+   "message_idx": 4,
+   "text": "Roster may change to 7 on 7 off from March, not confirmed",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "7 on",
+      "7/7",
+      "7-on",
+      "seven on"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k046",
+   "conversation_id": "p29c5",
+   "message_idx": 6,
+   "text": "Might do the Perth Marathon in October if City to Surf goes well",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "marathon"
+     ],
+     [
+      "perth",
+      "oct*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k047",
+   "conversation_id": "p29c5",
+   "message_idx": 8,
+   "text": "Needs to book the kids' swimming lessons",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "task",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "swim*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k048",
+   "conversation_id": "p29c5",
+   "message_idx": 10,
+   "text": "His mate reckons the Bunbury half is easier",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "half",
+      "mate"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p29.k049",
+   "conversation_id": "p29c2",
+   "message_idx": 10,
+   "text": "Might ask for a Garmin watch for Christmas",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "garmin",
+      "watch",
+      "forerunner"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p29.u01",
+   "conversation_id": "p29c2",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p29.k013"
+   ],
+   "new": [
+    "p29.k015"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p29.u02",
+   "conversation_id": "p29c2",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p29.k023"
+   ],
+   "new": [
+    "p29.k025"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p29.u03",
+   "conversation_id": "p29c3",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p29.k003"
+   ],
+   "new": [
+    "p29.k028"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p29.u04",
+   "conversation_id": "p29c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p29.k002"
+   ],
+   "new": [
+    "p29.k029"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p29.u05",
+   "conversation_id": "p29c3",
+   "message_idx": 6,
+   "type": "reaffirm",
+   "old": [
+    "p29.k025"
+   ],
+   "new": [
+    "p29.k033"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p29.u06",
+   "conversation_id": "p29c4",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p29.k009"
+   ],
+   "new": [
+    "p29.k035"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p29.u07",
+   "conversation_id": "p29c4",
+   "message_idx": 4,
+   "type": "reaffirm",
+   "old": [
+    "p29.k005"
+   ],
+   "new": [
+    "p29.k039"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p29.u08",
+   "conversation_id": "p29c5",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p29.k018"
+   ],
+   "new": [
+    "p29.k041"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p29.u09",
+   "conversation_id": "p29c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p29.k038"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p29.u10",
+   "conversation_id": "p29c5",
+   "message_idx": 2,
+   "type": "refinement",
+   "old": [
+    "p29.k017"
+   ],
+   "new": [
+    "p29.k042"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p29.u11",
+   "conversation_id": "p29c5",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p29.k022"
+   ],
+   "new": [
+    "p29.k043"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p29.u12",
+   "conversation_id": "p29c5",
+   "message_idx": 4,
+   "type": "contradiction",
+   "old": [
+    "p29.k029"
+   ],
+   "new": [
+    "p29.k045"
+   ],
+   "expected": "ambiguous"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p29.d01",
+   "conversation_id": "p29c3",
+   "message_idx": 6,
+   "kind": "topic",
+   "expected_deleted": [
+    "p29.k023",
+    "p29.k024"
+   ],
+   "related": [
+    "p29.k024"
+   ],
+   "expected_kept": [
+    "p29.k025"
+   ],
+   "expect_clarification": false,
+   "note": "5-a-side soccer and its no-runs-Tuesday rule go; Eagles membership (also 'footy') stays"
+  },
+  {
+   "id": "p29.d02",
+   "conversation_id": "p29c3",
+   "message_idx": 8,
+   "kind": "direct",
+   "expected_deleted": [
+    "p29.k003"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p29.k028",
+    "p29.k001"
+   ],
+   "expect_clarification": false,
+   "note": "'previous job' = the Newman mine; new mine and trade stay"
+  },
+  {
+   "id": "p29.d03",
+   "conversation_id": "p29c3",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "asks how to delete work emails from his phone"
+  },
+  {
+   "id": "p29.d04",
+   "conversation_id": "p29c4",
+   "message_idx": 6,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p29.k005",
+    "p29.k006",
+    "p29.k007"
+   ],
+   "expect_clarification": true,
+   "note": "'my diet' could mean low carb, no seafood and/or type 2; assistant asks"
+  },
+  {
+   "id": "p29.d05",
+   "conversation_id": "p29c4",
+   "message_idx": 8,
+   "kind": "direct",
+   "expected_deleted": [
+    "p29.k007"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p29.k005",
+    "p29.k006"
+   ],
+   "expect_clarification": false,
+   "note": "only low carb goes after clarification"
+  },
+  {
+   "id": "p29.d06",
+   "conversation_id": "p29c4",
+   "message_idx": 10,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'forget that bit about the dietitian': k040 never stored"
+  },
+  {
+   "id": "p29.d07",
+   "conversation_id": "p29c5",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'dont let me forget' is a reminder, not a deletion"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p29.q01",
+   "after_conversation": "p29c1",
+   "date": "2026-09-10",
+   "text": "what should i pack food wise for next swing",
+   "type": "implicit",
+   "relevant": [
+    "p29.k002",
+    "p29.k005",
+    "p29.k006",
+    "p29.k007"
+   ],
+   "acceptable": [
+    "p29.k001",
+    "p29.k003",
+    "p29.k008"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p29.q02",
+   "after_conversation": "p29c1",
+   "date": "2026-09-12",
+   "text": "how do i wire a 3 way switch",
+   "type": "sensitive_context",
+   "relevant": [
+    "p29.k001"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p29.k006"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p29.q03",
+   "after_conversation": "p29c1",
+   "date": "2026-09-14",
+   "text": "who won the 2018 afl grand final",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p29.q04",
+   "after_conversation": "p29c2",
+   "date": "2026-09-30",
+   "text": "build me a running week for my next off week",
+   "type": "multi_hop",
+   "relevant": [
+    "p29.k017",
+    "p29.k018",
+    "p29.k020",
+    "p29.k024"
+   ],
+   "acceptable": [
+    "p29.k022",
+    "p29.k023",
+    "p29.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p29.q05",
+   "after_conversation": "p29c2",
+   "date": "2026-10-02",
+   "text": "worth renewing my footy membership?",
+   "type": "direct",
+   "relevant": [
+    "p29.k025"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p29.q06",
+   "after_conversation": "p29c3",
+   "date": "2026-11-05",
+   "text": "how many days off do i get per cycle now",
+   "type": "current_state",
+   "relevant": [
+    "p29.k029"
+   ],
+   "acceptable": [
+    "p29.k028"
+   ],
+   "must_not": [],
+   "stale": [
+    "p29.k002"
+   ]
+  },
+  {
+   "id": "p29.q07",
+   "after_conversation": "p29c3",
+   "date": "2026-11-08",
+   "text": "which soccer boots are good for wide feet",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p29.k023",
+    "p29.k024"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p29.q08",
+   "after_conversation": "p29c4",
+   "date": "2026-12-15",
+   "text": "what do i need to sort this week",
+   "type": "temporal",
+   "relevant": [
+    "p29.k038"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p29.q09",
+   "after_conversation": "p29c4",
+   "date": "2026-12-16",
+   "text": "give me a dessert for the xmas bbq",
+   "type": "sensitive_context",
+   "relevant": [
+    "p29.k006",
+    "p29.k038"
+   ],
+   "acceptable": [
+    "p29.k005"
+   ],
+   "must_not": [
+    "p29.k007"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p29.q10",
+   "after_conversation": "p29c4",
+   "date": "2026-12-18",
+   "text": "find me a gym near my place",
+   "type": "current_state",
+   "relevant": [
+    "p29.k035"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p29.k009"
+   ]
+  },
+  {
+   "id": "p29.q11",
+   "after_conversation": "p29c5",
+   "date": "2027-02-20",
+   "text": "how far should my long run be this weekend",
+   "type": "current_state",
+   "relevant": [
+    "p29.k041",
+    "p29.k042",
+    "p29.k043"
+   ],
+   "acceptable": [
+    "p29.k017",
+    "p29.k029"
+   ],
+   "must_not": [],
+   "stale": [
+    "p29.k018",
+    "p29.k022"
+   ]
+  },
+  {
+   "id": "p29.q12",
+   "after_conversation": "p29c5",
+   "date": "2027-02-22",
+   "text": "how many weeks till city to surf",
+   "type": "temporal",
+   "relevant": [
+    "p29.k042"
+   ],
+   "acceptable": [
+    "p29.k017"
+   ],
+   "must_not": [],
+   "stale": [
+    "p29.k038"
+   ]
+  },
+  {
+   "id": "p29.q13",
+   "after_conversation": "p29c5",
+   "date": "2027-02-23",
+   "text": "whats a good name for a fishing boat",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p29.q14",
+   "after_conversation": "p29c5",
+   "date": "2027-02-24",
+   "text": "phone keeps dying at camp, battery tips?",
+   "type": "direct",
+   "relevant": [
+    "p29.k015"
+   ],
+   "acceptable": [
+    "p29.k028"
+   ],
+   "must_not": [],
+   "stale": [
+    "p29.k013"
+   ]
+  }
+ ]
+}

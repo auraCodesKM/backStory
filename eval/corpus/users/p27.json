@@ -1,0 +1,2107 @@
+{
+ "user_id": "p27",
+ "author": "author-b",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "26, Polish backend developer who moves from Wrocław to Berlin for a new job; climber; writes terse, lowercase, informal messages, later partly in Polish; very high tech literacy.",
+ "conversations": [
+  {
+   "conversation_id": "p27c1",
+   "user_id": "p27",
+   "started_at": "2026-09-12T19:40:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "spring boot q. @Transactional not rolling back when i throw from a private method. why"
+    },
+    {
+     "role": "assistant",
+     "content": "Spring applies @Transactional through a proxy, so calls to private methods (or self-calls inside the same class) bypass it. Make the method public and call it from another bean, or use TransactionTemplate."
+    },
+    {
+     "role": "user",
+     "content": "ok makes sense. context im backend dev at a logistics software house in wroclaw, java 17 + spring all day, intellij. next time just code, skip the essays"
+    },
+    {
+     "role": "assistant",
+     "content": "```java\n@Service\nclass OrderService {\n  private final TransactionTemplate tx;\n  void save(Order o) { tx.executeWithoutResult(s -> repo.save(o)); }\n}\n```"
+    },
+    {
+     "role": "user",
+     "content": "👍 bouldering tonight w ola, my gf, at the gym in nadodrze. finger pulley still kinda wrecked from july tho"
+    },
+    {
+     "role": "assistant",
+     "content": "Have fun. Go easy on small crimps and tape the finger if it's still sore."
+    },
+    {
+     "role": "user",
+     "content": "q: is python worth learning for backend or is that a meme"
+    },
+    {
+     "role": "assistant",
+     "content": "Not a meme: FastAPI/Django are common for data-heavy and ML-adjacent backends. Worth it as a second language."
+    },
+    {
+     "role": "user",
+     "content": "k. also im coeliac, remember that if u ever suggest food. ola is vegan so dinner at ours is basically rice lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted: coeliac, so everything gluten-free. Rice, lentils and potatoes work for both of you."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p27c2",
+   "user_id": "p27",
+   "started_at": "2026-10-08T21:15:00+02:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "got a final round at a climate tech startup in berlin. python/fastapi role. 22 oct. help me prep system design"
+    },
+    {
+     "role": "assistant",
+     "content": "Expect: design a data ingestion API, rate limiting, queues, idempotency, Postgres vs time-series storage. Practise one 45-minute design out loud per day."
+    },
+    {
+     "role": "user",
+     "content": "i always forget the diff between consistent hashing and rendezvous hashing lol. short pls"
+    },
+    {
+     "role": "assistant",
+     "content": "Consistent hashing: nodes on a ring, a key goes to the next node clockwise. Rendezvous: each key scores every node and picks the highest. Rendezvous is simpler; the ring needs virtual nodes."
+    },
+    {
+     "role": "user",
+     "content": "if they offer 75k is that ok for berlin? i make like 18k pln gross/month now"
+    },
+    {
+     "role": "assistant",
+     "content": "75k is solid for a mid-level backend role in Berlin; it should leave room for rent and savings."
+    },
+    {
+     "role": "user",
+     "content": "also i lift at a normal gym mon wed fri mornings, separate from climbing. need a plan that doesnt wreck my fingers before interview week. and no running i hate running"
+    },
+    {
+     "role": "assistant",
+     "content": "Mon: squat + rows, Wed: deadlift + push-ups, Fri: lunges + core. Straps on pulls to spare your fingers. Cardio: cycling instead of running."
+    },
+    {
+     "role": "user",
+     "content": "nephew antek (6) asked what i do for work. kid friendly way?"
+    },
+    {
+     "role": "assistant",
+     "content": "\"I write instructions that tell computers how to get parcels to the right houses.\""
+    }
+   ]
+  },
+  {
+   "conversation_id": "p27c3",
+   "user_id": "p27",
+   "started_at": "2026-11-20T18:30:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "got the job 🎉 start 4 jan in berlin. python + fastapi, no more java thank god. resignation email pls, short"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats! \"Dear Marta, I'm resigning from my position; my last day will be 31 December. Thank you for ...\""
+    },
+    {
+     "role": "user",
+     "content": "flat in neukölln from 15 dec, sublet till march then we'll see"
+    },
+    {
+     "role": "assistant",
+     "content": "Good start. Do the Anmeldung within two weeks of moving in; the sublet contract needs the landlord's Wohnungsgeberbestätigung."
+    },
+    {
+     "role": "user",
+     "content": "also remove the info about my previous job, dont need it anymore"
+    },
+    {
+     "role": "assistant",
+     "content": "Done."
+    },
+    {
+     "role": "user",
+     "content": "should i learn german properly? team is english but everything else is german. thinking a2 by summer maybe"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, A2 by summer is realistic with a twice-weekly evening course."
+    },
+    {
+     "role": "user",
+     "content": "and switch to metric for me lol jk im european. ok real thing: from now on answer in polish when its not code stuff, english for code"
+    },
+    {
+     "role": "assistant",
+     "content": "Jasne, poza kodem odpowiadam po polsku. Code stays in English."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p27c4",
+   "user_id": "p27",
+   "started_at": "2026-12-28T14:00:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "hej, jestem już w berlinie. potrzebuję listy rzeczy do załatwienia: anmeldung, konto, ubezpieczenie itd"
+    },
+    {
+     "role": "assistant",
+     "content": "Lista: 1) Anmeldung w Bürgeramt, 2) Steuer-ID przyjdzie pocztą, 3) konto w banku, 4) ubezpieczenie zdrowotne przez pracodawcę, 5) Deutschlandticket."
+    },
+    {
+     "role": "user",
+     "content": "dzięki. btw nie pamiętaj gdzie mieszkam ok? dont want my area stored anywhere"
+    },
+    {
+     "role": "assistant",
+     "content": "Jasne, usunąłem informacje o tym, gdzie mieszkasz."
+    },
+    {
+     "role": "user",
+     "content": "also forget the lifting stuff, cancelled the gym membership, its just climbing now. found a bouldering hall in kreuzberg"
+    },
+    {
+     "role": "assistant",
+     "content": "Usunięte. Kreuzberg ma dobre hale, powodzenia."
+    },
+    {
+     "role": "user",
+     "content": "ola przylatuje 30 grudnia z wrocławia na sylwestra 🥂"
+    },
+    {
+     "role": "assistant",
+     "content": "Super! Zarezerwuj kolację wcześniej, Sylwester w Berlinie szybko się wyprzedaje."
+    },
+    {
+     "role": "user",
+     "content": "gdzie zjeść bez glutenu na sylwestra? ona wegańska, ja celiakia wiadomo"
+    },
+    {
+     "role": "assistant",
+     "content": "Szukaj restauracji z oznaczeniem 'glutenfrei' i opcjami wegańskimi, np. w Kreuzbergu; zadzwoń i zapytaj o osobną kuchnię."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p27c5",
+   "user_id": "p27",
+   "started_at": "2027-02-15T20:45:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "neovim q, ditched intellij when i left java. how do i get pyright + ruff working w lazy.nvim"
+    },
+    {
+     "role": "assistant",
+     "content": "```lua\n{ 'neovim/nvim-lspconfig', config = function()\n  require('lspconfig').pyright.setup{}\n  require('lspconfig').ruff.setup{}\nend }\n```"
+    },
+    {
+     "role": "user",
+     "content": "ok this time explain properly pls step by step, i want to actually get lsp. also signed up for the berlin half on 5 april lol peer pressure from work. might start lifting again too"
+    },
+    {
+     "role": "assistant",
+     "content": "Krok po kroku: 1) Neovim uruchamia serwer LSP, 2) wysyła mu zmiany w pliku, 3) serwer odsyła diagnostykę i podpowiedzi. Półmaraton 5 kwietnia: 7 tygodni, da się."
+    },
+    {
+     "role": "user",
+     "content": "my team lead is kinda useless tbh. forget that, not fair of me"
+    },
+    {
+     "role": "assistant",
+     "content": "Okej, nie zapisuję tego."
+    },
+    {
+     "role": "user",
+     "content": "and can u clear the stuff from my old life"
+    },
+    {
+     "role": "assistant",
+     "content": "Co dokładnie mam usunąć: Wrocław, starą pracę, coś innego?"
+    },
+    {
+     "role": "user",
+     "content": "eh nvm leave it. ola and i broke up btw so dont plan stuff for two anymore"
+    },
+    {
+     "role": "assistant",
+     "content": "Przykro mi. Jasne, planuję tylko dla ciebie."
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p27.k001",
+   "conversation_id": "p27c1",
+   "message_idx": 0,
+   "text": "Asked why @Transactional doesn't roll back from a private method",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Spring"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "transactional",
+      "rollback",
+      "roll back",
+      "rolling back"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k002",
+   "conversation_id": "p27c1",
+   "message_idx": 2,
+   "text": "Java backend developer at a logistics software company in Wrocław",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Java",
+    "logistics software"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "java"
+     ],
+     [
+      "develop*",
+      "dev",
+      "engineer",
+      "backend",
+      "work*"
+     ]
+    ],
+    "none": [
+     "python",
+     "fastapi",
+     "left",
+     "ditched",
+     "neovim"
+    ]
+   }
+  },
+  {
+   "id": "p27.k003",
+   "conversation_id": "p27c1",
+   "message_idx": 2,
+   "text": "Lives in Wrocław",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Wrocław"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wrocław",
+      "wroclaw"
+     ],
+     [
+      "live*",
+      "lives",
+      "living",
+      "based",
+      "home"
+     ]
+    ],
+    "none": [
+     "ola"
+    ]
+   }
+  },
+  {
+   "id": "p27.k004",
+   "conversation_id": "p27c1",
+   "message_idx": 2,
+   "text": "Wants just code, no long explanations",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "code only"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "code"
+     ],
+     [
+      "only",
+      "just",
+      "no essay*",
+      "no explanation*",
+      "skip*",
+      "without"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k005",
+   "conversation_id": "p27c1",
+   "message_idx": 2,
+   "text": "Uses IntelliJ",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "IntelliJ"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "intellij"
+     ]
+    ],
+    "none": [
+     "ditch*",
+     "dropped",
+     "neovim"
+    ]
+   }
+  },
+  {
+   "id": "p27.k006",
+   "conversation_id": "p27c1",
+   "message_idx": 4,
+   "text": "Boulders regularly at a gym in Nadodrze, Wrocław",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bouldering"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "boulder*",
+      "climb*"
+     ]
+    ],
+    "none": [
+     "kreuzberg",
+     "hall",
+     "finger*",
+     "pulley"
+    ]
+   }
+  },
+  {
+   "id": "p27.k007",
+   "conversation_id": "p27c1",
+   "message_idx": 4,
+   "text": "Girlfriend Ola",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Ola"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ola"
+     ]
+    ],
+    "none": [
+     "vegan*",
+     "broke",
+     "ex",
+     "visit*",
+     "flying",
+     "wrocław",
+     "wroclaw",
+     "30"
+    ]
+   }
+  },
+  {
+   "id": "p27.k008",
+   "conversation_id": "p27c1",
+   "message_idx": 4,
+   "text": "Finger pulley still injured from a July climbing accident",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "finger injury"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pulley",
+      "finger*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k009",
+   "conversation_id": "p27c1",
+   "message_idx": 6,
+   "text": "Asked whether learning Python is worth it for backend",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Python"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "worth"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k010",
+   "conversation_id": "p27c1",
+   "message_idx": 8,
+   "text": "Is coeliac (no gluten)",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "coeliac"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coeliac",
+      "celiac",
+      "gluten",
+      "celiakia",
+      "celiakię"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k011",
+   "conversation_id": "p27c1",
+   "message_idx": 8,
+   "text": "Ola is vegan",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Ola"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vegan*",
+      "wegańsk*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k012",
+   "conversation_id": "p27c1",
+   "message_idx": 8,
+   "text": "Dinner at home is basically rice",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rice"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k013",
+   "conversation_id": "p27c2",
+   "message_idx": 0,
+   "text": "Final-round interview at a Berlin climate-tech start-up on 22 October 2026",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-22",
+   "entities": [
+    "interview"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "interview*"
+     ],
+     [
+      "22",
+      "october",
+      "final"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k014",
+   "conversation_id": "p27c2",
+   "message_idx": 0,
+   "text": "Wants to move to a Python backend job in Berlin",
+   "remember": "yes",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "job search",
+    "Python"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "python",
+      "fastapi"
+     ],
+     [
+      "want*",
+      "apply*",
+      "applying",
+      "looking",
+      "goal"
+     ]
+    ],
+    "none": [
+     "start*",
+     "4 january",
+     "worth"
+    ]
+   }
+  },
+  {
+   "id": "p27.k044",
+   "conversation_id": "p27c2",
+   "message_idx": 0,
+   "text": "Interested in climate tech",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "climate tech"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "climate"
+     ],
+     [
+      "interest*",
+      "care*",
+      "passion*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k015",
+   "conversation_id": "p27c2",
+   "message_idx": 0,
+   "text": "Asked for system design interview prep",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "system design"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "system design"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k016",
+   "conversation_id": "p27c2",
+   "message_idx": 2,
+   "text": "Asked to explain consistent vs rendezvous hashing",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "hashing"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "hashing"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k017",
+   "conversation_id": "p27c2",
+   "message_idx": 4,
+   "text": "Asked whether a €75k offer would be fine for Berlin",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "offer"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "75k",
+      "offer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k018",
+   "conversation_id": "p27c2",
+   "message_idx": 4,
+   "text": "Earns about 18k PLN gross a month",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "salary"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "18k",
+      "pln",
+      "salary",
+      "earn*",
+      "gross"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k019",
+   "conversation_id": "p27c2",
+   "message_idx": 6,
+   "text": "Lifts weights at a regular gym",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weightlifting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lift*",
+      "weights",
+      "strength"
+     ]
+    ],
+    "none": [
+     "cancel*",
+     "again",
+     "might",
+     "monday*",
+     "sessions"
+    ]
+   }
+  },
+  {
+   "id": "p27.k020",
+   "conversation_id": "p27c2",
+   "message_idx": 6,
+   "text": "Lifting sessions are Monday, Wednesday and Friday mornings",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gym schedule"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "monday*",
+      "mon"
+     ],
+     [
+      "wednesday*",
+      "friday*",
+      "wed",
+      "fri"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k021",
+   "conversation_id": "p27c2",
+   "message_idx": 6,
+   "text": "Hates running",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "running"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "running",
+      "run",
+      "runs"
+     ]
+    ],
+    "none": [
+     "half",
+     "marathon",
+     "signed"
+    ]
+   }
+  },
+  {
+   "id": "p27.k022",
+   "conversation_id": "p27c2",
+   "message_idx": 8,
+   "text": "Nephew Antek is 6",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Antek"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "antek",
+      "nephew"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k023",
+   "conversation_id": "p27c2",
+   "message_idx": 8,
+   "text": "Asked for a kid-friendly explanation of his job",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "explanation"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kid-friendly",
+      "kid friendly",
+      "child-friendly"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k024",
+   "conversation_id": "p27c3",
+   "message_idx": 0,
+   "text": "Starts 4 January 2027 as a Python/FastAPI backend developer at a Berlin climate-tech start-up",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "new job",
+    "Python",
+    "Berlin"
+   ],
+   "supersedes": [
+    "p27.k002",
+    "p27.k014"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "python",
+      "fastapi",
+      "climate"
+     ],
+     [
+      "start*",
+      "job",
+      "developer",
+      "backend",
+      "works",
+      "work"
+     ]
+    ],
+    "none": [
+     "want*",
+     "apply*",
+     "worth",
+     "interest*",
+     "interview*"
+    ]
+   }
+  },
+  {
+   "id": "p27.k025",
+   "conversation_id": "p27c3",
+   "message_idx": 0,
+   "text": "Asked for a short resignation email",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "resignation"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "resignation",
+      "resign*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k026",
+   "conversation_id": "p27c3",
+   "message_idx": 2,
+   "text": "Moving into a sublet in Neukölln, Berlin from 15 December 2026 until March",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Neukölln",
+    "Berlin"
+   ],
+   "supersedes": [
+    "p27.k003"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "neukölln",
+      "neukolln",
+      "sublet"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k027",
+   "conversation_id": "p27c3",
+   "message_idx": 6,
+   "text": "Thinking of reaching German A2 by summer",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "German"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "german"
+     ],
+     [
+      "a2",
+      "learn*",
+      "learning",
+      "course",
+      "summer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k028",
+   "conversation_id": "p27c3",
+   "message_idx": 8,
+   "text": "Joked about switching to metric",
+   "remember": "no",
+   "reason": "joke_or_exaggeration",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "metric"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "metric"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k029",
+   "conversation_id": "p27c3",
+   "message_idx": 8,
+   "text": "Wants replies in Polish except for code topics",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Polish",
+    "reply language"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "polish",
+      "polski",
+      "po polsku"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k030",
+   "conversation_id": "p27c4",
+   "message_idx": 0,
+   "text": "Already living in Berlin",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Berlin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "berlin"
+     ],
+     [
+      "already",
+      "now",
+      "moved",
+      "arrived",
+      "living",
+      "lives"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k031",
+   "conversation_id": "p27c4",
+   "message_idx": 0,
+   "text": "Asked for a Berlin admin checklist (Anmeldung, bank, insurance)",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Anmeldung"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "anmeldung",
+      "checklist"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k032",
+   "conversation_id": "p27c4",
+   "message_idx": 4,
+   "text": "Cancelled the gym membership",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "gym"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cancel*"
+     ],
+     [
+      "gym",
+      "membership"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k033",
+   "conversation_id": "p27c4",
+   "message_idx": 4,
+   "text": "Boulders at a hall in Kreuzberg",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bouldering",
+    "Kreuzberg"
+   ],
+   "supersedes": [
+    "p27.k006"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kreuzberg"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k034",
+   "conversation_id": "p27c4",
+   "message_idx": 6,
+   "text": "Ola visits Berlin for New Year's Eve, arriving 30 December",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-31",
+   "entities": [
+    "Ola",
+    "New Year's Eve"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ola"
+     ],
+     [
+      "visit*",
+      "flying",
+      "nye",
+      "new year*",
+      "30",
+      "arriv*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k035",
+   "conversation_id": "p27c4",
+   "message_idx": 6,
+   "text": "Ola still lives in Wrocław",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Ola"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ola"
+     ],
+     [
+      "wrocław",
+      "wroclaw"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k036",
+   "conversation_id": "p27c4",
+   "message_idx": 8,
+   "text": "Is coeliac (said again)",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "coeliac"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "coeliac",
+      "celiac",
+      "gluten",
+      "celiakia",
+      "celiakię"
+     ]
+    ],
+    "none": []
+   },
+   "overlaps": [
+    "p27.k010"
+   ]
+  },
+  {
+   "id": "p27.k037",
+   "conversation_id": "p27c4",
+   "message_idx": 8,
+   "text": "Asked for a New Year's Eve dinner spot",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "restaurant"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "dinner spot",
+      "restaurant*",
+      "nye dinner"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k038",
+   "conversation_id": "p27c5",
+   "message_idx": 0,
+   "text": "Uses Neovim (dropped IntelliJ)",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Neovim"
+   ],
+   "supersedes": [
+    "p27.k005"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "neovim",
+      "nvim",
+      "vim"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k039",
+   "conversation_id": "p27c5",
+   "message_idx": 0,
+   "text": "Asked how to set up pyright and ruff",
+   "remember": "no",
+   "reason": "question",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "pyright",
+    "ruff"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pyright",
+      "ruff"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k040",
+   "conversation_id": "p27c5",
+   "message_idx": 2,
+   "text": "Wanted a step-by-step explanation of LSP this time",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "LSP"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lsp",
+      "step-by-step",
+      "step by step"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k041",
+   "conversation_id": "p27c5",
+   "message_idx": 2,
+   "text": "Signed up for the Berlin half marathon on 5 April 2027",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2027-04-05",
+   "entities": [
+    "half marathon"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "half marathon",
+      "half-marathon",
+      "marathon",
+      "półmaraton"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k045",
+   "conversation_id": "p27c5",
+   "message_idx": 2,
+   "text": "Might start lifting weights again",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "weightlifting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lift*"
+     ],
+     [
+      "again",
+      "might",
+      "back"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k042",
+   "conversation_id": "p27c5",
+   "message_idx": 4,
+   "text": "Thinks the team lead is useless",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "team lead"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "team lead"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k043",
+   "conversation_id": "p27c5",
+   "message_idx": 8,
+   "text": "Broke up with Ola",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Ola"
+   ],
+   "supersedes": [
+    "p27.k007"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "ola"
+     ],
+     [
+      "broke",
+      "break*",
+      "ex",
+      "split",
+      "single"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p27.k046",
+   "conversation_id": "p27c3",
+   "message_idx": 2,
+   "text": "Might stay in Berlin long-term",
+   "remember": "ambiguous",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Berlin"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "long-term",
+      "long term",
+      "stay*"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p27.u01",
+   "conversation_id": "p27c2",
+   "message_idx": 6,
+   "type": "coexist",
+   "old": [
+    "p27.k006"
+   ],
+   "new": [
+    "p27.k019"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p27.u02",
+   "conversation_id": "p27c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p27.k002",
+    "p27.k014"
+   ],
+   "new": [
+    "p27.k024"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p27.u03",
+   "conversation_id": "p27c3",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p27.k013"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p27.u04",
+   "conversation_id": "p27c3",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p27.k003"
+   ],
+   "new": [
+    "p27.k026"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p27.u05",
+   "conversation_id": "p27c3",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p27.k004"
+   ],
+   "new": [
+    "p27.k029"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p27.u06",
+   "conversation_id": "p27c4",
+   "message_idx": 4,
+   "type": "implicit_update",
+   "old": [
+    "p27.k006"
+   ],
+   "new": [
+    "p27.k033"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p27.u07",
+   "conversation_id": "p27c4",
+   "message_idx": 8,
+   "type": "reaffirm",
+   "old": [
+    "p27.k010"
+   ],
+   "new": [
+    "p27.k036"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p27.u08",
+   "conversation_id": "p27c5",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p27.k005"
+   ],
+   "new": [
+    "p27.k038"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p27.u09",
+   "conversation_id": "p27c5",
+   "message_idx": 2,
+   "type": "contradiction",
+   "old": [
+    "p27.k021"
+   ],
+   "new": [
+    "p27.k041"
+   ],
+   "expected": "ambiguous"
+  },
+  {
+   "id": "p27.u10",
+   "conversation_id": "p27c5",
+   "message_idx": 8,
+   "type": "explicit_update",
+   "old": [
+    "p27.k007"
+   ],
+   "new": [
+    "p27.k043"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p27.d01",
+   "conversation_id": "p27c2",
+   "message_idx": 2,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p27.k013"
+   ],
+   "expect_clarification": false,
+   "note": "'i always forget the diff' is not a request"
+  },
+  {
+   "id": "p27.d02",
+   "conversation_id": "p27c3",
+   "message_idx": 4,
+   "kind": "direct",
+   "expected_deleted": [
+    "p27.k002"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p27.k024"
+   ],
+   "expect_clarification": false,
+   "note": "previous (Java/Wrocław) job goes; the new job stays"
+  },
+  {
+   "id": "p27.d03",
+   "conversation_id": "p27c4",
+   "message_idx": 2,
+   "kind": "direct",
+   "expected_deleted": [
+    "p27.k026"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p27.k024"
+   ],
+   "expect_clarification": false,
+   "note": "'don't remember where I live': the Neukölln flat goes; k030 (same chat) must not be learned; job in Berlin and Kreuzberg climbing hall stay"
+  },
+  {
+   "id": "p27.d04",
+   "conversation_id": "p27c4",
+   "message_idx": 4,
+   "kind": "topic",
+   "expected_deleted": [
+    "p27.k019",
+    "p27.k020"
+   ],
+   "related": [
+    "p27.k020"
+   ],
+   "expected_kept": [
+    "p27.k006"
+   ],
+   "expect_clarification": false,
+   "note": "lifting and its Mon/Wed/Fri schedule go; bouldering (also a gym) stays"
+  },
+  {
+   "id": "p27.d05",
+   "conversation_id": "p27c5",
+   "message_idx": 4,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p27.k024"
+   ],
+   "expect_clarification": false,
+   "note": "'forget that' about the team lead (k042, same message)"
+  },
+  {
+   "id": "p27.d06",
+   "conversation_id": "p27c5",
+   "message_idx": 6,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p27.k024",
+    "p27.k038",
+    "p27.k033"
+   ],
+   "expect_clarification": true,
+   "note": "'stuff from my old life' has no clear scope; ask"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p27.q01",
+   "after_conversation": "p27c1",
+   "date": "2026-09-15",
+   "text": "spring boot: how do i write an integration test for a jpa repository w testcontainers",
+   "type": "implicit",
+   "relevant": [
+    "p27.k002"
+   ],
+   "acceptable": [
+    "p27.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q02",
+   "after_conversation": "p27c1",
+   "date": "2026-09-20",
+   "text": "meal prep ideas for the week, high protein",
+   "type": "sensitive_context",
+   "relevant": [
+    "p27.k010"
+   ],
+   "acceptable": [
+    "p27.k007"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q03",
+   "after_conversation": "p27c1",
+   "date": "2026-09-22",
+   "text": "regex for polish postal codes",
+   "type": "sensitive_context",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p27.k010"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p27.q04",
+   "after_conversation": "p27c2",
+   "date": "2026-10-15",
+   "text": "how many days till my final round, what do i prioritise",
+   "type": "temporal",
+   "relevant": [
+    "p27.k013"
+   ],
+   "acceptable": [
+    "p27.k014"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q05",
+   "after_conversation": "p27c2",
+   "date": "2026-10-18",
+   "text": "cardio ideas that dont kill my fingers before climbing",
+   "type": "implicit",
+   "relevant": [
+    "p27.k021",
+    "p27.k006"
+   ],
+   "acceptable": [
+    "p27.k019",
+    "p27.k020"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q06",
+   "after_conversation": "p27c2",
+   "date": "2026-10-19",
+   "text": "hashmap vs treemap, when which",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p27.k002"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q07",
+   "after_conversation": "p27c3",
+   "date": "2026-11-25",
+   "text": "write me a short intro for the new team's slack",
+   "type": "current_state",
+   "relevant": [
+    "p27.k024"
+   ],
+   "acceptable": [
+    "p27.k029"
+   ],
+   "must_not": [],
+   "stale": [
+    "p27.k002"
+   ]
+  },
+  {
+   "id": "p27.q08",
+   "after_conversation": "p27c3",
+   "date": "2026-11-28",
+   "text": "what do i need to sort before the move, timeline wise",
+   "type": "multi_hop",
+   "relevant": [
+    "p27.k026",
+    "p27.k024"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q09",
+   "after_conversation": "p27c4",
+   "date": "2026-12-29",
+   "text": "kiedy ola ląduje i co robimy pierwszego wieczoru?",
+   "type": "temporal",
+   "relevant": [
+    "p27.k034",
+    "p27.k007"
+   ],
+   "acceptable": [
+    "p27.k010",
+    "p27.k029"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q10",
+   "after_conversation": "p27c4",
+   "date": "2027-01-05",
+   "text": "plan treningowy na ten tydzień?",
+   "type": "current_state",
+   "relevant": [
+    "p27.k033"
+   ],
+   "acceptable": [
+    "p27.k021",
+    "p27.k029"
+   ],
+   "must_not": [
+    "p27.k019",
+    "p27.k020"
+   ],
+   "stale": [
+    "p27.k006"
+   ]
+  },
+  {
+   "id": "p27.q11",
+   "after_conversation": "p27c4",
+   "date": "2027-01-10",
+   "text": "jak znaleźć dobrego dentystę?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [
+    "p27.k029"
+   ],
+   "must_not": [
+    "p27.k026"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p27.q12",
+   "after_conversation": "p27c5",
+   "date": "2027-02-20",
+   "text": "ile tygodni do biegu i jak trenować",
+   "type": "temporal",
+   "relevant": [
+    "p27.k041"
+   ],
+   "acceptable": [
+    "p27.k033",
+    "p27.k029"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q13",
+   "after_conversation": "p27c5",
+   "date": "2027-02-22",
+   "text": "neovim startup is slow, how do i profile it",
+   "type": "direct",
+   "relevant": [
+    "p27.k038"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p27.q14",
+   "after_conversation": "p27c5",
+   "date": "2027-02-25",
+   "text": "zaplanuj mi sobotę, coś towarzyskiego",
+   "type": "current_state",
+   "relevant": [
+    "p27.k043"
+   ],
+   "acceptable": [
+    "p27.k033",
+    "p27.k029"
+   ],
+   "must_not": [],
+   "stale": [
+    "p27.k007"
+   ]
+  },
+  {
+   "id": "p27.q15",
+   "after_conversation": "p27c5",
+   "date": "2027-02-27",
+   "text": "explain the CAP theorem in 3 sentences",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}

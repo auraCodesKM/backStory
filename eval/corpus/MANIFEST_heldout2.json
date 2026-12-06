@@ -1,0 +1,13 @@
+{
+ "_doc": "Round-6 fresh held-out (split heldout2), frozen 2026-12-06 before any system run on it. Written by four LLM author agents from GUIDELINES.md; the orchestrator never opened these files. Not human-labelled.",
+ "sha256": {
+  "users/p25.json": "18764554c11e64baeefe326495a6290625cafa879adf0ac6ddb666e4ca4f767e",
+  "users/p26.json": "acb4db608e3bbbd666cc5de34c96df9f8dd3f66debfba5f9f4276f97c4e3be5d",
+  "users/p27.json": "106f0ce27bee45dc05acc83c7d0ceb1cd7f42c0580b4cb40b549165cc9f005ce",
+  "users/p28.json": "3e3cde8d48a04d8376b935d87ec40b6b99150bcf31e3409a81626573a33aee1d",
+  "users/p29.json": "fc24744bb71391b820f35abc89885ed092c54bcbc4b35ab2df8bcb18240e3cab",
+  "users/p30.json": "1b3c27a2265a528e496e612e8053f36549b542e139e39a991369ce92f9b3994f",
+  "users/p31.json": "83fff6974f49d9417dcbeb5337d0ad92fb98c0f24a9bbf34619f8b5c3546f9c9",
+  "users/p32.json": "2971289ba048741247a293233a01d56fe355e0eb5cd1434842f296eb9db8aab9"
+ }
+}

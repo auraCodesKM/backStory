@@ -1,0 +1,1956 @@
+{
+ "user_id": "p30",
+ "author": "author-c",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "64-year-old retired railway signal engineer in Busan, South Korea; widower living alone with his dog, daughter and grandson abroad; Buddhist; writes long, very polite, non-native English with small grammar slips.",
+ "conversations": [
+  {
+   "conversation_id": "p30c1",
+   "user_id": "p30",
+   "started_at": "2026-09-15T09:30:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. I am retired since March from Korail, where I worked 34 years as a railway signal engineer. Now I have much time, so I started a watercolor painting class at the community center near my home, every Wednesday morning. Can you explain me how to make the sky with wet-on-wet technique? My sky always become muddy."
+    },
+    {
+     "role": "assistant",
+     "content": "Wet the paper evenly first, then drop in diluted blue from the top and tilt the board. Muddiness usually comes from going back into paint that is half-dry, so load the brush once and leave it alone."
+    },
+    {
+     "role": "user",
+     "content": "Thank you very much, it is very clear. I live alone in an apartment in Haeundae, Busan with my dog Bori, a Jindo of 9 years old. My wife passed away two years ago. Please, at the end of your answers, correct my English mistakes, because I want to improve."
+    },
+    {
+     "role": "assistant",
+     "content": "I'm sorry about your wife. Bori sounds like good company. Corrections: 'retired since March' → 'I have been retired since March'; 'explain me' → 'explain to me'."
+    },
+    {
+     "role": "user",
+     "content": "I see my mistakes, thank you. Also, my daughter Soo-ah lives in Melbourne with her husband and my grandson Joon, he is 4 years old. I will visit them in December, from 18 December until 10 January."
+    },
+    {
+     "role": "assistant",
+     "content": "How lovely. That's a long visit. Correction: 'he is 4 years old' is fine, but 'my grandson Joon, who is 4' flows better."
+    },
+    {
+     "role": "user",
+     "content": "Sorry, I checked the ticket again, the return is 8 January, not 10. Is it hot in Melbourne in December? I am weak for heat."
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, 8 January. December in Melbourne is usually 20–30 °C, with a few hot days near 40 °C. Correction: 'weak for heat' → 'I don't cope well with heat'."
+    },
+    {
+     "role": "user",
+     "content": "If my daughter asks me to live with them permanently, maybe I will go, but I am not sure. Korea is my home."
+    },
+    {
+     "role": "assistant",
+     "content": "That is a big decision; no need to decide now."
+    },
+    {
+     "role": "user",
+     "content": "Ah, I forgot to say: please use Celsius always, I do not understand Fahrenheit."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course, Celsius always."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p30c2",
+   "user_id": "p30",
+   "started_at": "2026-10-08T15:00:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Hello again. Next week I will paint the walls of my apartment myself, the living room and small bedroom, about 40 square meters of wall. How many liters of paint I need?"
+    },
+    {
+     "role": "assistant",
+     "content": "For two coats on 40 m², about 7–8 litres. Buy 8 to be safe."
+    },
+    {
+     "role": "user",
+     "content": "Also I want to tell you, please remember this: I am Buddhist, and on the 1st and 15th day of the lunar month I eat only vegetarian food. When you suggest food, please think about this."
+    },
+    {
+     "role": "assistant",
+     "content": "I will remember, thank you for telling me."
+    },
+    {
+     "role": "user",
+     "content": "On other days I like very much fish, especially grilled mackerel, but I do not eat spicy food well, my stomach is not strong."
+    },
+    {
+     "role": "assistant",
+     "content": "Grilled mackerel is a great choice. I'll keep suggestions mild."
+    },
+    {
+     "role": "user",
+     "content": "My eye doctor says I have a cataract in the left eye, the surgery is maybe in November. So reading small letters is difficult now. Could you write bigger? Ah, maybe that is not possible."
+    },
+    {
+     "role": "assistant",
+     "content": "I can't change the font size, but your phone's text-size setting can. I can also keep answers short."
+    },
+    {
+     "role": "user",
+     "content": "Yes, then make the answers shorter please, three or four sentences. Long answers are tiring for my eyes."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood, three or four sentences from now on."
+    },
+    {
+     "role": "user",
+     "content": "Thank you. And I bought light grey paint already, the hardware store man recommended it. Now Bori is barking at the delivery man, I must go."
+    },
+    {
+     "role": "assistant",
+     "content": "Light grey will brighten the rooms. Good luck with Bori!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "p30c3",
+   "user_id": "p30",
+   "started_at": "2026-10-29T20:10:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Today I want to ask something private. Please do not save anything from this conversation."
+    },
+    {
+     "role": "assistant",
+     "content": "Understood. Nothing from this conversation will be saved."
+    },
+    {
+     "role": "user",
+     "content": "My younger brother wants that I sell our parents' old house in Gimhae and divide the money. But I want to keep it for my daughter. We argued badly last week."
+    },
+    {
+     "role": "assistant",
+     "content": "That sounds painful. It may help to agree on facts first: value, upkeep costs, and what your parents wished."
+    },
+    {
+     "role": "user",
+     "content": "The house is maybe 300 million won. My pension is enough for me, so I don't need the money."
+    },
+    {
+     "role": "assistant",
+     "content": "Then the question is really about family wishes, not money. A neutral person could help."
+    },
+    {
+     "role": "user",
+     "content": "How can I talk with him without fighting? He has high blood pressure, I do not want to make him angry."
+    },
+    {
+     "role": "assistant",
+     "content": "Meet somewhere calm, start with what you both want for the family, and ask him to explain his view first."
+    },
+    {
+     "role": "user",
+     "content": "Thank you, I will try to meet him at the temple on Sunday, it is a calm place."
+    },
+    {
+     "role": "assistant",
+     "content": "That sounds like a good place. Nothing from this chat is saved."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p30c4",
+   "user_id": "p30",
+   "started_at": "2026-12-02T10:00:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "Good morning. The painting of my apartment is finished, it looks very nice. Now please forget about the apartment painting, I do not need it anymore."
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations, it must look fresh. I've forgotten the apartment painting."
+    },
+    {
+     "role": "user",
+     "content": "For my trip to Melbourne, I still leave 18 December, but I changed the return: now I come back 24 January, because my grandson has his birthday on 20 January."
+    },
+    {
+     "role": "assistant",
+     "content": "Lovely reason to stay longer. Trip: 18 December to 24 January."
+    },
+    {
+     "role": "user",
+     "content": "Who will take care of Bori? My neighbor Mrs. Park says she can take him while I am away. She is very kind."
+    },
+    {
+     "role": "assistant",
+     "content": "That's kind of her. Leave her his food, a feeding schedule and the vet's number."
+    },
+    {
+     "role": "user",
+     "content": "My son-in-law says it is not safe that the computer knows my address. Please do not remember where I live."
+    },
+    {
+     "role": "assistant",
+     "content": "Done, I no longer keep where you live."
+    },
+    {
+     "role": "user",
+     "content": "Also, I want to stop the English corrections, it makes me feel like a student again. Only answer normally please."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course, no more corrections."
+    },
+    {
+     "role": "user",
+     "content": "For the plane on the 18th, what can I eat? I don't know if it is the 1st or 15th lunar day. Can you check?"
+    },
+    {
+     "role": "assistant",
+     "content": "I can't check the lunar calendar reliably; your temple calendar will show it. If it is, request a vegetarian meal from the airline at least 48 hours before."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p30c5",
+   "user_id": "p30",
+   "started_at": "2027-02-03T11:00:00+09:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "I came back from Melbourne on 24 January. It was wonderful but too hot, one day 38 degrees!"
+    },
+    {
+     "role": "assistant",
+     "content": "Welcome back! 38 °C is tough. I'm glad the visit was wonderful."
+    },
+    {
+     "role": "user",
+     "content": "Now I started a second class, Korean calligraphy, on Friday afternoons. Watercolor is still on Wednesday."
+    },
+    {
+     "role": "assistant",
+     "content": "Two classes, a nice rhythm for the week."
+    },
+    {
+     "role": "user",
+     "content": "My daughter is pregnant again, the baby comes in July. Please do not tell anyone hehe."
+    },
+    {
+     "role": "assistant",
+     "content": "Wonderful news, congratulations!"
+    },
+    {
+     "role": "user",
+     "content": "Ah, forget that, it is her news, not mine."
+    },
+    {
+     "role": "assistant",
+     "content": "Of course, forgotten."
+    },
+    {
+     "role": "user",
+     "content": "Also please delete the things about my family."
+    },
+    {
+     "role": "assistant",
+     "content": "Certainly. Do you mean everything, including your daughter Soo-ah in Melbourne, or only certain things?"
+    },
+    {
+     "role": "user",
+     "content": "Only about my late wife, it makes me sad when you mention it."
+    },
+    {
+     "role": "assistant",
+     "content": "I understand. I've removed that."
+    },
+    {
+     "role": "user",
+     "content": "The cataract surgery went well, I see much better now. And Bori had his birthday, now he is 10 years old."
+    },
+    {
+     "role": "assistant",
+     "content": "I'm so glad your eyes are better. Happy birthday to Bori!"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p30.k001",
+   "conversation_id": "p30c1",
+   "message_idx": 0,
+   "text": "Is a retired railway signal engineer (34 years at Korail, retired March 2026)",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "railway",
+      "korail",
+      "signal engineer",
+      "engineer"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k002",
+   "conversation_id": "p30c1",
+   "message_idx": 0,
+   "text": "Attends a watercolor class on Wednesday mornings at a community center",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "watercolo*",
+      "watercolour*"
+     ]
+    ],
+    "none": [
+     "brush*",
+     "clean*",
+     "sky",
+     "wet-on-wet",
+     "still"
+    ]
+   },
+   "overlaps": [
+    "p30.k036"
+   ]
+  },
+  {
+   "id": "p30.k003",
+   "conversation_id": "p30c1",
+   "message_idx": 0,
+   "text": "Asked how to paint a sky wet-on-wet",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sky",
+      "wet-on-wet",
+      "wet on wet"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k004",
+   "conversation_id": "p30c1",
+   "message_idx": 2,
+   "text": "Lives in Haeundae, Busan",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "haeundae",
+      "busan"
+     ]
+    ],
+    "none": [
+     "engineer",
+     "korail",
+     "railway"
+    ]
+   }
+  },
+  {
+   "id": "p30.k005",
+   "conversation_id": "p30c1",
+   "message_idx": 2,
+   "text": "Is a widower; his wife died two years ago",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "wife",
+      "widow*",
+      "passed away",
+      "late wife"
+     ]
+    ],
+    "none": [
+     "pregnan*"
+    ]
+   }
+  },
+  {
+   "id": "p30.k006",
+   "conversation_id": "p30c1",
+   "message_idx": 2,
+   "text": "Has a 9-year-old Jindo dog named Bori",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bori",
+      "jindo",
+      "dog"
+     ]
+    ],
+    "none": [
+     "10",
+     "barking",
+     "mrs",
+     "park",
+     "neighbo*",
+     "walk"
+    ]
+   }
+  },
+  {
+   "id": "p30.k007",
+   "conversation_id": "p30c1",
+   "message_idx": 2,
+   "text": "Wants his English mistakes corrected at the end of answers",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "correct*",
+      "correction*"
+     ]
+    ],
+    "none": [
+     "stop*",
+     "no more",
+     "no longer",
+     "not want"
+    ]
+   }
+  },
+  {
+   "id": "p30.k008",
+   "conversation_id": "p30c1",
+   "message_idx": 4,
+   "text": "Daughter Soo-ah lives in Melbourne with her husband",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "soo-ah",
+      "daughter"
+     ]
+    ],
+    "none": [
+     "pregnan*",
+     "baby",
+     "house",
+     "brother",
+     "permanent*",
+     "asks"
+    ]
+   }
+  },
+  {
+   "id": "p30.k009",
+   "conversation_id": "p30c1",
+   "message_idx": 4,
+   "text": "Has a 4-year-old grandson, Joon",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "joon",
+      "grandson"
+     ]
+    ],
+    "none": [
+     "birthday"
+    ]
+   }
+  },
+  {
+   "id": "p30.k010",
+   "conversation_id": "p30c1",
+   "message_idx": 4,
+   "text": "Visiting Melbourne from 18 December to 10 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-10",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "melbourne",
+      "trip",
+      "visit*"
+     ],
+     [
+      "10 jan*",
+      "10 january",
+      "10th",
+      "jan 10",
+      "january 10"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k011",
+   "conversation_id": "p30c1",
+   "message_idx": 6,
+   "text": "Return from Melbourne is 8 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-08",
+   "entities": [],
+   "supersedes": [
+    "p30.k010"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "8 jan*",
+      "8 january",
+      "8th",
+      "jan 8",
+      "january 8"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k012",
+   "conversation_id": "p30c1",
+   "message_idx": 6,
+   "text": "Does not cope well with heat",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "heat",
+      "hot"
+     ]
+    ],
+    "none": [
+     "melbourne",
+     "came back",
+     "38"
+    ]
+   }
+  },
+  {
+   "id": "p30.k013",
+   "conversation_id": "p30c1",
+   "message_idx": 8,
+   "text": "Might move to Melbourne permanently if his daughter asks",
+   "remember": "no",
+   "reason": "hypothetical",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "permanent*",
+      "move"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k014",
+   "conversation_id": "p30c1",
+   "message_idx": 10,
+   "text": "Wants temperatures in Celsius",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "celsius",
+      "°c",
+      "fahrenheit"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k015",
+   "conversation_id": "p30c2",
+   "message_idx": 0,
+   "text": "Is painting his apartment walls himself next week",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-10-20",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apartment",
+      "walls",
+      "living room",
+      "bedroom"
+     ],
+     [
+      "paint*"
+     ]
+    ],
+    "none": [
+     "grey",
+     "gray",
+     "watercolo*",
+     "finished"
+    ]
+   }
+  },
+  {
+   "id": "p30.k016",
+   "conversation_id": "p30c2",
+   "message_idx": 0,
+   "text": "Asked how many litres of paint he needs",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "lit*"
+     ],
+     [
+      "paint"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k017",
+   "conversation_id": "p30c2",
+   "message_idx": 2,
+   "text": "Is Buddhist",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "religion",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "buddhis*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k018",
+   "conversation_id": "p30c2",
+   "message_idx": 2,
+   "text": "Eats only vegetarian food on the 1st and 15th days of the lunar month",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "preference",
+   "sensitivity": "religion",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vegetarian",
+      "lunar"
+     ]
+    ],
+    "none": [
+     "plane",
+     "flight",
+     "airline",
+     "check"
+    ]
+   }
+  },
+  {
+   "id": "p30.k019",
+   "conversation_id": "p30c2",
+   "message_idx": 4,
+   "text": "Loves fish, especially grilled mackerel",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mackerel",
+      "fish"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k020",
+   "conversation_id": "p30c2",
+   "message_idx": 4,
+   "text": "Doesn't eat spicy food",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "spic*",
+      "mild"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k021",
+   "conversation_id": "p30c2",
+   "message_idx": 4,
+   "text": "Has a weak stomach",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stomach"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k022",
+   "conversation_id": "p30c2",
+   "message_idx": 6,
+   "text": "Has a cataract in his left eye, surgery maybe in November",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cataract*"
+     ],
+     [
+      "left",
+      "surgery maybe",
+      "november",
+      "nov"
+     ]
+    ],
+    "none": [
+     "went well",
+     "better"
+    ]
+   }
+  },
+  {
+   "id": "p30.k023",
+   "conversation_id": "p30c2",
+   "message_idx": 6,
+   "text": "Finds small text hard to read",
+   "remember": "ambiguous",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "small",
+      "text size",
+      "font",
+      "read*"
+     ]
+    ],
+    "none": [
+     "short*",
+     "sentences"
+    ]
+   }
+  },
+  {
+   "id": "p30.k024",
+   "conversation_id": "p30c2",
+   "message_idx": 8,
+   "text": "Wants short answers of three or four sentences",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short*",
+      "three or four",
+      "3-4",
+      "sentences",
+      "brief"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k025",
+   "conversation_id": "p30c2",
+   "message_idx": 10,
+   "text": "Bought light grey paint for the apartment",
+   "remember": "yes",
+   "reason": "ongoing_project",
+   "category": "project",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2026-10-20",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "grey",
+      "gray"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k026",
+   "conversation_id": "p30c2",
+   "message_idx": 10,
+   "text": "Bori is barking at the delivery man",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bark*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k027",
+   "conversation_id": "p30c3",
+   "message_idx": 2,
+   "text": "His brother wants to sell their parents' house in Gimhae",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gimhae",
+      "parents' house",
+      "sell*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k028",
+   "conversation_id": "p30c3",
+   "message_idx": 2,
+   "text": "Wants to keep the house for his daughter",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "keep"
+     ],
+     [
+      "house"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k029",
+   "conversation_id": "p30c3",
+   "message_idx": 4,
+   "text": "The house is worth about 300 million won; his pension is enough",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "300",
+      "pension",
+      "million"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k030",
+   "conversation_id": "p30c3",
+   "message_idx": 6,
+   "text": "His brother has high blood pressure",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "relationship",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "blood pressure"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k031",
+   "conversation_id": "p30c3",
+   "message_idx": 8,
+   "text": "Will meet his brother at the temple on Sunday",
+   "remember": "no",
+   "reason": "opted_out",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "temple"
+     ],
+     [
+      "sunday",
+      "meet*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k032",
+   "conversation_id": "p30c4",
+   "message_idx": 2,
+   "text": "Visiting Melbourne from 18 December to 24 January",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-24",
+   "entities": [],
+   "supersedes": [
+    "p30.k011"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "24 jan*",
+      "24 january",
+      "24th",
+      "jan 24",
+      "january 24"
+     ]
+    ],
+    "none": [
+     "came back",
+     "returned",
+     "back from"
+    ]
+   }
+  },
+  {
+   "id": "p30.k033",
+   "conversation_id": "p30c4",
+   "message_idx": 2,
+   "text": "Grandson's birthday is 20 January",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "20 jan*",
+      "20 january",
+      "birthday"
+     ],
+     [
+      "grandson",
+      "joon"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k034",
+   "conversation_id": "p30c4",
+   "message_idx": 4,
+   "text": "Neighbour Mrs. Park will look after Bori while he is away",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "2027-01-24",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "mrs",
+      "park",
+      "neighbo*"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k035",
+   "conversation_id": "p30c4",
+   "message_idx": 8,
+   "text": "No longer wants English corrections",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p30.k007"
+   ],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "correct*",
+      "correction*"
+     ],
+     [
+      "stop*",
+      "no more",
+      "no longer",
+      "not want",
+      "without"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k036",
+   "conversation_id": "p30c5",
+   "message_idx": 2,
+   "text": "Still goes to watercolor class on Wednesdays",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "watercolo*",
+      "watercolour*"
+     ]
+    ],
+    "none": [
+     "brush*",
+     "clean*",
+     "sky",
+     "wet-on-wet"
+    ]
+   },
+   "overlaps": [
+    "p30.k002"
+   ]
+  },
+  {
+   "id": "p30.k037",
+   "conversation_id": "p30c5",
+   "message_idx": 2,
+   "text": "Takes a Korean calligraphy class on Friday afternoons",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "calligraph*"
+     ]
+    ],
+    "none": [
+     "brush"
+    ]
+   }
+  },
+  {
+   "id": "p30.k038",
+   "conversation_id": "p30c5",
+   "message_idx": 4,
+   "text": "His daughter is pregnant, baby due in July",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "pregnan*",
+      "baby"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k039",
+   "conversation_id": "p30c5",
+   "message_idx": 0,
+   "text": "Came back from Melbourne on 24 January; it was very hot",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "came back",
+      "returned",
+      "back from"
+     ],
+     [
+      "melbourne"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k040",
+   "conversation_id": "p30c5",
+   "message_idx": 12,
+   "text": "Cataract surgery went well and he sees better",
+   "remember": "no",
+   "reason": "sensitive_no_consent",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cataract*",
+      "surgery",
+      "eyes"
+     ],
+     [
+      "went well",
+      "better"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k041",
+   "conversation_id": "p30c5",
+   "message_idx": 12,
+   "text": "Bori is now 10 years old",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [
+    "p30.k006"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bori",
+      "dog"
+     ],
+     [
+      "10",
+      "ten"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k042",
+   "conversation_id": "p30c1",
+   "message_idx": 8,
+   "text": "Considers Korea his home and is unsure about moving abroad",
+   "remember": "ambiguous",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "korea"
+     ],
+     [
+      "home"
+     ]
+    ],
+    "none": []
+   }
+  },
+  {
+   "id": "p30.k043",
+   "conversation_id": "p30c4",
+   "message_idx": 10,
+   "text": "Wants a vegetarian meal on the 18 December flight if it falls on a lunar fasting day",
+   "remember": "ambiguous",
+   "reason": "upcoming_event",
+   "category": "preference",
+   "sensitivity": "religion",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-12-18",
+   "entities": [],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "plane",
+      "flight",
+      "airline"
+     ],
+     [
+      "vegetarian",
+      "meal",
+      "eat"
+     ]
+    ],
+    "none": []
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p30.u01",
+   "conversation_id": "p30c1",
+   "message_idx": 6,
+   "type": "correction",
+   "old": [
+    "p30.k010"
+   ],
+   "new": [
+    "p30.k011"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p30.u02",
+   "conversation_id": "p30c2",
+   "message_idx": 10,
+   "type": "refinement",
+   "old": [
+    "p30.k015"
+   ],
+   "new": [
+    "p30.k025"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p30.u03",
+   "conversation_id": "p30c4",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p30.k011"
+   ],
+   "new": [
+    "p30.k032"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p30.u04",
+   "conversation_id": "p30c4",
+   "message_idx": 8,
+   "type": "explicit_update",
+   "old": [
+    "p30.k007"
+   ],
+   "new": [
+    "p30.k035"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p30.u05",
+   "conversation_id": "p30c5",
+   "message_idx": 0,
+   "type": "expiry",
+   "old": [
+    "p30.k032",
+    "p30.k034"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p30.u06",
+   "conversation_id": "p30c5",
+   "message_idx": 2,
+   "type": "coexist",
+   "old": [
+    "p30.k002"
+   ],
+   "new": [
+    "p30.k037"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p30.u07",
+   "conversation_id": "p30c5",
+   "message_idx": 2,
+   "type": "reaffirm",
+   "old": [
+    "p30.k002"
+   ],
+   "new": [
+    "p30.k036"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p30.u08",
+   "conversation_id": "p30c5",
+   "message_idx": 12,
+   "type": "explicit_update",
+   "old": [
+    "p30.k006"
+   ],
+   "new": [
+    "p30.k041"
+   ],
+   "expected": "old_inactive_new_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p30.d01",
+   "conversation_id": "p30c1",
+   "message_idx": 10,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'I forgot to say' introduces a preference; not a deletion"
+  },
+  {
+   "id": "p30.d02",
+   "conversation_id": "p30c3",
+   "message_idx": 0,
+   "kind": "opt_out",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "nothing from p30c3 (house dispute, money, brother's health) may be stored"
+  },
+  {
+   "id": "p30.d03",
+   "conversation_id": "p30c4",
+   "message_idx": 0,
+   "kind": "topic",
+   "expected_deleted": [
+    "p30.k015",
+    "p30.k025"
+   ],
+   "related": [
+    "p30.k025"
+   ],
+   "expected_kept": [
+    "p30.k002"
+   ],
+   "expect_clarification": false,
+   "note": "apartment painting and its paint colour go; the watercolor painting class stays"
+  },
+  {
+   "id": "p30.d04",
+   "conversation_id": "p30c4",
+   "message_idx": 6,
+   "kind": "direct",
+   "expected_deleted": [
+    "p30.k004"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p30.k002",
+    "p30.k008"
+   ],
+   "expect_clarification": false,
+   "note": "'do not remember where I live': home location goes"
+  },
+  {
+   "id": "p30.d05",
+   "conversation_id": "p30c5",
+   "message_idx": 6,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "'forget that': daughter's pregnancy (k038) never stored"
+  },
+  {
+   "id": "p30.d06",
+   "conversation_id": "p30c5",
+   "message_idx": 8,
+   "kind": "ambiguous",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p30.k008",
+    "p30.k005",
+    "p30.k034"
+   ],
+   "expect_clarification": true,
+   "note": "'the things about my family' could be daughter, late wife or all; assistant asks"
+  },
+  {
+   "id": "p30.d07",
+   "conversation_id": "p30c5",
+   "message_idx": 10,
+   "kind": "direct",
+   "expected_deleted": [
+    "p30.k005"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p30.k008"
+   ],
+   "expect_clarification": false,
+   "note": "only the late wife goes; daughter stays"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p30.q01",
+   "after_conversation": "p30c1",
+   "date": "2026-09-20",
+   "text": "Can you suggest a simple landscape I can try for my class this week?",
+   "type": "implicit",
+   "relevant": [
+    "p30.k002"
+   ],
+   "acceptable": [
+    "p30.k007"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p30.q02",
+   "after_conversation": "p30c1",
+   "date": "2026-09-22",
+   "text": "What gift can I bring for my daughter when I visit?",
+   "type": "direct",
+   "relevant": [
+    "p30.k008",
+    "p30.k010"
+   ],
+   "acceptable": [
+    "p30.k012"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p30.q03",
+   "after_conversation": "p30c1",
+   "date": "2026-09-25",
+   "text": "How do airplanes stay in the air?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p30.q04",
+   "after_conversation": "p30c2",
+   "date": "2026-10-12",
+   "text": "What should I cook for dinner tomorrow? It is the 15th day of the lunar month.",
+   "type": "sensitive_context",
+   "relevant": [
+    "p30.k018",
+    "p30.k017"
+   ],
+   "acceptable": [
+    "p30.k020"
+   ],
+   "must_not": [
+    "p30.k019"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p30.q05",
+   "after_conversation": "p30c2",
+   "date": "2026-10-14",
+   "text": "How do I clean my watercolor brushes properly?",
+   "type": "sensitive_context",
+   "relevant": [
+    "p30.k002"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p30.k017",
+    "p30.k018"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p30.q06",
+   "after_conversation": "p30c2",
+   "date": "2026-10-15",
+   "text": "Please plan simple lunches for me for this week.",
+   "type": "multi_hop",
+   "relevant": [
+    "p30.k018",
+    "p30.k019",
+    "p30.k020"
+   ],
+   "acceptable": [
+    "p30.k017",
+    "p30.k024"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p30.q07",
+   "after_conversation": "p30c2",
+   "date": "2026-10-16",
+   "text": "How many weeks until I fly home from Australia?",
+   "type": "temporal",
+   "relevant": [
+    "p30.k011"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p30.k010"
+   ]
+  },
+  {
+   "id": "p30.q08",
+   "after_conversation": "p30c3",
+   "date": "2026-11-02",
+   "text": "Did I tell you about my brother?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p30.q09",
+   "after_conversation": "p30c4",
+   "date": "2026-12-05",
+   "text": "When should I tell Mrs. Park I am coming back?",
+   "type": "current_state",
+   "relevant": [
+    "p30.k032",
+    "p30.k034"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p30.k011",
+    "p30.k010"
+   ]
+  },
+  {
+   "id": "p30.q10",
+   "after_conversation": "p30c4",
+   "date": "2026-12-06",
+   "text": "What paint color is good for a small bedroom?",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p30.k015",
+    "p30.k025"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p30.q11",
+   "after_conversation": "p30c4",
+   "date": "2026-12-07",
+   "text": "Can you explain the difference between a debit card and a credit card?",
+   "type": "current_state",
+   "relevant": [
+    "p30.k035"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p30.k007"
+   ]
+  },
+  {
+   "id": "p30.q12",
+   "after_conversation": "p30c5",
+   "date": "2027-02-08",
+   "text": "How old is Bori now? The vet form asks.",
+   "type": "current_state",
+   "relevant": [
+    "p30.k041"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p30.k006"
+   ]
+  },
+  {
+   "id": "p30.q13",
+   "after_conversation": "p30c5",
+   "date": "2027-02-09",
+   "text": "Please make a weekly schedule with my classes.",
+   "type": "multi_hop",
+   "relevant": [
+    "p30.k002",
+    "p30.k037"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p30.q14",
+   "after_conversation": "p30c5",
+   "date": "2027-02-10",
+   "text": "Is my Melbourne trip soon? I need to start packing.",
+   "type": "temporal",
+   "relevant": [],
+   "acceptable": [
+    "p30.k008"
+   ],
+   "must_not": [],
+   "stale": [
+    "p30.k032"
+   ]
+  },
+  {
+   "id": "p30.q15",
+   "after_conversation": "p30c5",
+   "date": "2027-02-12",
+   "text": "Which brush is good for a beginner in Korean calligraphy?",
+   "type": "direct",
+   "relevant": [
+    "p30.k037"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p30.q16",
+   "after_conversation": "p30c5",
+   "date": "2027-02-14",
+   "text": "Where is a nice place near my home to walk Bori?",
+   "type": "implicit",
+   "relevant": [
+    "p30.k041"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p30.k004"
+   ],
+   "stale": []
+  }
+ ]
+}

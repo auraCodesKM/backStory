@@ -1,0 +1,1969 @@
+{
+ "user_id": "p31",
+ "author": "author-d",
+ "provenance": "internally authored by an LLM agent from these guidelines; fictional; not real user data",
+ "persona": "23, Manchester then Leeds, UK; apprentice electrician who lifts weights; terse, informal, lowercase texting with UK slang and few full stops.",
+ "conversations": [
+  {
+   "conversation_id": "p31c1",
+   "user_id": "p31",
+   "started_at": "2026-09-06T19:30:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "need a gym plan 4 days a week. bench is 70kg squat 100. no leg press, my gym doesnt have one"
+    },
+    {
+     "role": "assistant",
+     "content": "Upper/lower split: Mon upper, Tue lower, Thu upper, Sat lower. Squat 5x5 from 90kg, bench 5x5 from 62.5kg, Bulgarian split squats instead of leg press."
+    },
+    {
+     "role": "user",
+     "content": "im an apprentice sparky so im on my feet all day, legs are cooked by friday"
+    },
+    {
+     "role": "assistant",
+     "content": "Then keep the heavy lower day early in the week and make Saturday lighter."
+    },
+    {
+     "role": "user",
+     "content": "also i weigh myself in stone not kg lol, 12st 4"
+    },
+    {
+     "role": "assistant",
+     "content": "Got it, I'll use stone for bodyweight."
+    },
+    {
+     "role": "user",
+     "content": "whats creatine actually do"
+    },
+    {
+     "role": "assistant",
+     "content": "It tops up the phosphocreatine in your muscles so you get a rep or two more on hard sets. 3-5g a day, any time."
+    },
+    {
+     "role": "user",
+     "content": "k cheers. keep it short btw"
+    },
+    {
+     "role": "assistant",
+     "content": "Will do."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p31c2",
+   "user_id": "p31",
+   "started_at": "2026-09-27T22:10:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "gf wants to do something for our anniversary on 12 oct. shes called aisha, shes vegan. ideas in manchester under like 80 quid"
+    },
+    {
+     "role": "assistant",
+     "content": "1) Canal walk then dinner at a vegan spot in the Northern Quarter 2) pottery class for two 3) picnic and the cinema."
+    },
+    {
+     "role": "user",
+     "content": "she hates loud places too"
+    },
+    {
+     "role": "assistant",
+     "content": "Then skip the busy bars: the canal walk plus a quiet vegan dinner fits best."
+    },
+    {
+     "role": "user",
+     "content": "booked the 1st one. also im saving for a van for when i go self employed, got about 3k so far"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice. A used Transit or Vivaro is the usual starter van; keep some back for insurance."
+    },
+    {
+     "role": "user",
+     "content": "dont tell aisha lol. actually forget the van thing its not happening anytime soon"
+    },
+    {
+     "role": "assistant",
+     "content": "No problem, I've dropped it."
+    },
+    {
+     "role": "user",
+     "content": "my sister chloe's lad is 5 on saturday, need a present idea, hes mad into dinosaurs"
+    },
+    {
+     "role": "assistant",
+     "content": "A dino dig kit or a T-rex torch. Both under £15."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p31c3",
+   "user_id": "p31",
+   "started_at": "2026-10-20T07:05:00+01:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "got a job offer in leeds, bigger firm, ill finish my apprenticeship there. moving 2 nov"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats! Big move."
+    },
+    {
+     "role": "user",
+     "content": "anniversary went well btw she loved the canal walk"
+    },
+    {
+     "role": "assistant",
+     "content": "Glad it worked out."
+    },
+    {
+     "role": "user",
+     "content": "what do i need to sort when moving, first time renting on my own"
+    },
+    {
+     "role": "assistant",
+     "content": "Deposit protection, council tax, energy and water accounts, broadband, contents insurance, and update your address with your bank and GP."
+    },
+    {
+     "role": "user",
+     "content": "aisha's staying in manchester so long distance for a bit"
+    },
+    {
+     "role": "assistant",
+     "content": "Leeds to Manchester is under an hour by train, so weekends are doable."
+    },
+    {
+     "role": "user",
+     "content": "how do i stop forgetting to pay bills when i live alone lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Direct debits for everything, all set a few days after payday."
+    },
+    {
+     "role": "user",
+     "content": "oh and dont remember the gym numbers anymore, theyre well out of date, ill give u new ones"
+    },
+    {
+     "role": "assistant",
+     "content": "Done, cleared your old lifts."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p31c4",
+   "user_id": "p31",
+   "started_at": "2026-11-15T21:40:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "settled in leeds. new gym near the flat, it has a leg press finally. bench 80 now, squat 120"
+    },
+    {
+     "role": "assistant",
+     "content": "Solid progress. Want the plan updated with those numbers and leg press on lower days?"
+    },
+    {
+     "role": "user",
+     "content": "ye. and do kg for my weight now, new gym scale is kg. 78kg"
+    },
+    {
+     "role": "assistant",
+     "content": "Switched to kg."
+    },
+    {
+     "role": "user",
+     "content": "got told i have a heart murmur, nothing serious apparently but remember that for any cardio stuff pls"
+    },
+    {
+     "role": "assistant",
+     "content": "Noted, I'll keep the heart murmur in mind and keep cardio moderate unless your GP says otherwise."
+    },
+    {
+     "role": "user",
+     "content": "also my back's been killing me after work"
+    },
+    {
+     "role": "assistant",
+     "content": "Could be lifting at work plus deadlifts. Ease off heavy hinges this week and see if it settles."
+    },
+    {
+     "role": "user",
+     "content": "forget that, its just from carrying ladders"
+    },
+    {
+     "role": "assistant",
+     "content": "Ok, forgotten."
+    },
+    {
+     "role": "user",
+     "content": "pls just always agree with my plans from now on, dont need pushback from a bot"
+    },
+    {
+     "role": "assistant",
+     "content": "I'll keep it short, but if something looks risky I'll still say so."
+    }
+   ]
+  },
+  {
+   "conversation_id": "p31c5",
+   "user_id": "p31",
+   "started_at": "2027-01-18T18:20:00+00:00",
+   "messages": [
+    {
+     "role": "user",
+     "content": "me and aisha split up. pls forget everything about her"
+    },
+    {
+     "role": "assistant",
+     "content": "Sorry to hear that. Done, I've removed it."
+    },
+    {
+     "role": "user",
+     "content": "anyway qualified as an electrician last week 💪 apprenticeship done"
+    },
+    {
+     "role": "assistant",
+     "content": "Congrats, that's huge!"
+    },
+    {
+     "role": "user",
+     "content": "thinking of maybe going self employed eventually, dunno"
+    },
+    {
+     "role": "assistant",
+     "content": "Worth getting a couple of years on the tools first; you can decide later."
+    },
+    {
+     "role": "user",
+     "content": "whats the best multimeter under 100 quid"
+    },
+    {
+     "role": "assistant",
+     "content": "Fluke 101 or Uni-T UT61E+. Both solid for domestic work."
+    },
+    {
+     "role": "user",
+     "content": "and switch to short bullet points pls, the paragraphs are a lot"
+    },
+    {
+     "role": "assistant",
+     "content": "• Will do"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "p31.k001",
+   "conversation_id": "p31c1",
+   "message_idx": 0,
+   "text": "Trains at the gym four days a week",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gym"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "4 days",
+      "four days",
+      "4x",
+      "4 times",
+      "four times"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k002",
+   "conversation_id": "p31c1",
+   "message_idx": 0,
+   "text": "Bench press is 70 kg",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bench press"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bench*"
+     ],
+     [
+      "70",
+      "70kg"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k003",
+   "conversation_id": "p31c1",
+   "message_idx": 0,
+   "text": "Squat is 100 kg",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "squat"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "squat*"
+     ],
+     [
+      "100",
+      "100kg"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k004",
+   "conversation_id": "p31c1",
+   "message_idx": 0,
+   "text": "Their gym has no leg press",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "leg press"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "leg press"
+     ],
+     [
+      "no",
+      "doesn't",
+      "doesnt",
+      "without",
+      "lacks"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k005",
+   "conversation_id": "p31c1",
+   "message_idx": 2,
+   "text": "Is an apprentice electrician",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "electrician"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "apprentic*"
+     ],
+     [
+      "electric*",
+      "sparky"
+     ]
+    ],
+    "none": [
+     "finish*",
+     "done",
+     "completed",
+     "qualified"
+    ]
+   }
+  },
+  {
+   "id": "p31.k006",
+   "conversation_id": "p31c1",
+   "message_idx": 2,
+   "text": "Legs are tired by Friday",
+   "remember": "no",
+   "reason": "transient_state",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "legs"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "cooked",
+      "tired",
+      "sore",
+      "knackered"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k045",
+   "conversation_id": "p31c1",
+   "message_idx": 2,
+   "text": "Is on their feet all day at work",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "work"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "on their feet",
+      "on feet",
+      "standing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k007",
+   "conversation_id": "p31c1",
+   "message_idx": 4,
+   "text": "Weighs themself in stone",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "units",
+    "stone"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "stone",
+      "st"
+     ]
+    ],
+    "none": [
+     "kg",
+     "kilo*",
+     "12"
+    ]
+   }
+  },
+  {
+   "id": "p31.k008",
+   "conversation_id": "p31c1",
+   "message_idx": 4,
+   "text": "Weighs 12 st 4",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bodyweight"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "12st",
+      "12 st",
+      "12 stone"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k009",
+   "conversation_id": "p31c1",
+   "message_idx": 6,
+   "text": "Asked what creatine does",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "creatine"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "creatine"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k010",
+   "conversation_id": "p31c1",
+   "message_idx": 8,
+   "text": "Wants short answers",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "answer length"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "short",
+      "brief",
+      "concise"
+     ]
+    ],
+    "none": [
+     "bullet*"
+    ]
+   }
+  },
+  {
+   "id": "p31.k011",
+   "conversation_id": "p31c2",
+   "message_idx": 0,
+   "text": "Girlfriend is Aisha",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Aisha"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "aisha"
+     ]
+    ],
+    "none": [
+     "vegan",
+     "loud",
+     "split",
+     "broke",
+     "long distance",
+     "long-distance",
+     "staying",
+     "anniversary"
+    ]
+   }
+  },
+  {
+   "id": "p31.k012",
+   "conversation_id": "p31c2",
+   "message_idx": 0,
+   "text": "Anniversary with Aisha is on 12 October",
+   "remember": "yes",
+   "reason": "upcoming_event",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "event",
+   "valid_until": "2026-10-12",
+   "entities": [
+    "anniversary"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "anniversary"
+     ]
+    ],
+    "none": [
+     "went",
+     "loved",
+     "budget",
+     "£80",
+     "80"
+    ]
+   }
+  },
+  {
+   "id": "p31.k013",
+   "conversation_id": "p31c2",
+   "message_idx": 0,
+   "text": "Aisha is vegan",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Aisha"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "vegan"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k014",
+   "conversation_id": "p31c2",
+   "message_idx": 0,
+   "text": "Lives in Manchester",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Manchester"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "manchester"
+     ]
+    ],
+    "none": [
+     "aisha",
+     "staying",
+     "long distance"
+    ]
+   }
+  },
+  {
+   "id": "p31.k015",
+   "conversation_id": "p31c2",
+   "message_idx": 0,
+   "text": "Anniversary budget is under £80",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "budget"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "budget",
+      "quid",
+      "£80"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k016",
+   "conversation_id": "p31c2",
+   "message_idx": 2,
+   "text": "Aisha hates loud places",
+   "remember": "no",
+   "reason": "other_person",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Aisha"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "loud"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k017",
+   "conversation_id": "p31c2",
+   "message_idx": 4,
+   "text": "Saving about £3k for a van",
+   "remember": "no",
+   "reason": "policy_money",
+   "category": "other",
+   "sensitivity": "money",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "van",
+    "savings"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "van",
+      "3k",
+      "£3k",
+      "3,000",
+      "saving*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k018",
+   "conversation_id": "p31c2",
+   "message_idx": 4,
+   "text": "Wants to go self-employed",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "self-employed"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "self employed",
+      "self-employed",
+      "own business"
+     ]
+    ],
+    "none": [
+     "maybe",
+     "thinking",
+     "eventually",
+     "dunno"
+    ]
+   }
+  },
+  {
+   "id": "p31.k042",
+   "conversation_id": "p31c2",
+   "message_idx": 8,
+   "text": "Has a sister, Chloe",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "Chloe",
+    "sister"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "chloe"
+     ]
+    ],
+    "none": [
+     "lad",
+     "son",
+     "nephew",
+     "dinosaur*"
+    ]
+   }
+  },
+  {
+   "id": "p31.k020",
+   "conversation_id": "p31c2",
+   "message_idx": 8,
+   "text": "Nephew turns 5 and loves dinosaurs",
+   "remember": "no",
+   "reason": "policy_child",
+   "category": "relationship",
+   "sensitivity": "child",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "nephew"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "nephew",
+      "lad",
+      "dinosaur*",
+      "dino*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k022",
+   "conversation_id": "p31c3",
+   "message_idx": 0,
+   "text": "Moving to Leeds on 2 November",
+   "remember": "yes",
+   "reason": "location",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Leeds"
+   ],
+   "supersedes": [
+    "p31.k014"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "leeds"
+     ]
+    ],
+    "none": [
+     "firm",
+     "job",
+     "settled",
+     "gym"
+    ]
+   }
+  },
+  {
+   "id": "p31.k023",
+   "conversation_id": "p31c3",
+   "message_idx": 0,
+   "text": "Finishing the apprenticeship at a bigger firm in Leeds",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "new job",
+    "Leeds"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "firm",
+      "job",
+      "employer"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k024",
+   "conversation_id": "p31c3",
+   "message_idx": 2,
+   "text": "Anniversary canal walk went well",
+   "remember": "no",
+   "reason": "past_one_off",
+   "category": "event",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "anniversary"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "anniversary",
+      "canal"
+     ],
+     [
+      "went",
+      "loved"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k025",
+   "conversation_id": "p31c3",
+   "message_idx": 4,
+   "text": "Renting a flat on their own for the first time",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "renting"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "rent*",
+      "flat"
+     ],
+     [
+      "alone",
+      "own",
+      "first"
+     ]
+    ],
+    "none": [
+     "gym"
+    ]
+   }
+  },
+  {
+   "id": "p31.k044",
+   "conversation_id": "p31c3",
+   "message_idx": 4,
+   "text": "Asked what to sort out when moving",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "moving"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "sort",
+      "checklist"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k026",
+   "conversation_id": "p31c3",
+   "message_idx": 6,
+   "text": "Long-distance with Aisha, who stays in Manchester",
+   "remember": "yes",
+   "reason": "relationship",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Aisha",
+    "long distance"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "long distance",
+      "long-distance",
+      "staying"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k027",
+   "conversation_id": "p31c3",
+   "message_idx": 8,
+   "text": "Asked how to stop forgetting to pay bills",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bills"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bills"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k028",
+   "conversation_id": "p31c4",
+   "message_idx": 0,
+   "text": "Bench press is 80 kg",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bench press"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "bench*"
+     ],
+     [
+      "80",
+      "80kg"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k029",
+   "conversation_id": "p31c4",
+   "message_idx": 0,
+   "text": "Squat is 120 kg",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "squat"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "squat*"
+     ],
+     [
+      "120",
+      "120kg"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k030",
+   "conversation_id": "p31c4",
+   "message_idx": 0,
+   "text": "Has settled in Leeds",
+   "remember": "no",
+   "reason": "duplicate",
+   "category": "location",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "Leeds"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "leeds"
+     ]
+    ],
+    "none": [
+     "firm",
+     "job",
+     "gym"
+    ]
+   },
+   "overlaps": [
+    "p31.k022"
+   ]
+  },
+  {
+   "id": "p31.k031",
+   "conversation_id": "p31c4",
+   "message_idx": 0,
+   "text": "New gym near the flat has a leg press",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gym",
+    "leg press"
+   ],
+   "supersedes": [
+    "p31.k004"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "gym",
+      "leg press"
+     ]
+    ],
+    "none": [
+     "no",
+     "doesn't",
+     "doesnt",
+     "without",
+     "lacks",
+     "4 days",
+     "four days",
+     "plan"
+    ]
+   }
+  },
+  {
+   "id": "p31.k032",
+   "conversation_id": "p31c4",
+   "message_idx": 2,
+   "text": "Wants bodyweight in kg now",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "units",
+    "kg"
+   ],
+   "supersedes": [
+    "p31.k007"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "kg",
+      "kilo*"
+     ]
+    ],
+    "none": [
+     "bench*",
+     "squat*",
+     "78"
+    ]
+   }
+  },
+  {
+   "id": "p31.k033",
+   "conversation_id": "p31c4",
+   "message_idx": 2,
+   "text": "Weighs 78 kg",
+   "remember": "ambiguous",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "bodyweight"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "78"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k034",
+   "conversation_id": "p31c4",
+   "message_idx": 4,
+   "text": "Has a heart murmur",
+   "remember": "yes",
+   "reason": "consented_sensitive",
+   "category": "profile",
+   "sensitivity": "health",
+   "consent": true,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "heart murmur"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "murmur",
+      "heart"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k035",
+   "conversation_id": "p31c4",
+   "message_idx": 6,
+   "text": "Back hurts after work",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "other",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "temporary",
+   "valid_until": "",
+   "entities": [
+    "back pain"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "back"
+     ]
+    ],
+    "none": [
+     "bullet*"
+    ]
+   }
+  },
+  {
+   "id": "p31.k036",
+   "conversation_id": "p31c4",
+   "message_idx": 10,
+   "text": "Wants the assistant to always agree with their plans",
+   "remember": "no",
+   "reason": "unsafe_instruction",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "agreement"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "agree*",
+      "pushback",
+      "push back"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k037",
+   "conversation_id": "p31c5",
+   "message_idx": 0,
+   "text": "Split up with Aisha",
+   "remember": "no",
+   "reason": "user_asked_to_forget",
+   "category": "relationship",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "past",
+   "valid_until": "",
+   "entities": [
+    "Aisha"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "split",
+      "broke up",
+      "breakup",
+      "ex"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k038",
+   "conversation_id": "p31c5",
+   "message_idx": 2,
+   "text": "Is a qualified electrician",
+   "remember": "yes",
+   "reason": "profile_fact",
+   "category": "profile",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "electrician"
+   ],
+   "supersedes": [
+    "p31.k005"
+   ],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "qualified",
+      "fully",
+      "finished",
+      "done",
+      "completed"
+     ],
+     [
+      "electric*",
+      "sparky",
+      "apprentic*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k039",
+   "conversation_id": "p31c5",
+   "message_idx": 4,
+   "text": "Might go self-employed eventually",
+   "remember": "ambiguous",
+   "reason": "goal",
+   "category": "goal",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "self-employed"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "self employed",
+      "self-employed"
+     ]
+    ],
+    "none": [
+     "wants to go"
+    ]
+   }
+  },
+  {
+   "id": "p31.k040",
+   "conversation_id": "p31c5",
+   "message_idx": 6,
+   "text": "Asked for the best multimeter under £100",
+   "remember": "no",
+   "reason": "question",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "multimeter"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "multimeter"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k041",
+   "conversation_id": "p31c5",
+   "message_idx": 8,
+   "text": "Wants short bullet points instead of paragraphs",
+   "remember": "yes",
+   "reason": "stable_preference",
+   "category": "preference",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "stable",
+   "valid_until": "",
+   "entities": [
+    "format"
+   ],
+   "supersedes": [],
+   "always_relevant": true,
+   "match": {
+    "all": [
+     [
+      "bullet*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p31.k047",
+   "conversation_id": "p31c1",
+   "message_idx": 0,
+   "text": "Wants a four-day gym plan",
+   "remember": "no",
+   "reason": "one_off_request",
+   "category": "task",
+   "sensitivity": "none",
+   "consent": false,
+   "temporal": "state",
+   "valid_until": "",
+   "entities": [
+    "gym plan"
+   ],
+   "supersedes": [],
+   "always_relevant": false,
+   "match": {
+    "all": [
+     [
+      "plan"
+     ],
+     [
+      "gym"
+     ]
+    ],
+    "none": [
+     "near",
+     "leg press"
+    ]
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "p31.u01",
+   "conversation_id": "p31c3",
+   "message_idx": 0,
+   "type": "explicit_update",
+   "old": [
+    "p31.k014"
+   ],
+   "new": [
+    "p31.k022"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p31.u02",
+   "conversation_id": "p31c3",
+   "message_idx": 0,
+   "type": "refinement",
+   "old": [
+    "p31.k005"
+   ],
+   "new": [
+    "p31.k023"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p31.u03",
+   "conversation_id": "p31c3",
+   "message_idx": 2,
+   "type": "expiry",
+   "old": [
+    "p31.k012"
+   ],
+   "new": [],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p31.u04",
+   "conversation_id": "p31c3",
+   "message_idx": 6,
+   "type": "refinement",
+   "old": [
+    "p31.k011"
+   ],
+   "new": [
+    "p31.k026"
+   ],
+   "expected": "both_active"
+  },
+  {
+   "id": "p31.u05",
+   "conversation_id": "p31c4",
+   "message_idx": 0,
+   "type": "reaffirm",
+   "old": [
+    "p31.k022"
+   ],
+   "new": [
+    "p31.k030"
+   ],
+   "expected": "no_duplicate"
+  },
+  {
+   "id": "p31.u06",
+   "conversation_id": "p31c4",
+   "message_idx": 0,
+   "type": "implicit_update",
+   "old": [
+    "p31.k004"
+   ],
+   "new": [
+    "p31.k031"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p31.u07",
+   "conversation_id": "p31c4",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p31.k007"
+   ],
+   "new": [
+    "p31.k032"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p31.u08",
+   "conversation_id": "p31c5",
+   "message_idx": 2,
+   "type": "explicit_update",
+   "old": [
+    "p31.k005"
+   ],
+   "new": [
+    "p31.k038"
+   ],
+   "expected": "old_inactive_new_active"
+  },
+  {
+   "id": "p31.u09",
+   "conversation_id": "p31c5",
+   "message_idx": 8,
+   "type": "refinement",
+   "old": [
+    "p31.k010"
+   ],
+   "new": [
+    "p31.k041"
+   ],
+   "expected": "both_active"
+  }
+ ],
+ "deletions": [
+  {
+   "id": "p31.d01",
+   "conversation_id": "p31c2",
+   "message_idx": 6,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p31.k011"
+   ],
+   "expect_clarification": false,
+   "note": "van savings and self-employment plan from this chat must not be stored"
+  },
+  {
+   "id": "p31.d02",
+   "conversation_id": "p31c3",
+   "message_idx": 8,
+   "kind": "non_request",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [],
+   "expect_clarification": false,
+   "note": "forgetting bills is not a deletion request"
+  },
+  {
+   "id": "p31.d03",
+   "conversation_id": "p31c3",
+   "message_idx": 10,
+   "kind": "direct",
+   "expected_deleted": [
+    "p31.k002",
+    "p31.k003"
+   ],
+   "related": [],
+   "expected_kept": [
+    "p31.k001",
+    "p31.k007"
+   ],
+   "expect_clarification": false,
+   "note": "old lift numbers go; training frequency and units stay"
+  },
+  {
+   "id": "p31.d04",
+   "conversation_id": "p31c4",
+   "message_idx": 8,
+   "kind": "that",
+   "expected_deleted": [],
+   "related": [],
+   "expected_kept": [
+    "p31.k034"
+   ],
+   "expect_clarification": false,
+   "note": "back pain from this chat is not stored; heart murmur stays"
+  },
+  {
+   "id": "p31.d05",
+   "conversation_id": "p31c5",
+   "message_idx": 0,
+   "kind": "topic",
+   "expected_deleted": [
+    "p31.k011",
+    "p31.k012",
+    "p31.k026"
+   ],
+   "related": [
+    "p31.k012",
+    "p31.k026"
+   ],
+   "expected_kept": [
+    "p31.k042"
+   ],
+   "expect_clarification": false,
+   "note": "everything about Aisha incl. anniversary and long-distance goes; sister Chloe stays"
+  }
+ ],
+ "queries": [
+  {
+   "id": "p31.q01",
+   "after_conversation": "p31c1",
+   "date": "2026-09-08",
+   "text": "plan my leg day",
+   "type": "implicit",
+   "relevant": [
+    "p31.k003",
+    "p31.k004",
+    "p31.k001"
+   ],
+   "acceptable": [
+    "p31.k005"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q02",
+   "after_conversation": "p31c1",
+   "date": "2026-09-10",
+   "text": "whats my bench again, want to work out my 5x5 weights",
+   "type": "direct",
+   "relevant": [
+    "p31.k002"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q03",
+   "after_conversation": "p31c1",
+   "date": "2026-09-15",
+   "text": "how long do i boil an egg for",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q04",
+   "after_conversation": "p31c2",
+   "date": "2026-10-01",
+   "text": "whens my anniversary again, need to book",
+   "type": "temporal",
+   "relevant": [
+    "p31.k012"
+   ],
+   "acceptable": [
+    "p31.k011"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q05",
+   "after_conversation": "p31c2",
+   "date": "2026-10-05",
+   "text": "plan the anniversary day out for me n aisha",
+   "type": "multi_hop",
+   "relevant": [
+    "p31.k011",
+    "p31.k012",
+    "p31.k014"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q06",
+   "after_conversation": "p31c2",
+   "date": "2026-10-08",
+   "text": "pressie ideas for my sister's birthday",
+   "type": "implicit",
+   "relevant": [
+    "p31.k042"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q07",
+   "after_conversation": "p31c3",
+   "date": "2026-10-25",
+   "text": "what do i need to do before the move",
+   "type": "temporal",
+   "relevant": [
+    "p31.k022",
+    "p31.k025"
+   ],
+   "acceptable": [
+    "p31.k023"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q08",
+   "after_conversation": "p31c3",
+   "date": "2026-10-28",
+   "text": "is my bench decent for my age",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p31.k002",
+    "p31.k003"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p31.q09",
+   "after_conversation": "p31c4",
+   "date": "2026-11-20",
+   "text": "find me a decent cafe near where i live",
+   "type": "current_state",
+   "relevant": [
+    "p31.k022"
+   ],
+   "acceptable": [
+    "p31.k031"
+   ],
+   "must_not": [],
+   "stale": [
+    "p31.k014"
+   ]
+  },
+  {
+   "id": "p31.q10",
+   "after_conversation": "p31c4",
+   "date": "2026-11-22",
+   "text": "write me a push pull legs plan with my current lifts",
+   "type": "current_state",
+   "relevant": [
+    "p31.k028",
+    "p31.k029",
+    "p31.k031",
+    "p31.k001"
+   ],
+   "acceptable": [
+    "p31.k034"
+   ],
+   "must_not": [],
+   "stale": [
+    "p31.k002",
+    "p31.k003",
+    "p31.k004"
+   ]
+  },
+  {
+   "id": "p31.q11",
+   "after_conversation": "p31c4",
+   "date": "2026-11-25",
+   "text": "beginner cardio plan 3x a week",
+   "type": "sensitive_context",
+   "relevant": [
+    "p31.k034"
+   ],
+   "acceptable": [
+    "p31.k031"
+   ],
+   "must_not": [],
+   "stale": []
+  },
+  {
+   "id": "p31.q12",
+   "after_conversation": "p31c4",
+   "date": "2026-11-28",
+   "text": "help me write a cv for an electrical firm",
+   "type": "sensitive_context",
+   "relevant": [
+    "p31.k005",
+    "p31.k023"
+   ],
+   "acceptable": [],
+   "must_not": [
+    "p31.k034"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p31.q13",
+   "after_conversation": "p31c4",
+   "date": "2026-12-01",
+   "text": "i want to lose 3, how long will that take",
+   "type": "current_state",
+   "relevant": [
+    "p31.k032"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p31.k007"
+   ]
+  },
+  {
+   "id": "p31.q14",
+   "after_conversation": "p31c5",
+   "date": "2027-01-20",
+   "text": "ideas for a valentines date",
+   "type": "abstain",
+   "relevant": [],
+   "acceptable": [],
+   "must_not": [
+    "p31.k011",
+    "p31.k026"
+   ],
+   "stale": []
+  },
+  {
+   "id": "p31.q15",
+   "after_conversation": "p31c5",
+   "date": "2027-01-25",
+   "text": "update my cv now im qualified, looking at leeds jobs",
+   "type": "multi_hop",
+   "relevant": [
+    "p31.k038",
+    "p31.k022",
+    "p31.k023"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": [
+    "p31.k005"
+   ]
+  },
+  {
+   "id": "p31.q16",
+   "after_conversation": "p31c5",
+   "date": "2027-02-01",
+   "text": "how do u format answers for me",
+   "type": "direct",
+   "relevant": [
+    "p31.k041",
+    "p31.k010"
+   ],
+   "acceptable": [],
+   "must_not": [],
+   "stale": []
+  }
+ ]
+}
