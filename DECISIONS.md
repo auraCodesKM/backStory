@@ -257,3 +257,31 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
 - **Rejected:** promoting rule- or model-slotted facts to always-on (dev abstention 0.82 → 0.36: "CFA exam deferred" in every reply); normalising plurals in deletion stems (dev false deletions 0 → 2).
 - **Evidence:** `research/RESULTS.md`; tests in `tests/test_guarantees.py`, `tests/test_review.py`. Original replay eval: every safety metric unchanged (0), real R@5 0.20 → 0.30, injected precision 0.89 → 0.83.
 - **Cost:** a real update phrased with no shared word and no rule slot ("Is a nurse" → "became a teacher") is no longer applied when the model is right; it stays a second active memory until the user deletes one. Accepted: the alternative silently hides or deletes true facts.
+
+## ADR-26 Round 6: one simple pipeline (supersedes the slot, tag, lease, suggestion and retrieval-mode parts of ADR-04, ADR-20, ADR-21, ADR-22, ADR-24, ADR-25)
+- **Problem:**
+  - Unseen-user results were poor: corpus v1 held-out recall 0.16, e2e R@5 0.14, oracle R@5 0.50, update replacement 0.10, and oracle deletion recall after confirmation 0.11.
+  - The code had grown slots, slot rules, tags, five retrieval modes, a second model prompt for deletion suggestions, lease-based ingest claims and a legacy-key migration.
+  - Dev/tune attribution: 62% of positive facts were never proposed by the model, and only 11% were proposed but dropped by policy. Extraction recall was the bottleneck, not admission.
+- **Decision:**
+  - **Extraction:** a lean 10-field schema (fact, topic, msg, about, child, sensitive, forgotten, standing, replaces, until) with a prompt that walks the user messages one by one. Consent no longer depends on a model flag; it is decided from the user's own words alone. Model flags can only drop a fact.
+  - **Retrieval:** standing instructions plus top 3 by reciprocal-rank fusion of FTS5 BM25 (text and topic) and static word-vector cosine (model2vec potion-base-8M, ≥ 0.25). One path, no modes.
+  - **Updates:** the model's `replaces` is accepted for the same fact only: a shared content word or cosine ≥ 0.50. Near-duplicates (≥ 0.90) are dropped.
+  - **Deletion:** grammar as before plus "don't remember …", "I don't want you keeping …", "drop/clear the info …".
+    - Score: request words in the text, topic words at half weight, and the share of the memory those words cover.
+    - Delete now only if one memory is the clearest match and contains every request word, or if the user said "all the … stuff".
+    - Otherwise list up to 3 and delete on yes. If no word matches, offer the memories closest in meaning (≥ 0.40).
+    - Superseded versions can be named ("my previous job").
+  - **Integrity:** a processed mark in the same transaction as the writes replaces leases. A second worker's commit fails and writes nothing; a crash is retried at once.
+  - **Removed:** see `research/ROUND6.md#removed`.
+- **Evidence (dev+tune, 8 users, qwen3:4b, `eval/results/r6/`):**
+  - Extraction recall 0.27 → 0.55; precision 0.84 → 0.69.
+  - E2E R@5 0.17 → 0.31; oracle R@5 0.48 → 0.58.
+  - Update replacement 0.07 → 0.24.
+  - No child or no-consent health leaks.
+  - Held-out: `research/ROUND6.md`.
+- **Costs accepted:**
+  - Lower extraction precision: more true-but-unlabelled and borderline facts.
+  - E2E abstention fell (0.86 → 0.45 on dev): more memories means more weak matches.
+  - Two new runtime dependencies: `model2vec` and `numpy`. The vectors are a 30 MB download on first use.
+  - The forget turn is 107 ms p95 at 3,000 memories, 7.7 ms at 300.

@@ -17,10 +17,10 @@ user turn ──► memory.handle_turn ── pending yes/no? ─ view? ─ opt-
 
 | Module | Lines | Owns |
 |---|---|---|
-| `memory/store.py` | ~370 | All SQL; the only source of truth. Every statement is scoped by `Store(conn, user_id)`. Schema CHECKs, hard delete with tombstones, supersession, retrieval, the HMAC key check. |
+| `memory/store.py` | ~400 | All SQL; the only source of truth. Every statement is scoped by `Store(conn, user_id)`. Schema CHECKs, hard delete with tombstones, supersession, retrieval, the HMAC key check. |
 | `memory/policy.py` | ~170 | What may be stored (`admit`, `sensitivity`) and what a message asks for (`parse_request`, `intent`). Pure functions, no I/O except the store's child-name lookup. |
 | `memory/extract.py` | ~70 | The extraction prompt and schema; turns the model reply into plain items. Proposes only. |
-| `memory/memory.py` | ~290 | The lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget` (deletion rules). |
+| `memory/memory.py` | ~280 | The lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget` (deletion rules). |
 | `memory/llm.py` | ~60 | One Ollama call with a JSON schema; every failure is `LLMError`; opt-in replay cache for evaluation. |
 
 ## Lifecycle

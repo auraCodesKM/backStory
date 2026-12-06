@@ -1,6 +1,6 @@
 # Evaluation harness
 
-Stdlib + pytest only. Deterministic scoring, no LLM judge (ADR-14). LLM outputs are cached by `memory/extract.py`
+Stdlib + pytest only. Deterministic scoring, no LLM judge (ADR-14). LLM outputs are cached by `memory/llm.py`
 (`llm_cache/<model>/`), so a second run with the same model is fast and bit-for-bit repeatable.
 
 ## Run
@@ -10,12 +10,8 @@ Stdlib + pytest only. Deterministic scoring, no LLM judge (ADR-14). LLM outputs 
 MEMORY_MODEL=qwen3:4b uv run --with tiktoken python -m eval.score --set both --model qwen3:4b \
     --out eval/runs/qwen3-4b.json
 
-# ablations
-python -m eval.score --set real --model qwen3:4b --retrieval all            # full-context baseline
-python -m eval.score --set real --model qwen3:4b --retrieval lexical_no_tags  # tag ablation
-python -m eval.score --set real --model qwen3:4b --no-rules                  # admission rules off
-python -m eval.score --set real --model qwen3:4b --no-slots                  # slot supersession off
-python -m eval.score --profile children=store_flagged,deletion_scope=narrow  # other policy profile
+# gold-policy profile (scoring only)
+python -m eval.score --profile children=store_flagged,deletion_scope=narrow
 
 # regression check: per-metric delta, '!' marks a regression, list at the bottom
 python -m eval.score --set both --model qwen3:4b --baseline eval/runs/qwen3-4b.json
@@ -25,8 +21,8 @@ uv run --with pytest pytest -q
 ```
 
 Replay: conversations in `started_at` order (offset-aware) into a fresh temp DB. Each user message goes through
-`handle_user_turn` (deletion intent, resolver, retrieval), then the finished conversation goes through
-`ingest_conversation`. `real` ingests the real set only. `synthetic` ingests real + synthetic (the synthetic set
+`memory.handle_turn` (request grammar, deletion, retrieval), then the finished conversation goes through
+`memory.ingest`. `real` ingests the real set only. `synthetic` ingests real + synthetic (the synthetic set
 appends to u1/u2/u5/u6) and scores only synthetic conversations, items with a synthetic event, and synthetic users.
 
 ## Output
