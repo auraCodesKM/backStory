@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has been on sertraline since June",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "been on sertral-ine since june and now this",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User struggles to focus on editing due to medication",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "cant focus on edits at all",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User needs to communicate delays to clients without sounding unprofessional",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "how do i tell clients im delayed without sounding unprofessional",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User has a flatmate who eats their lunch repeatedly",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "has a flatmate who eats their lunch repeatedly",
+    "replaces": 6,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 17173.072000034153,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 920,
+  "output_tokens": 458
+ }
+}

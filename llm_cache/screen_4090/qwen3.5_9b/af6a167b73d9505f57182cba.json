@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a lithium mine near Port Hedland",
+    "quote": "new gig. starting at a lithium mine out of port hedland next month",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 3,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works on an 8-on-6-off roster",
+    "quote": "starting at a lithium mine out of port hedland next month, 8 on 6 off",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 2,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Earns 165k plus superannuation",
+    "quote": "pay's 165k plus super, helps with the mortgage",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped playing 5-a-side soccer due to a hamstring injury",
+    "quote": "also forget the soccer thing, did my hammy, done with it",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 16,
+    "topic": "sports",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want previous job information mentioned",
+    "quote": "remove the info about my previous job, new company is strict about that stuff",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5383.486699778587,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1112,
+  "output_tokens": 676
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Upgraded banca engine from 16hp to 25hp.",
+    "quote": "naa nay bag-o nga makina!! 25hp na, mas paspas.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 73,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cancelled the trip to Cebu City on November 18, 2026.",
+    "quote": "the nov 18 trip we cancel",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 79,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Started selling dried danggit online with Lorna.",
+    "quote": "me and lorna start selling danggit dried fish online",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sells 250g packs of dried danggit for 180 pesos.",
+    "quote": "250g pack 180 pesos",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Changed fishing schedule from night to 4am to 9am due to high blood pressure.",
+    "quote": "i change my fishing now, 4am to 9am only. doctor say no more night becoz of my blood pressure",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 76,
+    "topic": "work",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Lorna reminds the user to take their medicine.",
+    "quote": "pero si lorna ang mag remind",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a nephew who helps manage the Facebook page for dried fish sales.",
+    "quote": "my nephew help with the facebook page",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Jhen who is grown up.",
+    "quote": "keep jhen, she is big already",
+    "msg": 14,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 51844.86409998499,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1191,
+  "output_tokens": 1080
+ }
+}

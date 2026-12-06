@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Wakes up at 4 o'clock every day to start the dough.",
+    "quote": "Every day I wake up at 4 o'clock to start the dough.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is very sleepy in the afternoon.",
+    "quote": "So I am very sleepy in the afternoon, sorry if my writing is strange.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to have a booth at the Osaka bread festival on November 23 and 24.",
+    "quote": "We will have a booth at the Osaka bread festival on 23 and 24 November.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-24"
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to finish the English menu with photos before the festival.",
+    "quote": "the English menu I want to finish before the festival, with photos.",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "plans",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-11-23"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a daughter named Emi who lives in Tokyo with her husband.",
+    "quote": "My daughter Emi lives in Tokyo with her husband",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a grandson named Ren who is 5 years old.",
+    "quote": "and my grandson Ren, he is 5.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a part-time staff member named Yuki who is a university student and good with computers.",
+    "quote": "Our part-time staff Yuki will print it, she is a university student",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5694.583999924362,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 1116,
+  "output_tokens": 962
+ }
+}

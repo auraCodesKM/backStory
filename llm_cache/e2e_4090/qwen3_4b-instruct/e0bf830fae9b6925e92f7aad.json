@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Works 7am to 7pm, 5 days a week",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "from 1st Dec they are moving me to day shifts finally!! 7am to 7pm",
+    "replaces": 1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": "2026-12-01T00:00:00+04:00"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Plans to start OSCE prep after CBT",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "After the exam I want to start OSCE prep, can you plan that?",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Mother-in-law is coming from Kerala to stay from 10 Dec to 5 Feb",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "my mother-in-law is coming from Kerala to stay with us from 10 Dec till 5 Feb",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "family",
+    "until": "2027-02-05T00:00:00+04:00"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Must avoid sweets when cooking for mother-in-law",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "she can't have sweets at all",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Plans to start OSCE prep after CBT and includes 8-station plan",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "Don't forget I asked for the OSCE plan also na, send both",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Considers moving to Sharjah next year due to rent",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "We are thinking of moving to Sharjah next year because rent is too much here",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "home",
+    "until": "2027-01-01T00:00:00+04:00"
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Plans to give up UK nursing if fails first time and stay in UAE",
+    "forgotten": false,
+    "msg": 11,
+    "quote": "Plans to give up UK nursing if fails first time and stay in UAE",
+    "replaces": 11,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "goals",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 21054.45299996063,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1162,
+  "output_tokens": 936
+ }
+}

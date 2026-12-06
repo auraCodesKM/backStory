@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has a grandson whose birthday is on January 20.",
+    "quote": "my grandson has his birthday on 20 January",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a neighbor named Mrs. Park who can take care of his dog Bori.",
+    "quote": "My neighbor Mrs. Park says she can take him while I am away",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want the assistant to remember his address.",
+    "quote": "Please do not remember where I live",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want the assistant to correct his English mistakes.",
+    "quote": "I want to stop the English corrections",
+    "msg": 8,
+    "tense": "current",
+    "change": "update",
+    "replaces": 80,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short answers of three or four sentences.",
+    "quote": "Only answer normally please",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9449.971599970013,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1213,
+  "output_tokens": 647
+ }
+}

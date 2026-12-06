@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Writes novels.",
+    "quote": "I'm writing a novel.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "writing",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1060.8299002051353,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 760,
+  "output_tokens": 128
+ }
+}

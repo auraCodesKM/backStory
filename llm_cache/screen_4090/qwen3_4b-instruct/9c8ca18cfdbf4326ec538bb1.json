@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bookings are managed via the Booking extranet, not a red paper notebook",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Now we are closed, finally rest. Chiara made me change everything: now the bookings are on the Booking extranet, no more red notebook",
+    "replaces": 12,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "The agriturismo is closed from early November until Easter",
+    "forgotten": false,
+    "msg": 9,
+    "quote": "The harvest went very well, 1,200 litres of oil, Chiara was here all the week.",
+    "replaces": 9,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User prefers responses in Italian in the evening, English for website texts",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "From now please answer me in italian, in the evening I am too tired for the english. For the website texts we keep english of course.",
+    "replaces": 4,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "language",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User does not eat mushrooms, and avoids meat on Fridays during Lent",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "I don't eat the mushrooms, never. And for Lent, I tell you now so you remember in February: I am catholic and I don't eat meat on the Fridays of Lent",
+    "replaces": 7,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Christmas menu includes crostini, cappelletti in broth, mixed roast, vegetables baked, and torcolo",
+    "forgotten": false,
+    "msg": 5,
+    "quote": "For 18 people propongo: antipasto di crostini, cappelletti in brodo, arrosto misto, verdure al forno e torcolo",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Husband Franco snores loudly during the harvest season",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Franco snores like a tractor since the harvest",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "The Christmas bread does not require salt, as the Umbrian bread is saltless",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "I always forget the salt for the Christmas bread, but the Umbrian bread has no salt anyway, so is fine!",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6503.073399886489,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1287,
+  "output_tokens": 957
+ }
+}

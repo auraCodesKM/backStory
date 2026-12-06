@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Bunbury",
+    "quote": "first night in the new place in bunbury",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 9,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has type 2 diabetes",
+    "quote": "diabetes stays obv",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Dislikes seafood",
+    "quote": "no seafood obviously",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not follow a low-carb diet",
+    "quote": "actually drop what you know about my diet",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 5,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not see a dietitian",
+    "quote": "forget that bit about the dietitian too",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has kids",
+    "quote": "closer to the kids now",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Spends Christmas with kids from 24-27 Dec",
+    "quote": "xmas: kids with me 24-27 dec",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-27"
+   },
+   {
+    "subject": "user",
+    "fact": "Hosts a BBQ on 25 Dec with 8 people",
+    "quote": "doing a bbq on the 25th, 8 people",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "events",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-25"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7936.772200046107,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1063,
+  "output_tokens": 1013
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Went vegan last month.",
+    "quote": "asking for real, I went vegan last month",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1144.762999843806,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 723,
+  "output_tokens": 135
+ }
+}

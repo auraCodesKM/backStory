@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Will give a speech at Kavya's sangeet.",
+    "quote": "help me with a closing line for the sangeet speech",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "speech",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1219.431099947542,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 775,
+  "output_tokens": 145
+ }
+}

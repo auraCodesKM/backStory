@@ -212,3 +212,57 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
   - False now 5 → 4; negatives deleting anything 0.035 → 0.018.
   - Cross-conversation confirmations 0 → 0.
   - Kept violations 11 → 14; false if yes 39 → 51.
+
+## EXP-25 Windows / RTX 4090 reproduction of the Mac handoff (COMPLETED)
+- **Setup:** Windows 11, i7-13700F (16 cores / 24 threads), 128 GB RAM, RTX 4090 24 GB (driver 610.88), Ollama 0.40.21, Python 3.12.16 (uv 0.13.13), `core.autocrlf=false`, `PYTHONUTF8=1`. Clone of `r7-practical` at `625e727`; heldout3 manifest hashes 8/8 match.
+- **Fixes needed to run at all:** `eval/corpus/evaluate.py` imported the Unix-only `resource` module (replaced by a portable peak-RSS helper); `demo.py` left its SQLite file open, so Windows could not delete the temp folder.
+- **Result:** with the replay cache, every number matches the Mac files exactly: devtune e2e (all metrics identical to `eval/results/r7/devtune_e2e_final.summary.json`), dev7 oracle (identical), take-home replay (precision 0.81/0.47, recall 0.81/0.58, …), `pytest` 183 passed / 3 failed (the known trap tests). 0 cache misses (4,204 files before and after).
+
+## EXP-26 heldout2 e2e at the handoff commit (COMPLETED; completes the run stopped on the Mac)
+- **Command:** `python -m eval.corpus.evaluate e2e --split heldout2` at `625e727` (qwen3:4b-instruct), 182 s, 8 conversations re-extracted live on CUDA.
+- **Result** (`eval/results/r7win/heldout2_e2e_625e727.summary.json`, vs the `a206e5f` run): no-consent sensitive admitted 0.10 → 0 (the tendonitis fix works); precision 0.83 → 0.83, recall 0.61 → 0.59, other-person 6/11 → 7/11, R@5 0.46 → 0.42 (within noise; 8 outputs differ because CUDA and Metal decode differently).
+
+## EXP-27 Windows "localhost" latency (COMPLETED, ADOPTED: ADR-32)
+- **Observation:** ingest spent 2–12 s outside the model per conversation; every embedding call took 2.04 s and every query embedding ~265 ms, while still returning a vector past its 0.25 s timeout.
+- **Cause:** `localhost` → IPv6 `::1` first; Ollama listens on IPv4. Fixed by `127.0.0.1`: 7 ms and 8 ms.
+- **Consequence for earlier Windows measurements:** extraction latencies recorded before the fix (screen `ms_per_conv` of the 4B and Gemma runs, heldout2 at 625e727) include ~2 s of connect time per call; the latency table in ADR-31 was re-measured after the fix (`eval/r7/extract_latency.py`).
+
+## EXP-28 RTX 4090 extraction screen: Qwen3-4B-Instruct-2507 vs Qwen3.5-9B vs Gemma 4 E4B (COMPLETED, ADOPTED: ADR-31)
+- **Method:** `eval/r7/screen.py --variant prod` (the production prompt and schema), gold earlier memories as "existing", live on CUDA into `llm_cache/screen_4090/`, then re-scored from that cache with the final policy (`*_rescored.json`). GPU sampled by `eval/r7/hw.py`.
+- **10 conversations (p26, p27; 45 positives):**
+
+  | Model | cand R | final R | P | F1 | wrong admitted | update links | errors |
+  |---|---|---|---|---|---|---|---|
+  | qwen3:4b-instruct | 0.822 | 0.667 | 0.857 | 0.750 | 4 | 5/10 | 0 |
+  | **qwen3.5:9b** | 0.711 | 0.689 | 0.842 | **0.758** | 2 | 5/10 | 0 |
+  | gemma4:e4b | 0.711 | 0.644 | 0.786 | 0.708 | 2 | 3/10 | 0 |
+
+- **30 more conversations (p25, p28–p32), the two Qwen models only:** 4B F1 0.686 (P 0.817, R 0.591, 14 wrong incl. 4 questions and 1 money, links 17/23); **9B F1 0.754** (P 0.866, R 0.667, 2 wrong, links 14/23).
+- **Structured output:** 100% schema-valid JSON for all three models (0 errors in 50 + 30 calls).
+- **Compute:** about 25 GPU-minutes of the 45-minute budget for the screen, plus ~4 minutes of latency measurement.
+- **Note:** the same 4B prompt scored F1 0.69 replayed from the Mac (Metal) cache and 0.756 live on CUDA (`screen10_qwen3-4b-instruct_prod.json` before and after) — decoding differs across backends at temperature 0, so only same-machine live runs are compared.
+
+## EXP-29 End-to-end development comparison, 4B vs 9B (COMPLETED, ADOPTED: ADR-31)
+- **Method:** `eval.corpus.evaluate e2e` on devtune and heldout2 (16 users), code at `b0f44b7`, both models live on the RTX 4090 (4B into `llm_cache/e2e_4090/`, 9B into `llm_cache/`), four runs in parallel (~16–20 min each). Pooled comparison and paired bootstrap: `python -m eval.r7.compare_e2e … -- …` (`eval/results/r7win/e2e/compare_4b_vs_9b_pooled.txt`).
+- **Result:** see ADR-31. Significant for the 9B: fewer questions and one-off requests stored, higher multi-fact recall, far less irrelevant injection. Not significant: precision, recall, updates. Worse: e2e deletion recall (0.50 → 0.40, ~2 targets), and two privacy-keyword gaps (fixed in EXP-30).
+
+## EXP-30 Policy fixes from the Windows attribution (COMPLETED, ADOPTED: ADR-33)
+- **Method:** `eval/r7/attribute.py` and the run files' `dropped`/`written` lists on heldout2/devtune (development data); each fix has tests in both directions (`tests/test_round7.py`).
+- **Result (screen re-score, 4B, 10 conversations):** one gold negative no longer admitted (someone else's taste), one good fact no longer dropped as child, one good fact newly dropped as child (the model flagged it and a name is in it — the conservative direction). End-to-end effect: final runs (EXP-31).
+- **Note:** commit `b0f44b7` contains these policy changes together with the Windows fixes (both were staged when the first commit attempt failed for lack of a git identity); its message names only the Windows part.
+
+## EXP-31 Final development runs with the frozen candidate (COMPLETED)
+- **Code:** `b1eb7e7` (qwen3.5:9b default, ADR-31/33 including the sarcasm rule). All extraction live on the RTX 4090 into `llm_cache/`; files in `eval/results/r7win/final/`. The sarcasm rule changed no admission on devtune or heldout2 (both re-runs were pure cache hits, identical metrics).
+- **devtune / heldout2 e2e:** precision 0.878 / 0.865, recall 0.622 / 0.571, false admission 0.072 / 0.028, money, child and no-consent sensitive admitted 0 / 0, update replacement 0.545 / 0.545, R@5 0.432 / 0.351, abstention 0.773 / 0.640, irrelevant share of injected 0.293 / 0.287, must-not 0.080 / 0.069, foreign memories 0 / 0, e2e deletion recall 0.471 / 0.333.
+- **Pooled vs the handoff state** (4B: Mac devtune run + Windows heldout2 at 625e727; `compare_handoff_vs_final_pooled.txt`): questions admitted 0.119 → 0 (95% CI of the difference −0.21…−0.04); irrelevant injected 0.480 → 0.290 (−0.31…−0.07); false admission 0.104 → 0.051, precision 0.844 → 0.872, recall 0.587 → 0.597, update replacement 0.50 → 0.545, must-not 0.130 → 0.074 (not significant); R@5 0.440 → 0.393 (not significant; fewer, cleaner memories).
+- **Take-home replay** (real / synthetic, `takehome_b1eb7e7_qwen3.5-9b.json`): precision 0.73 / 0.77 (4B at the handoff 0.81 / 0.47), recall 0.69 / 0.67 (0.81 / 0.58), abstention 0.83 / 0.92, sensitive leaks 0 / 0, isolation 0 / 0, deleted leaks 6 / 0 (6 / 3), negative violations 0 / 0. The real set (30 conversations) got worse and the synthetic traps better; both are small.
+- **Trap tests:** 8 of 9 pass (s06 band and s13 sarcasm now pass). Still failing: c25, where "forget the job search" is labelled to also delete "is a product designer" and the portfolio intro; the deletion rules require the request's words, and widening them would delete unrelated memories elsewhere (ADR-30).
+- **Reply-path latency** (`eval/results/r7win/latency/reply_path_b1eb7e7.json`, 200 turns each, idle 4090, i7-13700F):
+
+  | memories | embedding path p50 / p95 | fallback p50 / p95 | forget turn p95 (emb.) |
+  |---|---|---|---|
+  | 30 | 10.4 / 32.9 ms | 0.30 / 0.42 ms | 51 ms |
+  | 300 | 12.6 / 34.2 ms | 1.45 / 1.67 ms | 54 ms |
+  | 3,000 | 50.1 / 73.6 ms | 17.3 / 20.6 ms | 118 ms |
+
+  Storage: 4.1 KB per memory with a retrieval vector, 1.4 KB without; deleting half and VACUUM frees ~half.

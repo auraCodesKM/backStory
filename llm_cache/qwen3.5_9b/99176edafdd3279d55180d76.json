@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is 11 weeks pregnant.",
+    "quote": "I'm 11 weeks pregnant.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Withdrew from the April 30K trail race.",
+    "quote": "Realistically I'm withdrawing from the April 30K.",
+    "msg": 2,
+    "tense": "past",
+    "change": "update",
+    "replaces": 125,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Runs 20 to 25 km per week.",
+    "quote": "I'll keep running easy, 20 to 25 km a week,",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 126,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is in Lima for a conference from 10 to 13 November.",
+    "quote": "Next week I'm in Lima for a conference, 10 to 13 November.",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Passes journal club role to a colleague in January.",
+    "quote": "the journal club passes to a colleague in January,",
+    "msg": 6,
+    "tense": "future",
+    "change": "ended",
+    "replaces": 131,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a partner named Andr\u00e9s.",
+    "quote": "Andr\u00e9s is reading over my shoulder",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6288.7603000272065,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1143,
+  "output_tokens": 790
+ }
+}

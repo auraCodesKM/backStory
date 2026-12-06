@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Volunteers at a Buddhist temple on Saturdays.",
+    "quote": "I volunteer at the Buddhist temple on Saturdays.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "volunteering",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1161.1560999881476,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 700,
+  "output_tokens": 139
+ }
+}

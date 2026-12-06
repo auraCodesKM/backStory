@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is Buddhist.",
+    "quote": "I am Buddhist",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Eats only vegetarian food on the 1st and 15th day of the lunar month.",
+    "quote": "on the 1st and 15th day of the lunar month I eat only vegetarian food",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Likes fish, especially grilled mackerel.",
+    "quote": "I like very much fish, especially grilled mackerel",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not eat spicy food well due to a weak stomach.",
+    "quote": "I do not eat spicy food well, my stomach is not strong",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a cataract in the left eye.",
+    "quote": "I have a cataract in the left eye",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short answers of three or four sentences.",
+    "quote": "make the answers shorter please, three or four sentences",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 34796.2228001561,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1168,
+  "output_tokens": 784
+ }
+}

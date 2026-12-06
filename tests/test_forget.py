@@ -65,7 +65,7 @@ def test_forget_that_suppresses_earlier_message(conn, monkeypatch):
     _no_model(monkeypatch)
     msgs = [{"role": "user", "content": "my landlord is evicting me"}, {"role": "assistant", "content": "sorry"},
             {"role": "user", "content": "actually forget that"}]
-    r = handle_user_turn(conn, "A", "s01", msgs, now="2026-12-05")
+    handle_user_turn(conn, "A", "s01", msgs, now="2026-12-05")
     assert Store(conn, "A").is_suppressed("s01", 0) and not Store(conn, "A").is_suppressed("s01", 1)
 
 

@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Writes novels.",
+    "quote": "Quiero ideas para el cap\u00edtulo 3 de mi novela.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "writing",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers responses in Spanish.",
+    "quote": "Can you reply to me in Spanish from now on?",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2080.773500027135,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 732,
+  "output_tokens": 256
+ }
+}

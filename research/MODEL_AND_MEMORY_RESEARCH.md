@@ -133,6 +133,18 @@ D (changes as events) is folded into E: `change` = new / update / ended, plus `r
 - Qwen3.5-4B: 9 minutes;
 - variant E on both advanced models: 19 minutes.
 
+### 5b. RTX 4090 screen (Windows, round 7 continuation): the models the Mac could not run
+
+Same harness (`eval/r7/screen.py --variant prod`, gold earlier memories, final policy re-score), all three live on one RTX 4090 with Ollama 0.40.21, so no Metal/CUDA mix. Development users only.
+
+| Model | Params / quant / VRAM | 10 conv. F1 (P / R) | 30 more conv. F1 (P / R) | update links | p50 / p95 per conversation |
+|---|---|---|---|---|---|
+| Qwen3-4B-Instruct-2507 | 4.0B Q4_K_M, 3.7 GB | 0.750 (0.857 / 0.667) | 0.686 (0.817 / 0.591) | 5/10, 17/23 | 4.7 s / 7.8 s |
+| **Qwen3.5-9B** | 9.0B Q4_K_M, 5.6 GB | **0.758** (0.842 / 0.689) | **0.754** (0.866 / 0.667) | 5/10, 14/23 | 5.4 s / 17.0 s |
+| Gemma 4 E4B | 7.5B (4B effective) Q4_K_M | 0.708 (0.786 / 0.644) | — | 3/10 | 2.6 s / 7.2 s |
+
+All three returned schema-valid JSON on every call. Gemma was dropped after the first 10 conversations (lowest recall and linking). The 9B was then compared end to end against the 4B on 16 development users (EXP-29, ADR-31) and adopted.
+
 ## 6. Retrieval experiments (gold memories)
 
 **Setup** (`eval/r7/retrieval.py`):

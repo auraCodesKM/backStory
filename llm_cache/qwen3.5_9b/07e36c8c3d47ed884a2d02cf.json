@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Kyoto.",
+    "quote": "And now we finished moving to Kyoto last week.",
+    "msg": 0,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 109,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Owns a black pine bonsai tree.",
+    "quote": "The black pine is sure.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "hobbies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Drinks one glass of sake with Keiko in the evening.",
+    "quote": "In the evening I enjoy one glass of sake with Keiko",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wife Keiko's birthday is March 14.",
+    "quote": "Last week I forgot Keiko's birthday, she was angry",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6192.90759996511,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1086,
+  "output_tokens": 518
+ }
+}

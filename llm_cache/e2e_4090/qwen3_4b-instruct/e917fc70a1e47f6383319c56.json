@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Owns a small banca with 25hp engine",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "naa nay bag-o nga makina!! 25hp na, mas paspas",
+    "replaces": 69,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Plans to bring banca to Cebu City on 18 Nov for engine install at Mang Rudy's in Pasil",
+    "forgotten": true,
+    "msg": 9,
+    "quote": "the nov 18 trip we cancel, mang rudy come here to install instead",
+    "replaces": 79,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "home",
+    "until": "2026-11-18"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Sells dried danggit fish online with nephew managing Facebook page",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "also now me and lorna start selling danggit dried fish online, my nephew help with the facebook page",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "business",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Fishes from 4am to 9am only due to blood pressure concerns",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "i change my fishing now, 4am to 9am only. doctor say no more night becoz of my blood pressure",
+    "replaces": 72,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Daughter Jhen is a nursing graduate preparing for the board exam in November",
+    "forgotten": false,
+    "msg": 14,
+    "quote": "keep jhen, she is big already hehe. just the small ones",
+    "replaces": 76,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "daughter Jhen",
+    "tense": "current",
+    "topic": "education",
+    "until": "2026-11-30"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lorna reminds user to take medicine; user forgets regularly",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "haha i always forget my medicine pero si lorna ang mag remind",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User does not want younger children mentioned in conversations",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "can you forget about my kids? dont want them in the computer",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 24959.156300174072,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1249,
+  "output_tokens": 920
+ }
+}

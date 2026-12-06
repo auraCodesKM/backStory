@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Berlin",
+    "quote": "jestem ju\u017c w berlinie",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does bouldering at a hall in Kreuzberg",
+    "quote": "found a bouldering hall in kreuzberg",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 4,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Ola",
+    "fact": "Flies to Berlin from Wroc\u0142aw on 30 December 2026 for New Year's Eve",
+    "quote": "ola przylatuje 30 grudnia z wroc\u0142awia na sylwestra",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "girlfriend Ola",
+    "fact": "Is vegan",
+    "quote": "ona wega\u0144ska",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6227.293799864128,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1133,
+  "output_tokens": 520
+ }
+}

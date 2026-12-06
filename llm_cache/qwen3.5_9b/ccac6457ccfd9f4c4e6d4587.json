@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers responses in English.",
+    "quote": "Puedes volver a responderme en ingl\u00e9s?",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a book deadline with an editor on January 15.",
+    "quote": "deadline with my editor is January 15",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-01-15"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2270.2851998619735,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 729,
+  "output_tokens": 274
+ }
+}

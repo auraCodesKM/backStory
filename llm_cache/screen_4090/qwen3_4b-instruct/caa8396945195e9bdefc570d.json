@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Son-in-law lost a lot of money in pachinko",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "My son-in-law lost a lot of money in pachinko",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Emi asked to lend 2 million yen",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Emi asked us to lend ",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Hiroshi says no to the loan",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Hiroshi says no",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Has savings for a new oven, 1.5 million yen",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "We have savings for a new oven, 1.5 million",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "If loan given, oven must wait one more year",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "If we lend, the oven must wait one more year",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User questions whether it is wrong to say no to daughter",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "is it wrong to say no to your own daughter?",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Hiroshi says no to the loan",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "Hiroshi says no",
+    "replaces": 2,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5756.597999949008,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1056,
+  "output_tokens": 800
+ }
+}

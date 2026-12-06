@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers answers in Italian in the evening.",
+    "quote": "From now please answer me in italian, in the evening I am too tired for the english.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Hosts 18 people for lunch at Christmas.",
+    "quote": "Per Natale siamo 18 a pranzo, cucino io.",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "events",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not eat mushrooms.",
+    "quote": "Remember for the menu that I don't eat the mushrooms, never.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is Catholic and does not eat meat on Fridays of Lent.",
+    "quote": "I am catholic and I don't eat meat on the Fridays of Lent, please keep this in memory.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "religion",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sleeps in the guest room because husband Franco snores.",
+    "quote": "Ah, Franco snores like a tractor since the harvest, I sleep in the guest room",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Harvested 1,200 litres of olive oil.",
+    "quote": "The harvest went very well, 1,200 litres of oil",
+    "msg": 8,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 24170.401599956676,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1200,
+  "output_tokens": 811
+ }
+}

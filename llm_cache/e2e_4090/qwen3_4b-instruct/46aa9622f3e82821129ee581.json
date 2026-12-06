@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Eats mutton sometimes",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "I changed my mind about red meat, I eat mutton now sometimes",
+    "replaces": 2,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Plans to apply to NHS trusts in the Midlands",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "I am thinking, after I get the PIN, I will apply to NHS trusts in the Midlands",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "job",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23030.733899911866,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1230,
+  "output_tokens": 245
+ }
+}

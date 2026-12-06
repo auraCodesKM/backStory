@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers trains over flights for travel.",
+    "quote": "I prefer trains over flights where possible",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1117.6811000332236,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 690,
+  "output_tokens": 135
+ }
+}

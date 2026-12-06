@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has 6 years of experience in fintech and health.",
+    "quote": "6 years across fintech and health.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "career",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1226.3087001629174,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 801,
+  "output_tokens": 139
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers answers in English for Easter posts.",
+    "quote": "can you write the post for Instagram in english?",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Dislikes mushrooms in the Easter menu.",
+    "quote": "no mushrooms in the Easter menu for the guests",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has painters working in the rooms until March.",
+    "quote": "I have the painters in the rooms until March.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-03-31"
+   },
+   {
+    "subject": "user",
+    "fact": "Eats meat only on Sundays with the family.",
+    "quote": "meat only on Sunday with the family.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 36119.947500061244,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1079,
+  "output_tokens": 520
+ }
+}

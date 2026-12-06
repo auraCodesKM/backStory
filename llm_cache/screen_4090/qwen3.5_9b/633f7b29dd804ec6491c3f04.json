@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Roster changing to 7-on, 7-off from March 2027 (uncertain status).",
+    "quote": "roster's changing again, 7 on 7 off from march",
+    "msg": 4,
+    "tense": "future",
+    "change": "update",
+    "replaces": 16,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers distances in miles now.",
+    "quote": "give me distances in miles from now on",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 13,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Uses a US app for distance tracking.",
+    "quote": "using a us app now",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to do the Perth Marathon in October 2027.",
+    "quote": "maybe ill do the perth marathon in oct",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has children (needs to book swimming lessons).",
+    "quote": "dont let me forget to book the kids swimming lessons",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5215.511699905619,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1087,
+  "output_tokens": 655
+ }
+}

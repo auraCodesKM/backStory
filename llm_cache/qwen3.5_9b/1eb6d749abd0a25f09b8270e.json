@@ -1,0 +1,14 @@
+{
+ "parsed": {
+  "status": "success",
+  "message": "Received empty object.",
+  "data": {}
+ },
+ "meta": {
+  "latency_ms": 2862.6528000459075,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 21,
+  "output_tokens": 28
+ }
+}

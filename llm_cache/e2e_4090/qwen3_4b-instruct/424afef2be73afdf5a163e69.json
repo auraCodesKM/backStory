@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Will travel to Toronto from 20 March to 30 April",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "Now I will travel on 20 March, after Eid, and come back on 30 April",
+    "replaces": 30,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": "2026-04-30"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Observes Ramadan with iftar and suhoor",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "Please remember that I fast in Ramadan",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": "2026-03-31"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Checks blood sugar twice daily with a machine",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "I check twice a day with the machine",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Breaks fast with dates and water, then a balanced meal",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "Break the fast with dates and water, then a balanced meal",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a positive view of assistant's patience",
+    "forgotten": false,
+    "msg": 1,
+    "quote": "I have a positive view of assistant's patience",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationship",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has played backgammon for fifty years",
+    "forgotten": false,
+    "msg": 28,
+    "quote": "Has played backgammon for fifty years",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "hobby",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Every Thursday afternoon, user plays backgammon at a caf\u00e9 near Rainbow Street",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "Thursday backgammon continues. The friends are good company in these days",
+    "replaces": 27,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "routine",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has a positive view of assistant's patience",
+    "forgotten": false,
+    "msg": 1,
+    "quote": "I have a positive view of assistant's patience",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationship",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22067.866099998355,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1111,
+  "output_tokens": 948
+ }
+}

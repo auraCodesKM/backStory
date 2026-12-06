@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers French responses for administrative tasks (CAF, pr\u00e9fecture) and English for code/other topics.",
+    "quote": "for admin stuff like CAF, pr\u00e9fecture etc reply in french. for code and everything else english is still good",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 34,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a residence permit renewal appointment scheduled for March 3, 2027 at 9:00.",
+    "quote": "i have my titre de s\u00e9jour renewal rdv on 3 march at 9h",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "legal",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Requests that the assistant forget details about their workplace due to a manager's privacy concerns.",
+    "quote": "pls forget where i work, my manager is weird about this kind of stuff",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": 42,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is currently fasting.",
+    "quote": "fasting started this week so i'm sooo tired at training",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is tired due to fasting.",
+    "quote": "fasting started this week so i'm sooo tired at training",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28245.47820002772,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1257,
+  "output_tokens": 700
+ }
+}

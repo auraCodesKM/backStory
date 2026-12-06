@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Started a Korean calligraphy class on Friday afternoons.",
+    "quote": "Now I started a second class, Korean calligraphy, on Friday afternoons.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Daughter is pregnant with a baby due in July.",
+    "quote": "My daughter is pregnant again, the baby comes in July.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Underwent cataract surgery and vision has improved.",
+    "quote": "The cataract surgery went well, I see much better now.",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Dog Bori is now 10 years old.",
+    "quote": "And Bori had his birthday, now he is 10 years old.",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 4,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want memories about his late wife kept.",
+    "quote": "Only about my late wife, it makes me sad when you mention it.",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 3,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want memories about his daughter Soo-ah kept.",
+    "quote": "Also please delete the things about my family.",
+    "msg": 8,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 6,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want memories about his daughter's pregnancy kept.",
+    "quote": "Ah, forget that, it is her news, not mine.",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 7392.4706999678165,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1159,
+  "output_tokens": 927
+ }
+}

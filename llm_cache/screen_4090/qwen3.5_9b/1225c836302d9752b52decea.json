@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has savings of 1.5 million yen intended for a new oven.",
+    "quote": "We have savings for a new oven, 1.5 million.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3275.069599971175,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1087,
+  "output_tokens": 148
+ }
+}

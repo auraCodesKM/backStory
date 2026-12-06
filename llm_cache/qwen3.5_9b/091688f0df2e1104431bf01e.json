@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is vegan.",
+    "quote": "I'm vegan and Sam is gluten-free",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "Sam",
+    "fact": "Is gluten-free.",
+    "quote": "I'm vegan and Sam is gluten-free",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1976.368699921295,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 723,
+  "output_tokens": 249
+ }
+}

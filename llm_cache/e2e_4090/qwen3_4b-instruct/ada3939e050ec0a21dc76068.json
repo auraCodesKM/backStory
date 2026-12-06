@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Studies from 5 to 6.30 am until Raya",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I now study from 5 to 6.30 am instead",
+    "replaces": 98,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": "2027-03-31"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Prefers numbered points with one-line summaries",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Please keep using numbered points",
+    "replaces": 96,
+    "sensitive": "none",
+    "standing": true,
+    "subject": "user",
+    "tense": "current",
+    "topic": "communication",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Does not respond well to Pomodoro method",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "I am not doing it this year because of the exam",
+    "replaces": 97,
+    "sensitive": "none",
+    "standing": true,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Studies only during weekday evenings after 9.30 pm and Sunday afternoon",
+    "forgotten": false,
+    "msg": 9,
+    "quote": "I now study from 5 to 6.30 am instead",
+    "replaces": 90,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Migraine has been bad this week, possibly from fasting",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "My migraine has been bad this week",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": true,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Passed HSK 2 last month",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "I passed HSK 2 last month",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "subject": "user",
+    "tense": "past",
+    "topic": "skills",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "CFA exam deferred to May 2027",
+    "forgotten": false,
+    "msg": 13,
+    "quote": "You deferred to the May 2027 window",
+    "replaces": 98,
+    "sensitive": "none",
+    "standing": true,
+    "subject": "user",
+    "tense": "future",
+    "topic": "exam",
+    "until": "2027-05-31"
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Has been taking Mandarin classes on Tuesday evenings since July",
+    "forgotten": false,
+    "msg": 14,
+    "quote": "I am not doing it this year because of the exam",
+    "replaces": 94,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "skills",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 20211.46299992688,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1227,
+  "output_tokens": 953
+ }
+}

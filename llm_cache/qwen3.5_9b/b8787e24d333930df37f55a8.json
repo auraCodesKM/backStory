@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Pune.",
+    "quote": "I moved to Pune last week!",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1146.1297001224011,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 786,
+  "output_tokens": 131
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Writes novels.",
+    "quote": "Lucia's allergy is too dramatic, my editor says.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "writing",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a book deadline with an editor on January 15.",
+    "quote": "Lucia's allergy is too dramatic, my editor says.",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "deadline",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-01-15"
+   },
+   {
+    "subject": "user",
+    "fact": "Writes in Spanish.",
+    "quote": "Reescribo la escena del cap\u00edtulo 1 con Luc\u00eda intolerante a la lactosa...",
+    "msg": 1,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Writes in Spanish.",
+    "quote": "Escribe novelas.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4029.466100037098,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 719,
+  "output_tokens": 517
+ }
+}

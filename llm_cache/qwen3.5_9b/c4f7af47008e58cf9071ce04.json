@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is considering resigning due to ethical concerns about a client's inventory valuation.",
+    "quote": "I am considering resigning over it.",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has received a job offer for an internal audit role at a bank in Penang.",
+    "quote": "I also have an offer from a bank in Penang, in internal audit",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a son named Irfan who is currently attending school.",
+    "quote": "Irfan would have to change schools.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is planning to decide on the job offer by the end of November 2026.",
+    "quote": "I will decide by the end of the month.",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": "2026-11-30"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10104.04000012204,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1164,
+  "output_tokens": 552
+ }
+}

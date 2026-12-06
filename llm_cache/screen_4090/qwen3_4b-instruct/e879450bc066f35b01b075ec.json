@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User broke up with Kevo after 3 years",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "me n kevo broke up after 3 yrs. hes keeping the flat deposit",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "relationship",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User has been on sertraline since June",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "been on sertraline since june and now this. cant focus on edits at all",
+    "replaces": 10,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User needs to communicate delays to clients professionally",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "how do i tell clients im delayed without sounding unprofessional",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "work",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 3825.646099867299,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 928,
+  "output_tokens": 363
+ }
+}

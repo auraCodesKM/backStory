@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Runs a residents' journal club at the hospital.",
+    "quote": "I run the residents' journal club at the hospital",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Next journal club session is on 15 October.",
+    "quote": "next session is 15 October",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-10-15"
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers answers for PGY-2 residents without basic explanations.",
+    "quote": "They're mostly PGY-2, so skip the basics",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want mortgage details stored.",
+    "quote": "I'd rather not have mortgage details stored anywhere",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Will work day shifts only starting in November.",
+    "quote": "from November I'm on day shifts only for three months",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-06"
+   },
+   {
+    "subject": "user",
+    "fact": "Will cover the department's teaching coordinator role.",
+    "quote": "while I cover the department's teaching coordinator role",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-06"
+   },
+   {
+    "subject": "user",
+    "fact": "Will not run long distances after night shifts when nights return.",
+    "quote": "no long runs after nights, whenever nights come back",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": 128,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 12967.862899880856,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1123,
+  "output_tokens": 931
+ }
+}

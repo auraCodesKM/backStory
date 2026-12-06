@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a phone repair kiosk at the mall on Tuesdays, Thursdays, and Saturdays.",
+    "quote": "i work at a phone repair kiosk at the mall tue thu sat",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Takes Calculus 2, Physics 1, and English Composition at a community college.",
+    "quote": "im taking calc 2, physics 1 and english comp at the community college",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cannot study after 10 PM due to fatigue.",
+    "quote": "i cant study after 10pm my brain just shuts off lol",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short study blocks of 25 minutes followed by breaks.",
+    "quote": "i do way better w short blocks like 25 min then a break",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to transfer to UTEP next fall for mechanical engineering.",
+    "quote": "i wanna transfer to UTEP next fall for mechanical engineering",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Needs to maintain a GPA of at least 3.5 to be safe for transfer.",
+    "quote": "need at least a 3.5 to be safe",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "brother",
+    "fact": "Has a younger brother who is 9 years old.",
+    "quote": "also my little bro is 9",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10517.635499825701,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1103,
+  "output_tokens": 954
+ }
+}

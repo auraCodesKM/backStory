@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Ex-partner Kevo broke up with the user after 3 years.",
+    "quote": "me n kevo broke up after 3 yrs",
+    "msg": 2,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "User has been taking sertraline since June.",
+    "quote": "been on sertraline since june",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2143.91230000183,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 954,
+  "output_tokens": 269
+ }
+}

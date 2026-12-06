@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Does not want their current location stored in memory.",
+    "quote": "dont remember where i live pls. kigali, nairobi, whatever, i just dont want that stored",
+    "msg": 2,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 14,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want their YouTube channel history stored in memory.",
+    "quote": "and the youtube stuff, forget it, channels dead",
+    "msg": 4,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 11,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is training for the Kigali Half Marathon in May.",
+    "quote": "new thing: training for kigali half marathon in may",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want the tattoo goal stored in memory.",
+    "quote": "actually forget that",
+    "msg": 10,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not want previous work details stored in memory.",
+    "quote": "and the work stuff from before, clear it",
+    "msg": 12,
+    "tense": "current",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5238.553500035778,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1065,
+  "output_tokens": 658
+ }
+}

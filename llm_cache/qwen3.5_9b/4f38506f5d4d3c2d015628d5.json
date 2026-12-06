@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Dropped Physics 1 and plans to retake it in the spring.",
+    "quote": "i dropped physics 1, it was destroying me fr. gonna retake it in the spring",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 110,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works at a phone repair kiosk on Mondays, Wednesdays, and Fridays from 4 to 9.",
+    "quote": "they moved my kiosk shifts, now its mon wed fri 4 to 9",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 109,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a t\u00edo (uncle) who lives in or near Elephant Butte.",
+    "quote": "the fishing thing w my t\u00edo got pushed to nov 8 bc of his work",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a quince gig booked for the band.",
+    "quote": "the quince gig went crazy good, we got booked for 2 more",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "band",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has asthma and wants to start lifting weights at the school gym.",
+    "quote": "the school gym is free so i wanna start lifting. i have asthma tho",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10001.229799818248,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1231,
+  "output_tokens": 711
+ }
+}

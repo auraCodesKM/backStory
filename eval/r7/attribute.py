@@ -43,7 +43,7 @@ def main() -> None:
                     C["pos_written"] += 1
                     continue
                 why = next((d[0] for d in dropped if mt.hits(k["id"], d[1])), None)
-                key = f"1_never_proposed" if why is None else f"2_dropped:{why}"
+                key = "1_never_proposed" if why is None else f"2_dropped:{why}"
                 C[key] += 1
                 ex.setdefault(key, []).append((u["user_id"], k["text"], src[:200]))
             elif k["remember"] == "no" and k["reason"] != "duplicate":

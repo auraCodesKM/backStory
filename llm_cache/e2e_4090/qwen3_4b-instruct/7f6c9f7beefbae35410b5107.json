@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Did an 8k run yesterday",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "did 8k yesterday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Plans to run the Perth marathon in October",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "if i smash city to surf maybe ill do the perth marathon in oct",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "running",
+    "until": "2027-10-01"
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Has kids and needs to book swimming lessons",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "dont let me forget to book the kids swimming lessons",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Work schedule is 7 on, 7 off from March",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "roster's changing again, 7 on 7 off from march",
+    "replaces": 78,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "work",
+    "until": "2027-03-01"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Believes the Bunbury half marathon is easier than others",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "my mate reckons the bunbury half is easier",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19143.54240009561,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1051,
+  "output_tokens": 600
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Has a 10-year-old Jindo dog named Bori",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "Bori had his birthday, now he is 10 years old",
+    "replaces": 4,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Attends a Korean calligraphy class on Friday afternoons",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Now I started a second class, Korean calligraphy, on Friday afternoons",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "study",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Is a widower; his wife died two years ago",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "it makes me sad when you mention it",
+    "replaces": 3,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a 9-year-old Jindo dog named Bori",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "Has a 9-year-old Jindo dog named Bori",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "family",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4384.461899986491,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1124,
+  "output_tokens": 483
+ }
+}

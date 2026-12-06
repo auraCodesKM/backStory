@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Sister Chloe's lad lives in a house with a 5-year-old son",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "my sister chloe's lad is 5 on saturday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "sister Chloe's lad",
+    "tense": "current",
+    "topic": "gift",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Sister Chloe's 5-year-old son is into dinosaurs",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "need a present idea, hes mad into dinosaurs",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "sister Chloe's lad",
+    "tense": "current",
+    "topic": "gift",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": true,
+    "fact": "User is saving for a van for self-employment",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "actually forget the van thing its not happening anytime soon",
+    "replaces": 108,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "goal",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User has a girlfriend named Aisha who is vegan",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "gf wants to do something for our anniversary on 12 oct",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "Aisha",
+    "tense": "current",
+    "topic": "relationship",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User and girlfriend plan anniversary activities in Manchester under \u00a380",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "ideas in manchester under like 80 quid",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user and girlfriend",
+    "tense": "future",
+    "topic": "event",
+    "until": "2026-10-12"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User's girlfriend dislikes loud places",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "she hates loud places too",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "Aisha",
+    "tense": "current",
+    "topic": "preference",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User booked anniversary activity: canal walk and vegan dinner",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "booked the 1st one",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user and girlfriend",
+    "tense": "future",
+    "topic": "event",
+    "until": "2026-10-12"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23098.329900065437,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 941,
+  "output_tokens": 845
+ }
+}

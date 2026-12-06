@@ -1,0 +1,207 @@
+﻿{
+ "metrics": {
+  "recall@1": 0.0492,
+  "recall@3": 0.5231,
+  "recall@5": 0.6225,
+  "recall@all": 0.6225,
+  "mrr": 0.3749,
+  "ndcg@5": 0.4158,
+  "p@5": 0.2036,
+  "injected_irrelevant_share": 0.1699,
+  "queries_with_irrelevant": 0.3305,
+  "retrieval_abstention_acc": 0.8143,
+  "must_not_violation": 0.025,
+  "stale_retrieval": 0.0111,
+  "multi_hop_all": 0.2093,
+  "temporal_recall": 0.6587,
+  "foreign_memories": 0.0,
+  "e2e_false_deletions": 0,
+  "e2e_relearned_after_delete": 0,
+  "e2e_negative_deleted": 0.0,
+  "del_recall_now": 0.6216,
+  "del_direct_recall_now": 0.6891,
+  "del_recall_if_yes": 0.8649,
+  "del_precision_now": 0.9583,
+  "del_precision_if_yes": 0.7072,
+  "del_false_now": 4,
+  "del_false_if_yes": 53,
+  "del_kept_violations": 15,
+  "del_negative_any_deleted": 0.0175,
+  "del_ambiguous_asked": 0.7222,
+  "del_cross_conv_confirmed": 0,
+  "del_history_leak": 0,
+  "recall_q_current_state": 0.6284,
+  "recall_q_direct": 0.8571,
+  "recall_q_implicit": 0.5181,
+  "recall_q_multi_hop": 0.5581,
+  "recall_q_sensitive_context": 0.4394,
+  "recall_q_temporal": 0.6703,
+  "n": {
+   "users": 23,
+   "positives": 0,
+   "negatives": 0,
+   "queries": 351,
+   "queries_with_relevant": 276,
+   "update_replace": 0,
+   "deletion_targets": 148
+  }
+ },
+ "ci95": {
+  "recall@1": [
+   0.0141,
+   0.0979
+  ],
+  "recall@3": [
+   0.4541,
+   0.5932
+  ],
+  "recall@5": [
+   0.569,
+   0.6754
+  ],
+  "recall@all": [
+   0.569,
+   0.6754
+  ],
+  "mrr": [
+   0.3101,
+   0.4509
+  ],
+  "ndcg@5": [
+   0.3619,
+   0.4747
+  ],
+  "p@5": [
+   0.1813,
+   0.2271
+  ],
+  "injected_irrelevant_share": [
+   0.1449,
+   0.1941
+  ],
+  "queries_with_irrelevant": [
+   0.282,
+   0.3838
+  ],
+  "retrieval_abstention_acc": [
+   0.7059,
+   0.9104
+  ],
+  "must_not_violation": [
+   0.0,
+   0.0625
+  ],
+  "stale_retrieval": [
+   0.0,
+   0.0385
+  ],
+  "multi_hop_all": [
+   0.1087,
+   0.325
+  ],
+  "temporal_recall": [
+   0.5818,
+   0.741
+  ],
+  "foreign_memories": [
+   0.0,
+   0.0
+  ],
+  "e2e_false_deletions": [
+   0,
+   0
+  ],
+  "e2e_relearned_after_delete": [
+   0,
+   0
+  ],
+  "e2e_negative_deleted": [
+   0.0,
+   0.0
+  ],
+  "del_recall_now": [
+   0.3304,
+   0.789
+  ],
+  "del_direct_recall_now": [
+   0.3492,
+   0.8376
+  ],
+  "del_recall_if_yes": [
+   0.7411,
+   0.9353
+  ],
+  "del_precision_now": [
+   0.8511,
+   1.0
+  ],
+  "del_precision_if_yes": [
+   0.5324,
+   0.8274
+  ],
+  "del_false_now": [
+   0,
+   9
+  ],
+  "del_false_if_yes": [
+   35,
+   73
+  ],
+  "del_kept_violations": [
+   9,
+   21
+  ],
+  "del_negative_any_deleted": [
+   0.0,
+   0.0545
+  ],
+  "del_ambiguous_asked": [
+   0.5,
+   0.9375
+  ],
+  "del_cross_conv_confirmed": [
+   0,
+   0
+  ],
+  "del_history_leak": [
+   0,
+   0
+  ],
+  "recall_q_current_state": [
+   0.5,
+   0.7513
+  ],
+  "recall_q_direct": [
+   0.7727,
+   0.9375
+  ],
+  "recall_q_implicit": [
+   0.375,
+   0.6572
+  ],
+  "recall_q_multi_hop": [
+   0.461,
+   0.6508
+  ],
+  "recall_q_sensitive_context": [
+   0.3095,
+   0.5691
+  ],
+  "recall_q_temporal": [
+   0.5444,
+   0.7852
+  ]
+ },
+ "system": {
+  "retrieval_turn_ms": [
+   6.53,
+   10.072,
+   12.6
+  ],
+  "deletion_turn_ms": [
+   6.222,
+   12.936,
+   16.528
+  ]
+ }
+}

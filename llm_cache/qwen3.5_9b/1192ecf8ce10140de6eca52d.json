@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Is traveling to Toronto from 20 March to 30 April.",
+    "quote": "Now I will travel on 20 March, after Eid, and come back on 30 April.",
+    "msg": 0,
+    "tense": "future",
+    "change": "update",
+    "replaces": 26,
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-04-30"
+   },
+   {
+    "subject": "user",
+    "fact": "Fast during Ramadan.",
+    "quote": "Please remember that I fast in Ramadan.",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "religion",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Checks blood sugar twice a day with a machine.",
+    "quote": "I check twice a day with the machine.",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a friend named Khalil who passed away.",
+    "quote": "the chess with Khalil, forget all of that. He passed away last week.",
+    "msg": 10,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16135.779399890453,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1150,
+  "output_tokens": 543
+ }
+}

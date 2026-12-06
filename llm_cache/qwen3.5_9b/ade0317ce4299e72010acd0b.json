@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Prefers receiving options in bullet points.",
+    "quote": "can you give me 3 names for a sourdough loaf with seeds",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1184.63179981336,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 811,
+  "output_tokens": 143
+ }
+}

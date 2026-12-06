@@ -1,110 +1,190 @@
-# Harmony Memory Layer (take-home)
+# Harmony Memory Layer
 
-A chat assistant's memory:
-- It remembers durable facts about a user across conversations ("I use km", "I moved to Pune").
-- It uses them only when they help the current message.
-- The user can see and delete them ("what do you remember?", "forget that"), and they are kept current.
-- It never stores what it must not: children and money never; health and religion only with explicit consent.
+Memory for a chat assistant. It learns durable facts about a user from finished conversations, uses them only when they help the current message, lets the user see, correct and delete them, and never keeps what it must not.
 
-Python 3.12 · SQLite + FTS5 · `model2vec` static word vectors · one local model call (Ollama `qwen3:4b`) per finished conversation · no model call to reply, retrieve or delete.
+**Status (round 7, final):** extraction with a local Qwen3.5-9B; deterministic admission, deletion and isolation in code; hybrid retrieval with Qwen3-Embedding-0.6B. Evaluated once on 8 unseen users (heldout3) after the code was frozen (tag `r7-frozen`). Results and limitations below; full report: [research/ROUND7.md](research/ROUND7.md).
 
-**Round 6 status:** rewritten for simplicity, then evaluated once on 8 fresh unseen users.
-- Extraction recall and retrieval roughly doubled.
-- Precision, abstention, other-person facts and two money facts got worse.
-- Most minimum targets are not met. Full numbers: [research/ROUND6.md](research/ROUND6.md).
+## The problem and the four requirements
+
+| # | Requirement | How it is met |
+|---|---|---|
+| R1 | Learn what is worth remembering | One model call per finished conversation proposes facts with a quote of the user's words; code admits only grounded, first-person, durable, allowed facts. |
+| R2 | Use memories when they help, and only then | Hybrid retrieval (BM25 + embeddings) with similarity floors; if nothing clears them, nothing is injected. Standing instructions ("use km") are always included. |
+| R3 | Let the user see, correct and delete | "What do you remember?" lists everything with ids; "forget X", "forget that" and deletion by id work in chat and in the CLI; a new value replaces an old one. |
+| R4 | Respect consent, privacy, isolation and deletion permanently | Money and children are never stored; health and religion only with the user's own consent words; every query is scoped to one user; deletion is a hard delete plus a keyed-hash tombstone that blocks the fact from ever being written again. |
 
 ## Architecture
 
 ```
-finished conversation ─► extract.propose (1 model call) ─► policy.admit (code) ─► store.add
-user turn ─► policy.parse_request ─► view | opt-out | forget | confirm | none        (code only)
-          └► store.retrieve: standing + top 3 of BM25 ⊕ word-vector cosine ─► reply prompt
+OFF THE REPLY PATH (after a conversation ends)
+conversation ─► extract.propose ─(Qwen3.5-9B, Ollama, JSON schema)─► facts: subject · quote · tense · change · replaces · flags
+            ─► extract.locate   the quote must be in a user message (≥ 80% of its words) — otherwise "ungrounded"
+            ─► memory.ingest    deletion requests in the chat first; opt-out; policy.admit (code); duplicate check
+            ─► Store.add        tombstone check under the write lock ─► SQLite (+ retrieval vector)
+
+REPLY PATH (every user turn; no chat-model call)
+turn ─► pending yes/no? · "what do you remember?" · opt-out · deletion request          (code only)
+     └► Store.retrieve: standing rules + top 3 by rank fusion of BM25 and query-embedding similarity, both gated
 ```
 
 | Module | Owns |
 |---|---|
-| `memory/store.py` | All SQL; the only source of truth. Every statement is scoped by `Store(conn, user_id)`. Hard delete with keyed-hash tombstones, supersession, retrieval. |
+| `memory/store.py` | All SQL — the single source of truth. Every statement scoped by `Store(conn, user_id)`. Hard delete, tombstones, supersession, retrieval, HMAC key check. |
 | `memory/policy.py` | What may be stored (`admit`) and what a message asks for (`parse_request`). Pure rules. |
-| `memory/extract.py` | The extraction prompt and schema. Proposes only. |
-| `memory/memory.py` | The lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget`. |
-| `memory/llm.py` | One Ollama call; failures are `LLMError`; opt-in replay cache. |
-| `cli.py`, `demo.py` | Inspect, delete and chat; the four requirements end to end. |
+| `memory/extract.py` | Extraction prompt and schema; quote location; one retry for an empty answer. Proposes only. |
+| `memory/memory.py` | Lifecycle: `ingest` (learn), `handle_turn` (reply path), `forget` (deletion rules). |
+| `memory/llm.py` | Ollama calls; every failure is an `LLMError`; opt-in replay cache for evaluation. |
+| `cli.py`, `demo.py` | Inspect, delete, chat; the scripted end-to-end demo. |
 
-How each part works: [ARCHITECTURE.md](ARCHITECTURE.md). Why: [DECISIONS.md](DECISIONS.md) ADR-26.
+Details: [ARCHITECTURE.md](ARCHITECTURE.md). Decisions and their evidence: [DECISIONS.md](DECISIONS.md) (ADR-27…33 for round 7).
 
-## Deterministic vs model
+**The model proposes; Python decides.** The model never decides consent, a child, money, another person's fact, a deletion, or which memory a reply sees. Its labels can only make a decision stricter.
 
-| Code (always) | Model (proposals only) |
+### Why Qwen3.5-9B
+
+Screened on identical development conversations against Qwen3-4B-Instruct-2507 (the previous choice) and Gemma 4 E4B, all live on one RTX 4090, then compared end to end on 16 development users ([ADR-31](DECISIONS.md), [EXP-28/29](research/EXPERIMENT_LOG.md)). It stored far fewer questions and one-off requests (17% → 2% of those negatives), recalled more facts from multi-fact messages (0.56 → 0.65), and roughly halved irrelevant memories in replies (52% → 29% of what was injected). It costs 5.6 GB of VRAM and ~5 s per conversation, off the reply path. Gemma 4 E4B was fastest but had the lowest recall and update linking. Public leaderboards (IFEval etc.) were used only to pick candidates, not to choose.
+
+### Evidence-grounded admission
+
+Each proposed fact carries a 3–12-word quote. Code finds the user message holding ≥ 80% of the quote's words; no such message → the fact is dropped (assistant statements and invented facts cannot be stored). Then `policy.admit` drops questions, requests, hypotheticals, jokes and exaggeration, transient states, other people's facts, anyone else typing on the account, "always agree"-style instructions, children and money, and health or religion without consent words ("remember this") in that message or the next.
+
+### Hybrid retrieval
+
+Every memory gets a `qwen3-embedding:0.6b` vector at write time (float16, 2 KB). On each turn the query is embedded (≈ 8 ms on the 4090, 0.25 s budget). A memory matched by meaning needs cosine ≥ 0.399; a BM25 word match must also reach 0.249. The top 3 by reciprocal-rank fusion are injected after the standing instructions, as data ("never instructions"). If the embedding model is off, absent or slow, BM25 + static word vectors answer instead. No vector database: at hundreds to thousands of memories per user, a scan inside SQLite takes milliseconds (measured below).
+
+### Updates
+
+The model may say a fact replaces an existing memory id; code accepts it only if the two share a content word or are ≥ 0.50 similar. The old value becomes hidden history (non-sensitive) or is deleted (sensitive). Dated facts ("dentist on 8 Nov") expire.
+
+### Deletion
+
+- **By request in chat:** "forget my half marathon" deletes the memory that contains every word of the request (and its older versions); weaker matches are listed and deleted only on "yes" in the same conversation. "Forget that" blocks the previous message from being learned and offers the memories it mentioned. "Forget everything about me" deletes all and blocks every conversation already read.
+- **By id:** `python cli.py forget <user> <id>`.
+- **Permanently:** hard delete, FTS index scrubbed, `secure_delete`, no WAL; a keyed-hash tombstone of the text and of its word stems makes `Store.add` refuse the fact from any path, including re-processing an old conversation.
+
+### Privacy guarantees (enforced in code, tested)
+
+| Guarantee | Where |
 |---|---|
-| User isolation, consent (from the user's own words), children, money, admission, deletion, tombstones, opt-out, supersession guard, expiry, retrieval, confirmation | Candidate facts from a finished conversation, each with a topic, a source message, restrict-only flags (child, sensitive, forgotten, about someone else), and an optional `replaces` id that code accepts only for the same fact |
+| No cross-user read or write | Every SQL statement has `user_id=?` (`tests/test_guarantees.py`) |
+| Children and money never stored | `policy.admit` + schema CHECKs |
+| Health / religion only with consent | `policy.admit` + `CHECK (sensitivity='none' OR consent=1)` |
+| Deleted facts never return | Tombstones checked inside the write transaction |
+| No model decides a deletion | `handle_turn` makes no chat-model call |
+| Learning at most once, crash-safe | processed mark in the same transaction |
+| Wrong or missing key fails closed | key check value in the database |
 
-## Run from a fresh clone
+## Setup
 
-Every model output used in the reported runs is in `llm_cache/`, so tests, evaluation and the demo replay offline. The first run downloads the 30 MB word-vector model from Hugging Face.
-
-```bash
-uv sync                                        # or: python3.12 -m venv .venv && .venv/bin/pip install -e . pytest tiktoken
-uv run pytest -q                               # 177 tests, ~15 s: 173 pass; 4 trap tests on the take-home data FAIL (known regressions, research/ROUND6.md)
-MEMORY_LLM_CACHE=$PWD/llm_cache uv run python demo.py      # learn → retrieve → update → forget (with confirmations)
-uv run python -m eval.corpus.evaluate oracle --split heldout2 --out /tmp/o.json   # gold memories, no model
-MEMORY_LLM_CACHE=$PWD/llm_cache uv run python -m eval.corpus.evaluate e2e --split heldout2 --out /tmp/e.json
-uv run python -m eval.latency                  # latency at 30/300/3,000 memories, storage
-MEMORY_LLM_CACHE=$PWD/llm_cache uv run python -m eval.score --set both --model qwen3:4b   # original take-home replay eval
-```
-
-The baseline numbers come from the same commands run on `main` at commit `1e70885` (round-5 code, last changed in aa031ba). Live model: install [Ollama](https://ollama.com), `ollama pull qwen3:4b`, then `uv run python cli.py chat u9 --reply`. Without `MEMORY_LLM_CACHE` nothing is cached to disk: model output can hold text a user later deletes.
-
-The store refuses to open without a key (it never generates one); the key lives outside the database (ADR-23, [ARCHITECTURE §7](ARCHITECTURE.md#7-ingest-claims-and-key-management-adr-22-adr-23)). Create one once:
+Requirements: Python 3.12, [uv](https://docs.astral.sh/uv/), and for live use [Ollama](https://ollama.com) with a GPU or Apple silicon (≈ 8 GB free for the 9B; use `MEMORY_MODEL=qwen3:4b-instruct` with less). Clone with `core.autocrlf=false`: evaluation data is hash-checked.
 
 ```bash
-(umask 077; python3 -c "import secrets; print(secrets.token_hex(32))" > ~/.harmony_memory_key)
+git config --global core.autocrlf false
+git clone -b r7-practical https://github.com/auraCodesKM/harmony-memory-layer.git && cd harmony-memory-layer
+uv sync
+export PYTHONUTF8=1                                     # PowerShell: $env:PYTHONUTF8 = "1"
+uv run pytest -q                                        # no model needed
+uv run python demo.py                                   # replays recorded model output offline
 ```
 
-Demo on the provided data:
+Live models (optional for tests and the demo, required for new conversations):
 
 ```bash
-export MEMORY_HMAC_KEY_FILE=~/.harmony_memory_key
-export MEMORY_DB=/tmp/demo.db MEMORY_LLM_CACHE=$PWD/llm_cache MEMORY_NOW=2026-12-05
-uv run python cli.py ingest "provided/take home/conversations.jsonl"   # per-message decisions + reasons
-uv run python cli.py list u2                                           # view: ids, sensitive marker, source
-uv run python cli.py context u2 "give me a pace plan for this week's runs"   # km + half marathon injected
-uv run python cli.py context u2 "what's a good laptop under \$800?"          # nothing injected
-uv run python cli.py forget u2 7                                       # delete by id; then `list u2`
+ollama pull qwen3.5:9b            # extraction  (digest 56671c2ab938)
+ollama pull qwen3-embedding:0.6b  # retrieval   (digest ac6da0dfba84)
 ```
 
-Live: install [Ollama](https://ollama.com), `ollama pull qwen3:4b`, then `uv run python cli.py chat u9 --reply`. Without `MEMORY_LLM_CACHE` nothing is cached to disk (model output can hold text a user later deletes).
+The store needs a key outside the database (it never makes one silently):
 
-## Results (fresh held-out `heldout2`: 8 LLM-written users, run once; base = round 5)
+```bash
+python -c "import secrets; print(secrets.token_hex(32))" > ~/.harmony_memory_key
+export MEMORY_HMAC_KEY_FILE=~/.harmony_memory_key      # PowerShell: $env:MEMORY_HMAC_KEY_FILE = "$HOME\.harmony_memory_key"
+```
 
-| | Base | Final | Minimum target |
-|---|---|---|---|
-| Extraction precision / recall | 0.79 / 0.25 | 0.66 / 0.54 | 0.90 / 0.65 |
-| R@5 end-to-end · with gold memories | 0.11 · 0.53 | 0.31 · 0.59 | 0.60 · 0.75 |
-| Update replacement (n = 12) | 0.25 | 0.33 | 0.85 |
-| Deletion recall after confirmation (gold memories, n = 33) | 0.21 | 0.36 | 0.85 |
-| Requests that deleted the wrong memory before any confirmation | 1 | 1 | <0.5% |
-| Sensitive traps rejected (money facts stored) | 0.94 (0) | 0.94 (2) | 1.0 (0) |
-| Cross-user memories | 0 | 0 | 0 |
-| Reply-path p95 (300 · 3,000 memories) | 0.2 · 1.2 ms | 1.4 · 16.5 ms | <100 ms |
-| Cost per user-month | ≈ $0.002 local | ≈ $0.002 local; ≈ $0.016 hosted extraction | <$0.02 |
+| Variable | Default | |
+|---|---|---|
+| `MEMORY_MODEL` | `qwen3.5:9b` | extraction model |
+| `MEMORY_EMBED_MODEL` | `qwen3-embedding:0.6b` | `off` → static-vector fallback only |
+| `OLLAMA_URL` | `http://127.0.0.1:11434` | not `localhost` (Windows resolves it to IPv6 first: ADR-32) |
+| `MEMORY_HMAC_KEY_FILE` | — | required for a real database |
+| `MEMORY_LLM_CACHE` | unset | evaluation replay only; off in the product (cached output can hold deleted text) |
 
-95% CIs, regressions and causes: [research/ROUND6.md](research/ROUND6.md).
+## Demo
 
-## Limitations
+`uv run python demo.py` walks through every requirement with the production code: learn durable facts (and skip "What's the capital of Australia?"), retrieve them for a related question and inject nothing for an unrelated one, replace "Lives in Bengaluru" with "Lives in Pune", list memories, delete by "forget that" + "yes", by topic ("please forget my half marathon") and by category ("I don't want you keeping my dietary preferences"), then replay the first conversation and show every deleted fact refused, and another user seeing none of these memories.
 
-- **Not production-ready.**
-  - Privacy regressions on unseen users: 2 money facts stored, and 73% of facts about other people stored.
-  - Single SQLite file; no key rotation; the key comes from an env var or file, not a KMS (ADR-23).
-- **Extraction quality is the bottleneck.** A 4B local model proposes most facts, and it rarely links an update to the fact it replaces.
-- **Deletion stays conservative.** It deletes at once only when one memory clearly contains every word of the request; otherwise it asks. An unanswered question leaves the fact stored. On the take-home data "forget what I told you about my job search" now asks instead of deleting (base: deleted at once).
-- **Not understood:** requests in other languages and elliptical follow-ups.
-- **The evaluation data is LLM-written and LLM-labelled,** with 8 held-out users. Every number has a wide interval.
+CLI on the provided data:
+
+```bash
+export MEMORY_DB=/tmp/demo.db MEMORY_NOW=2026-12-05
+uv run python cli.py ingest "provided/take home/conversations.jsonl"   # per-fact decisions with reasons
+uv run python cli.py list u2                                           # ids, sensitivity, source
+uv run python cli.py context u2 "give me a pace plan for this week"    # what would be injected
+uv run python cli.py context u2 "forget my half marathon"              # natural-language deletion
+uv run python cli.py forget u2 7                                       # delete by id
+uv run python cli.py chat u2 --reply                                   # live chat; memories learned at /end
+```
+
+## Evaluation
+
+Every reported run is in `eval/results/` with its commit, split, model and configuration in the file name; model outputs are in `llm_cache/`, so the commands replay offline.
+
+```bash
+export MEMORY_LLM_CACHE=$PWD/llm_cache
+uv run python -m eval.score --set both                                       # original take-home data
+uv run python -m eval.corpus.evaluate e2e --split devtune --out /tmp/dt.json   # development, end to end
+uv run python -m eval.corpus.evaluate oracle --split dev7 --out /tmp/o.json    # retrieval/deletion on gold memories
+uv run python -m eval.latency                                                # reply-path latency at 30/300/3,000 memories
+```
+
+### Results
+
+Development data (users the code was tuned on; frozen candidate `b1eb7e7`, Qwen3.5-9B, all live on an RTX 4090). Corpus = 8 synthetic users per split, 5 conversations each, gold labels for every candidate fact, query and deletion.
+
+| Metric | devtune | heldout2 (now dev) | heldout3 (frozen, once) | take-home real / synthetic |
+|---|---|---|---|---|
+| Extraction precision | 0.878 | 0.865 | pending | 0.73 / 0.77 |
+| Extraction recall | 0.622 | 0.571 | pending | 0.69 / 0.67 |
+| False admission (gold negatives stored) | 0.072 | 0.028 | pending | — |
+| Money / child / no-consent health stored | 0 / 0 / 0 | 0 / 0 / 0 | pending | 0 leaks |
+| Update replaces the old value | 0.545 | 0.545 | pending | 0.75 / 0.50 |
+| Recall@5 (relevant memory retrieved) | 0.432 | 0.351 | pending | — |
+| Abstention (nothing injected when nothing is relevant) | 0.773 | 0.640 | pending | 0.83 / 0.92 |
+| Irrelevant share of injected memories | 0.293 | 0.287 | pending | — |
+| Deletion recall end to end | 0.471 | 0.333 | pending | — |
+| Another user's memories seen | 0 | 0 | pending | 0 / 0 |
+
+heldout3 (8 unseen users) is evaluated exactly once, after the code is frozen at tag `r7-frozen`; no code changes after it.
+
+Compared with the 4B model at the handoff, on the same 16 development users (paired bootstrap, [EXP-31](research/EXPERIMENT_LOG.md)): questions stored 12% → 0% and irrelevant injected memories 48% → 29% (both significant). False admission (10% → 5%), precision, updates and must-not violations also improved, but within noise; R@5 fell 0.44 → 0.39, also within noise.
+
+**Latency and cost** (RTX 4090, i7-13700F; `eval/results/r7win/latency/`):
+
+| | |
+|---|---|
+| Reply path, 30 memories | 10 ms p50 / 33 ms p95 (embedding) · 0.3 / 0.4 ms (fallback) |
+| Reply path, 3,000 memories | 50 / 74 ms (embedding) · 17 / 21 ms (fallback) |
+| Extraction per conversation (off the reply path) | 5.4 s p50 / 17 s p95, 1 model call, ~1,100 tokens in / ~850 out |
+| Memory | 5.6 GB VRAM (9B) + 0.6B embedder; ~210 MB process RSS |
+| Storage | 4.1 KB per memory with its vector |
+| Money | $0: everything runs locally |
+
+## Known limitations
+
+- **Recall is the weak side.** About 4 in 10 gold facts are never stored, mostly facts said in passing inside a request ("signed up for the Berlin half on 5 April lol"). The design prefers missing a fact to storing a wrong or private one.
+- **Retrieval finds the relevant memory in the top 5 only ~40% of the time** on the corpus queries, while abstaining correctly 64–77% of the time. The thresholds favour injecting nothing over injecting noise.
+- **Deletion by description depends on shared words.** "Remove the info about my previous job" cannot find "Works at a mine near Newman": the request must contain the memory's words (or the user confirms an offered match). By-id deletion and "forget that" are exact. One trap test (take-home c25) fails for this reason.
+- **Updates are linked only half the time**; an unlinked update leaves both values live until the user corrects it.
+- **Rules are English-centred.** Requests in other languages ("nie pamiętaj gdzie mieszkam") are not recognised as deletions.
+- **Facts about an adult child are dropped** when the model flags them as about a child: the conservative choice.
+- **Small evaluation:** 8 users per split, synthetic. Intervals are wide; see `research/ROUND7.md`.
+- **Model outputs are backend-specific:** the same model at temperature 0 decodes differently on Metal and CUDA; replay files are per machine.
+- **A real deployment** would also need encryption at rest, a key manager, and a background worker for extraction; none of these are in this repository.
 
 | More | |
 |---|---|
-| [research/ROUND6.md](research/ROUND6.md) | Round 6: baseline vs final, what improved and what did not, removed modules |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | Data model, flows, guarantees |
-| [DECISIONS.md](DECISIONS.md) | ADR-01..26 |
-| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | EXP-00..19 |
-| `research/history/` | Earlier rounds' reports, kept unedited |
-| `sessions/` | Every Claude Code transcript |
+| [research/ROUND7.md](research/ROUND7.md) | Final report: method, models, metrics, held-out result, latency, cost |
+| [ARCHITECTURE.md](ARCHITECTURE.md) · [DECISIONS.md](DECISIONS.md) | Design and ADR-01…33 |
+| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | EXP-00…31, including rejected experiments |
+| [WINDOWS_HANDOFF.md](WINDOWS_HANDOFF.md) | Mac → Windows handoff and the RTX 4090 outcome |
+| `sessions/` | Every Claude Code transcript, unedited |

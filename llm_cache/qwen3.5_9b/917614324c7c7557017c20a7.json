@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works as an HCA on day shifts (7:30 to 8) in a stroke unit.",
+    "quote": "being an HCA on days is so different, 7.30 to 8 but no more nights",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has pre-diabetes.",
+    "quote": "you know im pre-diabetic so the snacks on the ward are a danger zone",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Finished NVQ and is applying for a nursing degree apprenticeship.",
+    "quote": "you can forget all the NVQ stuff now, i finished it and got signed off",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 58,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a flight to Nairobi on 18 December 2026.",
+    "quote": "we fly to nairobi on 18th dec for christmas",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2026-12-18"
+   },
+   {
+    "subject": "user",
+    "fact": "Returns from Nairobi on 4 January 2027.",
+    "quote": "back 4th jan",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "travel",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-01-04"
+   },
+   {
+    "subject": "user",
+    "fact": "Has a mother named who lives in Nakuru.",
+    "quote": "my mum is in nakuru",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user's mother",
+    "fact": "Is 74 years old and has bad knees.",
+    "quote": "shes 74 and her knees are bad",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Sends \u00a3150 monthly to their mother for medicine.",
+    "quote": "i send her \u00a3150 every month for her medicine",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 43001.58419995569,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1226,
+  "output_tokens": 1092
+ }
+}

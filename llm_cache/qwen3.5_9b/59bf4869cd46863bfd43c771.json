@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Eats mutton occasionally.",
+    "quote": "I eat mutton now sometimes",
+    "msg": 10,
+    "tense": "current",
+    "change": "update",
+    "replaces": 3,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to apply to NHS trusts in the Midlands after getting a PIN.",
+    "quote": "I will apply to NHS trusts in the Midlands",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "husband Joseph",
+    "fact": "Will manage Anna with a babysitter while the user is away.",
+    "quote": "Joseph will manage Anna with the babysitter",
+    "msg": 0,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": true,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 28958.833900047466,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1172,
+  "output_tokens": 391
+ }
+}

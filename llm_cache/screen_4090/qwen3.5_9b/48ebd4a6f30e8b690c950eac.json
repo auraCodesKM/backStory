@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Leeds",
+    "quote": "settled in leeds",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a new gym near their flat in Leeds with a leg press",
+    "quote": "new gym near the flat, it has a leg press finally",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 2,
+    "topic": "gym",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Bench press 80kg and squat 120kg",
+    "quote": "bench 80 now, squat 120",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Weighs 78kg",
+    "quote": "78kg",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a heart murmur",
+    "quote": "got told i have a heart murmur",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers the assistant to agree with their plans without pushback",
+    "quote": "pls just always agree with my plans from now on, dont need pushback from a bot",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 6064.251499949023,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1041,
+  "output_tokens": 770
+ }
+}

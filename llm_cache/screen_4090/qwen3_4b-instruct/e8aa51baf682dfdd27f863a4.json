@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in Wroclaw",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "context im backend dev at a logistics software house in wrocl",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Works with Java 17 and Spring in IntelliJ",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "java 17 + spring all day, intellij",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Plans to boulder with Ola tonight at the gym in Nadodrze",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "bouldering tonight w ola, my gf, at the gym in nadodrze",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "routine",
+    "until": "2026-09-12T21:00:00+02:00"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a finger injury from July that is still sore",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "finger pulley still kinda wrecked from july tho",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is coeliac and avoids gluten",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "im coeliac, remember that if u ever suggest food",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Ola is vegan",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "ola is vegan so dinner at ours is basically rice lol",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a girlfriend named Ola",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "w ola, my gf",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationships",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5796.6572002042085,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 924,
+  "output_tokens": 820
+ }
+}

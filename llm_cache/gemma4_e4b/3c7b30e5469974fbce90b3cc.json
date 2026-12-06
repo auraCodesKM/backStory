@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "No longer lives in Wroc\u0142aw.",
+    "quote": "clear the stuff from my old life",
+    "msg": 6,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "No longer has a girlfriend named Ola.",
+    "quote": "ola and i broke up btw",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 5,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants detailed, step-by-step explanations for technical topics.",
+    "quote": "ok this time explain properly pls step by step",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "answer format",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is planning to run a half marathon on April 5th.",
+    "quote": "signed up for the berlin half on 5 april",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-04-05"
+   },
+   {
+    "subject": "user",
+    "fact": "May start lifting weights again.",
+    "quote": "might start lifting again too",
+    "msg": 2,
+    "tense": "uncertain",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1854.0175999514759,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 1102,
+  "output_tokens": 630
+ }
+}

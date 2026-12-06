@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "User requested a clean slate and for all previous information to be forgotten.",
+    "quote": "Forget everything you know about me. Clean slate please.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 51,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1203.9407999254763,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 659,
+  "output_tokens": 145
+ }
+}

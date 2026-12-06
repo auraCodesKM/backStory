@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Teaching coordinator role ended last week.",
+    "quote": "The teaching coordinator stint ended last week",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 135,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is 26 weeks pregnant.",
+    "quote": "Night shifts at 26 weeks are harder",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 143,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers to eat a snack before midnight on night shifts.",
+    "quote": "Please keep nudging me to eat something before midnight on those",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not do long runs at all anymore.",
+    "quote": "I'm not doing long runs at all now",
+    "msg": 4,
+    "tense": "current",
+    "change": "update",
+    "replaces": 136,
+    "topic": "fitness",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a partner named Andr\u00e9s.",
+    "quote": "Andr\u00e9s and I are thinking about maybe moving",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering moving to Valdivia someday.",
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "msg": 6,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Partner Andr\u00e9s's family lives in Valdivia.",
+    "quote": "his family is there",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 15670.22219998762,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1202,
+  "output_tokens": 887
+ }
+}

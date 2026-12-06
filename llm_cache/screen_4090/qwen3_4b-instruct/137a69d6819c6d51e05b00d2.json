@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Daughter Yumi lives in Kyoto with her husband Hana",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "My daughter Yumi and her husband have problems",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User and wife Keiko consider moving to Kyoto to help daughter Yumi",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "maybe we should move to Kyoto to help her",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User has been unable to sleep well for one month due to worry",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "I cannot sleep well since one month because I worry",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "User is considering sleeping pills due to sleep issues",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "Maybe I need sleeping pills?",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User is visiting Vancouver from 18 December to 10 January",
+    "forgotten": false,
+    "msg": 14,
+    "quote": "Visiting Vancouver from 18 December to 10 January",
+    "replaces": 14,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "home",
+    "until": "2026-12-10"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4792.363699991256,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 961,
+  "output_tokens": 598
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will travel to Toronto from 15 December to 20 January",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "I will travel to Toronto to visit Omar from 15 December to 20 January",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": "2026-01-20"
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Grandson Sami likes football",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Sami likes football",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Granddaughter Lina likes drawing",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Lina likes drawing",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will send gifts for grandchildren via neighbour's son if visa is delayed",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "If the visa does not come in time, I will send the gifts with my neighbour's son who studies there",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "travel",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User takes metformin on long flights",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "How do I take my insulin, no sorry, I mean my metformin, on a long flight?",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "On long flights, switch from Amman to Toronto time after landing",
+    "forgotten": false,
+    "msg": 5,
+    "quote": "Switch to Toronto times the next morning",
+    "replaces": 4,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Gift budget for grandchildren is 100 dinars",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Budget around 100 dinars",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "gifts",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "User has a positive view of assistant's patience",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "You are more patient than my old site manager \ud83d\ude04",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "relationship",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 30474.56180001609,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1042,
+  "output_tokens": 943
+ }
+}

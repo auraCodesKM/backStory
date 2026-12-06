@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Requested not to save any information from this conversation.",
+    "quote": "what I tell you tonight you must not save, nothing, is a family thing.",
+    "msg": 0,
+    "tense": "past",
+    "change": "ended",
+    "replaces": -1,
+    "topic": "privacy",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1255.065199919045,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1079,
+  "output_tokens": 146
+ }
+}

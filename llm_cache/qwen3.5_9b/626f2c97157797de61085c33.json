@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Received a merit scholarship.",
+    "quote": "I got the merit scholarship!!! fees sorted",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "money",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers normal-level explanations rather than simple ones.",
+    "quote": "can you stop explaining things like I'm 5, I actually get it now. normal level is fine",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": true,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2209.5774998888373,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 769,
+  "output_tokens": 270
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Qualified as an electrician",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "qualified as an electrician last week",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Apprenticeship completed",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "apprenticeship done",
+    "replaces": 3,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Considering going self-employed eventually",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "thinking of maybe going self employed eventually, dunno",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wants multimeter under \u00a3100",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "what's the best multimeter under 100 quid",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "tools",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Prefers short bullet points",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "and switch to short bullet points pls, the paragraphs are a lot",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "communication",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 4660.915000131354,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 969,
+  "output_tokens": 548
+ }
+}

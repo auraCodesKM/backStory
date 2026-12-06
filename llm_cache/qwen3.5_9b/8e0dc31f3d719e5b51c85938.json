@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Daughter Jhen passed the board exam and works in Manila.",
+    "quote": "jhen PASSED the board exam!! RN na siya \ud83c\udf89 she go to manila for work in feb",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to give daughter Jhen a stethoscope as a gift.",
+    "quote": "stethoscope ok. also the danggit selling still going good",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "gifts",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Selling dried danggit online with 40 orders this month.",
+    "quote": "also the danggit selling still going good, 40 orders this month",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has high blood pressure and takes amlodipine every morning.",
+    "quote": "pls remember i have high blood ha, i forget if i told you already. still amlodipine",
+    "msg": 6,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to stop fishing and focus on selling danggit full time if orders increase.",
+    "quote": "if more orders come maybe i stop fishing and just do danggit full time",
+    "msg": 8,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Fishing schedule is now 5am to 9am due to darkness at 4am.",
+    "quote": "also fishing is 5am now not 4, too dark pa at 4",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": 81,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Uses radio for weather forecasts instead of the Windy app.",
+    "quote": "and forget the windy app pls, my phone too old na. i listen to the radio now for weather",
+    "msg": 12,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 43174.24760013819,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1115,
+  "output_tokens": 990
+ }
+}

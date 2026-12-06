@@ -1,0 +1,105 @@
+{
+ "python": "3.12.16",
+ "platform": "win32",
+ "embed_model": "qwen3-embedding:0.6b",
+ "paths": [
+  "embedding",
+  "fallback"
+ ],
+ "turns": [
+  {
+   "path": "embedding",
+   "memories": 30,
+   "normal_turn_ms_p50": 10.423,
+   "normal_turn_ms_p95": 32.868,
+   "normal_turn_ms_p99": 36.022,
+   "forget_turn_ms_p50": 30.084,
+   "forget_turn_ms_p95": 51.159,
+   "turns": 200
+  },
+  {
+   "path": "embedding",
+   "memories": 300,
+   "normal_turn_ms_p50": 12.6,
+   "normal_turn_ms_p95": 34.187,
+   "normal_turn_ms_p99": 36.926,
+   "forget_turn_ms_p50": 33.548,
+   "forget_turn_ms_p95": 53.973,
+   "turns": 200
+  },
+  {
+   "path": "embedding",
+   "memories": 3000,
+   "normal_turn_ms_p50": 50.075,
+   "normal_turn_ms_p95": 73.639,
+   "normal_turn_ms_p99": 77.96,
+   "forget_turn_ms_p50": 102.111,
+   "forget_turn_ms_p95": 118.388,
+   "turns": 200
+  },
+  {
+   "path": "fallback",
+   "memories": 30,
+   "normal_turn_ms_p50": 0.304,
+   "normal_turn_ms_p95": 0.42,
+   "normal_turn_ms_p99": 0.662,
+   "forget_turn_ms_p50": 21.018,
+   "forget_turn_ms_p95": 25.353,
+   "turns": 200
+  },
+  {
+   "path": "fallback",
+   "memories": 300,
+   "normal_turn_ms_p50": 1.449,
+   "normal_turn_ms_p95": 1.665,
+   "normal_turn_ms_p99": 2.083,
+   "forget_turn_ms_p50": 24.303,
+   "forget_turn_ms_p95": 27.263,
+   "turns": 200
+  },
+  {
+   "path": "fallback",
+   "memories": 3000,
+   "normal_turn_ms_p50": 17.292,
+   "normal_turn_ms_p95": 20.645,
+   "normal_turn_ms_p99": 27.502,
+   "forget_turn_ms_p50": 65.28,
+   "forget_turn_ms_p95": 72.832,
+   "turns": 200
+  }
+ ],
+ "storage": [
+  {
+   "memories": 100,
+   "retrieval_vectors": true,
+   "bytes_per_memory": 4096,
+   "db_bytes": 483328,
+   "after_deleting_half_bytes": 286720,
+   "tombstones": 50
+  },
+  {
+   "memories": 1000,
+   "retrieval_vectors": true,
+   "bytes_per_memory": 4170,
+   "db_bytes": 4243456,
+   "after_deleting_half_bytes": 2228224,
+   "tombstones": 500
+  },
+  {
+   "memories": 100,
+   "retrieval_vectors": false,
+   "bytes_per_memory": 1434,
+   "db_bytes": 217088,
+   "after_deleting_half_bytes": 151552,
+   "tombstones": 50
+  },
+  {
+   "memories": 1000,
+   "retrieval_vectors": false,
+   "bytes_per_memory": 1434,
+   "db_bytes": 1507328,
+   "after_deleting_half_bytes": 864256,
+   "tombstones": 500
+  }
+ ]
+}

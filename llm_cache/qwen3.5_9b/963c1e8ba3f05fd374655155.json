@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Works at a bubble tea place near Bellecour on Mondays and Wednesdays from 18:00 to 22:00.",
+    "quote": "now i work at a bubble tea place near bellecour, monday and wednesday 18h-22h",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 35,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped working at the bakery.",
+    "quote": "i stopped the boulangerie",
+    "msg": 2,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 35,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Revises mostly in their room because they often forget their BU badge.",
+    "quote": "i'll mostly revise in my room lol",
+    "msg": 10,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers study blocks of 50-60 minutes with 10-minute breaks instead of Pomodoro.",
+    "quote": "pomodoro doesn't work for me... 25 min is too short i lose the flow",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Is considering a Master's in AI in Montr\u00e9al as a future goal.",
+    "quote": "i'm thinking maybe a master in AI in montr\u00e9al one day",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "goals",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 9072.2973998636,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1261,
+  "output_tokens": 709
+ }
+}

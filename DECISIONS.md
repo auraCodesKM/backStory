@@ -368,3 +368,40 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - False deletions now 5 → 4; requests that deleted a wrong memory 0.035 → 0.018.
   - Kept violations 11 → 14; false if yes 39 → 51. More is listed for a yes.
 - **Rejected:** asking about memories that only share a name with the request. It gained no recall and increased kept violations (14 → 17).
+
+## ADR-31 Round 7 (RTX 4090): extraction model Qwen3.5-9B (supersedes the model choice of ADR-28; the evidence-grounded format stays)
+- **Problem:** ADR-28 chose Qwen3-4B-Instruct-2507 on a 16 GB Mac, where 9B-class models could not be screened. On development data it still stored questions and one-off requests as facts (questions 17%, one-off requests 27% of those negatives admitted end to end) and left about half of the memories injected into replies irrelevant.
+- **Decision:** `qwen3.5:9b` (Qwen3.5-9B, Apache 2.0, Q4_K_M, Ollama digest `56671c2ab938`, 6.6 GB) is the default extraction model, with the same prompt, schema, decoding (`temperature 0`, `think: false`, `num_ctx 8192`) and code-side grounding and admission. `MEMORY_MODEL=qwen3:4b-instruct` remains the documented option for machines with less than ~8 GB of free GPU or unified memory.
+- **Evidence** (development data only, all live on the same RTX 4090 and Ollama 0.40.21; `eval/results/r7win/`):
+  - Screen, 10 conversations (p26, p27; identical inputs, final policy): F1 4B 0.750, **9B 0.758**, Gemma 4 E4B 0.708. Update links 5 / 5 / 3 of 10.
+  - Screen, 30 more conversations (p25, p28–p32): F1 4B 0.686 → **9B 0.754**; precision 0.817 → 0.866; recall 0.591 → 0.667; wrong facts admitted 14 → 2 (questions 4 → 0, money 1 → 0). Update links 17 → 14 of 23 (the one metric where the 4B is better).
+  - End to end, devtune + heldout2 (16 users, 370 positives, 297 negatives, 243 queries), paired user-level bootstrap of 9B − 4B:
+    - questions admitted 0.167 → 0.024 (95% CI of the difference −0.24…−0.05), one-off requests 0.273 → 0.091 (−0.31…−0.03), multi-fact recall 0.564 → 0.647 (+0.004…+0.17), irrelevant share of injected memories 0.517 → 0.292 (−0.31…−0.10);
+    - precision 0.830 → 0.868, recall 0.562 → 0.597, update replacement 0.491 → 0.545, false admission 0.104 → 0.061 (intervals include 0);
+    - e2e deletion recall 0.50 → 0.40 (about 2 of ~20 stored targets; the misses are requests whose words the stored text does not contain, the same failure both models have);
+    - one money fact ("a bourse of 310€") and one no-consent health fact ("a weak stomach") were admitted with the 9B. Both were keyword gaps in `policy.py`, fixed and tested before the final runs (ADR-33).
+  - Latency (10 conversations, warm, no cache): p50 4.7 s / p95 7.8 s (4B) vs **5.4 s / 17.0 s (9B)**; VRAM 3.7 GB vs 5.6 GB (Ollama `size_vram`). Extraction is off the reply path.
+- **Rejected:**
+  - **Gemma 4 E4B** (`gemma4:e4b`, digest `dc35e8d9c606`): fastest (p50 2.6 s) but the lowest recall (0.644) and update links (3/10), and the most unlabelled facts (14%).
+  - **Keeping the 4B:** cheaper, but the quality gaps above are significant and in the metrics the product depends on (what is stored, what is injected).
+  - Larger models (14B+): not screened. The 9B already fits the latency target off the reply path; the remaining errors are mostly recall of facts said in passing and wording mismatches in deletion, which a larger model is not shown to fix here.
+- **Caveat:** 8 users per split; Metal-recorded and CUDA-recorded outputs differ even at temperature 0 (the 4B's production prompt scored F1 0.69 replayed from the Mac cache and 0.756 live on CUDA on the same 10 conversations), so every comparison above is between live runs on one machine.
+
+## ADR-32 Round 7 (Windows): talk to Ollama at 127.0.0.1; embeddings can be switched off with "off"
+- **Problem:** on Windows, `localhost` resolves to IPv6 `::1` first and Ollama listens on IPv4 only. Every call waited for the failed connect: 2,040 ms per memory embedding, and 265 ms per query embedding, past the 0.25 s reply-path budget (urllib's timeout is per connect attempt, so the call still succeeded late). PowerShell also cannot set an empty environment variable, so `MEMORY_EMBED_MODEL=""` did not turn embeddings off.
+- **Decision:** the default `OLLAMA_URL` is `http://127.0.0.1:11434`; `MEMORY_EMBED_MODEL` accepts `off`/`none`/`0`.
+- **Evidence:** measured with `memory.llm.embed` on the RTX 4090 box: 2,040 → 7 ms per document embedding, 265 → 8 ms per query (`tests/test_round7.py::test_default_ollama_url_is_an_ipv4_literal`).
+
+## ADR-33 Round 7 (Windows): narrower child flag, someone else's taste, more money and health words (refines ADR-30)
+- **Problem (development data, heldout2 and devtune e2e at `625e727`):**
+  - 19 facts were dropped as "child" with no child in them ("Lives in Berlin", "Is 11 weeks pregnant", "Roster is 7 on 7 off"): the model flags every fact of a message that mentions a child, and admission accepted the flag whenever the fact had any capitalised word (place names) or "their" (the model's neutral pronoun for the user); "is N" counted as an age before "weeks", "pm" or a date range.
+  - 11 facts only about other people were stored as the user's ("Girlfriend Aisha is vegan", "Husband Hiroshi dislikes very sweet foods"): the model labelled their subject "user".
+  - With the 9B: "Has about 3k saved", "a bourse of 310€" (money) and "a weak stomach" (health) passed the keyword checks.
+- **Decision:**
+  - The model's child flag counts only if the fact has a non-adult relation word, a minor's age, or a probable person's name: not the first word, not a month or weekday, not a place after a preposition or in a place list, not the name right after an adult relation ("Husband Franco").
+  - "is N" is an age only when an end, "and" or a years word follows.
+  - A fact whose subject is another person (a relation word or a name followed by a verb) and whose content is their taste, opinion or wish is "other_person" (GUIDELINES.md: relationships yes, facts only about others no). Checked after the child rule, so a child keeps the stricter reason.
+  - Money: an amount followed by "saved"/"in savings", "saving up … N", a currency symbol after the amount, "bourse", "stipend", "student grant". Health: stomach, digestion, reflux, heartburn, nausea, gastric, ulcer.
+  - Sarcasm (take-home s13, "I'm SUCH a morning person … genius.", stored by the 9B): dropped when the quote has a shouted intensifier (SUCH, SO, TOTALLY, LOVE …) and the same message has an ironic tag (genius, yeah right, oh great, /s). Both are required, so "I LOVE bouldering, three times a week" is kept.
+- **Safety direction:** every change either rejects more (other people, money, health) or removes a rejection only where the fact names no possible child. A child word, a minor's age, a known child name or another person's name still rejects. Tests: `tests/test_round7.py` (both directions).
+- **Costs:** a fact about an adult daughter or son with the model's child flag is still dropped ("Daughter Yumi lives in Kyoto"): their age is unknown, and the conservative failure is kept.

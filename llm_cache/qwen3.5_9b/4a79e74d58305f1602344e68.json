@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Writes novels.",
+    "quote": "I'm writing a novel.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "writing",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "character Lucia",
+    "fact": "Is a pastry chef with a severe peanut allergy.",
+    "quote": "My main character, Lucia, is a pastry chef with a severe peanut allergy.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fiction",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "character Lucia",
+    "fact": "Has an older sister named Ines.",
+    "quote": "Make her older sister Ines the one who saves her.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "fiction",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16971.23090014793,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 723,
+  "output_tokens": 386
+ }
+}

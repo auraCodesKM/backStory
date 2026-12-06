@@ -14,7 +14,6 @@ import json
 import os
 import sys
 import tempfile
-import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,13 +38,15 @@ def pct(xs: list[float], p: float) -> float:
 
 
 def fill(store: Store, n: int, vectors: bool = False) -> None:
-    llm.EMBED_MODEL = ""   # rows first, then every retrieval vector in one batch (fast set-up, same stored state)
+    done = 0   # rows in chunks of 200, each followed by one batched embedding call (fast set-up, same stored state)
     for i in range(n):
+        llm.EMBED_MODEL = ""
         store.add(text=f"Fact {i} about topic{i % 97} and thing{i % 13}", valid_from="2026-01-01",
                   source_conversation_id=f"c{i // 5}", source_message_idx=i % 5, topic=f"topic{i % 97}")
-    if vectors:
-        llm.EMBED_MODEL = EMBED
-        assert store.fill_rvecs() == n, "embedding model did not return a vector for every memory"
+        if vectors and (i % 200 == 199 or i == n - 1):
+            llm.EMBED_MODEL = EMBED
+            done += store.fill_rvecs()
+    assert not vectors or done == n, "embedding model did not return a vector for every memory"
 
 
 def embedding_available() -> bool:

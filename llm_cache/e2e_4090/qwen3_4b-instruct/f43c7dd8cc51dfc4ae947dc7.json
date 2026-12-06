@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lives in a city with a gym that lacks a leg press",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "oh and dont remember the gym numbers anymore, theyre well out of date, ill give u new ones",
+    "replaces": 103,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will move to Leeds in November 2026",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "got a job offer in leeds, bigger firm, ill finish my apprenticeship there. moving 2 nov",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "home",
+    "until": "2026-11-02"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Girlfriend Aisha lives in Manchester",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "aisha's staying in manchester so long distance for a bit",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "Aisha",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wants to understand creatine's role in muscle performance",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "what do i need to sort when moving, first time renting on my own",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Prefers responses to be short and concise",
+    "forgotten": false,
+    "msg": 106,
+    "quote": "i want responses to be short and concise",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "communication",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16944.47460002266,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 925,
+  "output_tokens": 617
+ }
+}

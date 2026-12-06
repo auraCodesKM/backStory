@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Bristol.",
+    "quote": "as of this week I'm in Bristol.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 57,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Cat Miso dislikes trains.",
+    "quote": "Miso hated the train.",
+    "msg": 0,
+    "tense": "past",
+    "change": "update",
+    "replaces": 49,
+    "topic": "pet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2045.5589001066983,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 741,
+  "output_tokens": 252
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Lives in Texas",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "i already owe like $1200 on my credit card",
+    "replaces": -1,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "money",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a cousin named Beto who plays accordion and runs a band",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "shout out my cousin beto on the accordion",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Plans to go bass fishing at Elephant Butte with t\u00edo next month",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "my t\u00edo wants to take me bass fishing at elephant butte",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "hobby",
+    "until": "2026-10-31"
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Needs a nonresident fishing license in New Mexico for bass fishing at Elephant Butte",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "do i need a fishing license in new mexico",
+    "replaces": 101,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "hobby",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is a bass player in a cumbia band called Los Primos del Valle",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "i play bass \ud83c\udfb8",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "band",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will perform at a quincea\u00f1era in Socorro on Saturday",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "its a quincea\u00f1era in socorro",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "event",
+    "until": "2026-09-26"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19495.98960019648,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1215,
+  "output_tokens": 731
+ }
+}

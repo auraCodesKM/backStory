@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Starts the dough at 5 o'clock in the morning.",
+    "quote": "These days I start the dough at 5 o'clock",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Stopped the English class in January.",
+    "quote": "I stopped the English class in January",
+    "msg": 2,
+    "tense": "past",
+    "change": "update",
+    "replaces": 11,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has finished the English menu for the bakery.",
+    "quote": "But the English menu is finished and the tourists",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": 12,
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Wants to make an English sign for the window.",
+    "quote": "Next I want to make an English sign for the window",
+    "msg": 4,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "business",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Burned 12 shokupan yesterday.",
+    "quote": "yesterday I burned 12 shokupan, terrible",
+    "msg": 6,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "cooking",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "The shop is closed on Tuesdays.",
+    "quote": "Only the Tuesday closing day remains",
+    "msg": 9,
+    "tense": "current",
+    "change": "update",
+    "replaces": 18,
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Warfarin dose is now 3 mg.",
+    "quote": "my warfarin dose changed, now 3 mg",
+    "msg": 12,
+    "tense": "current",
+    "change": "update",
+    "replaces": 9,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2441.9678000267595,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 1254,
+  "output_tokens": 878
+ }
+}

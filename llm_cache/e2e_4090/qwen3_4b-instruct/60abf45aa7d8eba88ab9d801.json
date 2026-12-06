@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Avoids running; prefers cycling for cardio",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "also forget the lifting stuff, cancelled the gym membership, its just climbing now",
+    "replaces": 43,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has a gym routine on Monday, Wednesday, and Friday mornings",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "also forget the lifting stuff, cancelled the gym membership, its just climbing now",
+    "replaces": 43,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Lives in Berlin",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "dont want my area stored anywhere",
+    "replaces": 41,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lives in Neuk\u00f6lln, Berlin from 2026-12-15",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "also forget the lifting stuff, cancelled the gym membership, its just climbing now",
+    "replaces": 46,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Sublets flat in Neuk\u00f6lln until March 2026",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "also forget the lifting stuff, cancelled the gym membership, its just climbing now",
+    "replaces": 47,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "past",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a gluten intolerance",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "ja celiakia wiadomo",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Plans to meet Ola in Kreuzberg on 2026-12-30",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "ola przylatuje 30 grudnia z wroc\u0142awia na sylwestra \ud83e\udd42",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "family",
+    "until": "2026-12-30"
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Wants to eat gluten-free and vegan food on 2026-12-30",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "gdzie zje\u015b\u0107 bez glutenu na sylwestra? ona wega\u0144ska, ja celiakia wiadomo",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "diet",
+    "until": "2026-12-30"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23921.31909984164,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1130,
+  "output_tokens": 1016
+ }
+}

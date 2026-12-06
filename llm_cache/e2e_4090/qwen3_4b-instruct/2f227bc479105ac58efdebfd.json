@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Is considering resigning from current job due to ethics concerns",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "I am considering resigning over it",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has an offer from a bank in Penang for internal audit role paying 30% more",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "I have an offer from a bank in Penang, in internal audit, which pays about 30% more",
+    "replaces": 82,
+    "sensitive": "money",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": true,
+    "fact": "Irfan's schooling would need to change if moving to Penang",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "Irfan would have to change schools",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "Irfan",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Will decide on job change by end of month",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "I will decide by the end of the month",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "job",
+    "until": "2026-12-01T00:00:00+08:00"
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 13622.28209991008,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1111,
+  "output_tokens": 510
+ }
+}

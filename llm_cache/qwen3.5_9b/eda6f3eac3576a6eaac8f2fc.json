@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Uses Neovim with lazy.nvim for development.",
+    "quote": "neovim q, ditched intellij when i left java. how do i get pyright + ruff working w lazy.nvim",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "tools",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Signed up for the Berlin Half marathon on April 5.",
+    "quote": "signed up for the berlin half on 5 april lol peer pressure from work.",
+    "msg": 2,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a girlfriend named Ola.",
+    "quote": "ola and i broke up btw so dont plan stuff for two anymore",
+    "msg": 8,
+    "tense": "past",
+    "change": "ended",
+    "replaces": 34,
+    "topic": "relationships",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to learn German to A2 level by summer 2027.",
+    "quote": "Plans to learn German to A2 level by summer 2027.",
+    "msg": -1,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "language",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 25552.764000138268,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1150,
+  "output_tokens": 555
+ }
+}

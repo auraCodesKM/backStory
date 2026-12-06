@@ -3,8 +3,6 @@
 Fill the cache once (default model): MEMORY_LLM_CACHE=$PWD/llm_cache python -m eval.score --set both
 """
 import argparse
-import json
-import os
 from pathlib import Path
 
 import pytest

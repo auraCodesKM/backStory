@@ -1,0 +1,88 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Night shifts are harder at 26 weeks pregnancy",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Night shifts at 26 weeks are harder than I expected",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "No long runs are being done currently",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "forget the rule about no long runs after nights. I'm not doing long runs at all now",
+    "replaces": 121,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "running",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Considering moving to Valdivia someday with Andr\u00e9s",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "ER jobs in Valdivia are limited compared to Santiago",
+    "forgotten": false,
+    "msg": 7,
+    "quote": "ER jobs exist but are fewer than in Santiago",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "job",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User is considering a plan to move to Valdivia with Andr\u00e9s",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "Andr\u00e9s and I are thinking about maybe moving to Valdivia someday",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "home",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 19512.0360001456,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1091,
+  "output_tokens": 598
+ }
+}

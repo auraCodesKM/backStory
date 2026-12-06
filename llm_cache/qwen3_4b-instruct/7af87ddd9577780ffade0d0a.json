@@ -1,0 +1,12 @@
+{
+ "parsed": {
+  "error": "Invalid input: Empty object"
+ },
+ "meta": {
+  "latency_ms": 131.15689996629953,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 17,
+  "output_tokens": 11
+ }
+}

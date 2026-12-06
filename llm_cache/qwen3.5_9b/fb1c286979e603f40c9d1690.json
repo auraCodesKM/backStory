@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Writes novels.",
+    "quote": "Lucia's allergy is too dramatic, my editor says. Change it to lactose intolerance in chapter 1.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Went vegan last month.",
+    "quote": "Lucia's allergy is too dramatic, my editor says. Change it to lactose intolerance in chapter 1.",
+    "msg": 0,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "diet",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 2224.4925000704825,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 688,
+  "output_tokens": 279
+ }
+}

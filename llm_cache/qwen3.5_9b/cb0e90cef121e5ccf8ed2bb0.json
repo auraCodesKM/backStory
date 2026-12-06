@@ -1,0 +1,28 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has type 2 diabetes.",
+    "quote": "my doctor took me off metformin and put me on a different medication",
+    "msg": 2,
+    "tense": "current",
+    "change": "update",
+    "replaces": 22,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 1230.0883999560028,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 786,
+  "output_tokens": 142
+ }
+}

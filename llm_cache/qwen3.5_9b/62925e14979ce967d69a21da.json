@@ -1,0 +1,58 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Studies from 5:00 am to 6:30 am during Ramadan.",
+    "quote": "Ramadan has made evenings difficult, so I now study from 5 to 6.30 am instead.",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 105,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": "2027-06-08"
+   },
+   {
+    "subject": "user",
+    "fact": "Passed HSK 2 in Mandarin.",
+    "quote": "I passed HSK 2 last month, alhamdulillah.",
+    "msg": 10,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not provide tax-return side services this year due to exam.",
+    "quote": "I am not doing it this year because of the exam.",
+    "msg": 6,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "work",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 10627.247800119221,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1253,
+  "output_tokens": 430
+ }
+}

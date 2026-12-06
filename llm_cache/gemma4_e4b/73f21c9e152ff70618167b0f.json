@@ -1,0 +1,10 @@
+{
+ "parsed": {},
+ "meta": {
+  "latency_ms": 5616.116200108081,
+  "model": "gemma4:e4b",
+  "cached": false,
+  "input_tokens": 18,
+  "output_tokens": 2
+ }
+}

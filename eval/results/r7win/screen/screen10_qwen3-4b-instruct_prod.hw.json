@@ -1,0 +1,40 @@
+{
+ "label": "screen10_qwen3-4b-instruct_prod",
+ "cmd": [
+  "uv",
+  "run",
+  "python",
+  "-m",
+  "eval.r7.screen",
+  "--users",
+  "p26,p27",
+  "--model",
+  "qwen3:4b-instruct",
+  "--variant",
+  "prod",
+  "--out",
+  "eval/results/r7win/screen/screen10_qwen3-4b-instruct_prod.json"
+ ],
+ "returncode": 0,
+ "seconds": 150.4,
+ "idle_vram_mb": 12492,
+ "peak_vram_mb": 12492,
+ "model_vram_mb": 0,
+ "gpu_util_mean": 27.3,
+ "gpu_util_busy_mean": 82.9,
+ "ollama_models": [
+  {
+   "name": "qwen3:4b-instruct",
+   "size_mb": 3697,
+   "vram_mb": 3697,
+   "ctx": 8192
+  },
+  {
+   "name": "qwen3-embedding:0.6b",
+   "size_mb": 4419,
+   "vram_mb": 4419,
+   "ctx": 32768
+  }
+ ],
+ "samples": 59
+}

@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Has diabetes.",
+    "quote": "Check your sugar before and after at first.",
+    "msg": 11,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "health",
+    "child": false,
+    "sensitive": "health",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Turned 73 years old last week.",
+    "quote": "I turned 73 last week.",
+    "msg": 4,
+    "tense": "past",
+    "change": "new",
+    "replaces": -1,
+    "topic": "age",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Prefers short sentences in answers.",
+    "quote": "Please forget what I told you about my pension. I do not like to talk about money.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not like to talk about money.",
+    "quote": "I do not like to talk about money.",
+    "msg": 8,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "preferences",
+    "child": false,
+    "sensitive": "money",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a wife who is recovering from physiotherapy.",
+    "quote": "My wife is walking again after physiotherapy, alhamdulillah.",
+    "msg": 2,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Plans to walk every morning with Huda after Ramadan.",
+    "quote": "After Ramadan I want to start walking every morning with Huda, 30 minutes.",
+    "msg": 10,
+    "tense": "future",
+    "change": "new",
+    "replaces": -1,
+    "topic": "routine",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 23960.02950007096,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1088,
+  "output_tokens": 772
+ }
+}

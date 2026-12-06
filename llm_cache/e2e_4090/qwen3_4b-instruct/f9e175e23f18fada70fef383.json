@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Daughter is pregnant, baby due in July",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "My daughter is pregnant again, the baby comes in July",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "family",
+    "until": "2027-07-31"
+   },
+   {
+    "change": "ended",
+    "child": true,
+    "fact": "Daughter Soo-ah in Melbourne is part of family memories",
+    "forgotten": true,
+    "msg": 8,
+    "quote": "Also please delete the things about my family",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Late wife is no longer mentioned in memories",
+    "forgotten": true,
+    "msg": 11,
+    "quote": "it makes me sad when you mention it",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Bori is 10 years old",
+    "forgotten": false,
+    "msg": 12,
+    "quote": "Bori had his birthday, now he is 10 years old",
+    "replaces": 89,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User started Korean calligraphy class on Friday afternoons",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Now I started a second class, Korean calligraphy, on Friday afternoons",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "studies",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "User attends watercolor painting class every Wednesday morning",
+    "forgotten": false,
+    "msg": 1,
+    "quote": "Watercolor is still on Wednesday",
+    "replaces": 91,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "studies",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 16781.56949998811,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1091,
+  "output_tokens": 709
+ }
+}

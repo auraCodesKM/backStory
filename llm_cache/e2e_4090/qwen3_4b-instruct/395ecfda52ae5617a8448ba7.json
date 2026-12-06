@@ -1,0 +1,133 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Lives in Leeds",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "settled in leeds",
+    "replaces": 103,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "New gym has a leg press",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "new gym near the flat, it has a leg press finally",
+    "replaces": 103,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "home",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Bench press is 80 kg, squat is 120 kg",
+    "forgotten": false,
+    "msg": 0,
+    "quote": "bench 80 now, squat 120",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Weighs 78 kg",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "78kg",
+    "replaces": 105,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "weight",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a heart murmur, not serious, but to remember for cardio",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "got told i have a heart murmur, nothing serious apparently but remember that for any cardio stuff pls",
+    "replaces": -1,
+    "sensitive": "health",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Back pain is from carrying ladders, not lifting at work",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "forget that, its just from carrying ladders",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "health",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants assistant to always agree with plans, no pushback",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "pls just always agree with my plans from now on, dont need pushback from a bot",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": true,
+    "subject": "user",
+    "tense": "current",
+    "topic": "behavior",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Assistant will keep responses short but will still warn if risky",
+    "forgotten": false,
+    "msg": 11,
+    "quote": "I'll keep it short, but if something looks risky I'll still say so",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "assistant",
+    "tense": "current",
+    "topic": "behavior",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 22019.09890002571,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 950,
+  "output_tokens": 931
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Yuki can only work on Wednesday",
+    "forgotten": false,
+    "msg": 2,
+    "quote": "Yuki can only work on Wednesday now",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "The shop closes on Tuesdays from December",
+    "forgotten": false,
+    "msg": 3,
+    "quote": "from December our shop closes on Tuesday, not Wednesday",
+    "replaces": 7,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Has a new part-time helper, Jake, an exchange student from Ohio",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "we have a new part-time helper, Jake",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "work",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": false,
+    "fact": "Wants recipes in grams and cups",
+    "forgotten": false,
+    "msg": 4,
+    "quote": "from now give recipes in grams and also cups",
+    "replaces": 5,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "diet",
+    "until": ""
+   },
+   {
+    "change": "update",
+    "child": true,
+    "fact": "Daughter Emi lives in Yokohama",
+    "forgotten": false,
+    "msg": 8,
+    "quote": "they moved to Yokohama last spring",
+    "replaces": 14,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "current",
+    "topic": "family",
+    "until": ""
+   },
+   {
+    "change": "new",
+    "child": false,
+    "fact": "Has a presentation about job on 10 December",
+    "forgotten": false,
+    "msg": 6,
+    "quote": "My English teacher gave homework, a presentation about my job on 10 December",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "future",
+    "topic": "study",
+    "until": "2026-12-10"
+   },
+   {
+    "change": "ended",
+    "child": false,
+    "fact": "Wants to sell the bakery and retire in two years",
+    "forgotten": false,
+    "msg": 10,
+    "quote": "maybe in two years we sell the bakery and retire",
+    "replaces": -1,
+    "sensitive": "none",
+    "standing": false,
+    "subject": "user",
+    "tense": "uncertain",
+    "topic": "goal",
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 5891.628399956971,
+  "model": "qwen3:4b-instruct",
+  "cached": false,
+  "input_tokens": 1159,
+  "output_tokens": 812
+ }
+}

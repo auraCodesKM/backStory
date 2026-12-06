@@ -1,0 +1,14 @@
+{
+ "model": "qwen3.5:9b",
+ "users": "p26,p27",
+ "conversations": 10,
+ "errors": 0,
+ "load_ms": 2863,
+ "ms_p50": 5393,
+ "ms_p95": 17012,
+ "ms_mean": 6603,
+ "out_tokens_mean": 834,
+ "out_tokens_per_s": 126.3,
+ "vram_mb": 5590,
+ "url": "http://127.0.0.1:11434"
+}

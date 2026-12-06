@@ -20,7 +20,7 @@ from collections import Counter
 
 from eval.corpus import corpus
 from eval.corpus.corpus import Matchers
-from eval.corpus.evaluate import build_store, positions
+from eval.corpus.evaluate import build_store
 from eval.r7 import variants
 from memory import llm
 from memory.policy import admit
@@ -37,7 +37,7 @@ def main() -> None:
     users = [u for s in ("dev7",) for u in corpus.load(s) if u["user_id"] in ids]
     C, rows, t_all = Counter(), [], time.time()
     for u in users:
-        mt, uid, pos = Matchers(u), u["user_id"], positions(u)
+        mt, uid = Matchers(u), u["user_id"]
         cands = {k["id"]: k for k in u["candidates"]}
         order = [c["conversation_id"] for c in u["conversations"]]
         for n, conv in enumerate(u["conversations"]):

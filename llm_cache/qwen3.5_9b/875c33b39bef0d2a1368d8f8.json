@@ -1,0 +1,103 @@
+{
+ "parsed": {
+  "memories": [
+   {
+    "subject": "user",
+    "fact": "Lives in Penang, Tanjung Tokong.",
+    "quote": "we moved to Penang, Tanjung Tokong, last week",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 92,
+    "topic": "home",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Works as a senior audit manager at a bank.",
+    "quote": "my new team at the bank starts at 8 am",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": 89,
+    "topic": "job",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Available for study from 8 pm on weekdays.",
+    "quote": "so my evenings are freer now, from 8 pm",
+    "msg": 0,
+    "tense": "current",
+    "change": "update",
+    "replaces": -1,
+    "topic": "schedule",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Deferred CFA Level I exam to May 2027.",
+    "quote": "I have deferred to the May 2027 window",
+    "msg": 2,
+    "tense": "future",
+    "change": "update",
+    "replaces": 90,
+    "topic": "studies",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Does not run anymore.",
+    "quote": "please forget the running altogether. I no longer have time for it",
+    "msg": 6,
+    "tense": "current",
+    "change": "ended",
+    "replaces": 93,
+    "topic": "running",
+    "child": false,
+    "sensitive": "none",
+    "forgotten": false,
+    "standing": false,
+    "until": ""
+   },
+   {
+    "subject": "user",
+    "fact": "Has a mother who is a private person.",
+    "quote": "Please also remove my mother from your memory",
+    "msg": 4,
+    "tense": "current",
+    "change": "new",
+    "replaces": -1,
+    "topic": "family",
+    "child": false,
+    "sensitive": "other",
+    "forgotten": true,
+    "standing": false,
+    "until": ""
+   }
+  ]
+ },
+ "meta": {
+  "latency_ms": 11278.00550009124,
+  "model": "qwen3.5:9b",
+  "cached": false,
+  "input_tokens": 1194,
+  "output_tokens": 781
+ }
+}

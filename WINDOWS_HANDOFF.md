@@ -312,3 +312,17 @@ Bash equivalents are in `README.md`.
 - Mac-only scratch outside the repository: `~/.claude/jobs/d70e6d34/tmp/*.json|*.log|*.txt` (intermediate runs; the final ones are in `eval/results/r7/`)
 
 All of these are covered by `.gitignore` or live outside the repository.
+
+## 21. Outcome on the RTX 4090 (2026-12-07)
+
+- **Machine:** Windows 11 Education, i7-13700F (16 cores / 24 threads), 128 GB RAM, RTX 4090 24 GB (driver 610.88, CUDA 13.3), Ollama 0.40.21, Python 3.12.16 via uv. Models: `qwen3.5:9b` 56671c2ab938, `qwen3:4b-instruct` 0edcdef34593, `qwen3-embedding:0.6b` ac6da0dfba84, `gemma4:e4b` dc35e8d9c606 (screen only).
+- **Handoff verified:** clone at `625e727`, manifest 8/8, cached baselines reproduced exactly (EXP-25). Two Windows-only fixes were needed: the `resource` module and an open SQLite handle.
+- **Done in order:**
+  - heldout2 run completed (EXP-26);
+  - the localhost → IPv6 delay found and fixed (ADR-32);
+  - model screen (EXP-28) and end-to-end comparison (EXP-29), leading to Qwen3.5-9B (ADR-31);
+  - policy fixes from development attribution (ADR-33, EXP-30);
+  - final development runs, demo and latency (EXP-31);
+  - freeze at tag `r7-frozen`; heldout3 run once (`research/ROUND7.md` §4).
+- **Known failures carried forward:** listed in `research/ROUND7.md` §6 and the README; the trap test for take-home c25 still fails on purpose rather than by weakening it.
+- **Section 18 tasks** are complete except the reranker and multilingual deletion, which were not attempted.
