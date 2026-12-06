@@ -38,7 +38,8 @@ def path(user_id: str) -> Path:
 def load(split: str) -> list[dict]:
     """Users of one split, or 'devtune' (dev+tune) or 'dev7' (dev+tune+heldout+heldout2: round-7 development data,
     both former test sets having been used once), in id order. Missing files are skipped."""
-    groups = {"devtune": ["dev", "tune"], "dev7": ["dev", "tune", "heldout", "heldout2"]}
+    groups = {"devtune": ["dev", "tune"], "dev7": ["dev", "tune", "heldout", "heldout2"],
+              "dev8": ["dev", "tune", "heldout", "heldout2", "heldout3"]}   # round 8 development data
     ids = [u for g in groups.get(split, [split]) for u in SPLITS["splits"][g]]
     return [json.loads(path(u).read_text()) for u in sorted(ids) if path(u).exists()]
 

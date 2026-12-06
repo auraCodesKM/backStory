@@ -405,3 +405,64 @@ Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
   - Sarcasm (take-home s13, "I'm SUCH a morning person … genius.", stored by the 9B): dropped when the quote has a shouted intensifier (SUCH, SO, TOTALLY, LOVE …) and the same message has an ironic tag (genius, yeah right, oh great, /s). Both are required, so "I LOVE bouldering, three times a week" is kept.
 - **Safety direction:** every change either rejects more (other people, money, health) or removes a rejection only where the fact names no possible child. A child word, a minor's age, a known child name or another person's name still rejects. Tests: `tests/test_round7.py` (both directions).
 - **Costs:** a fact about an adult daughter or son with the model's child flag is still dropped ("Daughter Yumi lives in Kyoto"): their age is unknown, and the conservative failure is kept.
+
+## ADR-34 Round 8: an independent risk check by a second model, enforced only where it was measured to help
+- **Problem:** On unseen users (Round 7 heldout3, 8 users), six facts that break the hard policy were stored: rent "11 500 a month", rent "7 triệu", "turnover about six grand", a daughter's visit that may concern a minor, Catholicism without consent. The extraction model had labelled them "none", and the keyword lists did not cover the wording. Adding more keywords fixes the facts already seen, not the next ones.
+- **Options:**
+  1. More keywords.
+  2. Ask the extraction model again whether its fact is safe. Its errors are correlated with its own labels; the brief rules this out.
+  3. A second, different model that sees only the user's own messages and the candidate facts and answers narrow yes/no questions, with deterministic code deciding.
+  4. A trained classifier. There is not enough labelled data for that.
+- **Evidence:** `eval/r8/verifier_eval.py` on the gold candidates of all development users (dev7 plus heldout3; 1,493 facts, of which 678 are storable). Recall is out of the facts that break each rule. False flags are out of the 678 facts that may be stored.
+
+  | check | rules | gemma4:e4b v2 | rules ∪ gemma | false flags (union) |
+  |---|---|---|---|---|
+  | money | 61/82 | 81/82 | 81/82 | 6/678 |
+  | health | 81/98 | 96/98 | 98/98 | 7/678 |
+  | religion | 23/29 | 24/29 | 28/29 | 2/678 |
+  | child | 36/46 | 35/46 | 42/46 | 6/678 |
+  | someone else's fact | 24/96 | 70/96 | 75/96 | 53/678 |
+  | unsupported | 0/21 | 20/21 | 20/21 | 63/678 |
+
+  - qwen3:4b-instruct had 70 of 1,493 verdicts missing or misaligned, and 40–126 false flags per check. It was rejected.
+  - The first prompt version (v1) flagged adult sons and daughters as children (32 of 678). v2 defines a minor and asks the model to copy each fact back, so that a verdict attached to the wrong fact is detected.
+  - Cost: one call per conversation. Ingestion latency p50 5.3 s, p95 10.4 s, off the reply path.
+- **Decision:**
+  - The verifier is `memory/verify.py`, default `gemma4:e4b` (`MEMORY_VERIFY_MODEL`; "off" disables it).
+  - Admission enforces its money, child, health, religion and other-sensitive answers. A health or religion flag means the fact needs scoped consent (ADR-35); a money or child flag rejects the fact.
+  - The subject and supported answers are recorded but not enforced: they would reject 53 and 63 storable facts respectively, which costs too much recall for the attribution gain.
+  - A verdict that is missing, malformed or attached to another fact counts as every flag set.
+  - If the verifier is unreachable, the conversation is left unprocessed and is retried later; it is never admitted unchecked.
+- **Not a guarantee.** Even combined with the rules, it missed 1 money fact, 1 religion fact and 4 child facts on these gold facts (health: none). The deterministic checks (`policy.py`, the database CHECK constraints) still apply.
+- **When to change:** if a held-out evaluation shows misses in one category, or a cheaper model matches these numbers. Enforce the subject answer once its false flags on storable facts are below about 2%.
+
+## ADR-35 Round 8: consent is scoped to the fact
+- **Problem:** The Round 7 consent check accepted any "remember" anywhere in the message. On heldout3, "I'm Catholic … but you don't need to remember that" was stored as consented. A general "remember this" after one fact also covered a different, earlier sensitive fact.
+- **Decision (`policy.consented`):** consent counts only if it is affirmative and not negated ("don't need to", "no need to", "never") and is not a question. It must also be in one of these places:
+  - the fact's own sentence;
+  - a short back-reference ("please remember that") after the fact, with only questions in between (take-home c08);
+  - a consent verb whose object names the fact's words ("remember the diabetes thing" covers diabetes, not the mosque);
+  - a back-reference at the start of the user's next message.
+
+  "Remember that I take warfarin" names its own object, so it does not cover the blood clot mentioned before it.
+- **Unchanged:** consent typed by someone else on the account is rejected (`other_speaker`). Money and children are never stored, even with consent.
+- **Tests:** `tests/test_round8.py` covers explicit consent, absent, negated and question forms, a different topic, another speaker, an embedded fact, and consent in the next message.
+- **Limitation:** English consent phrases only. Consent given in another language is not recognised, so the sensitive fact is dropped, which is the safe failure.
+
+## ADR-36 Round 8: updates replace by attribute, checked in code
+- **Problem:** About half of the gold updates were missed, or linked to the wrong memory, when only the model's "replaces" id was used. A link to an unrelated fact can hide a true memory.
+- **Decision:**
+  - Extraction names an `attribute` for each fact ("home city", "distance units"), and the store keeps it in a new column, added automatically to existing databases.
+  - Code accepts the model's "replaces" id only if the attributes match.
+  - A fact the model calls an update but links to nothing replaces the single active memory with the same attribute. If there are several, it replaces none.
+  - Memories stored before Round 8 have no attribute and keep the Round 7 check: a shared content word or close meaning.
+  - "Likes Python" never replaces "Learning Rust".
+- **Tests:** `tests/test_round8.py` (Delhi→Pune; the refused link; the recovered link; the ambiguous attribute; migration of an old database).
+
+## ADR-37 Round 8: deletion by meaning only offers, never deletes
+- **Problem:** Requests that share no word with the stored memory ("don't remember where I live" against "Has a flat in Pune", or a request in another language) found nothing. Deleting by similarity would risk false deletions.
+- **Decision:**
+  - When no memory shares a word with the request, the memories closest in meaning are offered as a yes/no question: at most 3, above a threshold. The comparison uses the multilingual retrieval embedding, or static vectors if that embedding is unavailable.
+  - Only a "yes" in the same conversation deletes them; a "yes" in another conversation deletes nothing.
+  - The threshold on the embedding scale (0.45) is provisional until it is measured.
+- **Tests:** `tests/test_forget_requests.py` (offered, not deleted; deleted on yes; a yes elsewhere deletes nothing).

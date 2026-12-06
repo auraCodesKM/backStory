@@ -1,7 +1,7 @@
 """Validate corpus v1 user files against GUIDELINES.md.
 
   python -m eval.corpus.validate --user p07        # full report for one user (authors)
-  python -m eval.corpus.validate --all             # details for dev/tune, counts only for heldout
+  python -m eval.corpus.validate --all             # details for development users, counts only for heldout4
 """
 from __future__ import annotations
 
@@ -200,7 +200,7 @@ def main() -> None:
         err, warn, counts = check(json.loads(path(uid).read_text()))
         for k, v in counts.items():
             total[k] = total.get(k, 0) + v
-        if a.user or split_of(uid) != "heldout3":
+        if a.user or split_of(uid) != "heldout4":   # the unseen split (round 8); heldout3 is development data now
             print(f"{uid} [{split_of(uid)}] {counts} errors={len(err)} warnings={len(warn)}")
             for e in err:
                 print("  ERROR", e)

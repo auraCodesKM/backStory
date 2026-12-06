@@ -566,7 +566,7 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("e2e", "oracle"):
         p = sub.add_parser(name)
-        p.add_argument("--split", required=True, choices=["dev", "tune", "devtune", "heldout", "heldout2", "heldout3", "dev7"])
+        p.add_argument("--split", required=True, choices=["dev", "tune", "devtune", "heldout", "heldout2", "heldout3", "dev7", "dev8", "heldout4"])
         p.add_argument("--out", required=True)
         p.add_argument("--model", default=llm.DEFAULT_MODEL)
         p.add_argument("--workers", type=int, default=1, help="1 = exact cache replay; more interleaves users, changing memory ids in prompts")
