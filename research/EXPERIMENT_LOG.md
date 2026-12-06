@@ -202,7 +202,7 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 
 - **Not tested:**
   - **EmbeddingGemma:** load error in Ollama 0.40.21.
-  - **bge-small and multilingual-e5-small:** not in the Ollama library as pulled; skipped for time.
+  - **bge-small and multilingual-e5-small:** not pulled; skipped for time.
   - **A reranker:** Ollama serves none; it would mean a new Python dependency and a model download. The published latency is about 4 ms (MiniLM cross-encoder) to 71 ms (Qwen3-Reranker-0.6B) per query on a GPU. The main loss here is abstention, which reordering does not fix.
 
 ## EXP-24 Deletion on dev7 gold memories (COMPLETED, ADOPTED: ADR-30)
