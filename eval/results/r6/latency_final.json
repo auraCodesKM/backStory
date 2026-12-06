@@ -1,0 +1,45 @@
+{
+ "python": "3.12.2",
+ "turns": [
+  {
+   "memories": 30,
+   "normal_turn_ms_p50": 0.172,
+   "normal_turn_ms_p95": 0.194,
+   "forget_turn_ms_p50": 1.451,
+   "forget_turn_ms_p95": 1.821,
+   "turns": 200
+  },
+  {
+   "memories": 300,
+   "normal_turn_ms_p50": 1.19,
+   "normal_turn_ms_p95": 1.371,
+   "forget_turn_ms_p50": 6.456,
+   "forget_turn_ms_p95": 7.699,
+   "turns": 200
+  },
+  {
+   "memories": 3000,
+   "normal_turn_ms_p50": 14.525,
+   "normal_turn_ms_p95": 16.504,
+   "forget_turn_ms_p50": 90.674,
+   "forget_turn_ms_p95": 107.208,
+   "turns": 200
+  }
+ ],
+ "storage": [
+  {
+   "memories": 100,
+   "bytes_per_memory": 1434,
+   "db_bytes": 212992,
+   "after_deleting_half_bytes": 147456,
+   "tombstones": 50
+  },
+  {
+   "memories": 1000,
+   "bytes_per_memory": 1434,
+   "db_bytes": 1503232,
+   "after_deleting_half_bytes": 860160,
+   "tombstones": 500
+  }
+ ]
+}
