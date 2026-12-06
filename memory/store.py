@@ -388,9 +388,12 @@ class Store:
         return [by_id[i] for i in always + top]
 
 
-_CHILD_NAME_RE = re.compile(r"\b(?i:son|daughter|grandson|granddaughter|grandchild|kid|child|nephew|niece|boy|girl|baby|"
-                            r"toddler|stepson|stepdaughter|sister|brother)\s+([A-Z][a-z]{2,})"
-                            r"|\b([A-Z][a-z]{2,})\s*(?:\(|,\s*|\s+is\s+|\s+aged\s+)(?:[1-9]|1[0-7])\b")
+_NOT_DATE = r"(?!\s*(?i:st|nd|rd|th|am|pm|kg|km|mg|%|:|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*)"
+_CHILD_NAME_RE = re.compile(r"\b(?i:grandson|granddaughter|grandchild|kid|child|nephew|niece|baby|toddler|stepson|"
+                            r"stepdaughter|little (?:girl|boy|sister|brother))\s+([A-Z][a-z]{2,})"
+                            r"|\b(?:[1-9]|1[0-7])[- ]?(?i:years?|yrs?)[- ]?old (?i:son|daughter|boy|girl|brother|sister)\s+"
+                            r"([A-Z][a-z]{2,})"
+                            rf"|\b([A-Z][a-z]{{2,}})\s*(?:\(|,\s*|\s+is\s+|\s+aged\s+)(?:[1-9]|1[0-7])\b{_NOT_DATE}")
 _NOT_NAMES = set("""monday tuesday wednesday thursday friday saturday sunday january february march april may june
 july august september october november december user""".split())
 

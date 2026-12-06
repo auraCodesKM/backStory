@@ -11,7 +11,7 @@ from types import SimpleNamespace
 from typing import Any
 
 from memory import extract, llm
-from memory.store import Memory
+from memory.store import Memory, stems
 
 E_SYSTEM = """You maintain long-term memory about ONE person: the user who wrote the [user] messages. Extract facts about that user that will still help in a conversation weeks from now.
 
@@ -28,7 +28,7 @@ For each item:
 - tense: "current", "past" (no longer true), "future" (a plan or scheduled event), or "uncertain" (maybe, might, if, joking).
 - change: "new"; "update" if it replaces an existing memory (moved, new job, switched tool, corrected value); "ended" if it says an existing memory is no longer true without a new value.
 - replaces: for update or ended, the id of the existing memory; else -1.
-- topic: one or two lowercase words someone would use to ask about it.
+- topic: 2 to 5 lowercase words for the situations where this fact matters, not only its own words ("Has type 2 diabetes" -> "health, food, dessert, restaurant"; "Squat is 100 kg" -> "gym, leg day, strength").
 - child: true if it concerns anyone under 18.
 - sensitive: "health", "religion", "money", "other" (sexuality, politics, ethnicity) or "none".
 - forgotten: true if the user later in this conversation asked not to keep it.
@@ -90,4 +90,16 @@ def e_propose(conv: dict[str, Any], existing: list[Memory], model: str):
     return items, meta
 
 
-VARIANTS = {"A0": SimpleNamespace(propose=extract.propose), "E": SimpleNamespace(propose=e_propose)}
+def a1_propose(conv: dict[str, Any], existing: list[Memory], model: str):
+    """A0's output (same model call, same cache), but the source message is the user message sharing the most content
+    words with the fact; the model's index only breaks ties."""
+    items, meta = extract.propose(conv, existing, model)
+    for it in items:
+        f = stems(it["text"])
+        cands = [(len(f & stems(m["content"])), -abs(i - it["msg"]), i)
+                 for i, m in enumerate(conv["messages"]) if m["role"] == "user"]
+        it["msg"] = max(cands)[2] if cands and max(cands)[0] > 0 else it["msg"]
+    return items, meta
+
+
+VARIANTS = {"A1": SimpleNamespace(propose=a1_propose), "A0": SimpleNamespace(propose=extract.propose), "E": SimpleNamespace(propose=e_propose)}

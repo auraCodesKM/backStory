@@ -54,8 +54,12 @@ def _score(m: Memory, req: str, want: set[str]) -> tuple[float, float]:
 
 
 def _names(text: str) -> set[str]:
-    """Capitalised words after the first: people, places, products."""
-    return {stem(w.lower()) for w in re.findall(r"\b[A-Z][\w'-]+", text)[1:]}
+    """Capitalised words: people, places, products. A first word ending in s is a verb ("Lives in Leeds")."""
+    # ponytail: a name ending in s at the start ("James plays...") is missed; fine while memories start with a verb
+    ws = re.findall(r"\b[A-Z][\w'-]+", text)
+    if ws and text.startswith(ws[0]) and ws[0].endswith("s"):
+        ws = ws[1:]
+    return {stem(w.lower()) for w in ws}
 
 
 def _mentions(message: str, m: Memory) -> bool:
@@ -213,6 +217,9 @@ def handle_turn(conn: sqlite3.Connection, user_id: str, conversation_id: str, me
             "The user asked what you remember. Nothing is stored about them."
     else:
         res.retrieved = store.retrieve(text, now)
+        if req and req.kind != "everything":   # what the user just asked to forget is not used to answer them
+            gone = _want(req.obj) if req.kind == "topic" else set()
+            res.retrieved = [m for m in res.retrieved if m.id not in res.proposed_ids and not _shared(gone, stems(m.text))]
         res.context = format_context(res.retrieved)
     res.context = "\n".join(x for x in [*notes, res.context] if x)
     res.memory_ms = (time.perf_counter() - t0) * 1000

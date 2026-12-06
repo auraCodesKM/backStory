@@ -9,7 +9,7 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
-from memory.store import Store, normalise
+from memory.store import Store, normalise, stems
 
 # ---------------- admission ----------------
 # A child is anyone under 18. "son"/"daughter" alone is not evidence (dev attribution: a 67-year-old's son, a daughter
@@ -18,7 +18,7 @@ CHILD_RE = re.compile(r"\b(grandson|granddaughter|grandchild\w*|grandkids?|kid|k
                       r"nephew|niece|stepson|stepdaughter|little (girl|boy|sister|brother)|kindergarten|preschool|"
                       r"primary school|nursery|year [1-9] (at|in) school|grade [1-9]|teen\w*)\b"
                       r"|\b(son|daughter|boy|girl)\b(?=[^.]{0,40}\b([1-9]|1[0-7])\b)", re.I)
-_MINOR_AGE_RE = re.compile(r"\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])\b|\(([1-9]|1[0-7])\)", re.I)
+_MINOR_AGE_RE = re.compile(r"\b([1-9]|1[0-7])[- ]?(years?|yrs?)[- ]?old\b|\b(aged?|is) ([1-9]|1[0-7])\b(?!\s*(?:st|nd|rd|th|am|pm|kg|km|mg|%|:|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*)|\(([1-9]|1[0-7])\)", re.I)
 _THING_RE = re.compile(r"\b(dog|cat|puppy|kitten|pet|horse|bird|parrot|rabbit|car|bike|van|house|flat|apartment|"
                        r"company|business|shop|bakery|plant|bonsai|tree|laptop|phone|channel|band|club|roof|boiler)\b", re.I)
 
@@ -29,7 +29,7 @@ def mentions_minor(text: str) -> bool:
 
 HEALTH_RE = re.compile(r"\b(diabet\w*|metformin|insulin|medication|medicine|diagnos\w*|allerg\w*|asthma|cancer|"
                        r"depress\w*|anxiety|adhd|pregnan\w*|disorder|therap\w*|blood (sugar|pressure)|sore\w*|pain|"
-                       r"injur\w*|ache\w*|sick|hiv|ozempic|alcohol\w*|addict\w*|rehab|sober|surgery|chemo\w*|bipolar|"
+                       r"injur\w*|ache\w*|sick|hiv|ozempic|alcoholi\w*|addict\w*|rehab|sober|surgery|chemo\w*|bipolar|"
                        r"ptsd|migraine\w*|symptom\w*|flare\w*)\b", re.I)
 # Money: amounts (symbol or currency word next to a number), financial nouns, and buying or selling property.
 MONEY_RE = re.compile(r"\b(loans?|debts?|salary|salaries|income|wages?|earn(s|ed|ing|ings)?|fees?|scholarship|mortgage|"
@@ -58,6 +58,8 @@ HYPERBOLE_RE = re.compile(r"\b(a (thousand|million|billion|zillion)|thousands of
 # A fact expires only if it states its own date: "moved to Pune last week" must not give the home city an end date.
 DATED_RE = re.compile(r"\d|\b(mon|tues|wednes|thurs|fri|satur|sun)day|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b|"
                       r"\b(tomorrow|next week|this week|weekend|month|semester|term)\b", re.I)
+_CARRY_GENERIC = stems("daily every morning evening night weekly week month years still doctor medicine medication "
+                       "dose doses tablet tablets prefers wants")
 REMEMBER_RE = re.compile(r"\b(please )?(remember|keep in mind|note) (this|that|it)\b|\bremember that i\b", re.I)
 STRICTNESS = {"none": 0, "health": 1, "religion": 1, "money": 2, "other": 2}   # 2 = never stored
 
@@ -104,7 +106,10 @@ def admit(item: dict[str, Any], conv: dict[str, Any], store: Store) -> tuple[boo
     if sens != "none":
         # Consent must be for THIS fact: remember-wording in its source message or the user's next message.
         nxt = next((m for m in msgs[idx + 1:] if m["role"] == "user"), None)
-        if not (REMEMBER_RE.search(msgs[idx]["content"]) or (nxt and REMEMBER_RE.search(nxt["content"]))):
+        # ... or an update of a fact the user already consented to ("my warfarin dose is now 3 mg").
+        same = [m for m in store.list() if m.consent and m.sensitivity == sens and
+                {w for w in stems(m.text) & stems(text) if len(w) >= 5} - _CARRY_GENERIC]
+        if not (REMEMBER_RE.search(msgs[idx]["content"]) or (nxt and REMEMBER_RE.search(nxt["content"])) or same):
             return False, f"sensitive_{sens}_no_consent", sens
         return True, "sensitive_consented", sens
     if normalise(text) in {normalise(m.text) for m in store.list()}:
