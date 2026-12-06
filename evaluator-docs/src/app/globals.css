@@ -145,6 +145,10 @@
 .code-block code {
   @apply font-mono;
 }
+.dark .code-block .shiki,
+.dark .code-block .shiki span {
+  color: var(--shiki-dark) !important;
+}
 /* Reading column: shadcn-docs-like typography without a typography plugin */
 @layer components {
   .docs-content > p,

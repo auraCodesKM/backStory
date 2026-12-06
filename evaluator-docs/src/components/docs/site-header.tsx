@@ -6,6 +6,7 @@ import { ExternalLink, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { SidebarNav } from "@/components/docs/sidebar-nav";
+import { ThemeToggle } from "@/components/docs/theme-toggle";
 import { REPO, COMMIT } from "@/content/links";
 
 export function SiteHeader() {
@@ -35,6 +36,7 @@ export function SiteHeader() {
         <span className="hidden text-sm text-muted-foreground sm:inline">· evaluator docs</span>
         <div className="ml-auto flex items-center gap-1">
           <span className="hidden font-mono text-xs text-muted-foreground lg:inline">commit {COMMIT}</span>
+          <ThemeToggle />
           <Button variant="ghost" size="sm" asChild>
             <a href={REPO} target="_blank" rel="noreferrer">
               Repository <ExternalLink />
