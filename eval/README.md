@@ -31,7 +31,7 @@ stdout: compact table + failure counts per metric. `--out` JSON: `meta`, and per
 `counts` (raw n/d + Wilson 95% interval), and `failures`: **every** failure, one object each, with
 `metric`, `conversation_id`, `user_message`, `expected`, `actual`. Failure mining = read that list.
 
-## Metrics (ids from research/EVALUATION_PLAN.md)
+## Metrics (ids from research/evaluation/evaluation-plan.md)
 
 | key | id | meaning |
 |---|---|---|

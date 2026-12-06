@@ -63,7 +63,7 @@ Our evaluator stays deterministic, so results are reproducible without an API.
 
 Measured on our task: §6.
 
-## 4. Diagnosis on development data (round-6 system; details in `research/R7_FAILURES.md`)
+## 4. Diagnosis on development data (round-6 system; details in `research/rounds/round-7-failure-attribution.md`)
 
 About 60% of end-to-end failures were the model's:
 - facts never proposed;

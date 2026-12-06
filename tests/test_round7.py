@@ -1,4 +1,4 @@
-"""Round 7 regressions from the development-data failure attribution (research/R7_FAILURES.md)."""
+"""Round 7 regressions from the development-data failure attribution (research/rounds/round-7-failure-attribution.md)."""
 from memory.memory import handle_turn
 from memory.policy import admit, mentions_minor, parse_request
 from memory.store import Store, connect

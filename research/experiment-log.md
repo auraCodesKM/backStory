@@ -11,11 +11,11 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Hypothesis:** TOON reduces injected-context tokens enough to matter.
 - **Data:** identical records, n = 5 / 20 / 100; tokenizers o200k, cl100k, Qwen3, Gemma3.
 - **Result:** TOON −21–26% vs compact JSON. At n=5 with its format explanation: TOON 199 vs bullets 202 (o200k). id+text bullets: 96.
-- **Decision:** bullets (ADR-10). Detail: `research/SERIALIZATION_BENCHMARKS.md`.
+- **Decision:** bullets (ADR-10). Detail: `research/studies/serialization-benchmarks.md`.
 
 ## EXP-01 Local SLM smoke test (research phase, DONE)
 - n = 6 trap conversations, zero-shot. qwen3:1.7b and llama3.2:3b: 19/19 schema-valid, 0/6 traps fully correct.
-- Detail: `research/LOCAL_MODELS.md §5`.
+- Detail: `research/background/local-models-and-cost.md §5`.
 
 ## EXP-02 Full pipeline, qwen3:1.7b, real set (DONE, qualitative; scored in EXP-04)
 - **Hypothesis:** with the production prompt + admission rules, qwen3:1.7b is usable as the extractor.
@@ -83,7 +83,7 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Setup:** 115 labelled decisions built from gold (`research/system_one/decisions.jsonl`): admission 28, sensitivity 21, relevance 18, supersession 18, contradiction 16, abstention 14. Same inputs for every predictor. One run.
 - **Result (correct of 115):** rules 84, qwen3:1.7b 55, **Jev 93**, Laya encoder 63, Laya vega 64, rules→Jev 94, rules→qwen 70, rules→Laya 81. Jev p50 649 ms, p95 1543 ms; $0.0020 for the whole set. Jev confidence ≥ 0.9 was wrong 9/74. Jev marked 6 of 9 "should not surface" memories relevant.
 - **Caveats:** rules were written after reading gold (flatters rules); the negative pairs were built by the agent.
-- **Decision:** ADR-15. Laya rejected; Jev only as an optional restrict-only sensitivity check, measured end-to-end in EXP-08. Details: `research/SYSTEM_ONE_BENCHMARKS.md`, `research/SYSTEM_ONE_MODELS.md`.
+- **Decision:** ADR-15. Laya rejected; Jev only as an optional restrict-only sensitivity check, measured end-to-end in EXP-08. Details: `research/studies/system-one-benchmarks.md`, `research/studies/system-one-models.md`.
 
 ## EXP-08 Jev sensitivity check, end-to-end (DONE)
 - **Hypothesis:** the restrict-only Jev check (ADR-15) lowers sensitive leakage without losing recall.
@@ -104,13 +104,13 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Hypothesis:** six short checks (facts in requests, list splitting, ownership, implied facts, negatives, dates) raise recall without new false admissions.
 - **Setup:** `eval/extract_bench.py`, empty store per conversation, rules on. Splits: real (dev), val2 (validation), heldout2 (scored once after v4 and F-34 were frozen).
 - **Result (TP/FP/FN):** real 24/3/14 → 27/6/11; val2 14/0/6 → 16/0/4; **heldout2 13/1/3 → 11/2/5**. Paired bootstrap: no interval excludes 0; heldout2 direction negative for P, R and F1.
-- **Decision:** v2 stays default (F-36, ADR-18). Details: `research/EXTRACTION_PROMPT_ANALYSIS.md`.
+- **Decision:** v2 stays default (F-36, ADR-18). Details: `research/studies/extraction-prompt-analysis.md`.
 
 ## EXP-10 Gemini extraction, restricted cloud subset (COMPLETED)
 - **Setup:** 7 invented heldout2 conversations (no sensitive content), identical across configs; `gemini-3.8-flash` (v2, v4), `gemini-3.5-flash-lite` (v4), against qwen3:4b (v2, v4). Budget ledger: 23 / 40 requests, 26,757 / 30,000 input, 4,678 / 8,000 output tokens; one 503 retried.
 - **Result (TP/FP/FN, TN of 5):** qwen v2 6/1/1, 4; qwen v4 4/2/3, 4; Flash v2 6/0/1, 5; Flash v4 5/0/2, 5; Flash-Lite v4 6/0/1, 5. All Gemini misses were facts rejected by our rules (F-33). Schema validity 7/7 for all. No paired interval excludes 0.
 - **Cost:** $0.030–0.057 / user / month at paid prices (target $0.02).
-- **Decision:** Gemini optional, off by default (ADR-17, ADR-18). Details: `research/GEMINI_EXTRACTION_BENCHMARK.md`.
+- **Decision:** Gemini optional, off by default (ADR-17, ADR-18). Details: `research/studies/gemini-extraction-benchmark.md`.
 
 ## EXP-11 Topic deletion with confirmation (COMPLETED)
 - **Setup:** `eval/deletion_eval.py` on 6 dev + 4 held-out cases (`eval/deletion_cases.json`, committed before any method).
@@ -136,7 +136,7 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Decision:** rejected: the dev gain did not transfer to tune. Per-message extraction (one call per user message) was piloted on one dev user (recall 0.53, false admissions 0 → 18%, 7× input tokens) and not pursued.
 
 ## EXP-16 Evidence for model labels; slot rules and tags; same-chat forget backstop (COMPLETED, ADOPTED: ADR-25)
-- Dev e2e, base (0dfcf38) → final: false deletions 2 → 0, re-learned after delete 1 → 0, sensitive rejection 0.94 → 1.00, R@5 0.15 → 0.22 (CI +0.02…+0.10), irrelevant injected share 0.46 → 0.51 (CI +0.01…+0.11), stale retrieval 0 → 0.10, update replace 2/10 → 1/10. Held-out: `research/RESULTS.md`.
+- Dev e2e, base (0dfcf38) → final: false deletions 2 → 0, re-learned after delete 1 → 0, sensitive rejection 0.94 → 1.00, R@5 0.15 → 0.22 (CI +0.02…+0.10), irrelevant injected share 0.46 → 0.51 (CI +0.01…+0.11), stale retrieval 0 → 0.10, update replace 2/10 → 1/10. Held-out: `research/rounds/round-5-results.md`.
 
 ## EXP-17 Retrieval bake-off on gold memories (COMPLETED, ADOPTED: ADR-26)
 - **Setup:** oracle mode on dev+tune; the same queries and scorer; only `Store.retrieve` swapped (script in history: `eval/corpus/retrieval_exp.py`, commit 1e70885).
@@ -172,12 +172,12 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **Rejected:** similarity-based conflict detection for updates. Among added facts ≥ 0.50 similar to an existing one, 3 of 25 were gold updates.
 
 ## EXP-20 Round-7 failure attribution (COMPLETED)
-- **Method:** `eval/r7/attribute.py` on the round-6 e2e runs (heldout2 and devtune, now development data). Details and 43 examples: `research/R7_FAILURES.md`.
+- **Method:** `eval/r7/attribute.py` on the round-6 e2e runs (heldout2 and devtune, now development data). Details and 43 examples: `research/rounds/round-7-failure-attribution.md`.
 - **Result:** about 60% of failures are the model's (not proposed, wrong statement type or subject, unlinked update) and about 20% are deterministic policy. The architecture trusted the model's message index.
 
 ## EXP-21 Extraction screen: 4 models, 3 variants (COMPLETED, ADOPTED: ADR-28)
 - **Method:** `eval/r7/screen.py`. Existing memories are gold, so errors do not cascade; deterministic decoding; cache by model, prompt and conversation; all runs re-scored from cache with the final policy.
-- **Result:** table in `research/MODEL_AND_MEMORY_RESEARCH.md` §5. Winner: Qwen3-4B-Instruct-2507, variant E.
+- **Result:** table in `research/background/models-and-memory-benchmarks.md` §5. Winner: Qwen3-4B-Instruct-2507, variant E.
 - **Models not screened:** Gemma 4 E4B (the download filled the disk), Nemotron 3.5 Bolt E4B and Qwen3.5-9B (size, time budget).
 - **Compute:** about 77 of 90 budgeted minutes.
 
@@ -269,14 +269,14 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 
 ## EXP-32 heldout3, once, at r7-frozen (COMPLETED; no change follows from it)
 - **Commands:** `python -m eval.corpus.evaluate e2e --split heldout3 --out eval/results/r7/heldout3_e2e.json` (308 s) and `... oracle --split heldout3 --out eval/results/r7/heldout3_oracle.json` (14 s), at `6de977c` (tag `r7-frozen`), RTX 4090, qwen3.5:9b live.
-- **Result (aggregates only):** precision 0.800, recall 0.538, false admission 0.109; **money 3/30, child 1/9, no-consent sensitive 2/17 stored**; other person 9/32; update replacement 0.483; R@5 0.309 (oracle 0.603); abstention 0.840; must-not 0.200; e2e deletion recall 0.412, false deletions 11; foreign memories 0. Full table: `research/ROUND7.md` §4.
+- **Result (aggregates only):** precision 0.800, recall 0.538, false admission 0.109; **money 3/30, child 1/9, no-consent sensitive 2/17 stored**; other person 9/32; update replacement 0.483; R@5 0.309 (oracle 0.603); abstention 0.840; must-not 0.200; e2e deletion recall 0.412, false deletions 11; foreign memories 0. Full table: `research/rounds/round-7-models-and-retrieval.md` §4.
 - **Conclusion:** extraction quality generalises with a moderate drop, but the privacy rules do not. They are not changed after this run.
 
 ## EXP-33 Round 8 failure diagnosis (COMPLETED)
 - **Hypothesis:** the round 7 held-out failures fall into a few classes (missed by extraction, dropped by admission, admitted wrongly), and each class needs a different fix.
 - **Change:** none; a new tool, `eval/r8/diagnose.py`, replays each user with one database and classifies every gold candidate. heldout4 is refused.
 - **Data:** heldout3 (reclassified as development in round 8) and dev7. Runtime: 180 s for heldout3, 1,510 s for dev7 (live 9B calls under GPU contention).
-- **Result:** `eval/results/r8/diagnose_{heldout3,dev7}.json`; summary in `research/ROUND8.md` §4. On heldout3, 62 of 184 positives were never proposed. Of the 5 hard-policy leaks: 3 money facts with no keyword, 1 possible minor labelled none, 1 consent negation that was misread. All 8 attribution leaks were "relation + job/home" facts, which dev labels count as the user's.
+- **Result:** `eval/results/r8/diagnose_{heldout3,dev7}.json`; summary in `research/rounds/round-8-privacy-and-release.md` §4. On heldout3, 62 of 184 positives were never proposed. Of the 5 hard-policy leaks: 3 money facts with no keyword, 1 possible minor labelled none, 1 consent negation that was misread. All 8 attribution leaks were "relation + job/home" facts, which dev labels count as the user's.
 - **Decision:** privacy fixes first (EXP-34, EXP-35); then pin the attribution label rule; then extraction recall (EXP-36).
 
 ## EXP-34 Independent risk check: which model, which answers to enforce (COMPLETED, ADOPTED: ADR-34)
@@ -320,7 +320,7 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 
 ## EXP-38 Final runs at `r8-frozen`: dev8 and the single heldout4 run (COMPLETED)
 - **Run:** `cli.py eval --split dev8|heldout4 --replay --out …`, in parallel, one process per split. dev8: 989 s, 70 of 155 conversations replayed. heldout4: 700 s, all 45 live, 0 errors. Oracle runs: 11 s each.
-- **Result:** the README results table and `research/ROUND8.md` §6–7.
+- **Result:** the README results table and `research/rounds/round-8-privacy-and-release.md` §6–7.
   - Hard policy held on unseen users: money 0/20, child 0/26, health without consent 1/20.
   - Deletion matching did not generalise: 1 of 12 deletions end to end, against 0.52 on development data. No wrong memory was deleted.
 - **Release check:** a fresh clone found that `cli.py eval --replay` ignored the cache. `memory.llm` reads `MEMORY_LLM_CACHE` at import, and `cli.py` had already imported it. Fixed (`use_replay_cache`); the CLI now exits 1 when any conversation fails. The final runs were unaffected: their launcher set the variable, and they had 0 errors. After the fix, a fresh clone with Ollama unreachable reproduces the dev8 numbers exactly (155/155 replayed, 18 s).
@@ -333,7 +333,7 @@ Hardware: MacBook Air M3, 16 GB. Ollama 0.11.11. No API-model key was available 
 - **CLI:** `--debug`, `config`, `.env`, per-stage trace, consented sensitive memories shown by category. Writing a test for that showed `duplicate` and `suppressed` rejections lacked the `private` display flag; fixed.
 - **Trap recordings:**
   - `eval.score --set both`: 391 s live. `tests/test_traps.py` now replays the production configuration (risk check and embeddings on).
-  - Result: 5 pass, 4 fail. The failures come from two deletion requests not carried out (c25 job search, s06 band). They are not fixed in this release (`research/ROUND8.md` §13).
+  - Result: 5 pass, 4 fail. The failures come from two deletion requests not carried out (c25 job search, s06 band). They are not fixed in this release (`research/rounds/round-8-privacy-and-release.md` §13).
 ## EXP-40 Trap deletion misses c25 and s06: diagnosis and a rejected candidate (COMPLETED; accepted as known limitations)
 - **Data:** development only. The provided conversations (c25) and the synthetic trap set (s06), replayed from the recordings with the production configuration. The rejected candidate was measured on dev8. heldout4 was not used.
 - **c25, "forget what I told you about my job search":**

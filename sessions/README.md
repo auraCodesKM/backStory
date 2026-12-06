@@ -2,7 +2,7 @@
 
 The assignment requires every coding-agent session, complete and unedited. This folder holds them: 27 Claude Code transcripts (`.jsonl`), with the `.meta.json` and `tool-results/` files Claude Code stored alongside them (52 files in all).
 
-**They are evidence, not documentation.** To understand the project, read the [README](../README.md) and [research/](../research/) instead.
+**They are evidence, not documentation.** To understand the project, read the [README](../README.md) and [research/](../research/README.md) instead.
 
 ## Rules applied
 
@@ -37,4 +37,4 @@ The assignment requires every coding-agent session, complete and unedited. This 
 | `92b23f5b-….jsonl` | 7–8 | orchestrator on the Windows GPU machine: Qwen3.5-9B, Round 8, release |
 | `92b23f5b-…/subagents/agent-a5555217844203ba0`, `agent-aa8cd28f7f8d15ffb`, `agent-a334712bc8df09f2a`, `agent-a9513ac020c7c8282` | 8 | heldout4 authors e, f, g and h. **⚠ Contain held-out text** (p41–p48). |
 
-Round-by-round context is in [research/EXPERIMENT_LOG.md](../research/EXPERIMENT_LOG.md) and the `research/ROUND*.md` reports.
+Round-by-round context is in [research/experiment-log.md](../research/experiment-log.md) and the [round reports](../research/README.md#round-reports).

@@ -178,11 +178,11 @@ Public memory benchmarks informed what to measure; none was used as proof that t
 - **BEAM** scales conversations to millions of tokens, far beyond one user's chat memory.
 - **MemoryBench** (Ai et al., ICML 2026, arXiv:2510.17281) evaluates learning from simulated user feedback across domains and languages; its authors note that the LLM-simulated users may introduce systematic biases, the same caveat that applies to our LLM-authored corpus.
 
-Hence the project's own labelled corpus, with privacy, consent, deletion and isolation labels for every candidate fact. Earlier analysis: `research/MODEL_AND_MEMORY_RESEARCH.md`.
+Hence the project's own labelled corpus, with privacy, consent, deletion and isolation labels for every candidate fact. Earlier analysis: `research/background/models-and-memory-benchmarks.md`.
 
 ## 10. Targets
 
-Targets from `research/EVALUATION_PLAN.md`, set before any measurement. Most quality targets are not met. They were set for a system that does not yet exist at this model size, and they are kept so the gap remains visible.
+Targets from `research/evaluation/evaluation-plan.md`, set before any measurement. Most quality targets are not met. They were set for a system that does not yet exist at this model size, and they are kept so the gap remains visible.
 
 | target | heldout4 | met |
 |---|---|---|

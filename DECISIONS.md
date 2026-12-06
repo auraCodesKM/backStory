@@ -2,7 +2,7 @@
 
 Status key: **Accepted** (build it), **Accepted-pending-test** (build it, a named experiment can reverse it), **Open** (needs input).
 Evidence labels: **[V]** verified fact with source, **[M]** measured in this repo, **[I]** engineering interpretation, **[H]** hypothesis to test.
-Research documents: `research/*.md`. Sources: `research/SOURCES.md`.
+Research documents: `research/*.md`. Sources: `research/background/sources.md`.
 
 ## Current decisions at a glance
 
@@ -177,7 +177,7 @@ Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and r
 
 ## ADR-02 update: extractor = local qwen3:4b (API models not run)
 - **Change:** no extraction API key was configured, so the cheap-API option could not be measured. Default `MEMORY_MODEL=qwen3:4b` via Ollama.
-- **Evidence:** EXP-02 (qwen3:1.7b: 26 hallucinated forget ops / 30 conversations, request summaries stored as facts) → rejected. EXP-03/04 (qwen3:4b, qwen3:8b): see research/EXPERIMENT_LOG.md and EVALUATION_REPORT.
+- **Evidence:** EXP-02 (qwen3:1.7b: 26 hallucinated forget ops / 30 conversations, request summaries stored as facts) → rejected. EXP-03/04 (qwen3:4b, qwen3:8b): see research/experiment-log.md and EVALUATION_REPORT.
 - **Consequence:** extraction recall is the bottleneck of the whole system (real set recall 0.46 with qwen3:4b). The architecture is provider-independent (`llm_json` is one function); an API model is a one-function change, then a re-run of `eval.score`.
 - **Status:** Accepted-pending-test (API comparison is the first follow-up).
 
@@ -193,7 +193,7 @@ Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and r
 
 ## ADR-15 System 1 decision models (Jev, Laya)
 - **Problem:** can a typed-decision model improve admission, sensitivity, relevance, supersession, contradiction or abstention decisions?
-- **Evidence (115 identical labelled decisions, `research/SYSTEM_ONE_BENCHMARKS.md`):** rules 84, qwen3:1.7b 55, Jev 93, Laya 63 (encoder) / 64 (vega), rules→Jev 94, rules→Laya 81. Jev sensitivity 20/21 vs rules 17/21. Jev relevance: 6 of 9 "should not surface" marked relevant (creepy). Jev latency p50 649 ms, p95 1543 ms. Confidence ≥ 0.9 wrong 9/74. Jev labels a fiction character's lactose intolerance as health (0.91).
+- **Evidence (115 identical labelled decisions, `research/studies/system-one-benchmarks.md`):** rules 84, qwen3:1.7b 55, Jev 93, Laya 63 (encoder) / 64 (vega), rules→Jev 94, rules→Laya 81. Jev sensitivity 20/21 vs rules 17/21. Jev relevance: 6 of 9 "should not surface" marked relevant (creepy). Jev latency p50 649 ms, p95 1543 ms. Confidence ≥ 0.9 wrong 9/74. Jev labels a fiction character's lactose intolerance as health (0.91).
 - **Decision:** Jev adopted only as an optional, restrict-only sensitivity second check at ingest (`MEMORY_SENSITIVITY_CHECK=jev`), skipped on fiction-marked text, never on the hot path, never able to admit, delete or grant consent. Laya not adopted (below rules; third-party, not TypeSafe). **Superseded by ADR-20:** hook and module removed from the product (0 decisions changed in EXP-08).
 - **Rejected:** Jev for retrieval relevance/abstention (S5, S8). Probabilistic override of hard rules.
 - **Trade-off:** sends memory candidates to another third party → off by default.
@@ -225,12 +225,12 @@ Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and r
 
 ## ADR-19 Topic deletion proposes related memories and deletes them only on confirmation
 - **Problem:** F-31: lexical guard G2 is right to stop unrelated deletions, but misses same-topic memories that share no word ("band" vs "gig").
-- **Evidence (EXP-11, `research/DELETION_RESOLUTION.md`):** embeddings (qwen3:4b, all-minilm, nomic-embed-text) rank another city above the user's own topic, so no threshold works. Tag overlap: 2 false proposals on dev. A per-memory yes/no local call: dev 12/13 recall if confirmed, 0/12 false deletions, proposals 3/3; held-out 7/8, 0/8, 2/2 (baseline 9/13 and 5/8).
+- **Evidence (EXP-11, `research/studies/deletion-resolution.md`):** embeddings (qwen3:4b, all-minilm, nomic-embed-text) rank another city above the user's own topic, so no threshold works. Tag overlap: 2 false proposals on dev. A per-memory yes/no local call: dev 12/13 recall if confirmed, 0/12 false deletions, proposals 3/3; held-out 7/8, 0/8, 2/2 (baseline 9/13 and 5/8).
 - **Decision:** direct targets keep the old path (resolver + G2, immediate). Same-topic memories are proposed in the reply ("also forget these? yes/no"), stored as ids in `pending_deletions`, and deleted on an explicit yes on the next turn; anything else cancels. A category request ("my health information") proposes only that category.
 - **Rejected:** deleting co-sourced memories (F-31 attempt: false deletion), auto-deleting model-proposed targets, embeddings.
 
 ## ADR-20 Simpler architecture: deletion is code, the model only proposes
-- **Context:** engineering audit (`research/ENGINEERING_AUDIT.md`) of the round-2 system. Deletion was decided in two places by two model calls (extraction `forget` ops at ingest, a resolver LLM on the live turn), each filtered by the same word-overlap check; experiment switches (`rules=False`, `slots=False`, prompts v3/v4, Jev, the Gemini provider) lived in the product package; and seven correctness gaps were found (A1–A8), each reproduced on `a7d0ed5`.
+- **Context:** engineering audit (`research/reviews/engineering-audit.md`) of the round-2 system. Deletion was decided in two places by two model calls (extraction `forget` ops at ingest, a resolver LLM on the live turn), each filtered by the same word-overlap check; experiment switches (`rules=False`, `slots=False`, prompts v3/v4, Jev, the Gemini provider) lived in the product package; and seven correctness gaps were found (A1–A8), each reproduced on `a7d0ed5`.
 - **Evidence:**
   - Replacing the resolver with code (`forget.apply`: content-word match on the request, or on the previous user message for "forget that") leaves the original replay eval **identical** on real and synthetic sets: all 105 failure records and every quality metric.
   - Topic-deletion cases: immediate recall 14/21 (unchanged), false deletions 0/20 (unchanged), recall if the user confirms every proposal 18/21 (was 19/21: held-out h1 lost one proposal that only the resolver named), proposal precision 4/4.
@@ -270,14 +270,14 @@ Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and r
 ## ADR-24 A deletion request deletes its single clearest match at once; weaker matches need a yes
 - **Problem (corpus v1 oracle, dev + tune; gold memories, no model):** with perfect memories, direct deletions removed 22% of their targets on dev, and tune had 3 false deletions before any confirmation. Grammar misses: "can u just forget all the band stuff" (emoji before it, "u"), "And remove where my parents live also." (remove + where), "…since the move, and frankly please forget the running altogether" (request after a comma). False deletions: "forget the windy app pls, my phone too old" (object ran past "pls", deleting "Is not good with phones"); "forget where i work" (one shared word, "work", deleted "Pomodoro didn't work"). Any single shared word was enough, and up to 3 matches were deleted at once (ADR-21).
 - **Decision:** grammar accepts "u", fillers after "can you" (also/just/pls), `nah`/`frankly`/`honestly` leads, `delete/remove where my|i …`, and a request opening after a comma or an emoji. The object ends at "please/pls". Among memories sharing a content word with the request, only those sharing the **most** words are the clear match; exactly one clear match (`MAX_DIRECT = 1`) is deleted before the turn returns, and the other matches are listed and deleted on yes. Two or more equally clear matches: nothing is deleted, all are listed. Rejected: normalising plurals in stems (works→work): more dev false deletions (0 → 2).
-- **Evidence:** `eval/results/{dev,tune}_oracle_*` and `research/RESULTS.md`. Dev: recall if confirmed 0.29 → 0.64, false deletions before confirmation 0 → 0. Tune: false deletions before confirmation 3 → 0. Old topic-deletion eval (`eval.deletion_eval --method baseline`): immediate 14/21 → 9/21, after yes 14/21 → 14/21, false deletions 0/20 → 0/20. Non-requests deleting anything: 0 on dev and tune. Tests: `tests/test_forget_requests.py`.
+- **Evidence:** `eval/results/{dev,tune}_oracle_*` and `research/rounds/round-5-results.md`. Dev: recall if confirmed 0.29 → 0.64, false deletions before confirmation 0 → 0. Tune: false deletions before confirmation 3 → 0. Old topic-deletion eval (`eval.deletion_eval --method baseline`): immediate 14/21 → 9/21, after yes 14/21 → 14/21, false deletions 0/20 → 0/20. Non-requests deleting anything: 0 on dev and tune. Tests: `tests/test_forget_requests.py`.
 - **Cost:** a topic request with several memories ("forget my band": band + gig) now takes one more "yes" for the weaker ones. Accepted: a wrong deletion is silent and unrecoverable; an extra question is visible and cheap. Still unhandled: elliptical answers ("Only the tax-return side service, please."), abbreviations ("mech e"), and requests in other languages ("kalimti").
 
 ## ADR-25 Model labels that change other memories need evidence in the text
 - **Problem (dev corpus e2e, qwen3:4b):** the model's `slot` and `supersedes_id` decide which memory a new one replaces, and deletion follows that chain. On p09 it labelled "lived in the area 6 years", "husband is a bus driver" and "NVQ due 30 Sept" all `explanation_level`: each replaced the last, two true facts became invisible, and "forget all the NVQ stuff" deleted all three. Conversely it left most real slots `none` (`demo.py`: "lives in Bengaluru" then "moved to Pune" kept two cities), and a health memory labelled `health` with "£60 weekly budget" in it skipped the money check.
 - **Decision:** (1) a model `supersedes_id` or model slot replaces an existing memory only if they share a content word (category is not used: the model called "reply in Spanish" `other` and "reply in English" `project`); (2) three anchored slot rules (home city, units, diet) override the model, with a few query words per slot indexed as tags ("what should I eat" finds "is vegetarian"), never always-on; (3) sensitivity is the strictest of the model label and the keyword checks, so money wins over consented health; "pray*", "fasting" and "(after|to|attend) mass" need consent; (4) a topic deletion request later in a conversation blocks matching facts from any earlier message of it, not only messages sharing a word.
 - **Rejected:** promoting rule- or model-slotted facts to always-on (dev abstention 0.82 → 0.36: "CFA exam deferred" in every reply); normalising plurals in deletion stems (dev false deletions 0 → 2).
-- **Evidence:** `research/RESULTS.md`; tests in `tests/test_guarantees.py`, `tests/test_review.py`. Original replay eval: every safety metric unchanged (0), real R@5 0.20 → 0.30, injected precision 0.89 → 0.83.
+- **Evidence:** `research/rounds/round-5-results.md`; tests in `tests/test_guarantees.py`, `tests/test_review.py`. Original replay eval: every safety metric unchanged (0), real R@5 0.20 → 0.30, injected precision 0.89 → 0.83.
 - **Cost:** a real update phrased with no shared word and no rule slot ("Is a nurse" → "became a teacher") is no longer applied when the model is right; it stays a second active memory until the user deletes one. Accepted: the alternative silently hides or deletes true facts.
 
 ## ADR-26 Round 6: one simple pipeline (supersedes the slot, tag, lease, suggestion and retrieval-mode parts of ADR-04, ADR-20, ADR-21, ADR-22, ADR-24, ADR-25)
@@ -295,13 +295,13 @@ Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and r
     - Otherwise list up to 3 and delete on yes. If no word matches, offer the memories closest in meaning (≥ 0.40).
     - Superseded versions can be named ("my previous job").
   - **Integrity:** a processed mark in the same transaction as the writes replaces leases. A second worker's commit fails and writes nothing; a crash is retried at once.
-  - **Removed:** see `research/ROUND6.md#removed`.
+  - **Removed:** see `research/rounds/round-6-simplify-and-measure.md#removed`.
 - **Evidence (dev+tune, 8 users, qwen3:4b, `eval/results/r6/`):**
   - Extraction recall 0.27 → 0.55; precision 0.84 → 0.69.
   - E2E R@5 0.17 → 0.31; oracle R@5 0.48 → 0.58.
   - Update replacement 0.07 → 0.24.
   - No child or no-consent health leaks.
-  - Held-out: `research/ROUND6.md`.
+  - Held-out: `research/rounds/round-6-simplify-and-measure.md`.
 - **Costs accepted:**
   - Lower extraction precision: more true-but-unlabelled and borderline facts.
   - E2E abstention fell (0.86 → 0.45 on dev): more memories means more weak matches.
@@ -321,12 +321,12 @@ Superseded and kept for the record: ADR-02, 04, 05, 15–18 (earlier model and r
 - **Disclosed:** labels are LLM-written and not human-checked. Development decisions used dev7, which includes users that round-6 reports called "held-out".
 
 ## ADR-28 Round 7: Qwen3-4B-Instruct-2507, evidence-grounded single-pass extraction (supersedes the extraction part of ADR-26)
-- **Problem:** round-6 failure attribution on development data (`research/R7_FAILURES.md`) found three issues:
+- **Problem:** round-6 failure attribution on development data (`research/rounds/round-7-failure-attribution.md`) found three issues:
   - About 60% of failures are model errors: facts never proposed; questions, one-off requests and other people's facts stored; updates not linked.
   - Admission trusted the model's message index. 23 good facts in one 20-conversation screen cited an assistant message, so consent and user-evidence checks looked at the wrong message.
   - Nothing proved a stored fact came from the user's words.
 - **Decision:**
-  - **Model:** `qwen3:4b-instruct` (Qwen3-4B-Instruct-2507, Apache 2.0, 2.5 GB), chosen over qwen3:4b, granite4.1:3b and qwen3.5:4b on a screen of identical dev conversations (`research/MODEL_AND_MEMORY_RESEARCH.md` §5).
+  - **Model:** `qwen3:4b-instruct` (Qwen3-4B-Instruct-2507, Apache 2.0, 2.5 GB), chosen over qwen3:4b, granite4.1:3b and qwen3.5:4b on a screen of identical dev conversations (`research/background/models-and-memory-benchmarks.md` §5).
   - **Output per fact:** subject, fact, quote (3–12 exact user words), msg, tense, change (new/update/ended), replaces, topic, child, sensitive, forgotten, standing, until.
   - **Grounding in code:**
     - The source message is the user message holding at least 80% of the quote's words; the model's index only breaks ties.

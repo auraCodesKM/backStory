@@ -61,7 +61,7 @@ turn ─► pending yes/no? view? opt-out? deletion request? (code only, policy.
 | Storage | float16 in column `memories.rvec`, about 2 KB per memory. |
 | Query embedding | Instruction prefix (`llm.QUERY_PREFIX`), 0.25 s timeout. |
 | Static vectors | `models/potion-base-8M` (vendored, MIT, 30 MB). They drive the fallback, duplicate, replace and "did you mean" thresholds. |
-| Thresholds | `RETRIEVE_MIN=0.399`, `LEXICAL_GATE=0.249`: the 90th and 50th percentiles of query–memory similarity on dev7 gold memories (`research/MODEL_AND_MEMORY_RESEARCH.md` §6). |
+| Thresholds | `RETRIEVE_MIN=0.399`, `LEXICAL_GATE=0.249`: the 90th and 50th percentiles of query–memory similarity on dev7 gold memories (`research/background/models-and-memory-benchmarks.md` §6). |
 
 ## 9. Datasets
 
@@ -147,14 +147,14 @@ Files: `eval/results/r7/dev7_oracle_r6code.summary.json`, `dev7_oracle_final.sum
 | Deleted-fact leaks | 6 / 3 (the two unconfirmed requests in §13) |
 | Must-not negatives stored | 1 / 0 |
 
-Round 6 on the same data (`research/ROUND6.md`):
+Round 6 on the same data (`research/rounds/round-6-simplify-and-measure.md`):
 - precision 0.63 / 0.45, recall 0.73 / 0.75;
 - abstention 0.17 / 0.54;
 - deleted-fact leaks 6 / 3, negatives 2 / 3.
 
 ## 11. Model experiments done
 
-Details in `research/MODEL_AND_MEMORY_RESEARCH.md` §5 and `eval/results/r7/screen10_*.json`.
+Details in `research/background/models-and-memory-benchmarks.md` §5 and `eval/results/r7/screen10_*.json`.
 
 **Screen:** 10 dev conversations (p26, p27). Existing memories are gold, temperature 0, cached.
 
@@ -213,7 +213,7 @@ Never started:
 
 **Docs:**
 - `README.md` still describes round 6.
-- `research/ROUND7.md` (the 17-item final report) is not written.
+- `research/rounds/round-7-models-and-retrieval.md` (the 17-item final report) is not written.
 
 ## 14. Privacy and deletion guarantees (code-enforced; tests in `tests/`)
 
@@ -288,7 +288,7 @@ Bash equivalents are in `README.md`.
    python -m eval.corpus.evaluate oracle --split heldout3 --out eval/results/r7/heldout3_oracle.json
    ```
    Report aggregates only. **No code change after seeing it.** Commit the results as they are.
-5. **Write `research/ROUND7.md`:** the 17-item final report, including original vs final on identical data, the held-out result, latency, cost, dependencies (added: none in Python, 2 Ollama models, a vendored 30 MB vector file) and LOC. Update `README.md` to round 7.
+5. **Write `research/rounds/round-7-models-and-retrieval.md`:** the 17-item final report, including original vs final on identical data, the held-out result, latency, cost, dependencies (added: none in Python, 2 Ollama models, a vendored 30 MB vector file) and LOC. Update `README.md` to round 7.
 6. **Final checks:** `git status --short; git log --oneline -20; uv run pytest -q; uv run python demo.py; git diff --check`.
 
 ## 19. Must not be changed or opened
@@ -323,7 +323,7 @@ All of these are covered by `.gitignore` or live outside the repository.
   - model screen (EXP-28) and end-to-end comparison (EXP-29), leading to Qwen3.5-9B (ADR-31);
   - policy fixes from development attribution (ADR-33, EXP-30);
   - final development runs, demo and latency (EXP-31);
-  - freeze at tag `r7-frozen`; heldout3 run once (`research/ROUND7.md` §4).
-- **heldout3 (once, at `r7-frozen`):** precision 0.80, recall 0.54, isolation intact; but 3 money, 1 child and 2 no-consent health facts were stored out of 56 such gold negatives (0 on development data). See `research/ROUND7.md` §4 and EXP-32.
-- **Known failures carried forward:** listed in `research/ROUND7.md` §6 and the README; the trap test for take-home c25 still fails on purpose rather than by weakening it.
+  - freeze at tag `r7-frozen`; heldout3 run once (`research/rounds/round-7-models-and-retrieval.md` §4).
+- **heldout3 (once, at `r7-frozen`):** precision 0.80, recall 0.54, isolation intact; but 3 money, 1 child and 2 no-consent health facts were stored out of 56 such gold negatives (0 on development data). See `research/rounds/round-7-models-and-retrieval.md` §4 and EXP-32.
+- **Known failures carried forward:** listed in `research/rounds/round-7-models-and-retrieval.md` §6 and the README; the trap test for take-home c25 still fails on purpose rather than by weakening it.
 - **Section 18 tasks** are complete except the reranker and multilingual deletion, which were not attempted.

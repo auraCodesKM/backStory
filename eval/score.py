@@ -37,7 +37,7 @@ LATENCY_REPEATS = 6           # 38 queries x 6 = 228 timed calls (>= 200)
 C_PER_MONTH, Q_PER_MONTH = 30, 150   # conversations / replies per user-month (ASSUMED, EVALUATION_PLAN s7)
 
 # USD per 1M tokens (input, output). Check before quoting; prices change.
-PRICES = {   # source + status: research/LOCAL_MODELS.md and research/SOURCES.md
+PRICES = {   # source + status: research/background/local-models-and-cost.md and research/background/sources.md
     "gpt-5-nano": (0.05, 0.40),             # OpenAI model page (verified via search snippet)
     "gemini-2.5-flash-lite": (0.10, 0.40),  # Google Developers Blog (verified via search snippet)
     "claude-haiku-5-5": (0.10, 0.50),       # Anthropic model table in claude-api skill; live page not re-read

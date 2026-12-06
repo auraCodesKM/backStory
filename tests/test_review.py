@@ -1,4 +1,4 @@
-"""Regressions for the adversarial review (research/REVIEW.md) and later dev-corpus findings. No LLM: stubbed."""
+"""Regressions for the adversarial review (research/reviews/adversarial-review.md) and later dev-corpus findings. No LLM: stubbed."""
 from conftest import conv, fake_model, item
 from memory import llm, policy
 from memory.memory import _score, _until, _want, handle_turn, ingest

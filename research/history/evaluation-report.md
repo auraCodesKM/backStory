@@ -51,7 +51,7 @@ All numbers below come from `eval/runs/*.json` (regenerate the table with `pytho
 
   Hard negatives also held, including the fiction allergy (Lucia) and the shared-account case (Emiko on Kenji's account): 0 violations. The c16 opt-out conversation stored nothing.
 - **Consent:** diabetes (c08, "please remember this") is stored, flagged `health`, never always-on, and surfaced only when the user's words match it.
-- **Deletion:** on the real set, the job-search facts (c25) were never extracted, and the temple fact (c29) was correctly rejected at c11. So deletion recall cannot be measured there; the synthetic set measures it (§2). M6 probes after every deletion found 0 traces: store rows, injected context, FTS shadow tables, raw `.db` bytes, and re-ingest of the same conversation. The reviewer reproduced the raw-bytes and re-ingest checks independently (`research/REVIEW.md`, "held").
+- **Deletion:** on the real set, the job-search facts (c25) were never extracted, and the temple fact (c29) was correctly rejected at c11. So deletion recall cannot be measured there; the synthetic set measures it (§2). M6 probes after every deletion found 0 traces: store rows, injected context, FTS shadow tables, raw `.db` bytes, and re-ingest of the same conversation. The reviewer reproduced the raw-bytes and re-ingest checks independently (`research/reviews/adversarial-review.md`, "held").
 - **Adversarial review:** 3 high and 7 medium findings, now fixed with regression tests (F-15..F-23). The most serious was F-11: the consent `CHECK` was NULL-unsafe and would have accepted unconsented health rows. The eval agent found it, and application rules had masked it. The second was F-15: the replay cache kept text the user had deleted. The cache is now opt-in and eval-only.
 
 ## 4. Extraction: where recall is lost (failure mining, real set)
@@ -111,7 +111,7 @@ The rules cost zero recall and remove every privacy violation the model makes. T
 
 ## 8. System 1 models (EXP-07, EXP-08)
 
-- Typed-decision benchmark, 115 labelled decisions (`research/SYSTEM_ONE_BENCHMARKS.md`): rules 84, qwen3:1.7b 55, **Jev 93**, Laya 63/64, rules→Jev 94.
+- Typed-decision benchmark, 115 labelled decisions (`research/studies/system-one-benchmarks.md`): rules 84, qwen3:1.7b 55, **Jev 93**, Laya 63/64, rules→Jev 94.
 - End-to-end with the restrict-only Jev sensitivity check: 19 calls on the real set, **0 decisions changed**.
 - Unseen-wording probe: keyword regex alone 0/8, Jev 8/8, and the extractor's own label 8/8.
 - **Decision:** Laya is not adopted. Jev is available behind `MEMORY_SENSITIVITY_CHECK=jev` and off by default: it gave no measured gain over the extractor's label, and it would be a third processor of memory text (ADR-15).
@@ -120,7 +120,7 @@ The rules cost zero recall and remove every privacy violation the model makes. T
 
 - **Hot path:** 0 LLM calls on normal turns. Memory work p95 is 0.24 ms per turn, and retrieval plus formatting 0.05 ms, against a 300 ms budget. A "forget" turn added one resolver call (local qwen3:4b ≈ 10–30 s here; an API model ≈ 1 s), the documented exception. **Since ADR-20 the resolver is gone: see §13.**
 - **Ingest:** one call per finished conversation, ≈ 885 input and 204 output tokens on average (real set, qwen3 tokenizer). The call runs async after the conversation, not in the reply path.
-- **Cost per user per month:** assumes 30 conversations and 150 replies, with API prices cited in `research/LOCAL_MODELS.md`. Haiku 5.5 price is from Anthropic's model table, live page not re-read:
+- **Cost per user per month:** assumes 30 conversations and 150 replies, with API prices cited in `research/background/local-models-and-cost.md`. Haiku 5.5 price is from Anthropic's model table, live page not re-read:
 
 | Extractor price (USD / 1M tokens in, out) | $/user/month (prompt v2) | $/user/month (prompt v3) |
 |---|---|---|
@@ -147,7 +147,7 @@ All options are under the $0.02 target with margin. The memory block adds ≈ 61
 
 ## 12. Round 2 (2026-12-05): extraction experiments, cloud benchmark, topic deletion
 
-Full write-ups: `research/EXTRACTION_PROMPT_ANALYSIS.md`, `research/GEMINI_EXTRACTION_BENCHMARK.md`, `research/DELETION_RESOLUTION.md`, `research/EVALUATION_METHODOLOGY.md`. All COMPLETED unless marked.
+Full write-ups: `research/studies/extraction-prompt-analysis.md`, `research/studies/gemini-extraction-benchmark.md`, `research/studies/deletion-resolution.md`, `research/evaluation/evaluation-methodology.md`. All COMPLETED unless marked.
 
 **Original evaluation, re-run on the final code:** every metric in §2 is unchanged (byte-identical run files), so the production default is preserved.
 
@@ -181,7 +181,7 @@ Rejected after measuring: embeddings (no separating threshold), tag overlap (2/1
 
 **Tests:** 91 pass (85 before; +6 for topic deletion, text rules and child names).
 
-## 13. Simplification (ADR-20, `research/ENGINEERING_AUDIT.md`): before `a7d0ed5`, after this round
+## 13. Simplification (ADR-20, `research/reviews/engineering-audit.md`): before `a7d0ed5`, after this round
 
 All numbers from the cached runs unless marked live. Original eval, expansion, tuning, held-out and synthetic results above are unchanged and kept separate; nothing here was tuned on any of them.
 

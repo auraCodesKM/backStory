@@ -25,7 +25,7 @@ Round 7 started on a 16 GB M3 Mac (ADR-27…30, EXP-20…24) and was finished on
 
 ## 3. Model selection (development data only)
 
-Candidates came from public evidence of instruction following and structured output (`research/MODEL_AND_MEMORY_RESEARCH.md` §1). The choice was made by screening.
+Candidates came from public evidence of instruction following and structured output (`research/background/models-and-memory-benchmarks.md` §1). The choice was made by screening.
 
 1. **Mac screen** (EXP-21): Qwen3-4B-Instruct-2507 with the evidence-grounded format beat qwen3:4b, Granite 4.1 3B and Qwen3.5-4B. 9B-class models did not fit the time and memory there.
 2. **RTX 4090 screen** (EXP-28, `eval/results/r7win/screen/`): Qwen3-4B-Instruct-2507, Qwen3.5-9B and Gemma 4 E4B on the same 10 conversations. The two Qwen models then ran on 30 more.

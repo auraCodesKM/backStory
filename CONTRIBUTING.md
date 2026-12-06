@@ -33,7 +33,7 @@ MEMORY_LLM_CACHE=$PWD/llm_cache uv run python -m eval.score --set both
   - Rerun the development evaluation live: `uv run python cli.py eval --split dev8 --out run.json`.
   - Compare it with the previous run: `python -m eval.r8.compare --a old.json --b run.json`.
 - **Held-out data is not for development.** `heldout4` (`p41`–`p48`) was run once on frozen code. Do not open those users or tune against their results. A new held-out set needs new authors, a manifest written before the files exist, and a single run.
-- **Decisions:** add an ADR to `DECISIONS.md` (problem, decision, evidence, cost, rejected options) and an entry to `research/EXPERIMENT_LOG.md`. Earlier records are superseded, not edited.
+- **Decisions:** add an ADR to `DECISIONS.md` (problem, decision, evidence, cost, rejected options) and an entry to `research/experiment-log.md`. Earlier records are superseded, not edited.
 
 ## Never commit
 

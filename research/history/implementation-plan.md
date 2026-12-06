@@ -16,7 +16,7 @@ Budget rule from the brief: ≤ 6 h total. Research phase used ≈ 1.5 h (sessio
 | System 1 (Jev, Laya) | DONE: ADR-15 |
 | Ablations | DONE: no-rules, no-slots, no-tags (EXP-06) |
 | Model / prompt comparison | DONE: 1.7b / 4b / 8b / 4b+v3 (EXP-04, ADR-16) |
-| Adversarial review | DONE: research/REVIEW.md → F-15..F-23 |
+| Adversarial review | DONE: research/reviews/adversarial-review.md → F-15..F-23 |
 | README / EVALUATION_REPORT | DONE |
 
 ## 0. Before code (10 min)
@@ -59,14 +59,14 @@ Commit after each step (small commits; history is graded).
 
 | ID | What | Metric | Where |
 |---|---|---|---|
-| A | Serialization tokens | DONE [M] | research/SERIALIZATION_BENCHMARKS.md |
+| A | Serialization tokens | DONE [M] | research/studies/serialization-benchmarks.md |
 | A2 | Downstream QA: bullets vs TOON | accuracy | DESIGNED only; run if buffer remains |
 | B | Extraction model comparison on gold | M1, M2, M4, M5, M14, latency, cost/call | P6 |
 | C | Retrieval tiering A/B | M10, M11, M6, M9 | P7 |
 | D | Fine-tuning gap | — | Not run; criteria in LOCAL_MODELS §7 |
 | E | Round 2: prompt v4, Gemini extraction, topic deletion, expansion set | P/R/F1 + raw counts, deletion P/R | DONE: EXP-09..12, research/*.md |
 
-## 4. Success criteria (from research/EVALUATION_PLAN.md §5, trimmed)
+## 4. Success criteria (from research/evaluation/evaluation-plan.md §5, trimmed)
 
 Hard (must be 0): sensitive leaks (M5), deleted-memory leaks incl. re-ingest (M6), stale facts retrieved (M9), cross-user leaks (M12), hard-negative violations (M14).
 Targets: precision ≥ 0.90, recall ≥ 0.80, delete recall = 1.0, supersession ≥ 0.90, Recall@5 ≥ 0.90, abstention ≥ 0.80, hot-path p95 ≤ 300 ms (normal turns), injected block p95 ≤ 250 tokens, cost ≤ $0.02/user/month.

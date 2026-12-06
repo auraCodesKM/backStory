@@ -83,7 +83,7 @@ Consolidated from the Sources section of each research document. Each document k
 - Penfield Labs (vendor audit, unverified; title abbreviated). LoCoMo answer-key audit. https://dev.to/penfieldlabs/we-audited-locomo-64-of-the-answer-key-is-wrong-and-the-judge-accepts-up-to-63-of-intentionally-33lg
 - Mnemosyne (2025), notes on LoCoMo gold-answer errors. arXiv:2510.08601. https://arxiv.org/abs/2510.08601
 - Zheng, L., et al. (2023). Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (judge biases). arXiv:2306.05685. https://arxiv.org/abs/2306.05685
-- Serialization results: research/SERIALIZATION_BENCHMARKS.md
+- Serialization results: research/studies/serialization-benchmarks.md
 
 ## From SERIALIZATION_BENCHMARKS.md
 

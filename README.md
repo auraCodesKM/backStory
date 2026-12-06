@@ -60,7 +60,7 @@ Seven stakeholder requests come with it, and several conflict:
 | Update a changed fact | ⚠️ partial | old value replaced 0.47 of the time |
 | User isolation | ✅ held | 0 cross-user memories seen |
 | ≤ 300 ms added to a reply | ✅ met | p95 69 ms at 3,000 memories |
-| < $0.02 per user per month | ❔ estimate only | about $0.015–0.017 under stated assumptions ([report §8](research/ROUND8.md#8-latency-cost-and-resources)) |
+| < $0.02 per user per month | ❔ estimate only | about $0.015–0.017 under stated assumptions ([report §8](research/rounds/round-8-privacy-and-release.md#8-latency-cost-and-resources)) |
 | Phone and laptop | ❌ not built | server-store design documented in [ARCHITECTURE.md](ARCHITECTURE.md#future-scale-architecture-documented-not-built) |
 
 ## Architecture
@@ -145,7 +145,7 @@ Details, thresholds and data flows: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 **5. Simple enough to ship.** One SQLite file, one Python package and two runtime dependencies. At thousands of memories per user, a scan takes milliseconds, so a vector database would add operations without adding quality. (ADR-03)
 
-**6. Measure before believing.** Every change was evaluated on labelled development data. Held-out sets were written after the code was frozen and run once. Each experiment, including the failed ones, is in [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md).
+**6. Measure before believing.** Every change was evaluated on labelled development data. Held-out sets were written after the code was frozen and run once. Each experiment, including the failed ones, is in [research/experiment-log.md](research/experiment-log.md).
 
 <details>
 <summary><b>Stakeholder conflicts and how they were resolved</b></summary>
@@ -383,7 +383,7 @@ Significance is a paired per-user bootstrap with a 95% interval that excludes ze
 
 **Performance** (RTX 4090, measured): the memory layer adds p95 32 ms to a reply at 30 memories and 69 ms at 3,000; a deletion turn takes p95 170 ms at 3,000. Extraction runs after the conversation ends: p50 5.4 s per conversation on an idle GPU, 8.6–11.5 s while two evaluations shared it. Storage is about 4.2 KB per memory.
 
-Full report, with the methodology, every interval, targets and cost estimate: [research/ROUND8.md](research/ROUND8.md).
+Full report, with the methodology, every interval, targets and cost estimate: [research/rounds/round-8-privacy-and-release.md](research/rounds/round-8-privacy-and-release.md).
 
 ## Limitations and known failures
 
@@ -394,7 +394,7 @@ Full report, with the methodology, every interval, targets and cost estimate: [r
 
   Both are accepted as known limitations. In c25 the system asks for confirmation, as designed, and the replayed user never says yes. In s06 the link between the gig and the band exists only in meaning, and similarity may offer a deletion but never perform one.
 
-  A narrow fix, treating "what I told you about X" like "everything about X", was measured and rejected. It gained no recall on development data and deleted an unrelated memory (29 → 30 wrong deletions). The tests stay failing, with gold labels and assertions unchanged ([EXP-40](research/EXPERIMENT_LOG.md#exp-40-trap-deletion-misses-c25-and-s06-diagnosis-and-a-rejected-candidate-completed-accepted-as-known-limitations)).
+  A narrow fix, treating "what I told you about X" like "everything about X", was measured and rejected. It gained no recall on development data and deleted an unrelated memory (29 → 30 wrong deletions). The tests stay failing, with gold labels and assertions unchanged ([EXP-40](research/experiment-log.md#exp-40-trap-deletion-misses-c25-and-s06-diagnosis-and-a-rejected-candidate-completed-accepted-as-known-limitations)).
 - **Recall is about 0.55.** Facts mentioned in passing inside long requests are the main miss.
 - **Precision dropped on unseen users** (0.75 vs 0.87 in development): more stored items match no labelled fact.
 - **Updates replace the old value about half the time.** An unlinked update leaves both values live.
@@ -440,13 +440,13 @@ Full report, with the methodology, every interval, targets and cost estimate: [r
 | [`llm_cache/`](llm_cache/) | recorded model outputs for offline replay ([README](llm_cache/README.md)) |
 | [`models/potion-base-8M/`](models/potion-base-8M/) | vendored static word vectors (MIT), for offline retrieval |
 | [`provided/`](provided/) | the assignment and its conversations |
-| [`research/`](research/) | round reports, experiment log, earlier research |
+| [`research/`](research/README.md) | round reports, experiment log, evaluation method, studies, reviews, background research ([index](research/README.md)) |
 | [`sessions/`](sessions/) | every coding-agent transcript, unedited, as the assignment requires ([README](sessions/README.md)) |
 
 | document | read it for |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | data flows, thresholds, guarantees and where they are enforced |
 | [DECISIONS.md](DECISIONS.md) | decisions in force (index at the top) and the full ADR history |
-| [research/ROUND8.md](research/ROUND8.md) | final methodology, results, targets, cost and limitations |
-| [research/EXPERIMENT_LOG.md](research/EXPERIMENT_LOG.md) | every experiment: hypothesis, data, result, decision |
+| [research/rounds/round-8-privacy-and-release.md](research/rounds/round-8-privacy-and-release.md) | final methodology, results, targets, cost and limitations |
+| [research/experiment-log.md](research/experiment-log.md) | every experiment: hypothesis, data, result, decision |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | setup, checks and how to change behaviour safely |

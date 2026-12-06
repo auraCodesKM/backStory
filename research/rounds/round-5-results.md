@@ -18,7 +18,7 @@ Baseline = `0dfcf38` (round-4 submission). Final = `aa031ba` (code) + `5829bd9` 
 | Users: forget = gone everywhere, now | Row, FTS index and older versions deleted in the turn; tombstones block re-learning; immediate for one clear match, otherwise after a yes. |
 | Product: not creepy | Partial: retrieval only on word overlap; abstention 0.78 held-out e2e; irrelevant share of injected memories ≈ 0.5 e2e (wide CI). |
 | Product: remember everything forever | Rejected (conflicts with Legal and "not creepy"). |
-| Phone + laptop | Not implemented: one SQLite file per host. Path: server Postgres with the same `Store` interface ([ARCHITECTURE §6](../ARCHITECTURE.md)). |
+| Phone + laptop | Not implemented: one SQLite file per host. Path: server Postgres with the same `Store` interface ([ARCHITECTURE §6](../../ARCHITECTURE.md)). |
 | < $0.02 / user / month | Met with the local model (≈ $0.0003, reply-prompt tokens only); $0.004–0.006 if extraction were bought from an API at ≈ 1,200 in / 400 out tokens per conversation (measured, §5). |
 | < 300 ms added | Met by the memory layer: normal turn p95 0.3 ms, forget turn p95 1.6 ms, no model call on the reply path. Extraction (≈ 12 s p50 locally) runs after the conversation. |
 
@@ -28,7 +28,7 @@ Baseline = `0dfcf38` (round-4 submission). Final = `aa031ba` (code) + `5829bd9` 
 |---|---|---|---|
 | **Original take-home eval** | `provided/take home/conversations.jsonl`, gold in `eval/gold.json` | 6 / 30 | Development since round 1 (not unseen) |
 | **Original synthetic** | `eval/synthetic.jsonl` (self-written traps) | – / 17 | Development |
-| **Corpus v1 dev / tune** | `eval/corpus/users/` (LLM-authored, [GUIDELINES](../eval/corpus/GUIDELINES.md)) | 4 / 20, 3 / 15 | Failure mining (dev), confirmation (tune) |
+| **Corpus v1 dev / tune** | `eval/corpus/users/` (LLM-authored, [GUIDELINES](../../eval/corpus/GUIDELINES.md)) | 4 / 20, 3 / 15 | Failure mining (dev), confirmation (tune) |
 | **Corpus v1 held-out** | same, frozen in `41432ac` with hashes (`eval/corpus/MANIFEST.json`) | 7 / 35 | Run **once** per system after all decisions; read as aggregates only |
 
 Corpus v1 was written by four LLM author agents (same model family as the implementer), not humans, and labels were not double-annotated (the planned second pass was not run). The split is by user, fixed by a salted hash before any file existed. Keyword matchers decide whether a stored text is a labelled fact; they were validated (`eval/corpus/validate.py`) but not semantically audited. Treat corpus numbers as indicative: 3–7 users per split, user-level bootstrap 95% CIs.
@@ -73,7 +73,7 @@ Held-out, final, 95% CIs: precision 0.83–0.97, recall 0.12–0.20, R@5 0.07–
 | Tokens per conversation (in / out) | 1,204 / 347 | measured |
 | Database per user (5 conversations) | 14 KB | measured |
 | Model calls per conversation | 1 | measured |
-| Cost per user per month | ≈ $0.0003 local; $0.004–0.006 via API | estimated ([EVALUATION_REPORT §9](history/EVALUATION_REPORT.md)) |
+| Cost per user per month | ≈ $0.0003 local; $0.004–0.006 via API | estimated ([EVALUATION_REPORT §9](../history/evaluation-report.md)) |
 
 These are memory-layer times, not assistant reply latency.
 
@@ -84,7 +84,7 @@ Adopted (each with a regression test):
 - **ADR-24** "forget that" also offers the memory the previous reply used (`demo.py` §4).
 - **ADR-25** model slot / `supersedes_id` must share a word with what it replaces (stopped unrelated facts hiding each other and cascading deletions, dev p09); three slot rules + query-word tags (demo: "what should I eat" finds "vegetarian", a move replaces the city); sensitivity = strictest label (money inside a consented-health memory); "fasting", "pray*", "mass" need consent; a topic request blocks matching facts from the whole chat.
 
-Rejected (negative results kept in `eval/results/`, `research/EXPERIMENT_LOG.md` EXP-15): enumerate-every-fact-first extraction (dev recall +0.09, tune −0.07); per-message extraction (7× tokens, false admissions 0 → 18% on a pilot user); promoting slotted facts to always-on (dev abstention 0.82 → 0.36); plural-normalised deletion stems (dev false deletions 0 → 2).
+Rejected (negative results kept in `eval/results/`, `research/experiment-log.md` EXP-15): enumerate-every-fact-first extraction (dev recall +0.09, tune −0.07); per-message extraction (7× tokens, false admissions 0 → 18% on a pilot user); promoting slotted facts to always-on (dev abstention 0.82 → 0.36); plural-normalised deletion stems (dev false deletions 0 → 2).
 
 ## 7. Reproduce
 

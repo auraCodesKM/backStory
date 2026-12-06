@@ -41,7 +41,7 @@ RESPONSE_FORMAT = os.environ.get("MEMORY_LLM_RESPONSE_FORMAT", "json_schema")
 CACHE_DIR = Path(os.environ["MEMORY_LLM_CACHE"]) if os.environ.get("MEMORY_LLM_CACHE") else None
 
 
-# Retrieval embeddings (round-7 bake-off, research/MODEL_AND_MEMORY_RESEARCH.md section 6). "" or "off" turns them off.
+# Retrieval embeddings (round-7 bake-off, research/background/models-and-memory-benchmarks.md section 6). "" or "off" turns them off.
 EMBED_MODEL = os.environ.get("MEMORY_EMBED_MODEL", "qwen3-embedding:0.6b")
 EMBED_MODEL = "" if EMBED_MODEL.strip().lower() in ("", "off", "none", "0") else EMBED_MODEL   # PowerShell cannot set ""
 QUERY_PREFIX = "Instruct: Given a chat message, retrieve facts about the user that would help answer it\nQuery: "

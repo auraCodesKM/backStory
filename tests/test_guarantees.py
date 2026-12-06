@@ -1,4 +1,4 @@
-"""System guarantees from research/ENGINEERING_AUDIT.md (A1-A6), plus failure, replay, concurrency and restart
+"""System guarantees from research/reviews/engineering-audit.md (A1-A6), plus failure, replay, concurrency and restart
 behaviour. The LLM is stubbed everywhere: these test our code, not the model."""
 import threading
 import time

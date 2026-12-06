@@ -1,4 +1,4 @@
-"""Corpus v1 evaluation: extraction, retrieval, updates, deletion, system metrics (research/EVALUATION_METHODOLOGY.md).
+"""Corpus v1 evaluation: extraction, retrieval, updates, deletion, system metrics (research/evaluation/evaluation-methodology.md).
 
   python -m eval.corpus.evaluate e2e    --split dev --out eval/corpus/runs/dev_e2e.json [--model qwen3:4b]
   python -m eval.corpus.evaluate oracle --split dev --out eval/corpus/runs/dev_oracle.json
