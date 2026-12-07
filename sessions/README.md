@@ -46,4 +46,10 @@ The assignment requires every coding-agent session, complete and unedited. This 
 - **Where to find the reports:** the Round 8 closing report is at line 5321 and the push of `main` is confirmed at line 6363.
 - **It ends after the closing report:** later turns cover GitHub sign-in and a transcript recovery that the session declined to run on itself while still open.
 
+## Completed export of `a245bddd-87d8-4d5e-9cec-7edeaf005301`
+
+On 2026-12-07 the final 148 lines were appended from the original session file on the Mac; the earlier 1,061 lines are unchanged. The file now has 1,209 lines (4,684,813 bytes), ends at 2026-12-06 16:23:28 UTC and is byte-identical to the original.
+
+- **SHA-256:** `38272713563c4ff0498fec47fb550511fbbeb5a12ee5fa4a6e860d3a97a3c13e`
+
 Round-by-round context is in [research/experiment-log.md](../research/experiment-log.md) and the [round reports](../research/README.md#round-reports).
