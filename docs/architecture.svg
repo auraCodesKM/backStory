@@ -12,11 +12,8 @@
 .ah{fill:#6e7681}.wa{stroke:#2dd4bf}.aha{fill:#2dd4bf}}
 </style>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="ah" d="M0 0L8 4L0 8z"/></marker><marker id="aa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="aha" d="M0 0L8 4L0 8z"/></marker></defs>
-<text class="lane" x="40" y="30">AFTER A CONVERSATION ENDS · OFF THE REPLY PATH · DASHED = MODEL, SOLID = CODE</text>
 <line class="rule" x1="24" y1="150" x2="896" y2="150"/>
-<text class="lane" x="40" y="180">STORE · EVERY QUERY SCOPED TO ONE USER</text>
 <line class="rule" x1="24" y1="300" x2="896" y2="300"/>
-<text class="lane" x="40" y="330">EACH USER TURN · REPLY PATH</text>
 <polyline class="w" points="216,81 260,81" marker-end="url(#a)"/>
 <polyline class="w" points="436,81 480,81" marker-end="url(#a)"/>
 <polyline class="w" points="656,81 700,81" marker-end="url(#a)"/>
@@ -31,6 +28,9 @@
 <polyline class="w" points="750,260 750,322 568,322 568,352" marker-end="url(#a)"/>
 <text class="l" x="659" y="315" text-anchor="middle">this user's memories</text>
 <polyline class="w" points="656,381 700,381" marker-end="url(#a)"/>
+<text class="lane" x="40" y="30">AFTER A CONVERSATION ENDS · OFF THE REPLY PATH · DASHED = MODEL, SOLID = CODE</text>
+<text class="lane" x="40" y="180">STORE · EVERY QUERY SCOPED TO ONE USER</text>
+<text class="lane" x="40" y="330">EACH USER TURN · REPLY PATH</text>
 <rect class="box " x="40" y="52" width="176" height="58" rx="6"/>
 <text class="t" x="54" y="76">Conversation</text>
 <text class="s" x="54" y="95">after it ends</text>
