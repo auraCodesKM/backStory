@@ -1,6 +1,6 @@
 # Backstory: evaluator documentation
 
-Self-contained static documentation site for evaluating the `harmony-memory-layer` project. Built with Next.js (`output: "export"`), Tailwind CSS, and shadcn/ui. All scenario walkthroughs use pre-exported recorded fixtures in `src/data/recorded.json`; the site makes no live model calls and requires no database or API keys at runtime.
+Self-contained static documentation site for evaluating the Backstory project. Built with Next.js (`output: "export"`), Tailwind CSS, and shadcn/ui. All scenario walkthroughs use pre-exported recorded fixtures in `src/data/recorded.json`; the site makes no live model calls and requires no database or API keys at runtime.
 
 ## Local development
 

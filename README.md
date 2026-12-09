@@ -154,8 +154,8 @@ The four failing tests stay visible; their labels and assertions were not weaken
 Requirements: Python 3.12, [uv](https://docs.astral.sh/uv/) and Git.
 
 ```bash
-git clone https://github.com/auraCodesKM/harmony-memory-layer.git
-cd harmony-memory-layer
+git clone https://github.com/auraCodesKM/backStory.git
+cd backStory
 uv sync
 
 # No model or GPU needed:

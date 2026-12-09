@@ -42,8 +42,8 @@ export default function RunPage() {
         lang="bash"
         title="setup and offline checks"
         code={`git config --global core.autocrlf false
-git clone https://github.com/auraCodesKM/harmony-memory-layer.git
-cd harmony-memory-layer
+git clone https://github.com/auraCodesKM/backStory.git
+cd backStory
 uv sync
 export PYTHONUTF8=1                         # PowerShell: $env:PYTHONUTF8 = "1"
 

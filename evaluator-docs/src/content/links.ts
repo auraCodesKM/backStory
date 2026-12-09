@@ -1,5 +1,5 @@
 // Links into the memory-system repository, pinned to the commit this site documents.
-export const REPO = "https://github.com/auraCodesKM/harmony-memory-layer";
+export const REPO = "https://github.com/auraCodesKM/backStory";
 export const COMMIT = "b2de0fc";
 
 export function src(path: string, anchor?: string) {
