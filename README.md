@@ -60,9 +60,8 @@ Three facts about the user were stored. Two were rejected as another person's in
 
 Learning happens after a conversation ends, off the reply path. Retrieval and deletion happen during a user turn.
 
-![Backstory architecture in three lanes. After a conversation: extract, risk check, admission policy. Store: delete and store. Each user turn: user turn, forget check, retrieval, reply prompt.](docs/architecture.svg)
+![Backstory: learning (extract, risk check, admission policy) on one side, the per-user SQLite store in the middle, and each user turn (forget check, retrieval, reply prompt) on the other.](docs/architecture.svg)
 
-Dashed boxes are model calls; solid boxes are deterministic code.
 
 | Component | Code | Responsibility |
 |---|---|---|
