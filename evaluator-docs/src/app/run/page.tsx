@@ -61,9 +61,9 @@ uv run python -m eval.score --set both      # provided + synthetic trap sets`}
       <CodeBlock
         lang="bash"
         title="create an HMAC key for a persistent database"
-        code={`python -c "import secrets; print(secrets.token_hex(32))" > ~/.harmony_memory_key
-export MEMORY_HMAC_KEY_FILE=~/.harmony_memory_key
-export MEMORY_DB=~/harmony.db`}
+        code={`python -c "import secrets; print(secrets.token_hex(32))" > ~/.backstory_memory_key
+export MEMORY_HMAC_KEY_FILE=~/.backstory_memory_key
+export MEMORY_DB=~/backstory.db`}
       />
 
       <H2 id="live">Live models (Ollama or OpenAI)</H2>

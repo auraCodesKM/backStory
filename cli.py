@@ -157,7 +157,7 @@ def print_turn(store: Store, r: TurnResult) -> None:
 # ---------------- store ----------------
 def open_store(a: argparse.Namespace):  # noqa: ANN201
     if not (os.environ.get("MEMORY_HMAC_KEY") or os.environ.get("MEMORY_HMAC_KEY_FILE")):
-        d = tempfile.mkdtemp(prefix="harmony-")
+        d = tempfile.mkdtemp(prefix="backstory-")
         atexit.register(shutil.rmtree, d, True)
         print("(temporary store: no HMAC key configured; nothing is kept after exit)\n", file=sys.stderr)
         conn = connect(os.path.join(d, "memory.db"), key=secrets.token_bytes(32))
@@ -369,7 +369,7 @@ def cmd_demo(a) -> None:  # noqa: ANN001
 
 
 def main() -> None:
-    p = argparse.ArgumentParser(description="Harmony memory layer", epilog=__doc__,
+    p = argparse.ArgumentParser(description="Backstory memory layer", epilog=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--db", default=os.environ.get("MEMORY_DB", "memory.db"))
     p.add_argument("--model", default=DEFAULT_MODEL)

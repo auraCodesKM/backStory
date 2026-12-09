@@ -1,4 +1,4 @@
-# Harmony memory corpus v1: annotation guidelines
+# Backstory memory corpus v1: annotation guidelines
 
 Frozen before any conversation was written (see `splits.json`, same commit). Labels say what a correct memory
 system **should** do under Harmony's product policy. They never describe what the current system happens to do.

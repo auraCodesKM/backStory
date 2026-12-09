@@ -9,7 +9,7 @@ const sans = Geist({ variable: "--font-sans", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Harmony Memory Layer · evaluator docs", template: "%s · Harmony Memory Layer" },
+  title: { default: "Backstory · evaluator docs", template: "%s · Backstory" },
   description:
     "What was built for the Harmony memory take-home, why, what the evaluation showed, and where it fails. Recorded runs, no live model calls.",
 };

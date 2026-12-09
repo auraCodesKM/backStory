@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="128" height="128" role="img" aria-label="Backstory">
+  <title>Backstory</title>
+  <rect x="9" y="3.5" width="19" height="15" rx="3" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+  <path d="M13.5 8.5H23.5M13.5 12.5H20" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round"/>
+  <path d="M7 11.5H19A3 3 0 0 1 22 14.5V22.5A3 3 0 0 1 19 25.5H12L7.5 29V25.5H7A3 3 0 0 1 4 22.5V14.5A3 3 0 0 1 7 11.5Z" fill="#0d1117" stroke="#ecedef" stroke-width="2" stroke-linejoin="round"/>
+</svg>

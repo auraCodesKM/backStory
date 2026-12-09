@@ -22,7 +22,7 @@ export function SiteHeader() {
           </SheetTrigger>
           <SheetContent side="left" className="w-72 overflow-y-auto p-0">
             <SheetHeader className="border-b px-4 py-3">
-              <SheetTitle className="text-sm">Harmony Memory Layer</SheetTitle>
+              <SheetTitle className="text-sm">Backstory</SheetTitle>
             </SheetHeader>
             <div className="px-2 pb-8">
               <SidebarNav onNavigate={() => setOpen(false)} />
@@ -31,7 +31,7 @@ export function SiteHeader() {
         </Sheet>
         <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
           <span className="inline-block size-5 rounded-[5px] bg-foreground" aria-hidden />
-          <span>Harmony Memory Layer</span>
+          <span>Backstory</span>
         </Link>
         <span className="hidden text-sm text-muted-foreground sm:inline">· evaluator docs</span>
         <div className="ml-auto flex items-center gap-1">

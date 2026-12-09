@@ -1,7 +1,7 @@
 [project]
-name = "harmony-memory"
+name = "backstory"
 version = "0.1.0"
-description = "Memory layer for a chat assistant (Harmony take-home)"
+description = "Backstory: persistent memory layer for a chat assistant (built as a Harmony take-home)"
 requires-python = ">=3.12"
 dependencies = ["model2vec>=0.12", "numpy>=1.26"]   # static word vectors for retrieval; the LLM runs in Ollama over HTTP
 

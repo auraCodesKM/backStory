@@ -54,7 +54,7 @@ export default function Overview() {
   return (
     <DocPage
       href="/"
-      title="Harmony Memory Layer"
+      title="Backstory"
       description={
         <>
           Long-term memory for a chat assistant: it learns facts about a user from finished conversations, brings back

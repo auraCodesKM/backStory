@@ -1,65 +1,55 @@
-# Harmony Memory Layer
+<div align="center">
 
-A long-term memory layer for a chat assistant. It learns durable facts from finished conversations, retrieves only relevant memories, updates changed facts, and handles requests to forget.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/mark-dark.svg">
+  <img src="docs/brand/mark-light.svg" width="88" alt="Backstory mark: a conversation bubble in front of a remembered note">
+</picture>
 
-> **Project status:** take-home implementation; locally runnable, not production-hardened.
->
-> - **Unseen evaluation:** 8 held-out users, run once on frozen code.
-> - **Strengths:** no money or child facts stored in the held-out set; no cross-user exposure observed.
-> - **Main weakness:** only **1 of 12** natural-language deletion requests was carried out on unseen users.
-> - **Known test status:** 223 passed; 4 documented deletion-trap tests fail. Details below.
+# Backstory
 
-## At a glance
+**Persistent memory infrastructure for AI agents.**
 
-| | |
-|---|---|
-| **Stack** | Python 3.12 · SQLite/FTS5 · Ollama · local embeddings |
-| **Entry point** | `cli.py` |
-| **Reply-path target** | ≤300 ms added latency |
-| **Measured reply path** | p95 69 ms at 3,000 memories |
-| **Estimated cost** | $0.015–0.017/user/month under documented assumptions |
-| **Evaluation corpus** | 39 synthetic users; 31 development, 8 held out |
+A long-term memory layer for a chat assistant. It learns durable facts from finished conversations, retrieves only the relevant ones on later turns, replaces facts that change, and forgets on request. Models propose; deterministic code decides what is stored and what is deleted.
 
-**Start here:** [Architecture](#architecture) · [Run locally](#run-locally) · [Evaluation](#evaluation) · [Known limitations](#known-limitations) · [Research index](research/README.md)
+[Example](#one-conversation) · [Architecture](#architecture) · [Results](#results) · [Limitations](#known-limitations) · [Run it](#run-locally) · [Research](research/README.md)
 
----
+</div>
 
-## The assignment
+> Built as a take-home assignment for Harmony ([brief](provided/take%20home/Harmony%20take-home%20-%20memory.pdf)). Locally runnable, not production-hardened. Evaluated once, on frozen code, against 8 held-out synthetic users.
 
-The memory layer must:
+## The problem
 
-1. Learn what to remember about a user from conversations.
-2. Use relevant memories when the same user starts a new conversation.
-3. Let users see and delete remembered information, including by saying “forget that”.
-4. Update a memory when something changes.
+A memory layer has to make judgments a model shouldn't be trusted to make alone. It should remember that a user is vegetarian, but not their salary or their child's name. It should notice when a fact changes, and forget when asked, without forgetting the wrong thing. It has to do this across sessions, for under $0.02 per user per month, adding no more than 300 ms to a reply.
 
-The assignment also creates competing requirements: remember useful facts without becoming intrusive; protect sensitive information; support deletion; work across devices; stay below $0.02/user/month and add no more than 300 ms to replies.
+Backstory splits the work. A language model proposes candidate facts, each with a quote from the user's own message. A second model checks them for sensitive content and can only reject. Then plain code decides, against an explicit policy, what is admitted, replaced or deleted. No model writes to the database or authorises a deletion.
 
-## Capabilities
+## One conversation
 
-“Held out” refers to the 8 unseen users in `heldout4`. See [full results](#evaluation).
+A recorded live session, abridged. IDs and timings vary between runs.
 
-| Capability | Current status | Evidence |
-|---|---|---|
-| Extract durable user facts | **Partial** | Precision 0.75 · recall 0.54 |
-| Reject money and child facts | **Held in this test** | 0/20 money · 0/26 child facts stored |
-| Handle health/religion consent | **One miss** | 1/20 stored without consent |
-| Separate other people's facts | **Partial** | 3/42 stored as the user's |
-| Retrieve relevant memories | **Partial** | Relevant memory in top 5: 0.31 |
-| Show remembered facts | **Works** | Chat `/list` · `cli.py list` |
-| Delete by ID / delete all | **Works** | Hard delete and tombstones |
-| Delete from natural-language requests | **Weak** | 1/12 carried out; 0 wrong deletions |
-| Prevent deleted facts returning | **Works in tests** | Tombstone checked on every write |
-| Update changed facts | **Partial** | Old value replaced 0.47 of the time |
-| Isolate users | **Held in this test** | 0 cross-user memories seen |
-| Reply-path latency | **Met** | p95 69 ms at 3,000 memories |
-| Multi-device support | **Not built** | Future server-store design documented |
+```text
+User: I moved to Pune for a new job as a data engineer. I'm vegetarian.
+      My sister is a nurse in Leeds. I was diagnosed with asthma,
+      but you don't need to remember that.
 
-These are measured results, not guarantees. Zero observed leaks in a small synthetic set does not prove privacy.
+SAVED     Lives in Pune
+SAVED     Works as a data engineer
+SAVED     Is vegetarian
+REJECTED  Other person's information [withheld]
+REJECTED  Other person's information [withheld]
+
+User: Can you suggest a vegetarian recipe?
+INJECTED  Is vegetarian
+
+User: Forget where I live.
+DELETED   Lives in Pune (hard delete + tombstone)
+```
+
+Three facts about the user were stored. Two were rejected as another person's information and withheld from the output. The recipe question pulled in only the relevant memory. The deletion is a hard delete plus a tombstone, which the write path checks so the fact isn't learned again.
 
 ## Architecture
 
-The system has two main paths: learning happens after a conversation ends; retrieval and deletion happen during a user turn.
+Learning happens after a conversation ends, off the reply path. Retrieval and deletion happen during a user turn.
 
 ```mermaid
 flowchart TD
@@ -85,8 +75,6 @@ flowchart TD
     P -. blocks re-learning .-> H
 ```
 
-### Main components
-
 | Component | Code | Responsibility |
 |---|---|---|
 | Extraction | `memory/extract.py` | Proposes facts with quotes from the user's messages |
@@ -96,9 +84,70 @@ flowchart TD
 | Store | `memory/store.py` | SQLite, per-user scoping, retrieval, hard deletion and tombstones |
 | Model client | `memory/llm.py` | Ollama or OpenAI-compatible providers |
 
-**Core design rule:** the model proposes; deterministic code decides. Models do not write to the database or authorise deletion.
+**Core design rule:** the model proposes; deterministic code decides. [ARCHITECTURE.md](ARCHITECTURE.md) has the data flows, thresholds and enforcement points. [DECISIONS.md](DECISIONS.md) has the decision records.
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for data flows, thresholds and enforcement points. See [DECISIONS.md](DECISIONS.md) for the ADR index and decision history.
+## Results
+
+The evaluation corpus has 39 synthetic users labelled for extraction, retrieval, updates and deletion: 31 for development (`dev8`) and 8 held out (`heldout4`), run once on frozen code.
+
+| Metric | Result |
+|---|---:|
+| Extraction precision | **0.75** |
+| Extraction recall | **0.54** |
+| Relevant memory in top 5 | **0.31** |
+| Correct abstention | **0.60** |
+| Deletion requests carried out | **1/12 (0.08)** |
+| Wrong memories deleted | **0** |
+| Cross-user exposure | **0** |
+| Money / child facts stored | **0/20 · 0/26** |
+| Health/religion stored without consent | **1/20** |
+| Other person's facts stored as user's | **3/42** |
+| Old value replaced on update | **0.47** |
+
+**What this shows.** Privacy rules held for money and child facts in this small test, but one sensitive fact passed and three facts about other people were attributed to the user. Retrieval is moderate. Natural-language deletion is the clearest weakness. Zero observed leaks in a small synthetic set does not prove privacy.
+
+**Latency and cost**, measured on an RTX 4090:
+
+- Reply-path memory work: p95 **69 ms** at 3,000 memories, against a 300 ms budget.
+- Deletion turn: p95 **170 ms** at 3,000 memories.
+- Extraction: p50 **5.4 s** per conversation, off the reply path.
+- Estimated cost: **$0.015–0.017 per user per month**, under the assumptions in the [Round 8 report](research/rounds/round-8-privacy-and-release.md).
+
+<details>
+<summary>Capability by capability</summary>
+
+| Capability | Current status | Evidence |
+|---|---|---|
+| Extract durable user facts | **Partial** | Precision 0.75 · recall 0.54 |
+| Reject money and child facts | **Held in this test** | 0/20 money · 0/26 child facts stored |
+| Handle health/religion consent | **One miss** | 1/20 stored without consent |
+| Separate other people's facts | **Partial** | 3/42 stored as the user's |
+| Retrieve relevant memories | **Partial** | Relevant memory in top 5: 0.31 |
+| Show remembered facts | **Works** | Chat `/list` · `cli.py list` |
+| Delete by ID / delete all | **Works** | Hard delete and tombstones |
+| Delete from natural-language requests | **Weak** | 1/12 carried out; 0 wrong deletions |
+| Prevent deleted facts returning | **Works in tests** | Tombstone checked on every write |
+| Update changed facts | **Partial** | Old value replaced 0.47 of the time |
+| Isolate users | **Held in this test** | 0 cross-user memories seen |
+| Reply-path latency | **Met** | p95 69 ms at 3,000 memories |
+| Multi-device support | **Not built** | Future server-store design documented |
+
+</details>
+
+## Known limitations
+
+- **Natural-language deletion is weak.** Only 1 of 12 requests was carried out on unseen users. ID-based deletion works.
+- **Four deletion-trap tests fail.** They expose two known development cases:
+  - **c25:** “forget what I told you about my job search” leads to a confirmation request rather than immediate deletion.
+  - **s06:** “forget the stuff about my band” deletes the directly matching band fact but does not identify a related gig fact.
+- **The attempted narrow fix was rejected.** It did not improve recall and increased wrong end-to-end deletions from 29 to 30 by deleting an unrelated work-labelled memory.
+- **Extraction recall is moderate.** Some facts mentioned in passing are missed.
+- **Updates are inconsistent.** The old value is replaced 47% of the time.
+- **Consent and attribution are imperfect.** Some consented health facts are missed; some facts about other people are misattributed.
+- **Evaluation is small and synthetic.** Held-out results have wide uncertainty and are not proof of production safety.
+- **No server or multi-device sync is built.** The current implementation is local and single-machine.
+
+The four failing tests stay visible; their labels and assertions were not weakened. The diagnosis and the rejected fix are in [EXP-40](research/experiment-log.md#exp-40-trap-deletion-misses-c25-and-s06-diagnosis-and-a-rejected-candidate-completed-accepted-as-known-limitations).
 
 ## Run locally
 
@@ -135,9 +184,9 @@ The extraction model runs after the conversation ends. The reply path does not c
 A persistent store requires an HMAC key kept outside the database. Without one, the CLI uses a temporary store.
 
 ```bash
-python -c "import secrets; print(secrets.token_hex(32))" > ~/.harmony_memory_key
-export MEMORY_HMAC_KEY_FILE=~/.harmony_memory_key
-export MEMORY_DB=~/harmony.db
+python -c "import secrets; print(secrets.token_hex(32))" > ~/.backstory_memory_key
+export MEMORY_HMAC_KEY_FILE=~/.backstory_memory_key
+export MEMORY_DB=~/backstory.db
 ```
 
 ### Model configuration
@@ -178,83 +227,6 @@ In chat: `/end` finishes the conversation and starts learning; `/list`, `/forget
 
 Output is redacted by default. `--debug` provides additional trace detail, but sensitive rejected facts remain withheld.
 
-## Example behaviour
-
-A recorded live session demonstrates mixed admission and retrieval:
-
-```text
-User: I moved to Pune for a new job as a data engineer. I'm vegetarian.
-      My sister is a nurse in Leeds. I was diagnosed with asthma,
-      but you don't need to remember that.
-
-SAVED     Lives in Pune
-SAVED     Works as a data engineer
-SAVED     Is vegetarian
-REJECTED  Other person's information [withheld]
-REJECTED  Other person's information [withheld]
-
-User: Can you suggest a vegetarian recipe?
-INJECTED  Is vegetarian
-
-User: Forget where I live.
-DELETED   Lives in Pune (hard delete + tombstone)
-```
-
-This is an abridged example. IDs and timings vary between runs. The full trace and additional examples are in the CLI demo and research reports.
-
-## Evaluation
-
-The corpus contains 39 synthetic users with labels for extraction, retrieval, updates and deletion.
-
-| Split | Users | Purpose |
-|---|---:|---|
-| `dev8` | 31 | Development, diagnosis and model comparisons |
-| `heldout4` | 8 | Unseen evaluation, run once on frozen code |
-
-### Held-out results
-
-| Metric | Result |
-|---|---:|
-| Extraction precision | **0.75** |
-| Extraction recall | **0.54** |
-| Relevant memory in top 5 | **0.31** |
-| Correct abstention | **0.60** |
-| Deletion requests carried out | **1/12 (0.08)** |
-| Wrong memories deleted | **0** |
-| Cross-user exposure | **0** |
-| Money / child facts stored | **0/20 · 0/26** |
-| Health/religion stored without consent | **1/20** |
-| Other person's facts stored as user's | **3/42** |
-| Old value replaced on update | **0.47** |
-
-**Interpretation:** privacy checks held for money and child facts in this small test, but one sensitive fact passed and three other-person facts were attributed to the user. Retrieval is moderate. Natural-language deletion is the clearest weakness.
-
-### Latency and cost
-
-Measured on an RTX 4090:
-
-- Reply-path memory work: p95 **69 ms** at 3,000 memories.
-- Deletion turn: p95 **170 ms** at 3,000 memories.
-- Extraction: p50 **5.4 s** per conversation, off the reply path.
-- Estimated cost: **$0.015–0.017/user/month**, under the assumptions in the [Round 8 report](research/rounds/round-8-privacy-and-release.md).
-
-For methodology, confidence intervals, development comparisons and full resource measurements, see the [Round 8 report](research/rounds/round-8-privacy-and-release.md).
-
-## Known limitations
-
-- **Natural-language deletion is weak.** Only 1 of 12 requests was carried out on unseen users. ID-based deletion works.
-- **Four deletion-trap tests fail.** They expose two known development cases:
-  - **c25:** “forget what I told you about my job search” leads to a confirmation request rather than immediate deletion.
-  - **s06:** “forget the stuff about my band” deletes the directly matching band fact but does not identify a related gig fact.
-- **The attempted narrow fix was rejected.** It did not improve recall and increased wrong end-to-end deletions from 29 to 30 by deleting an unrelated work-labelled memory.
-- **Extraction recall is moderate.** Some facts mentioned in passing are missed.
-- **Updates are inconsistent.** The old value is replaced 47% of the time.
-- **Consent and attribution are imperfect.** Some consented health facts are missed; some facts about other people are misattributed.
-- **Evaluation is small and synthetic.** Held-out results have wide uncertainty and are not proof of production safety.
-- **No server or multi-device sync is built.** The current implementation is local and single-machine.
-
-The four failing tests remain visible. Their labels and assertions were not weakened. The full diagnosis and rejected experiment are documented in [EXP-40](research/experiment-log.md#exp-40-trap-deletion-misses-c25-and-s06-diagnosis-and-a-rejected-candidate-completed-accepted-as-known-limitations).
-
 ## Future work
 
 1. Improve deletion intent recognition using broader development data, while keeping confirmation for ambiguous targets.
@@ -265,7 +237,7 @@ The four failing tests remain visible. Their labels and assertions were not weak
 6. Improve retrieval thresholds and query handling.
 7. Expand evaluation with larger, human-labelled held-out sets.
 
-### Scaling (designed, not implemented)
+**Scaling, designed but not built:**
 
 - **Multi-device:** one server-side store per user behind an authenticated API.
 - **Storage:** move the SQL boundary to Postgres; add `pgvector` only when scans become a bottleneck.
@@ -289,12 +261,12 @@ See [future scale architecture](ARCHITECTURE.md#future-scale-architecture-docume
 | `research/` | [Research index](research/README.md), rounds, experiments and reviews |
 | `sessions/` | Coding-agent transcripts and [session notes](sessions/README.md) |
 
-### Further reading
-
-- [Architecture](ARCHITECTURE.md) — data flows, thresholds and enforcement.
-- [Decision records](DECISIONS.md) — current decisions and ADR history.
-- [Research index](research/README.md) — recommended reading order.
-- [Round 8 report](research/rounds/round-8-privacy-and-release.md) — final evaluation and methodology.
-- [Experiment log](research/experiment-log.md) — hypotheses, measurements and rejected approaches.
-- [Contributing](CONTRIBUTING.md) — setup and safe change process.
-- [Coding-agent sessions](sessions/README.md) — session transcript index.
+| | |
+|---|---|
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Data flows, thresholds and enforcement points |
+| [DECISIONS.md](DECISIONS.md) | Decision records and their history |
+| [research/README.md](research/README.md) | Research index and reading order |
+| [Round 8 report](research/rounds/round-8-privacy-and-release.md) | Final evaluation and methodology |
+| [Experiment log](research/experiment-log.md) | Hypotheses, measurements and rejected approaches |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Setup and the safe-change process |
+| [sessions/README.md](sessions/README.md) | Coding-agent session transcripts |
