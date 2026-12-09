@@ -9,6 +9,15 @@
 
 **Persistent memory infrastructure for AI agents.**
 
+![Python: 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![SQLite: FTS5](https://img.shields.io/badge/SQLite-FTS5-003B57?logo=sqlite&logoColor=white)
+![Ollama: local LLMs](https://img.shields.io/badge/Ollama-local%20LLMs-4B5563?logo=ollama&logoColor=white)
+![model2vec: embeddings](https://img.shields.io/badge/model2vec-embeddings-FF6F00)
+![Next.js: docs site](https://img.shields.io/badge/Next.js-docs%20site-4B5563?logo=nextdotjs&logoColor=white)
+
+![pytest: tested](https://img.shields.io/badge/pytest-tested-0A9EDC?logo=pytest&logoColor=white)
+![Ruff: lint](https://img.shields.io/badge/Ruff-lint-D7FF64?logo=ruff&logoColor=white)
+
 A long-term memory layer for a chat assistant. It learns durable facts from finished conversations, retrieves only the relevant ones on later turns, replaces facts that change, and forgets on request. Models propose; deterministic code decides what is stored and what is deleted.
 
 [Example](#one-conversation) · [Architecture](#architecture) · [Results](#results) · [Limitations](#known-limitations) · [Run it](#run-locally) · [Research](research/README.md)
@@ -51,29 +60,9 @@ Three facts about the user were stored. Two were rejected as another person's in
 
 Learning happens after a conversation ends, off the reply path. Retrieval and deletion happen during a user turn.
 
-```mermaid
-flowchart TD
-    A[Finished conversation] --> B[LLM proposes candidate facts]
-    B --> C[Grounding: quote must match user message]
-    C --> D[Independent risk check]
-    D --> E{Deterministic admission policy}
-    E -->|Reject| F[Record reason; do not store]
-    E -->|Accept| G[Update or add memory]
-    G --> H[Tombstone check]
-    H --> I[(SQLite: rows, FTS5, vectors)]
+![Backstory architecture in three lanes. After a conversation: extract, risk check, admission policy. Store: delete and store. Each user turn: user turn, forget check, retrieval, reply prompt.](docs/architecture.svg)
 
-    J[New user message] --> K{Deletion request?}
-    K -->|No| L[Hybrid retrieval + relevance thresholds]
-    L --> M[Top memories or nothing]
-    M --> N[Assistant reply]
-    K -->|Yes| O{Clear target?}
-    O -->|One clear match| P[Hard delete + tombstone]
-    O -->|Ambiguous / meaning-only| Q[Ask for confirmation]
-    Q -->|User confirms| P
-    I --> L
-    I --> O
-    P -. blocks re-learning .-> H
-```
+Dashed boxes are model calls; solid boxes are deterministic code.
 
 | Component | Code | Responsibility |
 |---|---|---|

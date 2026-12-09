@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 436" width="920" height="436" role="img" aria-label="Backstory architecture">
+<style>
+.box{fill:#ffffff;stroke:#d0d7de}.acc{stroke:#0f766e;stroke-width:1.5}.dash{stroke-dasharray:4 3}
+.t{fill:#1f2328;font:600 13px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.s{fill:#59636e;font:11px ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.l{fill:#59636e;font:11.5px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.lane{fill:#8c959f;font:600 10.5px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.06em}
+.lane,.l{paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round}.rule{stroke:#e5e7eb}.w{fill:none;stroke:#8c959f;stroke-width:1.25}.ah{fill:#8c959f}
+.wa{stroke:#0f766e}.aha{fill:#0f766e}
+@media (prefers-color-scheme:dark){.box{fill:#161b22;stroke:#3d444d}.acc{stroke:#2dd4bf}
+.t{fill:#e6edf3}.s,.l{fill:#9198a1}.lane{fill:#6e7681}.lane,.l{stroke:#0d1117}.rule{stroke:#262c36}.w{stroke:#6e7681}
+.ah{fill:#6e7681}.wa{stroke:#2dd4bf}.aha{fill:#2dd4bf}}
+</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="ah" d="M0 0L8 4L0 8z"/></marker><marker id="aa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="aha" d="M0 0L8 4L0 8z"/></marker></defs>
+<text class="lane" x="40" y="30">AFTER A CONVERSATION ENDS · OFF THE REPLY PATH · DASHED = MODEL, SOLID = CODE</text>
+<line class="rule" x1="24" y1="150" x2="896" y2="150"/>
+<text class="lane" x="40" y="180">STORE · EVERY QUERY SCOPED TO ONE USER</text>
+<line class="rule" x1="24" y1="300" x2="896" y2="300"/>
+<text class="lane" x="40" y="330">EACH USER TURN · REPLY PATH</text>
+<polyline class="w" points="216,81 260,81" marker-end="url(#a)"/>
+<polyline class="w" points="436,81 480,81" marker-end="url(#a)"/>
+<polyline class="w" points="656,81 700,81" marker-end="url(#a)"/>
+<polyline class="w wa" points="788,110 788,202" marker-end="url(#aa)"/>
+<text class="l" x="796" y="160" text-anchor="start">admit or replace</text>
+<polyline class="w" points="216,381 260,381" marker-end="url(#a)"/>
+<polyline class="w wa" points="348,352 348,260" marker-end="url(#aa)"/>
+<text class="l" x="356" y="310" text-anchor="start">forget request</text>
+<polyline class="w wa" points="436,231 700,231" marker-end="url(#aa)"/>
+<text class="l" x="568" y="224" text-anchor="middle">delete rows, keep tombstone</text>
+<polyline class="w" points="436,381 480,381" marker-end="url(#a)"/>
+<polyline class="w" points="750,260 750,322 568,322 568,352" marker-end="url(#a)"/>
+<text class="l" x="659" y="315" text-anchor="middle">this user's memories</text>
+<polyline class="w" points="656,381 700,381" marker-end="url(#a)"/>
+<rect class="box " x="40" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="54" y="76">Conversation</text>
+<text class="s" x="54" y="95">after it ends</text>
+<rect class="box dash" x="260" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="274" y="76">Extract</text>
+<text class="s" x="274" y="95">qwen3.5:9b · quotes</text>
+<rect class="box dash" x="480" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="494" y="76">Risk check</text>
+<text class="s" x="494" y="95">gemma4:e4b · veto only</text>
+<rect class="box acc" x="700" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="714" y="76">Admission policy</text>
+<text class="s" x="714" y="95">code, not a model</text>
+<rect class="box acc" x="260" y="202" width="176" height="58" rx="6"/>
+<text class="t" x="274" y="226">Delete</text>
+<text class="s" x="274" y="245">hard + tombstone</text>
+<rect class="box " x="700" y="202" width="176" height="58" rx="6"/>
+<text class="t" x="714" y="226">Store</text>
+<text class="s" x="714" y="245">rows · FTS5 · vectors</text>
+<rect class="box " x="40" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="54" y="376">User turn</text>
+<text class="s" x="54" y="395">new message</text>
+<rect class="box acc" x="260" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="274" y="376">Forget check</text>
+<text class="s" x="274" y="395">code · ask if unclear</text>
+<rect class="box " x="480" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="494" y="376">Retrieval</text>
+<text class="s" x="494" y="395">BM25 ⊕ embedding</text>
+<rect class="box " x="700" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="714" y="376">Reply prompt</text>
+<text class="s" x="714" y="395">top 3 or nothing</text>
+</svg>
